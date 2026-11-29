@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 11,
+  "title": "Ratio Foundations",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "0cd0d743-1f41-443a-a75f-5aebbc3d59a9",
+  "questions": [
+    {
+      "sourceId": "Y7L11-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A tray contains 6 blue counters and 4 orange counters. What is the ratio of blue to orange in simplest form?",
+      "diagram": null,
+      "options": [
+        "2 : 3",
+        "3 : 1",
+        "1 : 2",
+        "5 : 2",
+        "3 : 2"
+      ],
+      "solutionVideoId": "d8d22673-1d9d-4d5e-ad14-3c3ec3e5d4fd",
+      "correctAnswer": "3 : 2"
+    },
+    {
+      "sourceId": "Y7L11-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "There are 3 blue beads and 5 orange beads. What is the ratio of orange to blue?",
+      "diagram": null,
+      "options": [
+        "3 : 5",
+        "5 : 8",
+        "3 : 8",
+        "8 : 3",
+        "5 : 3"
+      ],
+      "solutionVideoId": "32dba0c2-0767-47a9-9954-3b48c9f5dde1",
+      "correctAnswer": "5 : 3"
+    },
+    {
+      "sourceId": "Y7L11-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify the ratio 8 : 12.",
+      "diagram": null,
+      "options": [
+        "3 : 2",
+        "2 : 5",
+        "4 : 3",
+        "1 : 4",
+        "2 : 3"
+      ],
+      "solutionVideoId": "44b23681-e02e-4628-b5dd-19f687dd1319",
+      "correctAnswer": "2 : 3"
+    },
+    {
+      "sourceId": "Y7L11-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify the ratio 15 : 5.",
+      "diagram": null,
+      "options": [
+        "1 : 3",
+        "5 : 1",
+        "3 : 5",
+        "2 : 1",
+        "3 : 1"
+      ],
+      "solutionVideoId": "abe61151-2efa-4de9-b883-5971a15bc773",
+      "correctAnswer": "3 : 1"
+    },
+    {
+      "sourceId": "Y7L11-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify the ratio 4 : 4.",
+      "diagram": null,
+      "options": [
+        "4 : 1",
+        "1 : 4",
+        "0 : 1",
+        "2 : 1",
+        "1 : 1"
+      ],
+      "solutionVideoId": "729d1fed-24ac-438a-aec5-b36d46277870",
+      "correctAnswer": "1 : 1"
+    },
+    {
+      "sourceId": "Y7L11-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Multiply both parts of 2 : 5 by 3. What equivalent ratio do you get?",
+      "diagram": null,
+      "options": [
+        "5 : 8",
+        "6 : 5",
+        "2 : 15",
+        "5 : 15",
+        "6 : 15"
+      ],
+      "solutionVideoId": "48b39cfc-93e1-49e6-bea7-fbea5259d848",
+      "correctAnswer": "6 : 15"
+    },
+    {
+      "sourceId": "Y7L11-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Complete the equivalent ratios: 3 : 4 = 12 : ___.",
+      "diagram": null,
+      "options": [
+        "9",
+        "12",
+        "15",
+        "18",
+        "16"
+      ],
+      "solutionVideoId": "a3d7492d-c734-4005-a05a-d6d89d44ec2f",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y7L11-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A bag contains only red and blue counters in the ratio red : blue = 3 : 7. What fraction of all the counters is red?",
+      "diagram": null,
+      "options": [
+        "\\frac{3}{7}",
+        "\\frac{7}{10}",
+        "\\frac{3}{4}",
+        "\\frac{7}{3}",
+        "\\frac{3}{10}"
+      ],
+      "solutionVideoId": "110c04b0-bdac-469a-ba36-8e70a35be8c8",
+      "correctAnswer": "\\frac{3}{10}"
+    },
+    {
+      "sourceId": "Y7L11-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify the ratio 18 : 24.",
+      "diagram": null,
+      "options": [
+        "4 : 3",
+        "2 : 3",
+        "3 : 5",
+        "9 : 8",
+        "3 : 4"
+      ],
+      "solutionVideoId": "95f96426-e604-411f-9281-7e20f0d96759",
+      "correctAnswer": "3 : 4"
+    },
+    {
+      "sourceId": "Y7L11-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Simplify the three-part ratio 4 : 6 : 10.",
+      "diagram": null,
+      "options": [
+        "1 : 2 : 3",
+        "4 : 3 : 5",
+        "2 : 6 : 5",
+        "5 : 3 : 2",
+        "2 : 3 : 5"
+      ],
+      "solutionVideoId": "02ce05ff-c69c-4fcc-8b9a-442ab25f730e",
+      "correctAnswer": "2 : 3 : 5"
+    },
+    {
+      "sourceId": "Y7L11-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Write 2 m : 50 cm in simplest form.",
+      "diagram": null,
+      "options": [
+        "1 : 25",
+        "2 : 5",
+        "1 : 4",
+        "40 : 1",
+        "4 : 1"
+      ],
+      "solutionVideoId": "4be949f0-8090-4e59-adf0-978da3918848",
+      "correctAnswer": "4 : 1"
+    },
+    {
+      "sourceId": "Y7L11-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Write 750 g : 1.5 kg in simplest form.",
+      "diagram": null,
+      "options": [
+        "2 : 1",
+        "1 : 20",
+        "3 : 2",
+        "5 : 1",
+        "1 : 2"
+      ],
+      "solutionVideoId": "3e679e3f-f802-420d-b837-faafacaa0aa3",
+      "correctAnswer": "1 : 2"
+    },
+    {
+      "sourceId": "Y7L11-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify the ratio 1.2 : 0.8.",
+      "diagram": null,
+      "options": [
+        "2 : 3",
+        "12 : 8",
+        "3 : 4",
+        "6 : 5",
+        "3 : 2"
+      ],
+      "solutionVideoId": "5a4f0988-9bb6-40c9-b2f6-7a80cd7cd310",
+      "correctAnswer": "3 : 2"
+    },
+    {
+      "sourceId": "Y7L11-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify the ratio (\\frac{1}{2}) : (\\frac{3}{4}) to whole numbers.",
+      "diagram": null,
+      "options": [
+        "1 : 3",
+        "3 : 2",
+        "2 : 4",
+        "4 : 3",
+        "2 : 3"
+      ],
+      "solutionVideoId": "aa594de5-6e14-4f54-b89b-d426384c9d6f",
+      "correctAnswer": "2 : 3"
+    },
+    {
+      "sourceId": "Y7L11-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Red : blue beads = 5 : 8. If there are 20 red beads, how many blue beads are there?",
+      "diagram": null,
+      "options": [
+        "13",
+        "25",
+        "28",
+        "40",
+        "32"
+      ],
+      "solutionVideoId": "d74b4943-a0e6-4f3b-8a0b-b05838f3a17f",
+      "correctAnswer": "32"
+    },
+    {
+      "sourceId": "Y7L11-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A total of 48 tokens is shared in the ratio 3 : 5. How many tokens are in the larger share?",
+      "diagram": null,
+      "options": [
+        "18",
+        "24",
+        "27",
+        "40",
+        "30"
+      ],
+      "solutionVideoId": "24e9ff3e-ec53-4943-bdcd-c3fea271c987",
+      "correctAnswer": "30"
+    },
+    {
+      "sourceId": "Y7L11-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Boys : girls = 4 : 7. There are 28 girls. How many boys are there?",
+      "diagram": null,
+      "options": [
+        "7",
+        "12",
+        "21",
+        "49",
+        "16"
+      ],
+      "solutionVideoId": "cbeb1ec4-82da-48f5-80e5-9c603a877fea",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y7L11-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A total of 60 stickers is shared among Asha, Ben and Cara in the ratio 2 : 3 : 5, respectively. How many stickers does Cara receive?",
+      "diagram": null,
+      "options": [
+        "12",
+        "18",
+        "20",
+        "25",
+        "30"
+      ],
+      "solutionVideoId": "9100707b-61ae-4a6a-a2ab-723151dd5a25",
+      "correctAnswer": "30"
+    },
+    {
+      "sourceId": "Y7L11-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A box contains only red and blue pencils in the ratio red : blue = 4 : 9. What is the ratio of red pencils to all pencils?",
+      "diagram": null,
+      "options": [
+        "4 : 9",
+        "9 : 13",
+        "13 : 4",
+        "4 : 5",
+        "4 : 13"
+      ],
+      "solutionVideoId": "e3d2c503-9641-4da2-bda9-45903b46c22c",
+      "correctAnswer": "4 : 13"
+    },
+    {
+      "sourceId": "Y7L11-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Which ratio is equivalent to 7 : 9?",
+      "diagram": null,
+      "options": [
+        "14 : 16",
+        "21 : 18",
+        "28 : 45",
+        "9 : 7",
+        "21 : 27"
+      ],
+      "solutionVideoId": "a331dc87-d84f-4fd8-8d47-625bcb5f8a76",
+      "correctAnswer": "21 : 27"
+    },
+    {
+      "sourceId": "Y7L11-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Asha, Ben and Cara share 84 counters in the ratio 3 : 4 : 5, respectively. How many counters does Ben receive?",
+      "diagram": null,
+      "options": [
+        "21",
+        "24",
+        "35",
+        "42",
+        "28"
+      ],
+      "solutionVideoId": "25d55400-369f-412f-819f-5aef87185159",
+      "correctAnswer": "28"
+    },
+    {
+      "sourceId": "Y7L11-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two lengths are in the ratio 7 : 3. Their difference is 24 cm. What is the longer length?",
+      "diagram": null,
+      "options": [
+        "18 cm",
+        "24 cm",
+        "36 cm",
+        "60 cm",
+        "42 cm"
+      ],
+      "solutionVideoId": "fb651bd3-8741-44a9-aff1-8237f20921e2",
+      "correctAnswer": "42 cm"
+    },
+    {
+      "sourceId": "Y7L11-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A bag has 18 red counters and 12 blue counters. Four blue counters are added. What is the new ratio red : blue in simplest form?",
+      "diagram": null,
+      "options": [
+        "3 : 2",
+        "11 : 6",
+        "9 : 7",
+        "8 : 9",
+        "9 : 8"
+      ],
+      "solutionVideoId": "97a7ef0d-474d-491b-b6eb-168181b22de9",
+      "correctAnswer": "9 : 8"
+    },
+    {
+      "sourceId": "Y7L11-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A : B = 2 : 3 and B : C = 4 : 5. Find A : B : C in simplest form.",
+      "diagram": null,
+      "options": [
+        "2 : 3 : 5",
+        "8 : 3 : 15",
+        "2 : 4 : 5",
+        "6 : 12 : 15",
+        "8 : 12 : 15"
+      ],
+      "solutionVideoId": "764fe0a0-d388-4ee2-8cc5-3f851dbe815d",
+      "correctAnswer": "8 : 12 : 15"
+    },
+    {
+      "sourceId": "Y7L11-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Express the ratio 0.6 : 1.5 : 0.9 in its simplest whole-number form.",
+      "diagram": null,
+      "options": [
+        "6 : 15 : 9",
+        "2 : 3 : 5",
+        "3 : 5 : 2",
+        "2 : 5 : 9",
+        "2 : 5 : 3"
+      ],
+      "solutionVideoId": "ebf0701a-a4ed-433f-9d46-52e8c0150eb2",
+      "correctAnswer": "2 : 5 : 3"
+    },
+    {
+      "sourceId": "Y7L11-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Write 1.2 L : 450 mL in simplest form.",
+      "diagram": null,
+      "options": [
+        "3 : 8",
+        "12 : 45",
+        "4 : 15",
+        "8 : 5",
+        "8 : 3"
+      ],
+      "solutionVideoId": "de04b98c-13a8-48ed-a3df-82dc2d0a8c3a",
+      "correctAnswer": "8 : 3"
+    },
+    {
+      "sourceId": "Y7L11-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A total of $96 is shared in the ratio 5 : 7. What is the smaller share?",
+      "diagram": null,
+      "options": [
+        "$32",
+        "$48",
+        "$56",
+        "$60",
+        "$40"
+      ],
+      "solutionVideoId": "730ac500-b5ac-433d-9551-f99a5598fb9e",
+      "correctAnswer": "$40"
+    },
+    {
+      "sourceId": "Y7L11-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A bag contains only red and blue counters. Three eighths of all counters are red. What is the ratio red : blue in simplest form?",
+      "diagram": null,
+      "options": [
+        "3 : 8",
+        "5 : 3",
+        "8 : 5",
+        "3 : 11",
+        "3 : 5"
+      ],
+      "solutionVideoId": "99f34ed7-56fe-41bd-99f9-54eb4bdecea3",
+      "correctAnswer": "3 : 5"
+    },
+    {
+      "sourceId": "Y7L11-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Mixture A has juice : water = 2 : 3. Mixture B has juice : water = 3 : 4. Which statement is correct?",
+      "diagram": null,
+      "options": [
+        "A has a greater juice fraction",
+        "Both mixtures have the same juice fraction",
+        "A is \\frac{2}{3} juice",
+        "B is \\frac{3}{4} juice",
+        "B has a greater juice fraction"
+      ],
+      "solutionVideoId": "4ea6d066-aefa-4c5a-8d7b-0e72f0a97a19",
+      "correctAnswer": "B has a greater juice fraction"
+    },
+    {
+      "sourceId": "Y7L11-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A class has boys : girls = 3 : 4. Six girls join, and no boys join or leave. The new ratio boys : girls is 3 : 5. How many boys are in the class?",
+      "diagram": null,
+      "options": [
+        "12",
+        "15",
+        "24",
+        "30",
+        "18"
+      ],
+      "solutionVideoId": "e00313b7-62ae-4d41-8af2-0266452e863c",
+      "correctAnswer": "18"
+    }
+  ]
+}
