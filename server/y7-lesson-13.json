@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 13,
+  "title": "Basic Rules in Algebra",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "e648633a-03f4-4b4c-84e2-09f26d4a92bd",
+  "questions": [
+    {
+      "sourceId": "Y7L13-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Write 5 × a using standard algebraic notation.",
+      "diagram": null,
+      "options": [
+        "5 + a",
+        "a⁵",
+        "5a²",
+        "a − 5",
+        "5a"
+      ],
+      "solutionVideoId": "85fa232a-76c9-410b-bd87-c343789347ca",
+      "correctAnswer": "5a"
+    },
+    {
+      "sourceId": "Y7L13-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Simplify 3a + 2a.",
+      "diagram": null,
+      "options": [
+        "5a²",
+        "6a",
+        "a",
+        "5 + a",
+        "5a"
+      ],
+      "solutionVideoId": "5fa837fb-ec3b-46a7-870d-e6dd47713b40",
+      "correctAnswer": "5a"
+    },
+    {
+      "sourceId": "Y7L13-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify 7x − 4x.",
+      "diagram": null,
+      "options": [
+        "11x",
+        "3",
+        "−3x",
+        "28x",
+        "3x"
+      ],
+      "solutionVideoId": "64c689cb-a100-4089-9809-7ca7da0ae8e0",
+      "correctAnswer": "3x"
+    },
+    {
+      "sourceId": "Y7L13-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "What is the coefficient of y in 6y?",
+      "diagram": null,
+      "options": [
+        "y",
+        "1",
+        "0",
+        "7",
+        "6"
+      ],
+      "solutionVideoId": "a6f1d050-d0bf-4cce-a4da-5a8c208c2381",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y7L13-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "What is the constant term in 4a + 9?",
+      "diagram": null,
+      "options": [
+        "4",
+        "a",
+        "4a",
+        "13",
+        "9"
+      ],
+      "solutionVideoId": "5e261fcd-735e-432d-97f2-cadbfefff914",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y7L13-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Evaluate 3x + 2 when x = 4.",
+      "diagram": null,
+      "options": [
+        "9",
+        "18",
+        "20",
+        "10",
+        "14"
+      ],
+      "solutionVideoId": "caa3929a-d77e-402a-b102-f1d668ced8d8",
+      "correctAnswer": "14"
+    },
+    {
+      "sourceId": "Y7L13-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Write an expression for seven more than a number n.",
+      "diagram": null,
+      "options": [
+        "7n",
+        "n − 7",
+        "7 − n",
+        "n ÷ 7",
+        "n + 7"
+      ],
+      "solutionVideoId": "db375489-3c51-4f0f-913b-c94051bcab33",
+      "correctAnswer": "n + 7"
+    },
+    {
+      "sourceId": "Y7L13-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Simplify 3x × 4y.",
+      "diagram": null,
+      "options": [
+        "7xy",
+        "12x",
+        "12y",
+        "7x + y",
+        "12xy"
+      ],
+      "solutionVideoId": "b755789d-a2cf-4081-a0bb-3041c7bd54d9",
+      "correctAnswer": "12xy"
+    },
+    {
+      "sourceId": "Y7L13-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify 8a ÷ 2.",
+      "diagram": null,
+      "options": [
+        "16a",
+        "6a",
+        "4",
+        "8a²",
+        "4a"
+      ],
+      "solutionVideoId": "f0049525-43c0-477a-8ac5-778ef3ce736a",
+      "correctAnswer": "4a"
+    },
+    {
+      "sourceId": "Y7L13-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Simplify x + x + x.",
+      "diagram": null,
+      "options": [
+        "x³",
+        "x²",
+        "3",
+        "x + 3",
+        "3x"
+      ],
+      "solutionVideoId": "86bc0e1d-9a0a-4814-bcbc-418c2891fe72",
+      "correctAnswer": "3x"
+    },
+    {
+      "sourceId": "Y7L13-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify 4a + 3b + 2a − b.",
+      "diagram": null,
+      "options": [
+        "6a + 4b",
+        "6ab",
+        "2a + 2b",
+        "6a + 3b",
+        "6a + 2b"
+      ],
+      "solutionVideoId": "2a7b4797-4c98-4ff9-a1c1-9a9dde2eeb11",
+      "correctAnswer": "6a + 2b"
+    },
+    {
+      "sourceId": "Y7L13-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Expand 3(x + 4).",
+      "diagram": null,
+      "options": [
+        "3x + 4",
+        "x + 12",
+        "7x",
+        "3x + 7",
+        "3x + 12"
+      ],
+      "solutionVideoId": "ef4b3345-4e81-4c22-ada3-a953da6279f7",
+      "correctAnswer": "3x + 12"
+    },
+    {
+      "sourceId": "Y7L13-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Expand 5(2y − 3).",
+      "diagram": null,
+      "options": [
+        "10y − 3",
+        "10y + 15",
+        "7y − 8",
+        "10y − 8",
+        "10y − 15"
+      ],
+      "solutionVideoId": "eeb321a1-a775-419b-994f-cf469dd66421",
+      "correctAnswer": "10y − 15"
+    },
+    {
+      "sourceId": "Y7L13-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify 2a × 3a.",
+      "diagram": null,
+      "options": [
+        "5a",
+        "6a",
+        "5a²",
+        "6a³",
+        "6a²"
+      ],
+      "solutionVideoId": "b7ae1667-117a-4709-ba80-2ea0993f05bb",
+      "correctAnswer": "6a²"
+    },
+    {
+      "sourceId": "Y7L13-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify 12x² ÷ (3x), where x ≠ 0.",
+      "diagram": null,
+      "options": [
+        "4x²",
+        "9x",
+        "4",
+        "4/x",
+        "4x"
+      ],
+      "solutionVideoId": "4086fdab-fb47-434e-8cf8-71e15d074aaa",
+      "correctAnswer": "4x"
+    },
+    {
+      "sourceId": "Y7L13-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Evaluate 2a + 3b when a = −2 and b = 5.",
+      "diagram": null,
+      "options": [
+        "19",
+        "−19",
+        "7",
+        "−11",
+        "11"
+      ],
+      "solutionVideoId": "3648b6e4-2688-400f-aaf4-2c9ec17680fc",
+      "correctAnswer": "11"
+    },
+    {
+      "sourceId": "Y7L13-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Evaluate 3x² when x = −2.",
+      "diagram": null,
+      "options": [
+        "−12",
+        "36",
+        "−36",
+        "6",
+        "12"
+      ],
+      "solutionVideoId": "01c33fc8-a050-4239-825d-b8e231cc409f",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y7L13-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Factorise 6x + 9 fully by taking out the highest common factor.",
+      "diagram": null,
+      "options": [
+        "3(2x + 9)",
+        "6(x + 3)",
+        "3(2x − 3)",
+        "9(x + 1)",
+        "3(2x + 3)"
+      ],
+      "solutionVideoId": "611308bb-b679-4d0a-bb49-ab14bf40012e",
+      "correctAnswer": "3(2x + 3)"
+    },
+    {
+      "sourceId": "Y7L13-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Solve 2x + 5 = 17.",
+      "diagram": null,
+      "options": [
+        "11",
+        "5",
+        "12",
+        "8.5",
+        "6"
+      ],
+      "solutionVideoId": "73f22f65-0cfb-4535-b8ba-870c75226587",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y7L13-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify 9m − 4 + 2m + 7.",
+      "diagram": null,
+      "options": [
+        "11m − 11",
+        "7m + 3",
+        "11m − 3",
+        "14m",
+        "11m + 3"
+      ],
+      "solutionVideoId": "af6c7f55-bc35-43d5-ad3e-7a67e2bc27e3",
+      "correctAnswer": "11m + 3"
+    },
+    {
+      "sourceId": "Y7L13-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Expand and simplify 4(2x − 3) − 3(x + 2).",
+      "diagram": null,
+      "options": [
+        "5x − 6",
+        "11x − 18",
+        "5x + 18",
+        "8x − 18",
+        "5x − 18"
+      ],
+      "solutionVideoId": "48465d22-bfcc-4afd-879d-132d863678bc",
+      "correctAnswer": "5x − 18"
+    },
+    {
+      "sourceId": "Y7L13-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify 7a − (2a − 5).",
+      "diagram": null,
+      "options": [
+        "5a − 5",
+        "9a − 5",
+        "9a + 5",
+        "5a",
+        "5a + 5"
+      ],
+      "solutionVideoId": "523a1293-bb80-4199-bb81-d4c5c758bbac",
+      "correctAnswer": "5a + 5"
+    },
+    {
+      "sourceId": "Y7L13-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify 3x² + 4x − 2x² + 7x.",
+      "diagram": null,
+      "options": [
+        "12x²",
+        "x² + 3x",
+        "5x² + 11x",
+        "x³ + 11x",
+        "x² + 11x"
+      ],
+      "solutionVideoId": "55597348-b5be-4e74-abd2-c56e01eb4dcb",
+      "correctAnswer": "x² + 11x"
+    },
+    {
+      "sourceId": "Y7L13-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify 2a × (−3ab).",
+      "diagram": null,
+      "options": [
+        "−6ab",
+        "6a²b",
+        "−5a²b",
+        "−6ab²",
+        "−6a²b"
+      ],
+      "solutionVideoId": "85f2fd90-ad95-459e-9d29-3ed417f17056",
+      "correctAnswer": "−6a²b"
+    },
+    {
+      "sourceId": "Y7L13-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify 18x²y ÷ (6xy), where x ≠ 0 and y ≠ 0.",
+      "diagram": null,
+      "options": [
+        "3xy",
+        "3x²",
+        "12x",
+        "3y",
+        "3x"
+      ],
+      "solutionVideoId": "325817d1-b9db-490a-bd96-e81c98a3eb96",
+      "correctAnswer": "3x"
+    },
+    {
+      "sourceId": "Y7L13-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Evaluate 2(x − 3)² when x = −1.",
+      "diagram": null,
+      "options": [
+        "−32",
+        "16",
+        "−16",
+        "8",
+        "32"
+      ],
+      "solutionVideoId": "c39bd5c5-23b9-4918-8888-a377178a1903",
+      "correctAnswer": "32"
+    },
+    {
+      "sourceId": "Y7L13-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Solve 3(x + 2) = 21.",
+      "diagram": null,
+      "options": [
+        "7",
+        "9",
+        "3",
+        "19",
+        "5"
+      ],
+      "solutionVideoId": "5013498e-9e8c-4cfd-b9b7-ab762c67a2af",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y7L13-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Solve 4x − 7 = 2x + 9.",
+      "diagram": null,
+      "options": [
+        "1",
+        "4",
+        "−8",
+        "16",
+        "8"
+      ],
+      "solutionVideoId": "12f69dba-bc0a-4594-8830-6703a8cec131",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y7L13-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Factorise 12a²b + 8ab² fully by taking out the highest common factor.",
+      "diagram": null,
+      "options": [
+        "4ab(3a + 2)",
+        "4ab(3 + 2b)",
+        "4a(3a + 2b)",
+        "4ab(3a − 2b)",
+        "4ab(3a + 2b)"
+      ],
+      "solutionVideoId": "90d14de7-667c-4ddd-b80a-a8684010e46d",
+      "correctAnswer": "4ab(3a + 2b)"
+    },
+    {
+      "sourceId": "Y7L13-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A rectangle has length 2x + 3 and width x + 1, measured in the same units. Find a simplified expression for its perimeter. Assume x > 0.",
+      "diagram": null,
+      "options": [
+        "3x + 4",
+        "6x + 4",
+        "3x + 8",
+        "4x + 8",
+        "6x + 8"
+      ],
+      "solutionVideoId": "33a90aac-022c-4aee-8abe-c74346ffe8bc",
+      "correctAnswer": "6x + 8"
+    }
+  ]
+}
