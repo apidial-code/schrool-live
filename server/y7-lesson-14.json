@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 14,
+  "title": "Like and Unlike Terms",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "b0e291fe-a7ee-4bdf-aa8b-c41c21f806b6",
+  "questions": [
+    {
+      "sourceId": "Y7L14-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Which term is like 3x?",
+      "diagram": null,
+      "options": [
+        "3y",
+        "3x²",
+        "3xy",
+        "3",
+        "7x"
+      ],
+      "solutionVideoId": "a3647c61-16c1-48c2-855c-dcfa4be6fd29",
+      "correctAnswer": "7x"
+    },
+    {
+      "sourceId": "Y7L14-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Which term is like 5a²?",
+      "diagram": null,
+      "options": [
+        "5a",
+        "2ab",
+        "5",
+        "5b²",
+        "−2a²"
+      ],
+      "solutionVideoId": "114914b3-903e-41c7-951d-6f77efd947ca",
+      "correctAnswer": "−2a²"
+    },
+    {
+      "sourceId": "Y7L14-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Which pair consists of unlike terms?",
+      "diagram": null,
+      "options": [
+        "3x and 7x",
+        "2a² and −a²",
+        "4xy and 9yx",
+        "6 and −2",
+        "5p and 5p²"
+      ],
+      "solutionVideoId": "159c625d-b4bd-4d9f-852e-388807dca16c",
+      "correctAnswer": "5p and 5p²"
+    },
+    {
+      "sourceId": "Y7L14-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify 3x + 5x.",
+      "diagram": null,
+      "options": [
+        "8x²",
+        "15x",
+        "2x",
+        "8",
+        "8x"
+      ],
+      "solutionVideoId": "4830e18b-9f1e-43d9-881b-011d9be2e448",
+      "correctAnswer": "8x"
+    },
+    {
+      "sourceId": "Y7L14-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify 9a − 4a.",
+      "diagram": null,
+      "options": [
+        "13a",
+        "5a²",
+        "36a",
+        "−5a",
+        "5a"
+      ],
+      "solutionVideoId": "2d547ef0-dd5a-46dd-93d8-51b49d4d8b69",
+      "correctAnswer": "5a"
+    },
+    {
+      "sourceId": "Y7L14-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Simplify 6m + 2n.",
+      "diagram": null,
+      "options": [
+        "8mn",
+        "8m",
+        "12mn",
+        "6m − 2n",
+        "6m + 2n"
+      ],
+      "solutionVideoId": "1d91b0b0-a0a2-4dd0-86ce-b468a5643839",
+      "correctAnswer": "6m + 2n"
+    },
+    {
+      "sourceId": "Y7L14-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Simplify 7y + y.",
+      "diagram": null,
+      "options": [
+        "7y²",
+        "7y",
+        "8y²",
+        "6y",
+        "8y"
+      ],
+      "solutionVideoId": "e9605a70-44d3-4316-8312-d3c46e00e08f",
+      "correctAnswer": "8y"
+    },
+    {
+      "sourceId": "Y7L14-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Simplify 5p − 5p.",
+      "diagram": null,
+      "options": [
+        "10p",
+        "p",
+        "5p²",
+        "−10p",
+        "0"
+      ],
+      "solutionVideoId": "c36f4f3e-19d5-4514-804f-2076a1a07925",
+      "correctAnswer": "0"
+    },
+    {
+      "sourceId": "Y7L14-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify 4x + 3 + 2x.",
+      "diagram": null,
+      "options": [
+        "9x",
+        "6x + 5",
+        "6x² + 3",
+        "2x + 3",
+        "6x + 3"
+      ],
+      "solutionVideoId": "94576e9b-1c9f-429f-b4c8-dfbde2a1af88",
+      "correctAnswer": "6x + 3"
+    },
+    {
+      "sourceId": "Y7L14-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Simplify 2a + 5b + 3a.",
+      "diagram": null,
+      "options": [
+        "10ab",
+        "5a + 8b",
+        "6a + 5b",
+        "a + 5b",
+        "5a + 5b"
+      ],
+      "solutionVideoId": "eafe174e-9fd8-40eb-9e16-2e1021c99c88",
+      "correctAnswer": "5a + 5b"
+    },
+    {
+      "sourceId": "Y7L14-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify 8x − 3x + 2x.",
+      "diagram": null,
+      "options": [
+        "3x",
+        "13x",
+        "7x²",
+        "5x",
+        "7x"
+      ],
+      "solutionVideoId": "c9fe2b1a-2c82-40a8-ab41-0bfad167fef9",
+      "correctAnswer": "7x"
+    },
+    {
+      "sourceId": "Y7L14-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Simplify 7a + 4b − 2a + b.",
+      "diagram": null,
+      "options": [
+        "9a + 5b",
+        "5a + 3b",
+        "10ab",
+        "5a + 4b",
+        "5a + 5b"
+      ],
+      "solutionVideoId": "f04925de-c1b4-4ecb-b507-1ddbdf74ded0",
+      "correctAnswer": "5a + 5b"
+    },
+    {
+      "sourceId": "Y7L14-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify 6m − 9m.",
+      "diagram": null,
+      "options": [
+        "3m",
+        "15m",
+        "−3m²",
+        "−15m",
+        "−3m"
+      ],
+      "solutionVideoId": "d0be1278-aacd-41cb-8e93-01142bab1518",
+      "correctAnswer": "−3m"
+    },
+    {
+      "sourceId": "Y7L14-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify 4x² + 3x + 2x².",
+      "diagram": null,
+      "options": [
+        "9x²",
+        "6x² + 5x",
+        "6x³ + 3x",
+        "2x² + 3x",
+        "6x² + 3x"
+      ],
+      "solutionVideoId": "30dab45e-c85b-4290-a366-53f1ec148bfa",
+      "correctAnswer": "6x² + 3x"
+    },
+    {
+      "sourceId": "Y7L14-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify 5ab + 3ba − 2ab.",
+      "diagram": null,
+      "options": [
+        "6a²b²",
+        "3ab",
+        "10ab",
+        "6a + b",
+        "6ab"
+      ],
+      "solutionVideoId": "92228efd-bab0-444c-be4d-65362e19cfbd",
+      "correctAnswer": "6ab"
+    },
+    {
+      "sourceId": "Y7L14-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Simplify 3p + 7 − 5p + 2.",
+      "diagram": null,
+      "options": [
+        "2p + 9",
+        "−2p + 5",
+        "8p + 9",
+        "−2p + 7",
+        "−2p + 9"
+      ],
+      "solutionVideoId": "0f414741-eabd-45f3-9f23-f1ad64da71ba",
+      "correctAnswer": "−2p + 9"
+    },
+    {
+      "sourceId": "Y7L14-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Simplify 2x + 3y − x + 5y.",
+      "diagram": null,
+      "options": [
+        "x + 2y",
+        "3x + 8y",
+        "9xy",
+        "x + 5y",
+        "x + 8y"
+      ],
+      "solutionVideoId": "d1f7dc29-e830-4f78-b39c-c41864167fbb",
+      "correctAnswer": "x + 8y"
+    },
+    {
+      "sourceId": "Y7L14-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Simplify −4a + 6a − 3a.",
+      "diagram": null,
+      "options": [
+        "a",
+        "5a",
+        "−13a",
+        "−a²",
+        "−a"
+      ],
+      "solutionVideoId": "3cfc83bf-52b0-4a3b-90f9-779da2fc10f9",
+      "correctAnswer": "−a"
+    },
+    {
+      "sourceId": "Y7L14-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Simplify 1.5x + 2.5x − x.",
+      "diagram": null,
+      "options": [
+        "4x",
+        "3.5x",
+        "3x²",
+        "2x",
+        "3x"
+      ],
+      "solutionVideoId": "542b1f42-91bc-40a7-b46b-d351bb8f0fbb",
+      "correctAnswer": "3x"
+    },
+    {
+      "sourceId": "Y7L14-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify 5m² − 2m + 3m² + 7m.",
+      "diagram": null,
+      "options": [
+        "8m² + 9m",
+        "8m³ + 5m",
+        "2m² + 5m",
+        "13m²",
+        "8m² + 5m"
+      ],
+      "solutionVideoId": "1badd34f-cd83-4ee0-b578-3a1dca5cdc10",
+      "correctAnswer": "8m² + 5m"
+    },
+    {
+      "sourceId": "Y7L14-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Simplify 3x² − 5x + 7 + 2x² + 9x − 4.",
+      "diagram": null,
+      "options": [
+        "5x² − 14x + 3",
+        "5x² + 4x + 11",
+        "9x² + 3",
+        "x² + 4x + 3",
+        "5x² + 4x + 3"
+      ],
+      "solutionVideoId": "3ca99fd6-674b-4764-8ff0-782bce7e7d61",
+      "correctAnswer": "5x² + 4x + 3"
+    },
+    {
+      "sourceId": "Y7L14-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify 6ab − 2a² + 3ba + 5a².",
+      "diagram": null,
+      "options": [
+        "7a² + 9ab",
+        "3a² + 3ab",
+        "12a²b",
+        "3a² + 9a + b",
+        "3a² + 9ab"
+      ],
+      "solutionVideoId": "3fc64220-c454-4357-95d0-081af40031d2",
+      "correctAnswer": "3a² + 9ab"
+    },
+    {
+      "sourceId": "Y7L14-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify 0.5p + 1.25q + 1.5p − 0.25q.",
+      "diagram": null,
+      "options": [
+        "2p + 1.5q",
+        "p + q",
+        "2pq",
+        "2p − q",
+        "2p + q"
+      ],
+      "solutionVideoId": "373c18f6-1573-41d1-9ddb-92617d43a388",
+      "correctAnswer": "2p + q"
+    },
+    {
+      "sourceId": "Y7L14-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify 2(3x + 4) + 5x − 3.",
+      "diagram": null,
+      "options": [
+        "11x + 1",
+        "6x + 5",
+        "11x + 11",
+        "6x² + 5x + 5",
+        "11x + 5"
+      ],
+      "solutionVideoId": "14041054-4022-4346-94c4-d72f46485f85",
+      "correctAnswer": "11x + 5"
+    },
+    {
+      "sourceId": "Y7L14-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify 7a − (2a + 3b) + 5b.",
+      "diagram": null,
+      "options": [
+        "5a + 8b",
+        "9a + 2b",
+        "5a − 8b",
+        "5a − 2b",
+        "5a + 2b"
+      ],
+      "solutionVideoId": "78c61b03-bb6a-4bd5-91e8-a342ec8b0ad9",
+      "correctAnswer": "5a + 2b"
+    },
+    {
+      "sourceId": "Y7L14-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Simplify 4x²y + 3xy² − 6x²y + 2xy².",
+      "diagram": null,
+      "options": [
+        "2x²y + 5xy²",
+        "−2x²y + xy²",
+        "3x²y²",
+        "−2x³y + 5xy³",
+        "−2x²y + 5xy²"
+      ],
+      "solutionVideoId": "b1514240-20ec-4d7f-8d39-766a69ac51cb",
+      "correctAnswer": "−2x²y + 5xy²"
+    },
+    {
+      "sourceId": "Y7L14-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Simplify \\frac{3}{4} x + \\frac{1}{2} y + \\frac{1}{4} x − \\frac{3}{2} y.",
+      "diagram": null,
+      "options": [
+        "x + y",
+        "\\frac{1}{2} x − y",
+        "x − 2y",
+        "\\frac{1}{2} x + y",
+        "x − y"
+      ],
+      "solutionVideoId": "88245ef1-e50a-4054-914f-a49bfb51ee3a",
+      "correctAnswer": "x − y"
+    },
+    {
+      "sourceId": "Y7L14-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Simplify 2(x + 3y) − 3(2x − y) + 4x.",
+      "diagram": null,
+      "options": [
+        "12x + 3y",
+        "−9y",
+        "3y",
+        "8x + 9y",
+        "9y"
+      ],
+      "solutionVideoId": "48458349-76f2-4928-be7d-bb0e8937a3e6",
+      "correctAnswer": "9y"
+    },
+    {
+      "sourceId": "Y7L14-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A rectangle has adjacent side lengths 3x + 2y and x + 4y. Find its simplified perimeter.",
+      "diagram": null,
+      "options": [
+        "4x + 6y",
+        "8x + 6y",
+        "6x + 8y",
+        "8x + 8y",
+        "8x + 12y"
+      ],
+      "solutionVideoId": "2089a1f1-8cea-4243-94bb-47130d9355db",
+      "correctAnswer": "8x + 12y"
+    },
+    {
+      "sourceId": "Y7L14-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Simplify 5x² − [2x² − (3x − 4)] + 2x.",
+      "diagram": null,
+      "options": [
+        "3x² − x + 4",
+        "3x² + 5x + 4",
+        "7x² + 5x − 4",
+        "3x² − x − 4",
+        "3x² + 5x − 4"
+      ],
+      "solutionVideoId": "7684645f-88ee-4548-9a17-4c61aa7f1607",
+      "correctAnswer": "3x² + 5x − 4"
+    }
+  ]
+}
