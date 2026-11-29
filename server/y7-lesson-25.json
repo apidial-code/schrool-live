@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 25,
+  "title": "Volume of Rectangular Prisms",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "135b5992-c214-43fc-adfb-e21eb97b720d",
+  "questions": [
+    {
+      "sourceId": "Y7L25-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "What is the volume of a rectangular prism measuring 5 cm by 3 cm by 2 cm?",
+      "diagram": null,
+      "options": [
+        "10 cm³",
+        "15 cm³",
+        "25 cm³",
+        "60 cm³",
+        "30 cm³"
+      ],
+      "solutionVideoId": "e3192dc9-c0a9-418b-a4d1-71935f4ebdce",
+      "correctAnswer": "30 cm³"
+    },
+    {
+      "sourceId": "Y7L25-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A cube has edges of 4 cm. What is its volume?",
+      "diagram": null,
+      "options": [
+        "12 cm³",
+        "16 cm³",
+        "48 cm³",
+        "96 cm³",
+        "64 cm³"
+      ],
+      "solutionVideoId": "7a9b07c7-6632-4d9f-b690-da49582b8591",
+      "correctAnswer": "64 cm³"
+    },
+    {
+      "sourceId": "Y7L25-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A rectangular prism is 8 m long, 2 m wide and 3 m high. What is its volume?",
+      "diagram": null,
+      "options": [
+        "13 m³",
+        "16 m³",
+        "24 m³",
+        "96 m³",
+        "48 m³"
+      ],
+      "solutionVideoId": "3f4e0bf6-ff20-4aae-9a85-8ef684facaf4",
+      "correctAnswer": "48 m³"
+    },
+    {
+      "sourceId": "Y7L25-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A prism has 12 unit cubes in each layer and 5 identical layers. How many cubes are there?",
+      "diagram": null,
+      "options": [
+        "17",
+        "24",
+        "48",
+        "72",
+        "60"
+      ],
+      "solutionVideoId": "0580deab-36f8-4757-9e33-3312d2a5fb2f",
+      "correctAnswer": "60"
+    },
+    {
+      "sourceId": "Y7L25-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A prism has a base area of 18 cm² and a height of 4 cm. What is its volume?",
+      "diagram": null,
+      "options": [
+        "22 cm³",
+        "36 cm³",
+        "54 cm³",
+        "90 cm³",
+        "72 cm³"
+      ],
+      "solutionVideoId": "72d589a3-fb96-4b32-9405-33b4ec124ef7",
+      "correctAnswer": "72 cm³"
+    },
+    {
+      "sourceId": "Y7L25-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Which unit measures the volume of a small box with edges measured in centimetres?",
+      "diagram": null,
+      "options": [
+        "cm",
+        "cm²",
+        "m²",
+        "kg",
+        "cm³"
+      ],
+      "solutionVideoId": "f3b29d3e-87fc-49a0-9240-f56edf24b97a",
+      "correctAnswer": "cm³"
+    },
+    {
+      "sourceId": "Y7L25-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A rectangular prism measures 9 cm by 4 cm by 2 cm. What is the area of its 9 cm by 4 cm base?",
+      "diagram": null,
+      "options": [
+        "13 cm²",
+        "18 cm²",
+        "26 cm²",
+        "72 cm²",
+        "36 cm²"
+      ],
+      "solutionVideoId": "f8ea0344-ee6a-4ab8-b170-1e370c841b45",
+      "correctAnswer": "36 cm²"
+    },
+    {
+      "sourceId": "Y7L25-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A prism measures 7 cm by 3 cm by 5 cm. What is its volume?",
+      "diagram": null,
+      "options": [
+        "15 cm³",
+        "21 cm³",
+        "35 cm³",
+        "75 cm³",
+        "105 cm³"
+      ],
+      "solutionVideoId": "449da2e2-d596-41a4-ba8b-4acaeb48c5e0",
+      "correctAnswer": "105 cm³"
+    },
+    {
+      "sourceId": "Y7L25-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A box is 10 cm long, 4 cm wide and 1 cm high. What is its volume?",
+      "diagram": null,
+      "options": [
+        "14 cm³",
+        "15 cm³",
+        "20 cm³",
+        "80 cm³",
+        "40 cm³"
+      ],
+      "solutionVideoId": "f3229a89-eff0-4de7-a005-07c1725bc944",
+      "correctAnswer": "40 cm³"
+    },
+    {
+      "sourceId": "Y7L25-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A rectangular prism has a base area of 25 m² and a height of 6 m. What is its volume?",
+      "diagram": null,
+      "options": [
+        "31 m³",
+        "100 m³",
+        "125 m³",
+        "175 m³",
+        "150 m³"
+      ],
+      "solutionVideoId": "46dfdd82-4d22-4fdb-a25e-b503eaa3d74a",
+      "correctAnswer": "150 m³"
+    },
+    {
+      "sourceId": "Y7L25-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A rectangular prism has volume 96 cm³ and base area 24 cm². What is its height?",
+      "diagram": null,
+      "options": [
+        "2 cm",
+        "3 cm",
+        "6 cm",
+        "8 cm",
+        "4 cm"
+      ],
+      "solutionVideoId": "dfba61b2-4866-4bbf-ac09-d4aef550ab26",
+      "correctAnswer": "4 cm"
+    },
+    {
+      "sourceId": "Y7L25-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A prism has volume 180 m³, length 9 m and height 4 m. What is its width?",
+      "diagram": null,
+      "options": [
+        "4 m",
+        "6 m",
+        "9 m",
+        "20 m",
+        "5 m"
+      ],
+      "solutionVideoId": "aec58a35-d040-481e-a1a8-5c5d90ce1c39",
+      "correctAnswer": "5 m"
+    },
+    {
+      "sourceId": "Y7L25-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A box measures 2.5 cm by 4 cm by 3 cm. What is its volume?",
+      "diagram": null,
+      "options": [
+        "9.5 cm³",
+        "10 cm³",
+        "24 cm³",
+        "300 cm³",
+        "30 cm³"
+      ],
+      "solutionVideoId": "32a70325-f567-4d86-99b9-5fd34e245070",
+      "correctAnswer": "30 cm³"
+    },
+    {
+      "sourceId": "Y7L25-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A prism measures 2 m by 50 cm by 30 cm. What is its volume in cubic metres?",
+      "diagram": null,
+      "options": [
+        "0.03 m³",
+        "3 m³",
+        "30 m³",
+        "300 m³",
+        "0.3 m³"
+      ],
+      "solutionVideoId": "fa5c1408-f690-4cd3-9532-06d3baebfd63",
+      "correctAnswer": "0.3 m³"
+    },
+    {
+      "sourceId": "Y7L25-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A full tank has internal dimensions 40 cm by 25 cm by 20 cm. How many litres does it hold?",
+      "diagram": null,
+      "options": [
+        "2 L",
+        "10 L",
+        "200 L",
+        "2,000 L",
+        "20 L"
+      ],
+      "solutionVideoId": "f1be64c9-43bd-4537-87e0-dc05d885f44d",
+      "correctAnswer": "20 L"
+    },
+    {
+      "sourceId": "Y7L25-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A rectangular tank has a 60 cm by 30 cm base. The water is 10 cm deep. What is the volume of water?",
+      "diagram": null,
+      "options": [
+        "1,800 cm³",
+        "6,000 cm³",
+        "9,000 cm³",
+        "180,000 cm³",
+        "18,000 cm³"
+      ],
+      "solutionVideoId": "9d626612-f8eb-4f37-bd87-820b8d037f39",
+      "correctAnswer": "18,000 cm³"
+    },
+    {
+      "sourceId": "Y7L25-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Box A measures 6 cm by 4 cm by 3 cm. Box B measures 8 cm by 3 cm by 2 cm. How much greater is A’s volume?",
+      "diagram": null,
+      "options": [
+        "12 cm³",
+        "18 cm³",
+        "48 cm³",
+        "120 cm³",
+        "24 cm³"
+      ],
+      "solutionVideoId": "03983f10-fd47-4c32-8f7c-7a00031262c4",
+      "correctAnswer": "24 cm³"
+    },
+    {
+      "sourceId": "Y7L25-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A prism has volume 120 cm³. Its height is doubled and its base stays the same. What is its new volume?",
+      "diagram": null,
+      "options": [
+        "60 cm³",
+        "122 cm³",
+        "360 cm³",
+        "480 cm³",
+        "240 cm³"
+      ],
+      "solutionVideoId": "acc0c399-16d3-4fce-a85c-db18502983c4",
+      "correctAnswer": "240 cm³"
+    },
+    {
+      "sourceId": "Y7L25-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "How many 2 cm cubes fit in a 10 cm by 6 cm by 4 cm box, with their edges aligned to the box?",
+      "diagram": null,
+      "options": [
+        "10",
+        "15",
+        "60",
+        "240",
+        "30"
+      ],
+      "solutionVideoId": "f335ecf1-2200-485f-985b-dc65e8fad7dd",
+      "correctAnswer": "30"
+    },
+    {
+      "sourceId": "Y7L25-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A prism has volume 252 cm³ and height 7 cm. What is the area of its base?",
+      "diagram": null,
+      "options": [
+        "7 cm²",
+        "28 cm²",
+        "42 cm²",
+        "49 cm²",
+        "36 cm²"
+      ],
+      "solutionVideoId": "ddb4347d-0585-430a-b1e7-a35a0825b1c6",
+      "correctAnswer": "36 cm²"
+    },
+    {
+      "sourceId": "Y7L25-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A tank with a 50 cm by 40 cm base contains 36 L of water. How deep is the water?",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "12 cm",
+        "20 cm",
+        "72 cm",
+        "18 cm"
+      ],
+      "solutionVideoId": "ebbcdc37-0ffd-4ed2-9855-7084d86022b6",
+      "correctAnswer": "18 cm"
+    },
+    {
+      "sourceId": "Y7L25-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two solid prisms of sizes 8 cm × 5 cm × 2 cm and 4 cm × 5 cm × 3 cm are joined without overlap. What is the total volume?",
+      "diagram": null,
+      "options": [
+        "20 cm³",
+        "80 cm³",
+        "120 cm³",
+        "200 cm³",
+        "140 cm³"
+      ],
+      "solutionVideoId": "28e60b63-81e1-4c0c-a71f-35381c7d163c",
+      "correctAnswer": "140 cm³"
+    },
+    {
+      "sourceId": "Y7L25-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A 12 cm by 8 cm by 5 cm block has a 4 cm by 3 cm by 2 cm notch removed. What volume remains?",
+      "diagram": null,
+      "options": [
+        "24 cm³",
+        "432 cm³",
+        "480 cm³",
+        "504 cm³",
+        "456 cm³"
+      ],
+      "solutionVideoId": "8d79b9a8-6cf7-44e4-a307-42066f1c0994",
+      "correctAnswer": "456 cm³"
+    },
+    {
+      "sourceId": "Y7L25-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A prism has volume 225 cm³. Its length is 9 cm, and its width and height are equal. What is its width?",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "6 cm",
+        "12 cm",
+        "25 cm",
+        "5 cm"
+      ],
+      "solutionVideoId": "25446674-a92b-4aff-a7a1-56ad31849af7",
+      "correctAnswer": "5 cm"
+    },
+    {
+      "sourceId": "Y7L25-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Every dimension of a prism with volume 45 cm³ is tripled. What is the new volume?",
+      "diagram": null,
+      "options": [
+        "135 cm³",
+        "405 cm³",
+        "810 cm³",
+        "3,645 cm³",
+        "1,215 cm³"
+      ],
+      "solutionVideoId": "e6763538-8a10-49b2-8ff5-c87dfb3c6ecd",
+      "correctAnswer": "1,215 cm³"
+    },
+    {
+      "sourceId": "Y7L25-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A tank has internal dimensions 80 cm by 50 cm by 60 cm. It is three quarters full. How much water is in it?",
+      "diagram": null,
+      "options": [
+        "60 L",
+        "120 L",
+        "160 L",
+        "240 L",
+        "180 L"
+      ],
+      "solutionVideoId": "6785fd0a-4c1f-4c75-ad27-1598441054c7",
+      "correctAnswer": "180 L"
+    },
+    {
+      "sourceId": "Y7L25-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A 1.2 m by 75 cm by 40 cm container is half full. How many litres of water does it contain?",
+      "diagram": null,
+      "options": [
+        "18 L",
+        "90 L",
+        "360 L",
+        "1,800 L",
+        "180 L"
+      ],
+      "solutionVideoId": "96735c83-2b39-40de-978e-89b476cf01f5",
+      "correctAnswer": "180 L"
+    },
+    {
+      "sourceId": "Y7L25-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A prism of volume 384 cm³ has a length of 12 cm. Its width is twice its height. What is its height?",
+      "diagram": null,
+      "options": [
+        "2 cm",
+        "6 cm",
+        "8 cm",
+        "16 cm",
+        "4 cm"
+      ],
+      "solutionVideoId": "3d8d917e-c33a-4737-8d00-60d32c23c226",
+      "correctAnswer": "4 cm"
+    },
+    {
+      "sourceId": "Y7L25-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 9 cm by 7 cm by 5 cm box is packed with whole 2 cm cubes aligned to the edges. What is the maximum number that fit?",
+      "diagram": null,
+      "options": [
+        "12",
+        "30",
+        "36",
+        "39",
+        "24"
+      ],
+      "solutionVideoId": "3e350760-ca0a-48f8-9bdf-ff9334e22623",
+      "correctAnswer": "24"
+    },
+    {
+      "sourceId": "Y7L25-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A sealed solid block is fully submerged in a tank with a 30 cm by 20 cm base. The water rises 2.5 cm without spilling. What is the block’s volume?",
+      "diagram": null,
+      "options": [
+        "240 cm³",
+        "600 cm³",
+        "1,200 cm³",
+        "2,400 cm³",
+        "1,500 cm³"
+      ],
+      "solutionVideoId": "7a9e201c-ecb0-40b0-b43f-a7a1a94f8776",
+      "correctAnswer": "1,500 cm³"
+    }
+  ]
+}
