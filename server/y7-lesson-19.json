@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 19,
+  "title": "Number Patterns",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "eb7b192f-6c16-46f4-a311-7d2da2b8bcd2",
+  "questions": [
+    {
+      "sourceId": "Y7L19-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "The sequence 2, 5, 8, 11 increases by the same amount each time. What is the next term?",
+      "diagram": null,
+      "options": [
+        "12",
+        "13",
+        "15",
+        "17",
+        "14"
+      ],
+      "solutionVideoId": "c307674b-c997-4187-8856-6404b9f9e221",
+      "correctAnswer": "14"
+    },
+    {
+      "sourceId": "Y7L19-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "The sequence 30, 26, 22, 18 decreases by the same amount each time. What is the next term?",
+      "diagram": null,
+      "options": [
+        "10",
+        "12",
+        "16",
+        "22",
+        "14"
+      ],
+      "solutionVideoId": "0c492cba-65ea-4550-8a6d-72473abf7e6c",
+      "correctAnswer": "14"
+    },
+    {
+      "sourceId": "Y7L19-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Fill the gap in this sequence with a constant difference: 6, 12, __, 24, 30.",
+      "diagram": null,
+      "options": [
+        "14",
+        "16",
+        "20",
+        "22",
+        "18"
+      ],
+      "solutionVideoId": "646524d8-a035-4552-88a1-81f182eb9fa0",
+      "correctAnswer": "18"
+    },
+    {
+      "sourceId": "Y7L19-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "The sequence 1, 3, 5, 7 increases by the same amount each time. What is the next term?",
+      "diagram": null,
+      "options": [
+        "8",
+        "10",
+        "11",
+        "14",
+        "9"
+      ],
+      "solutionVideoId": "6cee0876-283c-4e90-bd87-f04547d6353d",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y7L19-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Which instruction takes each term to the next in 4, 9, 14, 19?",
+      "diagram": null,
+      "options": [
+        "Add 4",
+        "Add 9",
+        "Multiply by 5",
+        "Subtract 5",
+        "Add 5"
+      ],
+      "solutionVideoId": "40e2fb1a-0c77-4edb-a0ce-5ef64934f821",
+      "correctAnswer": "Add 5"
+    },
+    {
+      "sourceId": "Y7L19-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Each term is twice the previous term: 3, 6, 12, 24. What is the next term?",
+      "diagram": null,
+      "options": [
+        "26",
+        "30",
+        "36",
+        "42",
+        "48"
+      ],
+      "solutionVideoId": "f7c574d5-ff61-44c4-a34d-a7e23e2c2dd5",
+      "correctAnswer": "48"
+    },
+    {
+      "sourceId": "Y7L19-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Divide by 2 each time: 64, 32, 16, 8. What is the next term?",
+      "diagram": null,
+      "options": [
+        "2",
+        "6",
+        "10",
+        "16",
+        "4"
+      ],
+      "solutionVideoId": "d4b93858-6a9d-4d4c-ad5b-77198660cb7f",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y7L19-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "The sequence -5, -2, 1, 4 has a constant difference. What is the next term?",
+      "diagram": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "solutionVideoId": "64256d76-3253-43e5-8bae-9547051cfabf",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y7L19-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "The sequence 1.5, 2.0, 2.5, 3.0 has a constant difference. What is the next term?",
+      "diagram": null,
+      "options": [
+        "3.1",
+        "3.2",
+        "4.0",
+        "4.5",
+        "3.5"
+      ],
+      "solutionVideoId": "6914e85a-64c3-42a4-a825-dbb14d418bf6",
+      "correctAnswer": "3.5"
+    },
+    {
+      "sourceId": "Y7L19-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Starting at term 1, a sequence begins 7, 11, 15, 19 and keeps adding 4. What is term 5?",
+      "diagram": null,
+      "options": [
+        "20",
+        "21",
+        "24",
+        "27",
+        "23"
+      ],
+      "solutionVideoId": "70a8472e-c00b-427e-8cf0-71ecad772f05",
+      "correctAnswer": "23"
+    },
+    {
+      "sourceId": "Y7L19-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Term 1 is 4 and each new term adds 3. What is term 10?",
+      "diagram": null,
+      "options": [
+        "27",
+        "28",
+        "30",
+        "34",
+        "31"
+      ],
+      "solutionVideoId": "59c81456-7e7f-40c6-acdc-f0d87285e592",
+      "correctAnswer": "31"
+    },
+    {
+      "sourceId": "Y7L19-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Term 1 is 20 and each new term subtracts 2. What is term 8?",
+      "diagram": null,
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "6"
+      ],
+      "solutionVideoId": "bb30f466-a850-4ccb-82b0-1de518d8e7ee",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y7L19-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Term 1 is 5 and each new term adds 4. Which rule gives term T at position n?",
+      "diagram": null,
+      "options": [
+        "T = 5n",
+        "T = 4n - 1",
+        "T = n + 4",
+        "T = 5n + 4",
+        "T = 4n + 1"
+      ],
+      "solutionVideoId": "1260534b-2133-4dbc-b004-903e79a5cd7f",
+      "correctAnswer": "T = 4n + 1"
+    },
+    {
+      "sourceId": "Y7L19-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A pattern table has n values 1, 2, 3, 4 and T values 6, 11, 16, 21. Which linear rule fits every pair?",
+      "diagram": null,
+      "options": [
+        "T = 6n",
+        "T = 5n - 1",
+        "T = n + 5",
+        "T = 6n + 5",
+        "T = 5n + 1"
+      ],
+      "solutionVideoId": "663f7a37-fa5d-4856-a4cd-3edebc1568d0",
+      "correctAnswer": "T = 5n + 1"
+    },
+    {
+      "sourceId": "Y7L19-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A pattern has rule T = 3n + 2, where n is the term position. Find term 12.",
+      "diagram": null,
+      "options": [
+        "32",
+        "34",
+        "36",
+        "42",
+        "38"
+      ],
+      "solutionVideoId": "9ce31202-2950-42ae-a71d-b179486ddb15",
+      "correctAnswer": "38"
+    },
+    {
+      "sourceId": "Y7L19-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A pattern has rule T = 2n - 3. Find term 5.",
+      "diagram": null,
+      "options": [
+        "2",
+        "5",
+        "10",
+        "13",
+        "7"
+      ],
+      "solutionVideoId": "20b73d09-83ee-406b-9b6e-9cff3cc5c7dd",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y7L19-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A pattern has rule T = 4n + 3. At which position is the term 39?",
+      "diagram": null,
+      "options": [
+        "8",
+        "10",
+        "11",
+        "12",
+        "9"
+      ],
+      "solutionVideoId": "757a63ed-52b7-4395-9854-1c0f9b89a696",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y7L19-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A linear pattern table has T values 3, 7, 11 at positions n = 1, 2, 3. What is T when n = 7?",
+      "diagram": null,
+      "options": [
+        "23",
+        "24",
+        "28",
+        "31",
+        "27"
+      ],
+      "solutionVideoId": "4381521d-14ef-4a5e-b803-beba5a301c81",
+      "correctAnswer": "27"
+    },
+    {
+      "sourceId": "Y7L19-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A sequence starts 2, 6, 10 and keeps adding 4. Plot position n horizontally and term T vertically. Which ordered pair represents term 5?",
+      "diagram": null,
+      "options": [
+        "(18, 5)",
+        "(5, 14)",
+        "(4, 18)",
+        "(5, 22)",
+        "(5, 18)"
+      ],
+      "solutionVideoId": "d44396b7-8ec2-4fb1-a73f-4f6f15f9003d",
+      "correctAnswer": "(5, 18)"
+    },
+    {
+      "sourceId": "Y7L19-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Term 1 is 9 and each new term adds 7. Which rule gives term T at position n?",
+      "diagram": null,
+      "options": [
+        "T = 9n",
+        "T = 7n - 2",
+        "T = 2n + 7",
+        "T = 7n + 9",
+        "T = 7n + 2"
+      ],
+      "solutionVideoId": "c49694da-8917-4272-ad48-e82b78af3ed9",
+      "correctAnswer": "T = 7n + 2"
+    },
+    {
+      "sourceId": "Y7L19-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A row of squares is built with matchsticks. One square uses 4 sticks. Each additional square shares one side and adds 3 sticks. How many sticks are needed for 20 squares?",
+      "diagram": null,
+      "options": [
+        "57",
+        "60",
+        "63",
+        "80",
+        "61"
+      ],
+      "solutionVideoId": "176b5928-4fa8-41e9-abb5-9907bfefd632",
+      "correctAnswer": "61"
+    },
+    {
+      "sourceId": "Y7L19-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A row of joined squares uses 4 sticks for the first square and 3 more for each additional square. How many squares can be made using exactly 100 sticks?",
+      "diagram": null,
+      "options": [
+        "25",
+        "30",
+        "32",
+        "34",
+        "33"
+      ],
+      "solutionVideoId": "a9874b37-0d0b-4694-a420-61f2a331872f",
+      "correctAnswer": "33"
+    },
+    {
+      "sourceId": "Y7L19-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A growing tile pattern has 5 tiles at stage 1, 8 at stage 2 and 11 at stage 3, adding 3 tiles each stage. Which rule gives the number of tiles T at stage n?",
+      "diagram": null,
+      "options": [
+        "T = 5n",
+        "T = 3n - 2",
+        "T = 2n + 3",
+        "T = 3n + 5",
+        "T = 3n + 2"
+      ],
+      "solutionVideoId": "78da031e-4154-4797-b2c9-c65a2cc0b9fe",
+      "correctAnswer": "T = 3n + 2"
+    },
+    {
+      "sourceId": "Y7L19-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A growing pattern has rule T = 5n - 2. How many objects are at stage 40?",
+      "diagram": null,
+      "options": [
+        "190",
+        "195",
+        "200",
+        "202",
+        "198"
+      ],
+      "solutionVideoId": "5e856c9c-435b-46a0-9b0f-805f00908930",
+      "correctAnswer": "198"
+    },
+    {
+      "sourceId": "Y7L19-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Term 1 is 2 and each new term adds 6. At which position does 80 occur?",
+      "diagram": null,
+      "options": [
+        "12",
+        "13",
+        "15",
+        "16",
+        "14"
+      ],
+      "solutionVideoId": "8845629d-b6d3-45b8-b74a-a067ba318333",
+      "correctAnswer": "14"
+    },
+    {
+      "sourceId": "Y7L19-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Pattern A has rule A = 4n + 1. Pattern B has rule B = 3n + 8. At which position n do they have equal values?",
+      "diagram": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "solutionVideoId": "9439a27d-589a-4589-85c9-c5b520e6296f",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y7L19-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A sequence has rule T = 5n - 2. How much greater is term 12 than term 5?",
+      "diagram": null,
+      "options": [
+        "25",
+        "30",
+        "33",
+        "37",
+        "35"
+      ],
+      "solutionVideoId": "de0357ca-f3b1-4c8c-b285-a073cf8da25c",
+      "correctAnswer": "35"
+    },
+    {
+      "sourceId": "Y7L19-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Before saving begins, a student has $10. At the end of each week another $6 is added. How much is saved at the end of week 15?",
+      "diagram": null,
+      "options": [
+        "$90",
+        "$94",
+        "$96",
+        "$106",
+        "$100"
+      ],
+      "solutionVideoId": "82b50229-ddc1-4f61-80bf-3450056d37fc",
+      "correctAnswer": "$100"
+    },
+    {
+      "sourceId": "Y7L19-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "For whole-number positions n = 1, 2, 3, ..., a pattern has rule T = 4n + 3. Which statement about 50 is correct?",
+      "diagram": null,
+      "options": [
+        "50 is term 10",
+        "50 is term 11",
+        "50 is term 12",
+        "50 is term 13",
+        "50 is not a term of this pattern"
+      ],
+      "solutionVideoId": "3de4743c-4a5f-44c9-8877-0f23e069edbb",
+      "correctAnswer": "50 is not a term of this pattern"
+    },
+    {
+      "sourceId": "Y7L19-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A pattern grows by a constant amount each stage. Stage 3 has 14 tiles and stage 7 has 30 tiles. How many tiles are at stage 20?",
+      "diagram": null,
+      "options": [
+        "68",
+        "78",
+        "80",
+        "94",
+        "82"
+      ],
+      "solutionVideoId": "2a523510-9e88-4ba1-985a-97238e15496d",
+      "correctAnswer": "82"
+    }
+  ]
+}
