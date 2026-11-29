@@ -207,7 +207,10 @@ export const lessonsRouter = router({
   }),
   getById: lessonProcedure.query(async ({ ctx }) => {
     if (!ctx.guidedPractice) return { ...ctx.lesson, practice: null };
-    const tasks = await ctx.db.select({
+        const tasks: Pick<
+      typeof lessonQuestions.$inferSelect,
+      "sourceId" | "difficulty" | "orderIndex" | "questionText" | "solutionVideoId"
+        >[] = await ctx.db.select({
       sourceId: lessonQuestions.sourceId,
       difficulty: lessonQuestions.difficulty,
       orderIndex: lessonQuestions.orderIndex,
