@@ -265,6 +265,32 @@ export default function ProtectedLesson() {
   const enrollmentId = readId(search, "enrollmentId"), lessonId = readId(search, "lessonId");
   return <LessonPage key={`${enrollmentId}:${lessonId}`} enrollmentId={enrollmentId} lessonId={lessonId} />;
 }
+type GuidedTask = NonNullable<
+  import("@trpc/server").inferRouterOutputs<import("../../server/routers/index").AppRouter>["lessons"]["getById"]["practice"]
+>[number];
+
+function GuidedPractice({ tasks }: { tasks: GuidedTask[] }) {
+  const [openTask, setOpenTask] = useState<string | null>(null);
+  return <section className="mt-8 space-y-5">
+    <h2 className="text-xl font-semibold">Guided practice</h2>
+    <p>For each question, open the matching worked-solution video. Follow the steps and make the construction on paper alongside the video. Pause or replay whenever you need more time. When you finish, compare your steps and final drawing with the worked solution.</p>
+    {(Object.keys(names) as Level[]).map(level => <section key={level} className="space-y-3">
+      <h3 className="font-semibold">{names[level]}</h3>
+      {tasks.filter(task => task.difficulty === level).map(task => {
+        const expanded = openTask === task.sourceId;
+        return <div key={task.sourceId} className="rounded-lg border border-slate-200 p-4">
+          <p>{task.orderIndex}. {task.questionText}</p>
+          <button type="button" className="mt-2 text-[#1560B0] underline" aria-expanded={expanded}
+            onClick={() => setOpenTask(expanded ? null : task.sourceId)}>
+            {expanded ? "Hide worked solution" : "Watch worked solution"}
+          </button>
+          {expanded && <Video url={task.solutionUrl} title={`${names[level]} question ${task.orderIndex} worked solution`} />}
+        </div>;
+      })}
+    </section>)}
+  </section>;
+}
+
 function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId: number }) {
   const valid = enrollmentId > 0 && lessonId > 0;
   const lesson = trpc.lessons.getById.useQuery({ enrollmentId, lessonId }, {
@@ -307,7 +333,9 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
               ? <Video url={`https://iframe.mediadelivery.net/embed/${lesson.data.bunnyLibraryId}/${videoId}?autoplay=false&loop=false&muted=false&preload=false&responsive=true`} title={lesson.data.title || "Lesson video"} />
               : <p className="mt-4">Video unavailable for this lesson.</p>}
             <div id="lesson-exercises" tabIndex={-1}>
-              <Exercises key={`${enrollmentId}:${lessonId}`} enrollmentId={enrollmentId} lessonId={lessonId} lessonTitle={lessonTitle} />
+              {lesson.data.practice
+                ? <GuidedPractice tasks={lesson.data.practice} />
+                : <Exercises key={`${enrollmentId}:${lessonId}`} enrollmentId={enrollmentId} lessonId={lessonId} lessonTitle={lessonTitle} />}
             </div>
           </> : <p>Lesson unavailable.</p>}
       </section>

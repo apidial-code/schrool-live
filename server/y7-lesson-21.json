@@ -1,0 +1,310 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 21,
+  "title": "Construction in Geometry",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "6cea9f41-7a8d-4286-b2ae-4179ec74b994",
+  "questions": [
+    {
+      "sourceId": "Y7L21-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Construct △ABC with AB = 4 cm, BC = 5 cm and AC = 6 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "14135320-db50-4e53-9394-60b118e27530"
+    },
+    {
+      "sourceId": "Y7L21-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Construct △DEF with DE = 6 cm, ∠DEF = 80° and ∠EDF = 40°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "b61c6baa-d7bb-4ba1-9750-ff28e43fe13e"
+    },
+    {
+      "sourceId": "Y7L21-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Construct △PQR with QR = 4 cm, ∠PQR = 70° and ∠PRQ = 45°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "82659341-ecf1-4030-ab0d-30da8f1ec64b"
+    },
+    {
+      "sourceId": "Y7L21-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Construct △LMN with LM = 5 cm, MN = 6 cm and LN = 6 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "169fc7d0-ff61-4169-91a0-1d422c24b207"
+    },
+    {
+      "sourceId": "Y7L21-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Construct △DEF with DE = 7 cm, EF = 6 cm and DF = 8 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "6a809aca-d147-4894-ab19-b76fe20f8ce2"
+    },
+    {
+      "sourceId": "Y7L21-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Construct △PQR with PQ = 10 cm, ∠QPR = 60° and ∠PQR = 60°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "f09a4b89-2a95-4165-a6d8-fc8f4d679852"
+    },
+    {
+      "sourceId": "Y7L21-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Construct △XYZ with XZ = 6 cm, ∠X = 70° and ∠Z = 80°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "7263540a-a33d-4f9e-9ded-844f3533ee7c"
+    },
+    {
+      "sourceId": "Y7L21-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Construct △ABC with BC = 8 cm, ∠B = 55° and ∠C = 65°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "1b4298ae-751d-4f2f-8cf0-fff1ffe36c32"
+    },
+    {
+      "sourceId": "Y7L21-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Construct a quadrilateral ABCD with ∠A = 75°, ∠B = 80°, AB = 8 cm, AD = 6 cm and BC = 5 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "41063ff1-cdd9-408f-9bb8-1a9102a71318"
+    },
+    {
+      "sourceId": "Y7L21-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Construct a quadrilateral EFGH with ∠E = 120°, EF = 6 cm, EH = 5 cm, FG = 7 cm and GH = 7 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "782d095d-5600-41a3-bd23-1e5c2ed299c6"
+    },
+    {
+      "sourceId": "Y7L21-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Construct a quadrilateral PQRT with ∠P = 76°, ∠Q = 82°, PQ = 7 cm, PT = 5 cm and QR = 4 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "c629cca7-025d-4fb3-a064-b642602d37f9"
+    },
+    {
+      "sourceId": "Y7L21-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Construct a quadrilateral DEFG with ∠D = 112°, DE = 9 cm, DG = 7 cm, EF = 10 cm and FG = 10 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "a8b58940-44c1-4d11-a666-5467a03f7006"
+    },
+    {
+      "sourceId": "Y7L21-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Construct a quadrilateral ABCD with ∠A = 68°, ∠B = 74°, AB = 8 cm, AD = 6 cm and BC = 6 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "b2c0e260-7c74-47a8-bdbc-67be0b92aa35"
+    },
+    {
+      "sourceId": "Y7L21-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Construct a quadrilateral EFGH with ∠E = 92°, EH = 6 cm, EF = 7 cm, HG = 8 cm and FG = 8 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "b1a7e39e-d545-466b-acb4-6dd42fc634a8"
+    },
+    {
+      "sourceId": "Y7L21-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Construct a quadrilateral QRST with ∠Q = 78°, ∠T = 80°, QR = 7.6 cm, QT = 6.8 cm and RS = 5.9 cm.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "67866237-f8bb-49ee-924f-7405a76e4246"
+    },
+    {
+      "sourceId": "Y7L21-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Construct a parallelogram DEFG with DE = 6 cm, DG = 7 cm and ∠D = 126°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "d3515bee-7718-4c50-ae46-893b143e3fc1"
+    },
+    {
+      "sourceId": "Y7L21-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Construct a parallelogram ABCD with AB = 9 cm, AD = 8 cm and ∠A = 104°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "5cee6d83-3dfa-4260-b33b-4ba7a8cead52"
+    },
+    {
+      "sourceId": "Y7L21-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Construct a parallelogram VWXY with VW = 8 cm, WX = 7 cm and ∠V = 96°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "ed54d52a-d666-4ef3-b02e-71bedceebb91"
+    },
+    {
+      "sourceId": "Y7L21-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Construct a parallelogram PQRS with QR = 10 cm, QP = 9 cm and ∠Q = 88°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "671098e9-7210-4e0a-8e2d-44fd552504d9"
+    },
+    {
+      "sourceId": "Y7L21-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Construct a parallelogram QRST with QR = 6 cm, QT = 8 cm and ∠R = 75°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "bce4a7ca-6b68-4d7b-99db-a485738b5bdc"
+    },
+    {
+      "sourceId": "Y7L21-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Construct a parallelogram EFGH with EF = 7 cm, EH = 9 cm and ∠E = 88°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "864dd21b-d311-439c-9699-6efd21ff9102"
+    },
+    {
+      "sourceId": "Y7L21-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Construct a parallelogram WXVY with WX = 11 cm, WY = 8 cm and ∠W = 85°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "fca8b968-2438-46d0-a106-dca527b7644f"
+    },
+    {
+      "sourceId": "Y7L21-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Construct a rhombus LMPQ with LM = 6 cm and ∠L = 112°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "4ca40790-a733-4b77-93c5-d692a3f7b328"
+    },
+    {
+      "sourceId": "Y7L21-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Construct a rhombus PQRS with PQ = 8 cm and ∠Q = 130°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "007a24fa-ed93-409a-95fa-91ac8a1949ab"
+    },
+    {
+      "sourceId": "Y7L21-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Construct a rhombus ABCD with AB = 9 cm and ∠A = 94°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "32573898-7135-461b-806c-658c669263e6"
+    },
+    {
+      "sourceId": "Y7L21-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Construct a rhombus DEFG with DE = 12 cm and ∠E = 66°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "157f44db-bcd2-4047-8852-e664df4f65b2"
+    },
+    {
+      "sourceId": "Y7L21-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Construct a rhombus PQRS with PQ = 10 cm and ∠P = 72°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "34c4079a-1c8b-48ea-bdaf-d091fa04baa9"
+    },
+    {
+      "sourceId": "Y7L21-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Construct a rhombus QRST with QR = 8 cm and ∠Q = 68°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "b00ffc58-46e4-46cd-b779-94de5539ca0d"
+    },
+    {
+      "sourceId": "Y7L21-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Construct a rhombus EFGH with EF = 9 cm and ∠F = 76°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "e840971f-a519-49d5-91f5-fd7caa89ffc0"
+    },
+    {
+      "sourceId": "Y7L21-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Construct a rhombus STUV with ST = 6 cm and ∠S = 116°.",
+      "diagram": null,
+      "options": [],
+      "correctAnswer": "",
+      "solutionVideoId": "e816750e-bf41-4e77-b4f7-b8439724a062"
+    }
+  ]
+}

@@ -129,7 +129,8 @@ const lessonProcedure = courseProcedure.input(lessonInput).use(async ({ ctx, inp
   if (!current.unlocked) {
     throw new TRPCError({ code: "FORBIDDEN", message: "Complete the earlier lessons to unlock this lesson." });
   }
-  return next({ ctx: { ...ctx, lesson, current, following: course[index + 1] } });
+  const guidedPractice = lesson.orderIndex === 21 && lesson.title === "Construction in Geometry";
+  return next({ ctx: { ...ctx, lesson, current, guidedPractice, following: course[index + 1] } });
 });
 const lessonMutation = lessonProcedure.use(({ ctx, next }) => {
   if (ctx.req.headers.origin !== getSignInOrigin()) {
@@ -204,7 +205,26 @@ export const lessonsRouter = router({
       levelScores: lessonScores(scores.filter(score => score.lessonId === lesson.id)),
     }));
   }),
-  getById: lessonProcedure.query(({ ctx }) => ctx.lesson),
+  getById: lessonProcedure.query(async ({ ctx }) => {
+    if (!ctx.guidedPractice) return { ...ctx.lesson, practice: null };
+    const tasks = await ctx.db.select({
+      sourceId: lessonQuestions.sourceId,
+      difficulty: lessonQuestions.difficulty,
+      orderIndex: lessonQuestions.orderIndex,
+      questionText: lessonQuestions.questionText,
+      solutionVideoId: lessonQuestions.solutionVideoId,
+    }).from(lessonQuestions).where(eq(lessonQuestions.lessonId, ctx.lesson.id))
+      .orderBy(asc(lessonQuestions.orderIndex));
+    const libraryId = ctx.lesson.bunnyLibraryId;
+    if (!libraryId || tasks.length !== 30) unavailable("Construction practice is unavailable.");
+    return {
+      ...ctx.lesson,
+      practice: tasks.map(({ solutionVideoId, ...task }) => ({
+        ...task,
+        solutionUrl: `https://iframe.mediadelivery.net/embed/${libraryId}/${guid.parse(solutionVideoId)}?autoplay=false&muted=false&preload=false&responsive=true`,
+      })),
+    };
+  }),
   getExercises: lessonProcedure.query(async ({ ctx, input }) => {
     const levels = await progress(ctx.db, ctx.user.id, input.enrollmentId, input.lessonId);
     const active = await ctx.db.select({ attemptToken: lessonAttempts.attemptToken,
@@ -227,6 +247,7 @@ export const lessonsRouter = router({
       available: Number(count.count) > 0 };
   }),
   startAttempt: lessonMutation.input(lessonInput.extend({ difficulty })).mutation(async ({ ctx, input }) => {
+    if (ctx.guidedPractice) unavailable("This lesson uses guided practice.");
     return ctx.db.transaction(async (tx: any) => {
       const accessRow=await lockAccess(tx, ctx.user.id, input.enrollmentId, ctx.access.courseId);
       if(ctx.access.yearLevel==="year5-6" && ctx.access.tier==="elite")await requireFiveLesson(tx,accessRow,input.lessonId);
