@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 16,
+  "title": "Division in Algebra",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "47473600-5717-454b-a39d-aa6058666cb3",
+  "questions": [
+    {
+      "sourceId": "Y7L16-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Simplify \\frac{8}{2}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "2",
+        "6",
+        "8",
+        "16",
+        "4"
+      ],
+      "solutionVideoId": "8b66c5bf-5f0e-42a8-9945-2c859ea8e8f8",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y7L16-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Simplify \\frac{12}{6}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "3",
+        "6",
+        "12",
+        "18",
+        "2"
+      ],
+      "solutionVideoId": "884fb4f9-6bb0-41e8-9a5e-1817eac2ff33",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y7L16-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify \\frac{8x}{2}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "1",
+        "2",
+        "6",
+        "8",
+        "4x"
+      ],
+      "solutionVideoId": "7057a7c3-2f8a-471c-b818-c0bf67a6c008",
+      "correctAnswer": "4x"
+    },
+    {
+      "sourceId": "Y7L16-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify \\frac{10d}{2}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "5",
+        "8d",
+        "10d",
+        "20d",
+        "5d"
+      ],
+      "solutionVideoId": "adb9b401-8ed4-49cd-b1b5-54d29d9a8d32",
+      "correctAnswer": "5d"
+    },
+    {
+      "sourceId": "Y7L16-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify \\frac{27b}{3}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "9",
+        "24b",
+        "27b",
+        "81b",
+        "9b"
+      ],
+      "solutionVideoId": "3d58f0c6-28b3-450e-81e0-f4eeb6a9bad2",
+      "correctAnswer": "9b"
+    },
+    {
+      "sourceId": "Y7L16-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Simplify \\frac{8mp}{m}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "8m",
+        "8mp",
+        "p",
+        "\\frac{8p}{m}",
+        "8p"
+      ],
+      "solutionVideoId": "3e15bb75-d23f-4f63-af05-53314f1e9650",
+      "correctAnswer": "8p"
+    },
+    {
+      "sourceId": "Y7L16-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Simplify \\frac{9mpq}{3mp}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "3mpq",
+        "3p",
+        "3m",
+        "\\frac{q}{3}",
+        "3q"
+      ],
+      "solutionVideoId": "ad8fb7cd-98c3-4472-a938-447fcb7a5f99",
+      "correctAnswer": "3q"
+    },
+    {
+      "sourceId": "Y7L16-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Simplify \\frac{6abc}{2ab}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "3ab",
+        "3b",
+        "3abc",
+        "\\frac{c}{3}",
+        "3c"
+      ],
+      "solutionVideoId": "8b31f603-87ca-4546-93b8-c3369a2072c7",
+      "correctAnswer": "3c"
+    },
+    {
+      "sourceId": "Y7L16-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify \\frac{3bc}{6b}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "2c",
+        "\\frac{c}{3}",
+        "\\frac{c}{6}",
+        "\\frac{b}{2}",
+        "\\frac{c}{2}"
+      ],
+      "solutionVideoId": "b52dccf2-e172-4e82-917c-4a028b3f5739",
+      "correctAnswer": "\\frac{c}{2}"
+    },
+    {
+      "sourceId": "Y7L16-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Simplify \\frac{18xyz}{36xy}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "2z",
+        "\\frac{z}{18}",
+        "\\frac{xy}{2}",
+        "\\frac{z}{36}",
+        "\\frac{z}{2}"
+      ],
+      "solutionVideoId": "d786ea40-7e07-4629-a7d6-e9f16312931a",
+      "correctAnswer": "\\frac{z}{2}"
+    },
+    {
+      "sourceId": "Y7L16-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify \\frac{14xy}{2x}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "7x",
+        "7xy",
+        "\\frac{y}{7}",
+        "12y",
+        "7y"
+      ],
+      "solutionVideoId": "bc5bc1c2-9104-4c88-9abc-6ebcb1c8efdf",
+      "correctAnswer": "7y"
+    },
+    {
+      "sourceId": "Y7L16-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Simplify \\frac{8x}{2y}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "4xy",
+        "\\frac{4y}{x}",
+        "\\frac{6x}{y}",
+        "\\frac{8x}{y}",
+        "\\frac{4x}{y}"
+      ],
+      "solutionVideoId": "3415e5ed-b51c-417e-ac3b-538c5b177e76",
+      "correctAnswer": "\\frac{4x}{y}"
+    },
+    {
+      "sourceId": "Y7L16-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify \\frac{12xyz}{36y}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "3xz",
+        "\\frac{xz}{2}",
+        "\\frac{xy}{3}",
+        "\\frac{yz}{3}",
+        "\\frac{xz}{3}"
+      ],
+      "solutionVideoId": "2f17c8ad-ea70-4fe7-9ffb-b9bd1715788d",
+      "correctAnswer": "\\frac{xz}{3}"
+    },
+    {
+      "sourceId": "Y7L16-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify \\frac{24xy}{48z}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "\\frac{2xy}{z}",
+        "\\frac{xy}{z}",
+        "\\frac{x}{2z}",
+        "\\frac{xz}{2y}",
+        "\\frac{xy}{2z}"
+      ],
+      "solutionVideoId": "76d82775-1a80-4804-af48-e7cd9383b69d",
+      "correctAnswer": "\\frac{xy}{2z}"
+    },
+    {
+      "sourceId": "Y7L16-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify \\frac{12abc}{14ac}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "\\frac{7b}{6}",
+        "\\frac{6ac}{7}",
+        "\\frac{b}{7}",
+        "\\frac{6b}{14}",
+        "\\frac{6b}{7}"
+      ],
+      "solutionVideoId": "8703290d-3572-41cf-8278-5b96364b8fbc",
+      "correctAnswer": "\\frac{6b}{7}"
+    },
+    {
+      "sourceId": "Y7L16-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Simplify \\frac{-4x}{2}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "2x",
+        "-2",
+        "-4x",
+        "-8x",
+        "-2x"
+      ],
+      "solutionVideoId": "8c4c18f7-7841-4806-9401-cdbace334454",
+      "correctAnswer": "-2x"
+    },
+    {
+      "sourceId": "Y7L16-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Simplify \\frac{8x}{2}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "4",
+        "6x",
+        "8x",
+        "16x",
+        "4x"
+      ],
+      "solutionVideoId": "25aa8616-8eff-47d4-b4ee-786e322b1279",
+      "correctAnswer": "4x"
+    },
+    {
+      "sourceId": "Y7L16-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Simplify \\frac{6x}{-3}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "2x",
+        "-3x",
+        "-2",
+        "-18x",
+        "-2x"
+      ],
+      "solutionVideoId": "06beeb37-62d8-4dcc-8055-fff320cca6bd",
+      "correctAnswer": "-2x"
+    },
+    {
+      "sourceId": "Y7L16-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Simplify \\frac{-20mn}{2}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "10mn",
+        "-10m",
+        "-20mn",
+        "-40mn",
+        "-10mn"
+      ],
+      "solutionVideoId": "9bf01333-d9c5-4a90-865b-b58a1b9969a2",
+      "correctAnswer": "-10mn"
+    },
+    {
+      "sourceId": "Y7L16-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify \\frac{-80st}{4}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "20st",
+        "-20s",
+        "-80st",
+        "-320st",
+        "-20st"
+      ],
+      "solutionVideoId": "d2f53644-721c-43eb-bfab-e05be806c1e9",
+      "correctAnswer": "-20st"
+    },
+    {
+      "sourceId": "Y7L16-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Simplify \\frac{-160mnp}{20nm}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "8p",
+        "-8mn",
+        "-8mnp",
+        "\\frac{-p}{8}",
+        "-8p"
+      ],
+      "solutionVideoId": "e51a2614-7926-4acd-af99-cd26a98c053a",
+      "correctAnswer": "-8p"
+    },
+    {
+      "sourceId": "Y7L16-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify \\frac{70abc}{-5ac}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "14b",
+        "-14ac",
+        "-14abc",
+        "\\frac{-b}{14}",
+        "-14b"
+      ],
+      "solutionVideoId": "14334dff-f95b-4b1e-8131-2a2fceb8f3ca",
+      "correctAnswer": "-14b"
+    },
+    {
+      "sourceId": "Y7L16-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify \\frac{-80pqr}{20r}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "4pq",
+        "-4pr",
+        "-4pqr",
+        "\\frac{-pq}{4}",
+        "-4pq"
+      ],
+      "solutionVideoId": "a0d9161e-ccb3-4d26-a6fe-b44b0ad5e993",
+      "correctAnswer": "-4pq"
+    },
+    {
+      "sourceId": "Y7L16-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify \\frac{120xyz}{-4xy}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "30z",
+        "-30xy",
+        "-30xyz",
+        "\\frac{-z}{30}",
+        "-30z"
+      ],
+      "solutionVideoId": "62d27c93-37eb-44aa-acb8-be3184d804c9",
+      "correctAnswer": "-30z"
+    },
+    {
+      "sourceId": "Y7L16-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify \\frac{60xyz}{-2z}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "30xy",
+        "-30xz",
+        "-30xyz",
+        "\\frac{-xy}{30}",
+        "-30xy"
+      ],
+      "solutionVideoId": "ea804235-1673-4a9e-80e2-4d1219408df9",
+      "correctAnswer": "-30xy"
+    },
+    {
+      "sourceId": "Y7L16-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Simplify \\frac{-3x × 6y × 2z}{2x × (-3z)}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "-6y",
+        "6xyz",
+        "3y",
+        "12y",
+        "6y"
+      ],
+      "solutionVideoId": "5add5290-3d66-4ed3-add0-2bacb074d929",
+      "correctAnswer": "6y"
+    },
+    {
+      "sourceId": "Y7L16-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Simplify \\frac{-6x × 8y × (-3z)}{2x × (-2y) × (-z)}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "-36",
+        "18",
+        "72",
+        "36xyz",
+        "36"
+      ],
+      "solutionVideoId": "de2e9eab-8f02-4211-80ea-06394edd47c6",
+      "correctAnswer": "36"
+    },
+    {
+      "sourceId": "Y7L16-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Simplify \\frac{8xy × (-2) × 9z}{(-2x) × (-2y) × (-2z)}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "-18",
+        "9",
+        "36",
+        "18xyz",
+        "18"
+      ],
+      "solutionVideoId": "c00963e4-5235-44cb-816b-ff33c6d324a3",
+      "correctAnswer": "18"
+    },
+    {
+      "sourceId": "Y7L16-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Simplify \\frac{3xyz × (-3) × 9z}{(-3xy) × (-2x) × (-3z)}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "\\frac{-9z}{2x}",
+        "\\frac{9x}{2z}",
+        "\\frac{9z}{x}",
+        "\\frac{9z}{2xy}",
+        "\\frac{9z}{2x}"
+      ],
+      "solutionVideoId": "4930b087-559f-409e-873b-2688298ae11c",
+      "correctAnswer": "\\frac{9z}{2x}"
+    },
+    {
+      "sourceId": "Y7L16-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Simplify \\frac{27abc × 8bc × 9c}{3ac × 2bc × 3c}. Assume all denominators are nonzero.",
+      "diagram": null,
+      "options": [
+        "108",
+        "108c",
+        "54b",
+        "108b²",
+        "108b"
+      ],
+      "solutionVideoId": "a460e7dc-fa15-4bd9-a7b7-0666a5f9464b",
+      "correctAnswer": "108b"
+    }
+  ]
+}
