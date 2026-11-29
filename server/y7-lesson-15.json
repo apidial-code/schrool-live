@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 15,
+  "title": "Multiplication in Algebra",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "9e1dc724-c485-4aa7-a531-e3f8f5dce69c",
+  "questions": [
+    {
+      "sourceId": "Y7L15-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Simplify: x × y",
+      "diagram": null,
+      "options": [
+        "X -y",
+        "2yx",
+        "y-x",
+        "1",
+        "x y"
+      ],
+      "solutionVideoId": "4842b2c9-b898-44c9-bed3-13475646123b",
+      "correctAnswer": "x y"
+    },
+    {
+      "sourceId": "Y7L15-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Simplify: 3 × a",
+      "diagram": null,
+      "options": [
+        "a",
+        "a³",
+        "3",
+        "-3a",
+        "3a"
+      ],
+      "solutionVideoId": "b475b531-b3f2-40e6-9a3c-dd9b4c4fdccc",
+      "correctAnswer": "3a"
+    },
+    {
+      "sourceId": "Y7L15-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify: 6 × a × b",
+      "diagram": null,
+      "options": [
+        "b",
+        "b6",
+        "6a",
+        "-6b",
+        "6ab"
+      ],
+      "solutionVideoId": "c2f2eab3-8217-4d6a-a255-0239e5ea3b41",
+      "correctAnswer": "6ab"
+    },
+    {
+      "sourceId": "Y7L15-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify: x × 4 × y",
+      "diagram": null,
+      "options": [
+        "4x²y",
+        "4y",
+        "-4 x",
+        "4 x",
+        "4 xy"
+      ],
+      "solutionVideoId": "2e4898f4-16ab-4cb1-9bec-1d0b2682b3ad",
+      "correctAnswer": "4 xy"
+    },
+    {
+      "sourceId": "Y7L15-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify: 3 × a × 5",
+      "diagram": null,
+      "options": [
+        "8a",
+        "15",
+        "-3a",
+        "2 a",
+        "15a"
+      ],
+      "solutionVideoId": "b77ee665-a67f-4883-9b2c-691b819b61f1",
+      "correctAnswer": "15a"
+    },
+    {
+      "sourceId": "Y7L15-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Simplify: a × 7 × b",
+      "diagram": null,
+      "options": [
+        "ab",
+        "7",
+        "7b",
+        "7a",
+        "7ab"
+      ],
+      "solutionVideoId": "cb4f0a69-fecf-4b83-8acb-957e81920c58",
+      "correctAnswer": "7ab"
+    },
+    {
+      "sourceId": "Y7L15-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Simplify: 2a × 5",
+      "diagram": null,
+      "options": [
+        "7a",
+        "3a",
+        "a",
+        "10",
+        "10a"
+      ],
+      "solutionVideoId": "5d5148f1-b45c-4b11-a7fc-a81fdf31d1c4",
+      "correctAnswer": "10a"
+    },
+    {
+      "sourceId": "Y7L15-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Simplify: 6 × n × 6",
+      "diagram": null,
+      "options": [
+        "36",
+        "n",
+        "-36n",
+        "12n",
+        "36n"
+      ],
+      "solutionVideoId": "5086e60b-2258-4723-bfb5-48aeb6dae7e5",
+      "correctAnswer": "36n"
+    },
+    {
+      "sourceId": "Y7L15-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify: 5x × y",
+      "diagram": null,
+      "options": [
+        "xy",
+        "5 x",
+        "y",
+        "x",
+        "5x y"
+      ],
+      "solutionVideoId": "356429ea-0767-4370-83e2-93f0bdeead93",
+      "correctAnswer": "5x y"
+    },
+    {
+      "sourceId": "Y7L15-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Simplify: 6a × 7b",
+      "diagram": null,
+      "options": [
+        "-420ab",
+        "-42ab",
+        "42b",
+        "42",
+        "42ab"
+      ],
+      "solutionVideoId": "645b71b0-180c-41c9-929f-2146ae64d9e1",
+      "correctAnswer": "42ab"
+    },
+    {
+      "sourceId": "Y7L15-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify: 12 × m × 2",
+      "diagram": null,
+      "options": [
+        "24mn",
+        "6m",
+        "24m²",
+        "m",
+        "24m"
+      ],
+      "solutionVideoId": "b31f1682-1737-4a0a-a1ff-70f1ead16168",
+      "correctAnswer": "24m"
+    },
+    {
+      "sourceId": "Y7L15-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Simplify: 6a × 7b × 2c",
+      "diagram": null,
+      "options": [
+        "21abc",
+        "84ac",
+        "15abc",
+        "84abe",
+        "84abc"
+      ],
+      "solutionVideoId": "501cbc79-0959-466b-b20a-bd079e1eed9d",
+      "correctAnswer": "84abc"
+    },
+    {
+      "sourceId": "Y7L15-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify: 3x × 3y × 3z",
+      "diagram": null,
+      "options": [
+        "18xy",
+        "9xyz",
+        "18xys",
+        "18xyz",
+        "27xyz"
+      ],
+      "solutionVideoId": "15e5b389-f4d0-4cc0-bf82-589d53f30dfc",
+      "correctAnswer": "27xyz"
+    },
+    {
+      "sourceId": "Y7L15-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify: 6m × 5n × 6p",
+      "diagram": null,
+      "options": [
+        "100mnp",
+        "17mnp",
+        "60mnp",
+        "108mnp",
+        "180mnp"
+      ],
+      "solutionVideoId": "fb3a27b6-8e35-4fc3-a4ee-a169102858c5",
+      "correctAnswer": "180mnp"
+    },
+    {
+      "sourceId": "Y7L15-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify: 7s × 6t × 3u",
+      "diagram": null,
+      "options": [
+        "16stu",
+        "45stu",
+        "25stu",
+        "126",
+        "126stu"
+      ],
+      "solutionVideoId": "32202b6b-e9f7-41b8-bdaa-ed5acae4f3a3",
+      "correctAnswer": "126stu"
+    },
+    {
+      "sourceId": "Y7L15-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Simplify: 2a × 3b",
+      "diagram": null,
+      "options": [
+        "5a6a",
+        "6ah",
+        "5ab",
+        "-6ab",
+        "6ab"
+      ],
+      "solutionVideoId": "0e2a5d64-53fc-47ab-a1fc-17b0934658fd",
+      "correctAnswer": "6ab"
+    },
+    {
+      "sourceId": "Y7L15-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Simplify: - 2a × - 3b",
+      "diagram": null,
+      "options": [
+        "3ah",
+        "3ab",
+        "6ah",
+        "2ab",
+        "6ab"
+      ],
+      "solutionVideoId": "c2a76ccc-7660-4311-a9d3-eed5230af075",
+      "correctAnswer": "6ab"
+    },
+    {
+      "sourceId": "Y7L15-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Simplify: 5n × - 2m",
+      "diagram": null,
+      "options": [
+        "10n",
+        "10m",
+        "10um",
+        "10mn",
+        "-10mn"
+      ],
+      "solutionVideoId": "5192dc88-0e7b-46ad-a454-8f8af639aab0",
+      "correctAnswer": "-10mn"
+    },
+    {
+      "sourceId": "Y7L15-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Simplify: - 5 × - 6k",
+      "diagram": null,
+      "options": [
+        "-9k",
+        "-30k",
+        "-30hk",
+        "-30",
+        "30k"
+      ],
+      "solutionVideoId": "0af75676-2372-400d-af43-2bf2a975f60a",
+      "correctAnswer": "30k"
+    },
+    {
+      "sourceId": "Y7L15-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify: - 8x × 7y",
+      "diagram": null,
+      "options": [
+        "56y",
+        "56zy",
+        "56vy",
+        "56xy",
+        "-56xy"
+      ],
+      "solutionVideoId": "f169468d-f8ac-4dc7-834b-54ec24640c14",
+      "correctAnswer": "-56xy"
+    },
+    {
+      "sourceId": "Y7L15-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Simplify: 2a × 3b × − 2c",
+      "diagram": null,
+      "options": [
+        "12abc",
+        "2bc",
+        "5abc",
+        "7abc",
+        "-12abc"
+      ],
+      "solutionVideoId": "d0c0ee55-dbec-42e8-b46d-a9c5b33bd62e",
+      "correctAnswer": "-12abc"
+    },
+    {
+      "sourceId": "Y7L15-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify: 2a × - 3b × - 2c",
+      "diagram": null,
+      "options": [
+        "2abc",
+        "7abc",
+        "-12abc",
+        "6abc",
+        "12abc"
+      ],
+      "solutionVideoId": "e3654972-d7a1-4d7a-9a90-8a04297e09d5",
+      "correctAnswer": "12abc"
+    },
+    {
+      "sourceId": "Y7L15-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify: -8a × -2b × -2c",
+      "diagram": null,
+      "options": [
+        "6abc",
+        "62abc",
+        "12abc",
+        "32abc",
+        "-32abc"
+      ],
+      "solutionVideoId": "80821f04-10d2-4857-ba4e-992b76332a1f",
+      "correctAnswer": "-32abc"
+    },
+    {
+      "sourceId": "Y7L15-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify: 4x × 2y × 9z",
+      "diagram": null,
+      "options": [
+        "76xyz",
+        "-3xyz",
+        "76yz",
+        "-36xyz",
+        "72xyz"
+      ],
+      "solutionVideoId": "334b7cc6-beaa-4cac-bfae-640e5ecbe1bb",
+      "correctAnswer": "72xyz"
+    },
+    {
+      "sourceId": "Y7L15-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify: 3p × 8d × -2e",
+      "diagram": null,
+      "options": [
+        "-72edp",
+        "-84pde",
+        "2edp",
+        "48pde",
+        "-48pde"
+      ],
+      "solutionVideoId": "d5c54237-36f9-448e-be7e-53d484934230",
+      "correctAnswer": "-48pde"
+    },
+    {
+      "sourceId": "Y7L15-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Simplify: 5e × -2f × 3d",
+      "diagram": null,
+      "options": [
+        "-70efd",
+        "60efd",
+        "-80efd",
+        "30efd",
+        "-30efd"
+      ],
+      "solutionVideoId": "baf780d7-65f1-466d-8554-dbc1bbf61023",
+      "correctAnswer": "-30efd"
+    },
+    {
+      "sourceId": "Y7L15-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Simplify: 9m × 2n × - 3",
+      "diagram": null,
+      "options": [
+        "4mn",
+        "9mn",
+        "5mn",
+        "54mn",
+        "-54mn"
+      ],
+      "solutionVideoId": "5efc9fcb-500b-4d83-a02d-afd947352cd2",
+      "correctAnswer": "-54mn"
+    },
+    {
+      "sourceId": "Y7L15-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Simplify: -3p × 4 × − 2f",
+      "diagram": null,
+      "options": [
+        "-24pf",
+        "-42pf",
+        "-24",
+        "-24pq",
+        "24pf"
+      ],
+      "solutionVideoId": "51915fe4-9dae-4d59-b047-08bb6dec6421",
+      "correctAnswer": "24pf"
+    },
+    {
+      "sourceId": "Y7L15-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Simplify: −2x × (−3) × (−4y)",
+      "diagram": null,
+      "options": [
+        "4xy",
+        "2xy",
+        "42xy",
+        "24xy",
+        "-24xy"
+      ],
+      "solutionVideoId": "17f43d7e-23a5-4b07-bcb4-9d3a8055631e",
+      "correctAnswer": "-24xy"
+    },
+    {
+      "sourceId": "Y7L15-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Simplify: -3x × (-3) × − 2y",
+      "diagram": null,
+      "options": [
+        "18y",
+        "18xy",
+        "18",
+        "18x",
+        "-18xy"
+      ],
+      "solutionVideoId": "b9d2fb5d-9913-4ade-9e37-75ee25333772",
+      "correctAnswer": "-18xy"
+    }
+  ]
+}
