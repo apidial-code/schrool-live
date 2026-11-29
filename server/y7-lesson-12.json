@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 12,
+  "title": "Pronumerals",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "bc0dea3d-de2c-498f-afc1-3c645b48057f",
+  "questions": [
+    {
+      "sourceId": "Y7L12-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Choose the like terms from the following: (t)….2t , 5u , -t , 8t² Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "8t²",
+        "2t,5u,8t²",
+        "5u,8t²",
+        "2u,8t²",
+        "t,2t, -t"
+      ],
+      "solutionVideoId": "f711d688-72c7-4979-8c6b-5c157867a19f",
+      "correctAnswer": "t,2t, -t"
+    },
+    {
+      "sourceId": "Y7L12-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Choose the like terms from the following: (2b, 3b)... {ab, 5b, a², 7b²} Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "7b²,2b",
+        "ab, a²",
+        "ab, 5b",
+        "a²,7b²",
+        "2b,3b,5b"
+      ],
+      "solutionVideoId": "5d2ae194-ebc3-4d34-9a45-c5ef3648897f",
+      "correctAnswer": "2b,3b,5b"
+    },
+    {
+      "sourceId": "Y7L12-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Choose the like terms from the following: (4c² ,11c²).........(c², -8c, 2ac) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "11c²,2ac",
+        "11c², -8c",
+        "c², -8c,11c²",
+        "-8c,2ac",
+        "4c²,11c², c²"
+      ],
+      "solutionVideoId": "08f72089-bea2-4ca9-9038-7f196a417515",
+      "correctAnswer": "4c²,11c², c²"
+    },
+    {
+      "sourceId": "Y7L12-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Choose the like terms from the following: (2xy , xy) ....{3xy , -x² , y² , -xy} Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "y², xy",
+        "x², y²",
+        "x², xy",
+        "x², y², - xy",
+        "2xy, xy,3xy, - xy"
+      ],
+      "solutionVideoId": "72b60859-fcd2-4d5d-a186-49402615ef34",
+      "correctAnswer": "2xy, xy,3xy, - xy"
+    },
+    {
+      "sourceId": "Y7L12-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Choose the like terms from the following: (x , 2x)......... -x , 2y , 8u , 4x. Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "8u,4x",
+        "4x, 2y",
+        "2x, x²",
+        "2y, 8u",
+        "x, 2x,- x, 4x"
+      ],
+      "solutionVideoId": "ddb4a0b7-d3ea-4793-9531-663d2240a49c",
+      "correctAnswer": "x, 2x,- x, 4x"
+    },
+    {
+      "sourceId": "Y7L12-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Choose the like terms from the following : (u , 2u ).........(u² , 3u , -u , 8u² ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "u²,8u²",
+        "-2u,8u²",
+        "u,3u,8u",
+        "u².3u",
+        "u,2u,3u, -u"
+      ],
+      "solutionVideoId": "2c8c0ff9-6e80-4e54-80f5-68998f8eac48",
+      "correctAnswer": "u,2u,3u, -u"
+    },
+    {
+      "sourceId": "Y7L12-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Choose the like terms from the following: (y , 2y ).........( y³ , -y , 8y , y² , x ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "x, y,-2y",
+        "y³, y²",
+        "y³, 8y, y³",
+        "y³, y, y²",
+        "y, 2y, -y, 8y"
+      ],
+      "solutionVideoId": "4f82f591-5d64-45ae-a67e-b9cb530e33a7",
+      "correctAnswer": "y, 2y, -y, 8y"
+    },
+    {
+      "sourceId": "Y7L12-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Choose the like terms from the following: (e², -2e²).........(e³,-e,5e²) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "e³,5e²",
+        "e³, -2e³",
+        "e³, -2e²,5e³",
+        "e², e³, 5e²",
+        "e², -2e², 5e²"
+      ],
+      "solutionVideoId": "a5c0cc51-3f25-4463-a252-89b1a8eabf2c",
+      "correctAnswer": "e², -2e², 5e²"
+    },
+    {
+      "sourceId": "Y7L12-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Choose the like terms from the following : ((7b, 10b).........( ab , 2b , 3b² ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "b,10b,2b",
+        "3b²",
+        "7b, ab",
+        "ab, 3b²",
+        "7b,10b,2b"
+      ],
+      "solutionVideoId": "a9f57424-9333-42a6-a783-c89ff9f2a6c3",
+      "correctAnswer": "7b,10b,2b"
+    },
+    {
+      "sourceId": "Y7L12-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Choose the like terms from the following :  (2b , b ).........( {b² , b³ , -2b ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "2b, b, b²",
+        "2b, b²",
+        "2b, b",
+        "b², b³",
+        "2b, b, -2b"
+      ],
+      "solutionVideoId": "e4a3b384-1523-4d35-8d34-351b70ed16f2",
+      "correctAnswer": "2b, b, -2b"
+    },
+    {
+      "sourceId": "Y7L12-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Choose the like terms from the following :  (c, -c).........( 2c , d , d³ , -c² ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "d, d³, -c²",
+        "d, d³",
+        "c, -c,3c",
+        "c, d, d³",
+        "c, -c, 2c"
+      ],
+      "solutionVideoId": "fd22af3a-f13e-4da7-9ba8-65a1214e0f53",
+      "correctAnswer": "c, -c, 2c"
+    },
+    {
+      "sourceId": "Y7L12-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Choose the like terms from the following: (ab).........(2ab, b³, a²b, -ab) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "-2ab, a²b², ab",
+        "ab, -2ab, a²",
+        "b³, a²b",
+        "2ab, b³",
+        "ab, 2ab, -ab"
+      ],
+      "solutionVideoId": "2f02b006-3650-49be-8731-64597099a555",
+      "correctAnswer": "ab, 2ab, -ab"
+    },
+    {
+      "sourceId": "Y7L12-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Choose the like terms from the following: (u, 2u).........( u² , 3u² , -2u ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "(2u², -u²)",
+        "(2u – u)",
+        "(2u, 3u²)",
+        "(u, u²)",
+        "(u, 2u, -2u)"
+      ],
+      "solutionVideoId": "77dea33e-0520-4b4d-a9a4-3aa97ef7ed72",
+      "correctAnswer": "(u, 2u, -2u)"
+    },
+    {
+      "sourceId": "Y7L12-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Choose the like terms from the following : ( -2x²y, x²y)......( x² , y² , 8x²y , 9xy² ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "( x²y, -2x²y, x²y )",
+        "( x²y³, 2x²y, 8x²y )",
+        "( x²y, 2x²y, 8x²y )",
+        "( x²y, -2x²y, 8xy² )",
+        "( -2x²y, x²y, 8x²y )"
+      ],
+      "solutionVideoId": "0bc250cb-60ef-416c-93cc-a0731699f980",
+      "correctAnswer": "( -2x²y, x²y, 8x²y )"
+    },
+    {
+      "sourceId": "Y7L12-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Choose the like terms from the following : (5p).........( 2t , r , 8p , 3p , 5r ) Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "( r, 5r )",
+        "( 5, r,2r )",
+        "( 2t, r )",
+        "( 5r, r, 2p )",
+        "(5p, 8p, 3p )"
+      ],
+      "solutionVideoId": "70fc66bc-f35f-4b2f-bd68-fd769a2e69de",
+      "correctAnswer": "(5p, 8p, 3p )"
+    },
+    {
+      "sourceId": "Y7L12-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Choose the like terms from the following : {12t }.........{ 6t , 8t , 9u , 8w } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "6t, -8t,12t",
+        "6t,8t,12u",
+        "-6t, -8t,12t",
+        "6t,8t, -12t",
+        "6t,8t,12t"
+      ],
+      "solutionVideoId": "420273d4-e92d-4602-a134-1285b88dc52c",
+      "correctAnswer": "6t,8t,12t"
+    },
+    {
+      "sourceId": "Y7L12-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Choose the like terms from the following : {r, 2r}......... {6r , 9r² , -9r , -r , 3r³} Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "2r,3r³",
+        "6r³,9r²",
+        "3r³,2r",
+        "{6r,9r²}",
+        "-9r, -r, r, 2r, 6r"
+      ],
+      "solutionVideoId": "369a79de-ae34-403f-acef-b7484b1601cd",
+      "correctAnswer": "-9r, -r, r, 2r, 6r"
+    },
+    {
+      "sourceId": "Y7L12-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Choose the like terms from the following : {5pq}.........{ 7pq , -11pq , 8p² } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "5pq,12pq, -5pq",
+        "5pq,7pq, -5pq",
+        "5pq,12p², -5pq",
+        "5pq,7pq",
+        "5pq,7pq, -11pq"
+      ],
+      "solutionVideoId": "8254be4a-f5e2-4943-967f-78c078d3726a",
+      "correctAnswer": "5pq,7pq, -11pq"
+    },
+    {
+      "sourceId": "Y7L12-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Choose the like terms from the following : {6a, a }.........{ 3a² , 4n , 9a } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "3a²,9a",
+        "ab, -2ab ,ab",
+        "3a²,6a",
+        "3a²",
+        "6a, a,9a"
+      ],
+      "solutionVideoId": "12982bc6-9c26-4ae7-a863-b492b8073515",
+      "correctAnswer": "6a, a,9a"
+    },
+    {
+      "sourceId": "Y7L12-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Choose the like terms from the following : { abc }.........{ ac² , 3abc , -abc , 2a²b } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "2a²b",
+        "8c²b",
+        "ac², b",
+        "3abc",
+        "abc,3abc, - abc"
+      ],
+      "solutionVideoId": "552a4444-705e-4e4b-b14e-00de39010758",
+      "correctAnswer": "abc,3abc, - abc"
+    },
+    {
+      "sourceId": "Y7L12-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Choose the like terms from the following : {t² }.........{ 2t² , t , -2t , -3t² } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "3t²,2t², -3t²",
+        "t²,3t², -2t",
+        "3t²,2t², -3t",
+        "t²,2t, -3t",
+        "t²,2t², -3t²"
+      ],
+      "solutionVideoId": "ad298b72-7367-424f-834c-1f9ece46ce85",
+      "correctAnswer": "t²,2t², -3t²"
+    },
+    {
+      "sourceId": "Y7L12-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Choose the like terms from the following : {t³ }.........{ 2t , 8t² , -3t³ , t } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "3t³, -2t²",
+        "t³, -2t²",
+        "3t⁵, -2t²",
+        "t³, -3t²",
+        "t³, -3t³"
+      ],
+      "solutionVideoId": "22a4b034-b67b-49a9-b3d8-6c609410ffd3",
+      "correctAnswer": "t³, -3t³"
+    },
+    {
+      "sourceId": "Y7L12-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Choose the like terms from the following : {2t }.........{ 4t , 8t , -2t , t²x } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "2t,5t, -8t,2t",
+        "2t,4t, -8t,2t",
+        "2t, -8t,2t",
+        "2t,5t,8t, -2t",
+        "2t,4t,8t, -2t"
+      ],
+      "solutionVideoId": "b2810063-3c4f-435e-bbb9-fbce43716b4d",
+      "correctAnswer": "2t,4t,8t, -2t"
+    },
+    {
+      "sourceId": "Y7L12-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Choose the like terms from the following : {a³}........{ 8a³ , 3a²b , 3a , -4a³ } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "a³,6a²,4a³",
+        "a³,6a², -4a³",
+        "a³,6a², a³",
+        "a²,8a³, -4a³",
+        "a³,8a³, -4a³"
+      ],
+      "solutionVideoId": "015e1b3b-0291-4b76-b2bd-3df09b3f6cf4",
+      "correctAnswer": "a³,8a³, -4a³"
+    },
+    {
+      "sourceId": "Y7L12-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Choose the like terms from the following : {8}.........{ 8t , 3t² , 45 , 8u , 8s , 5s } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "3t²,8t,8",
+        "3t²,8t,4u",
+        "3t²,8t,45s",
+        "3t²,8,45",
+        "8,45"
+      ],
+      "solutionVideoId": "d7a25821-2b55-4fda-b92f-5fb7bc929b57",
+      "correctAnswer": "8,45"
+    },
+    {
+      "sourceId": "Y7L12-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Choose the like terms from the following : {ab }.........{ 2ab , -5ab , -8a²b , 4ab²} Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "ab, b,-5ab",
+        "b,4ab, -5ab",
+        "2a,2ab, -5ab",
+        "a,2ab, -5ab",
+        "ab,2ab, -5ab"
+      ],
+      "solutionVideoId": "9354fdc4-4123-4a4c-aba7-2512d94cabf8",
+      "correctAnswer": "ab,2ab, -5ab"
+    },
+    {
+      "sourceId": "Y7L12-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Choose the like terms from the following : { ab² }...............{2a²b , 3a²b , 4a³b , 5ab²} Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "4ab³,2ab",
+        "4ab³,25ab²",
+        "4ab³, ab",
+        "4ab³,5ab²",
+        "{ab²,5ab²}"
+      ],
+      "solutionVideoId": "32d9ef7e-836a-4f5b-94eb-10ebff0e0e5d",
+      "correctAnswer": "{ab²,5ab²}"
+    },
+    {
+      "sourceId": "Y7L12-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Choose the like terms from the following : {p ,2p} .........{p² , p³ , -3p , -2p , 8p } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "2p²,7p², -3p, -2p",
+        "2p²,7p, -3p², -2p",
+        "2p², p², -p,p",
+        "p²,3p², -2p,2p,8p",
+        "-3p, -2p, p,2p,8p"
+      ],
+      "solutionVideoId": "3bd0388b-2288-4216-93b8-97003f9e4ebe",
+      "correctAnswer": "-3p, -2p, p,2p,8p"
+    },
+    {
+      "sourceId": "Y7L12-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Choose the like terms from the following: { x² , 2x²}........{ x³y , x²y² , 2x² , 8x² , -3x² } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "3x³,2x⁵,8x², -3x²",
+        "3x³,2x⁵,2x,8x², -3x³",
+        "3x³,2x⁵,8x²,3x²",
+        "3x³,2x⁵,2x⁷,8x², -3x²",
+        "x²,2x²,2x²,8x², -3x²"
+      ],
+      "solutionVideoId": "e0d4c0b9-8842-4909-acf6-1d2dd172af39",
+      "correctAnswer": "x²,2x²,2x²,8x², -3x²"
+    },
+    {
+      "sourceId": "Y7L12-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Choose the like terms from the following: {a³b}........{3ab³ , 8a²b² , 5a³b , 8a³b } Select the complete group of given terms, including the term(s) in the first brackets.",
+      "diagram": null,
+      "options": [
+        "ab,4a³b,7a³b³",
+        "a³b,2a³b,7a³b³",
+        "a³b³,4a³b,7a³b³",
+        "a³b,5a³b,7a³b³",
+        "a³b,5a³b,8a³b"
+      ],
+      "solutionVideoId": "2d0e442c-ddfe-4b1e-8ff5-5525103573f1",
+      "correctAnswer": "a³b,5a³b,8a³b"
+    }
+  ]
+}
