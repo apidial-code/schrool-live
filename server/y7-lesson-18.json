@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 18,
+  "title": "Simple Equations",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "08c2ed68-b216-4fff-b00d-4c7f49d91351",
+  "questions": [
+    {
+      "sourceId": "Y7L18-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Solve: x + 3 = 8",
+      "diagram": null,
+      "options": [
+        "x = 6",
+        "x = 9",
+        "x = 2",
+        "x = 8",
+        "x = 5"
+      ],
+      "solutionVideoId": "e0826044-d565-4f83-9bba-2bb831b05729",
+      "correctAnswer": "x = 5"
+    },
+    {
+      "sourceId": "Y7L18-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Solve: y + 18 = 36",
+      "diagram": null,
+      "options": [
+        "y = 14",
+        "y = 11",
+        "y = 13",
+        "y = 17",
+        "y = 18"
+      ],
+      "solutionVideoId": "85e861b1-fc5c-4195-871b-7e13303e8453",
+      "correctAnswer": "y = 18"
+    },
+    {
+      "sourceId": "Y7L18-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Solve: a + 5 = 25",
+      "diagram": null,
+      "options": [
+        "a = 17",
+        "a = 18",
+        "a = 13",
+        "a = 19",
+        "a = 20"
+      ],
+      "solutionVideoId": "57ce9c40-902c-42c6-b678-6a570c247c2f",
+      "correctAnswer": "a = 20"
+    },
+    {
+      "sourceId": "Y7L18-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Solve: a + 6 = 25",
+      "diagram": null,
+      "options": [
+        "a = 14",
+        "a = 15",
+        "a = 16",
+        "a = 18",
+        "a = 19"
+      ],
+      "solutionVideoId": "b881dce5-6414-46c7-96ee-8668e0dd5a0e",
+      "correctAnswer": "a = 19"
+    },
+    {
+      "sourceId": "Y7L18-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Solve: y + 18 = 30",
+      "diagram": null,
+      "options": [
+        "y = 9",
+        "y = 10",
+        "y = 8",
+        "y = 11",
+        "y = 12"
+      ],
+      "solutionVideoId": "649c6fac-551d-4a2a-ae03-50c913b283c7",
+      "correctAnswer": "y = 12"
+    },
+    {
+      "sourceId": "Y7L18-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Solve: x + 24 = 36",
+      "diagram": null,
+      "options": [
+        "x = 10",
+        "x = 11",
+        "x = 8",
+        "x = 9",
+        "x = 12"
+      ],
+      "solutionVideoId": "0c7307eb-f82a-4239-8694-8f937c4e2612",
+      "correctAnswer": "x = 12"
+    },
+    {
+      "sourceId": "Y7L18-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Solve: p + 8 = 26",
+      "diagram": null,
+      "options": [
+        "p = 9",
+        "p = 11",
+        "p = 4",
+        "p = 10",
+        "p = 18"
+      ],
+      "solutionVideoId": "48c9ee05-0052-426d-bab1-7242a3bf37a4",
+      "correctAnswer": "p = 18"
+    },
+    {
+      "sourceId": "Y7L18-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Solve: a + 8 = 72",
+      "diagram": null,
+      "options": [
+        "a = 76",
+        "a = 56",
+        "a = 78",
+        "a = 63",
+        "a = 64"
+      ],
+      "solutionVideoId": "2da44e43-14cb-4063-aafe-534d3be18650",
+      "correctAnswer": "a = 64"
+    },
+    {
+      "sourceId": "Y7L18-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Solve: a + 6 = 18",
+      "diagram": null,
+      "options": [
+        "a = 9",
+        "a = 10",
+        "a = 8",
+        "a = 11",
+        "a = 12"
+      ],
+      "solutionVideoId": "1a0591ec-034e-4f73-8242-915b02828b59",
+      "correctAnswer": "a = 12"
+    },
+    {
+      "sourceId": "Y7L18-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Solve: a + 3 = 19",
+      "diagram": null,
+      "options": [
+        "a = 15",
+        "a = 17",
+        "a = 13",
+        "a = 18",
+        "a = 16"
+      ],
+      "solutionVideoId": "cad44c0d-4e89-4255-a620-87d205c30b87",
+      "correctAnswer": "a = 16"
+    },
+    {
+      "sourceId": "Y7L18-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Solve: a − 3 = 29",
+      "diagram": null,
+      "options": [
+        "a = 15",
+        "a = 14",
+        "a = 16",
+        "a = 30",
+        "a = 32"
+      ],
+      "solutionVideoId": "2e89faef-ce03-4def-a96f-7c11e5ea860c",
+      "correctAnswer": "a = 32"
+    },
+    {
+      "sourceId": "Y7L18-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Solve: s − 2 = 70",
+      "diagram": null,
+      "options": [
+        "s = 69",
+        "s = 70",
+        "s = 80",
+        "s = 71",
+        "s = 72"
+      ],
+      "solutionVideoId": "584dab84-1ff6-4cd6-b636-06596ed6b210",
+      "correctAnswer": "s = 72"
+    },
+    {
+      "sourceId": "Y7L18-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Solve: t − 25 = 75",
+      "diagram": null,
+      "options": [
+        "t = 60",
+        "t = 80",
+        "t = 70",
+        "t = 90",
+        "t = 100"
+      ],
+      "solutionVideoId": "9e553b1a-af5a-4123-9179-c9c785faca75",
+      "correctAnswer": "t = 100"
+    },
+    {
+      "sourceId": "Y7L18-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Solve: t − 23 = 39",
+      "diagram": null,
+      "options": [
+        "t = 81",
+        "t = 63",
+        "t = 83",
+        "t = 61",
+        "t = 62"
+      ],
+      "solutionVideoId": "a1a6a282-ce49-4019-a2ad-5c944c5176f8",
+      "correctAnswer": "t = 62"
+    },
+    {
+      "sourceId": "Y7L18-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Solve: k − 18 = 0",
+      "diagram": null,
+      "options": [
+        "k = 15",
+        "k = 13",
+        "k = 14",
+        "k = 17",
+        "k = 18"
+      ],
+      "solutionVideoId": "631483d0-b0e6-4f4b-afbd-f103d3e519d6",
+      "correctAnswer": "k = 18"
+    },
+    {
+      "sourceId": "Y7L18-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Solve: b − 5 = 20",
+      "diagram": null,
+      "options": [
+        "b = 22",
+        "b = 23",
+        "b = 21",
+        "b = 24",
+        "b = 25"
+      ],
+      "solutionVideoId": "46cc4320-f916-4cba-be60-16eae02bbdbb",
+      "correctAnswer": "b = 25"
+    },
+    {
+      "sourceId": "Y7L18-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Solve: a − 19 = 8",
+      "diagram": null,
+      "options": [
+        "a = 22",
+        "a = 25",
+        "a = 21",
+        "a = 26",
+        "a = 27"
+      ],
+      "solutionVideoId": "7dfc5118-d06b-4ffc-bc90-f4d1369e9c20",
+      "correctAnswer": "a = 27"
+    },
+    {
+      "sourceId": "Y7L18-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Solve: m − 15 = 20",
+      "diagram": null,
+      "options": [
+        "m = 32",
+        "m = 34",
+        "m = 36",
+        "m = 33",
+        "m = 35"
+      ],
+      "solutionVideoId": "245549ad-2fba-4e3a-9e99-c24f913a2b91",
+      "correctAnswer": "m = 35"
+    },
+    {
+      "sourceId": "Y7L18-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Solve: a − 19 = 18",
+      "diagram": null,
+      "options": [
+        "a = 32",
+        "a = 34",
+        "a = 31",
+        "a = 73",
+        "a = 37"
+      ],
+      "solutionVideoId": "5d82988f-0b81-4248-b99d-b2d85cc6d687",
+      "correctAnswer": "a = 37"
+    },
+    {
+      "sourceId": "Y7L18-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Solve: f − 25 = 100",
+      "diagram": null,
+      "options": [
+        "f = 122",
+        "f = 126",
+        "f = 130",
+        "f = 120",
+        "f = 125"
+      ],
+      "solutionVideoId": "d4dd952a-c2c7-4c3f-a0fb-cf8a194a8c9d",
+      "correctAnswer": "f = 125"
+    },
+    {
+      "sourceId": "Y7L18-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Solve: 8a = 24",
+      "diagram": null,
+      "options": [
+        "a = 2",
+        "a = 1",
+        "a = 5",
+        "a = 4",
+        "a = 3"
+      ],
+      "solutionVideoId": "f36099f0-be24-468b-bcbf-790dddc8db2f",
+      "correctAnswer": "a = 3"
+    },
+    {
+      "sourceId": "Y7L18-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Solve: 3a = 90",
+      "diagram": null,
+      "options": [
+        "a = 28",
+        "a = 27",
+        "a = 31",
+        "a = 29",
+        "a = 30"
+      ],
+      "solutionVideoId": "9e6fdad8-484d-4706-a1ac-bdfedef86e68",
+      "correctAnswer": "a = 30"
+    },
+    {
+      "sourceId": "Y7L18-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Solve: 25x = 100",
+      "diagram": null,
+      "options": [
+        "x = 28",
+        "x = 27",
+        "x = 25",
+        "x = 3",
+        "x = 4"
+      ],
+      "solutionVideoId": "04eef501-8652-468a-b207-7da1a3658b92",
+      "correctAnswer": "x = 4"
+    },
+    {
+      "sourceId": "Y7L18-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Solve: 60x = 120",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "x = 3",
+        "x = 5",
+        "x = 1",
+        "x = 2"
+      ],
+      "solutionVideoId": "0f41c1de-6130-487f-95e6-bae3ddb0f4cf",
+      "correctAnswer": "x = 2"
+    },
+    {
+      "sourceId": "Y7L18-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Solve: 120a = 240",
+      "diagram": null,
+      "options": [
+        "a = 1",
+        "a = 3",
+        "a = 4",
+        "a = 5",
+        "a = 2"
+      ],
+      "solutionVideoId": "a9f6f7ae-bae0-453d-9a9e-10823c45e8b9",
+      "correctAnswer": "a = 2"
+    },
+    {
+      "sourceId": "Y7L18-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Solve: \\frac{3a}{8} = 24",
+      "diagram": null,
+      "options": [
+        "a = 72",
+        "a = 62",
+        "a = 71",
+        "a = 63",
+        "a = 64"
+      ],
+      "solutionVideoId": "c88fe2dc-4c20-4ddf-a3b3-44565367b03f",
+      "correctAnswer": "a = 64"
+    },
+    {
+      "sourceId": "Y7L18-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Solve: \\frac{a}{2} = 13",
+      "diagram": null,
+      "options": [
+        "a = 23",
+        "a = 24",
+        "a = 21",
+        "a = 25",
+        "a = 26"
+      ],
+      "solutionVideoId": "cb525e17-340e-4223-9727-b273601eff86",
+      "correctAnswer": "a = 26"
+    },
+    {
+      "sourceId": "Y7L18-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Solve: \\frac{4a}{15} = 20",
+      "diagram": null,
+      "options": [
+        "a = 72",
+        "a = 73",
+        "a = 71",
+        "a = 74",
+        "a = 75"
+      ],
+      "solutionVideoId": "2a74937f-49e7-422a-8d25-14a55518ae30",
+      "correctAnswer": "a = 75"
+    },
+    {
+      "sourceId": "Y7L18-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Solve: \\frac{8a}{3} = 24",
+      "diagram": null,
+      "options": [
+        "a = 5",
+        "a = 7",
+        "a = 4",
+        "a = 8",
+        "a = 9"
+      ],
+      "solutionVideoId": "295c4886-2275-43f2-a9de-a24c32f8d9fa",
+      "correctAnswer": "a = 9"
+    },
+    {
+      "sourceId": "Y7L18-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Solve: \\frac{16a}{5} = 32",
+      "diagram": null,
+      "options": [
+        "a = 7",
+        "a = 8",
+        "a = 6",
+        "a = 9",
+        "a = 10"
+      ],
+      "solutionVideoId": "88a10e3a-9e21-4635-b4d0-4d946fbd7741",
+      "correctAnswer": "a = 10"
+    }
+  ]
+}
