@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 17,
+  "title": "Substitution and Simple Formulae",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "0c5a3380-310f-4d2b-9d4e-1866b440d457",
+  "questions": [
+    {
+      "sourceId": "Y7L17-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "If a = 2, find a + 2.",
+      "diagram": null,
+      "options": [
+        "8",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "solutionVideoId": "60c513ed-57ec-41db-8055-d5a187af4e53",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y7L17-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "If a = 2, find 8a.",
+      "diagram": null,
+      "options": [
+        "13",
+        "11",
+        "12",
+        "16",
+        "10"
+      ],
+      "solutionVideoId": "af32ff1c-d0cb-4899-b5d3-d4f258dbc913",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y7L17-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "If a = 2, find 9a.",
+      "diagram": null,
+      "options": [
+        "18",
+        "14",
+        "15",
+        "12",
+        "19"
+      ],
+      "solutionVideoId": "6bb55a06-32f2-4fb8-9aa5-d43136ff875e",
+      "correctAnswer": "18"
+    },
+    {
+      "sourceId": "Y7L17-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "If a = 2, find a + 1.",
+      "diagram": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "4",
+        "3"
+      ],
+      "solutionVideoId": "76f98ec5-c90b-4813-8186-bc6d464a9eed",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y7L17-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "If a = 2, find 2a + 2.",
+      "diagram": null,
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6",
+        "5"
+      ],
+      "solutionVideoId": "e9b60cfb-ba8d-47b8-a581-440a56322f04",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y7L17-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "If a = 2, find 3a + 2.",
+      "diagram": null,
+      "options": [
+        "8",
+        "4",
+        "9",
+        "3",
+        "7"
+      ],
+      "solutionVideoId": "2c5536d2-61c7-416f-a473-e3f6a5371b3a",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y7L17-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "If a = 2, find 4a ÷ 8.",
+      "diagram": null,
+      "options": [
+        "5",
+        "2",
+        "1",
+        "9",
+        "3"
+      ],
+      "solutionVideoId": "45e6c123-1d33-4fd6-8eac-693e8ab8af67",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y7L17-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "If a = 2, find 8a + 3.",
+      "diagram": null,
+      "options": [
+        "22",
+        "21",
+        "19",
+        "23",
+        "20"
+      ],
+      "solutionVideoId": "fdff6a82-e158-4395-8c50-186fc145f330",
+      "correctAnswer": "19"
+    },
+    {
+      "sourceId": "Y7L17-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate a + b.",
+      "diagram": null,
+      "options": [
+        "3",
+        "4",
+        "7",
+        "2",
+        "5"
+      ],
+      "solutionVideoId": "a84112a1-6c15-472c-a32e-e6e7dc229be0",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y7L17-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate b + c.",
+      "diagram": null,
+      "options": [
+        "4",
+        "9",
+        "8",
+        "1",
+        "7"
+      ],
+      "solutionVideoId": "4f416c1e-a12d-461a-a767-026f875d8ec4",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y7L17-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate a - b.",
+      "diagram": null,
+      "options": [
+        "1",
+        "-1",
+        "-3",
+        "0",
+        "-4"
+      ],
+      "solutionVideoId": "83db2cab-ea20-462a-9fac-e9574e6e260f",
+      "correctAnswer": "-3"
+    },
+    {
+      "sourceId": "Y7L17-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate 3a + b.",
+      "diagram": null,
+      "options": [
+        "4",
+        "7",
+        "5",
+        "3",
+        "6"
+      ],
+      "solutionVideoId": "c4a6b612-5d6b-4166-b9bf-3e748f1481cc",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y7L17-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate b - c.",
+      "diagram": null,
+      "options": [
+        "0",
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "solutionVideoId": "8d81aaa1-68ee-4470-8b9d-f7af3bb8bf37",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y7L17-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate a + b + c.",
+      "diagram": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "2",
+        "8"
+      ],
+      "solutionVideoId": "cdf35603-4a7a-4000-a1cd-001596886606",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y7L17-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate 2a + b + 2.",
+      "diagram": null,
+      "options": [
+        "3",
+        "6",
+        "7",
+        "2",
+        "8"
+      ],
+      "solutionVideoId": "75c7312d-d264-42cd-a5c7-cfcc6a79f475",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y7L17-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate 3a + 2b + c.",
+      "diagram": null,
+      "options": [
+        "9",
+        "12",
+        "11",
+        "7",
+        "13"
+      ],
+      "solutionVideoId": "be31bc32-c641-456a-9bcb-f55a81f08268",
+      "correctAnswer": "11"
+    },
+    {
+      "sourceId": "Y7L17-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate 2a + 3b + 2c.",
+      "diagram": null,
+      "options": [
+        "17",
+        "14",
+        "16",
+        "18",
+        "15"
+      ],
+      "solutionVideoId": "7a76d6eb-85e5-4048-a7cb-f943f46d6d57",
+      "correctAnswer": "14"
+    },
+    {
+      "sourceId": "Y7L17-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Given a = 1, b = 4 and c = 0, evaluate 8a + 3b + 2c.",
+      "diagram": null,
+      "options": [
+        "21",
+        "18",
+        "22",
+        "20",
+        "19"
+      ],
+      "solutionVideoId": "5932c797-1af4-440c-9b2d-9f2d09746246",
+      "correctAnswer": "20"
+    },
+    {
+      "sourceId": "Y7L17-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Given m = 2 and n = 4, evaluate mn.",
+      "diagram": null,
+      "options": [
+        "8",
+        "11",
+        "10",
+        "7",
+        "2"
+      ],
+      "solutionVideoId": "f2fad94e-7815-4966-a27b-b273925d68b9",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y7L17-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Given m = 2 and n = 4, evaluate 2mn.",
+      "diagram": null,
+      "options": [
+        "14",
+        "17",
+        "18",
+        "15",
+        "16"
+      ],
+      "solutionVideoId": "92c27eb9-27e5-473c-b4c4-95d085e8cc7c",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y7L17-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Given m = 2 and n = 4, evaluate 3m × 2n.",
+      "diagram": null,
+      "options": [
+        "60",
+        "49",
+        "72",
+        "48",
+        "47"
+      ],
+      "solutionVideoId": "cc78317a-f62e-4a64-81a2-eeb7dc97f926",
+      "correctAnswer": "48"
+    },
+    {
+      "sourceId": "Y7L17-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Given m = 2 and n = 4, evaluate \\frac{m}{n}.",
+      "diagram": null,
+      "options": [
+        "\\frac{1}{5}",
+        "\\frac{1}{2}",
+        "\\frac{1}{3}",
+        "\\frac{1}{4}",
+        "\\frac{2}{5}"
+      ],
+      "solutionVideoId": "2bafb417-4550-4750-87a1-90a556f29a6b",
+      "correctAnswer": "\\frac{1}{2}"
+    },
+    {
+      "sourceId": "Y7L17-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate \\frac{f}{g}+ \\frac{g}{h}.",
+      "diagram": null,
+      "options": [
+        "\\frac{11}{10}",
+        "\\frac{15}{10}",
+        "\\frac{14}{10}",
+        "\\frac{15}{12}",
+        "\\frac{12}{10}"
+      ],
+      "solutionVideoId": "30b67743-2af4-488e-a4a0-6914b0294dcc",
+      "correctAnswer": "\\frac{11}{10}"
+    },
+    {
+      "sourceId": "Y7L17-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate \\frac{f+h}{g-h}.",
+      "diagram": null,
+      "options": [
+        "-\\frac{12}{7}",
+        "-\\frac{12}{5}",
+        "-\\frac{15}{7}",
+        "-\\frac{11}{5}",
+        "-\\frac{13}{5}"
+      ],
+      "solutionVideoId": "94efa224-35ac-4e5d-be95-e03c5c848907",
+      "correctAnswer": "-\\frac{13}{5}"
+    },
+    {
+      "sourceId": "Y7L17-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate fg - h.",
+      "diagram": null,
+      "options": [
+        "2",
+        "5",
+        "3",
+        "0",
+        "4"
+      ],
+      "solutionVideoId": "0a3ccdec-b225-4967-94ff-d24516440f1c",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y7L17-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate f (g + 2h).",
+      "diagram": null,
+      "options": [
+        "20",
+        "25",
+        "40",
+        "75",
+        "30"
+      ],
+      "solutionVideoId": "af74919d-b96e-48df-ba46-f62f1c17580a",
+      "correctAnswer": "75"
+    },
+    {
+      "sourceId": "Y7L17-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate 4f + 2g.",
+      "diagram": null,
+      "options": [
+        "20",
+        "33",
+        "22",
+        "21",
+        "11"
+      ],
+      "solutionVideoId": "3ce7318c-ae10-46f8-b160-2ddff91ac75c",
+      "correctAnswer": "22"
+    },
+    {
+      "sourceId": "Y7L17-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate (f + g) (f - g).",
+      "diagram": null,
+      "options": [
+        "-16",
+        "-12",
+        "-13",
+        "-10",
+        "-14"
+      ],
+      "solutionVideoId": "a374d22a-742d-4a88-a7f5-9e114280f13c",
+      "correctAnswer": "-16"
+    },
+    {
+      "sourceId": "Y7L17-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate fg + gh - hf.",
+      "diagram": null,
+      "options": [
+        "36",
+        "53",
+        "35",
+        "34",
+        "23"
+      ],
+      "solutionVideoId": "8f3b355e-4704-45f1-9f8a-97b8c188dc0a",
+      "correctAnswer": "35"
+    },
+    {
+      "sourceId": "Y7L17-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Given f = 3, g = 5 and h = 10, evaluate 2g + 3h.",
+      "diagram": null,
+      "options": [
+        "42",
+        "44",
+        "45",
+        "38",
+        "40"
+      ],
+      "solutionVideoId": "7b9814c3-60da-496b-b864-8f38f8940649",
+      "correctAnswer": "40"
+    }
+  ]
+}
