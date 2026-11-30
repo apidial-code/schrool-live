@@ -82,4 +82,4 @@ async function run() {
   console.log(result);
   console.log('Year 5/6 data, enrolments, payments and access settings were not changed.');
 }
-run().then(() => process.exit(0)).catch(error => { console.error(error.message); process.exit(1); });
+run().then(() => process.exit(0)).catch(error => { console.error(error.message); if (error.cause) console.error("Database cause:", error.cause.code, error.cause.sqlMessage ?? error.cause.message); process.exit(1); });
