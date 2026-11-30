@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math II Year 7",
+  "sourceLessonNumber": 28,
+  "title": "Surface Area Extended",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "aafa163f-7e24-4a24-9c71-006bf3d9d2e3",
+  "questions": [
+    {
+      "sourceId": "Y7L28-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Find the area of a rectangle 6 m long and 3 m wide.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAO4AAABvCAIAAABkYGsIAAACSElEQVR4nO3dQVLCMACGUeJ4Vg/FZXHRmZiBlCKEtP6+t8LaRRefmSSWtlwulxP8fR97XwCMIWVCSJkQUiaElAkh5T2Ucipl74tII+XpRPweUp6rdmw7fzQpT6Tjd/rc+wL+n27HS+XLr+pn6f+GUXmW2uWy5lubMben3R5knZT3cxtoOzYvjMcPM8GYq01zGZuvYtXxs4zKR6LdF0iZEFKeq7uqYwQpz1InD+32hRnFOFKe6M4Kj5cVX4gig1GZEFImhJQJIWVCTPrHdbGNylC32xXz7sGwVcIo3ZHRBIMQUiaElAkhZUJImRBSJoSUCSFlQkiZEFImhJQJIWVCSJkQUiaElAkhZUJImRBSJoSUCSFlQkiZEFImhJQJIWVCSJkQUiaElAkhZUJImRBSJsTqQ2nL+ee5n5cvz5Pl6DpviGojrl6suRSvomKYbk6ro3LbbjmXci7GZo6sk7Jk+Yu2X+BwNd9Yflxyr5/rOf4M2MtDy75Tr9F6QnumeQh7eWgzbq3j9riC2df2sm9Z851uYtUxh7I9Kncz1S5H00m5u68MB9cfla9WcrMuBp7X31eu8+P24KxLgmf0R+U7Kzw4pkm3RrgHg4G6ObnJkxBSJoSUCSFlQkiZEFImhJQJIWVCSJkQUiaElAkhZUJImRBSJoSUCSFlQkiZEFImhJQJIWVCSJkQUiaElAkhZUJImRBSJoSUCSFlQkiZEFImhJQJIWVCSJkQUibE9juuRynFm6Z4I68IIYQJBiGkTAgpE0LKhJAyIb4BSqKHHqsUl78AAAAASUVORK5CYII=",
+      "options": [
+        "15 m²",
+        "14 m²",
+        "20 m²",
+        "25 m²",
+        "18 m²"
+      ],
+      "solutionVideoId": "6a27cebb-ceb9-4fb3-a9cd-d28675dc7c59",
+      "correctAnswer": "18 m²"
+    },
+    {
+      "sourceId": "Y7L28-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Find the total surface area of a closed cylinder of radius 6 cm and height 12 cm. Use π = 3.14 and give your answer to two decimal places.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKYAAACwCAIAAAAKZYKmAAAEk0lEQVR4nO2d3ZacIBAGJSfv/8rmwsS4iI6MQHfzVV3NcSdnu7sQ+XFJWtd1ASV+WQcAo0G5HCiXA+VyoFyO39YB5KSUBv9GtTnLUOVPdI4X8LCRTdMyUr9MzqUMXbVp0mmpPCtK0Io8J2i+zZSn1LHDCEGUCryNcm/pMbLtbCVENb4sQYjcMkbehZ7rU12FLRmHmdxj1es6LFfFJM1h9E3I8toax37xZVvZ/q2r0j3Kx1XEX3AztN6NHj8s/2QvLaxnYZiX8cNd7iTK99xrzr5QvNgqBvOS3imPMuuIxbm1DeZyWwXfXdkfHOMpKxf0bSVgPIWOfT7f2S11fFQbTqAbDgyrKPzK+ZR7Zny1eUVCDpQbM34c5+6tmDfoDMHeMJXyoEOQwS31cpI2MggYCc9yS0xurbJyw7UhHawmw5d3OdZnhY7dBo/bKkvYAbB/bNc3P9zlKSW697aYr2d/mJc72dWfAydlfLQUg/iXuCpdxeob4r/AYbmqF1yP4hdnyfjBc32+XGM/vgKcXVEmRDXebqvgfomWe7OdNEH3QTNtv3l6dr9EK8oNEyTVcb88+2uBqx85J27kVwx6RSKrlM8TGYrrjB4Ca4vNWzHF12pNIjkyn90iXl6EEim3B9g8lQPlcqBcDpTLgXI5UC4HyuVAuRwolwPlcqBcDpTLgXI5UC4HyuVAuRwolwPlcqBcDpTLgXI5UC4HyuVAuRwolwPlcqBcDpTLgXI5UC4HyuVAuRwolwPlcqBcDi9nxcBfUlqyY3OOBye1OFEH5Z44H4uVtYBzg6iHjt0TZ50dDspCeWRS+tExbJ/3ixdH6aE8DsVOfl1z69t3tg8l6zzLI7CZu3qoH68XL/4E5e5pMWQ7Qsfum9a+F5TPQOWJx3TsnthH2tlj+8j2o+PQrLIbQLknqublN1++HcTRscuBcjlQLgfK5UC5HCiXA+VyoFwOlMuBcjlQLgfK5UC5HCiXA+VyoFwOlMuBcjlQLgfK5UC5HCiXA+VyoFwOlMuBcjlQLgfK5UC5HCiXA+VyoFwOlMuBcjlQLgfK5UC5HCiXA+VyoFwOlMuBcjlQLgfK5XB3bG+qPGr6PWuH/7LGM0OVP9E5XsDDRjZNy+io/FxKn1V7GFWUdD7SUnlWlKAVueKcTtB8mylPKUXJuRVZvlEq8Fb53tJDZNuVdV1DVONL5SFyG89eDc/1qVa+JeMwE1dk7l2Vq0K5w+j9s5XLVekeKXcVcURcif+g3EmUc+BE/J3yKLOOWOzirWp7ua2C764cZ3SDKSvH98SUleN7AFY3OvvllphYR7kcKDdm/DMU5XKg3JjxkyOUW2IyGS4oN1wlkMJq8eNyXo71Wbns2LHeFY9r7AtrcN2wXc/+MHzjRm+O+f7FB+Vb9474Vpj7XpblaQQeYg2N+ZsR/yN5HoSfoMPh6oapDgXxVTgs15etz/N72h7wXJ+3HY7n3MYTohrNnjHHUb3nhJsTLvEuw4pwVagldILdR5JB/yI3Y44sNkZPHoqrOq4q6D/Cl7iYL7pa3fNQkK64UA4j4a0YOVAuB8rl+AOCsHMjEhArggAAAABJRU5ErkJggg==",
+      "options": [
+        "478.3 cm²",
+        "568.0 cm²",
+        "395.4 cm²",
+        "625.5 cm²",
+        "678.24 cm²"
+      ],
+      "solutionVideoId": "204c7d6e-15d0-4759-9d19-175b393c938f",
+      "correctAnswer": "678.24 cm²"
+    },
+    {
+      "sourceId": "Y7L28-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A tabletop is 2.5 m long and 1.5 m wide. Find the area of its top surface.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPkAAABwCAIAAABTkkHXAAACgElEQVR4nO3d0VLiMBiGYbKz18pFebPxoDtYaVpDqaTs9zzDAUplOHj7G9JRSq31AgH+jH4B8CJaJ4XWSaF1UmidFH9Hv4BUpXzd39gKmx82Z/fsceb6CHcFl7LaNMcx11/ulvU0m3sqN8WPoPVBbvnW+nPunQseNmn95Z6MtZSvZ5jOgfnvh/mZ46z4znp9tHmva2r9d5v/yPJJ7h7yHuA7rQ/VE/pc88jlk5joLdYwg3SuNDqrFXoHrY/w6DjfJu4+1jAvd2zodNP6ud1dZnKePMEaZpDlJklzJ3HtYB5nrp/bcoQb6nsVf4NHCHOdFFonhdZJoXVSnGLPsdhT42jLTZdTtH5pvTLYrTk9rWFIoXVSaJ0UWieF1kmhdVJonRRaJ4XWSaF1UmidFFonhdZJoXVSaJ0UWieF1kmhdVJonRRaJ4XWSaF1UmidFFonhdZJoXVSaJ0UWieF1kmhdVJonRSr/3+9fJTL5VKv7X+LPj26tHY8DNee62spw/tqzPX+0E1x3kh7DVOvtaf4+TG65+Qaa5h91d6dG+Wj3L5zuz/dsUBiiKf2Yeq1Trfpy2bE8+KX34SXOWbPcXu7Zv6opQ6j7PzMx/5khc5J/O61JHFzHq6bkmJn63fbKdsXWeEMfriWNI94GbTtFN7Izrm+HOGGOidXah3faCmneBn8N5pFeW9KCq2TQuuk0DoptE4KrZNC66TQOim0Tgqtk0LrpNA6KbROCq2TQuuk0DoptE4KrZNC66TQOim0Tgqtk0LrpNA6KbROCq2TQuuk0DoptE4KrZNC66TQOim0Tgqtk2LnZ/kerhQfM8bv8kFFpLCGIYXWSaF1UmidFFonxSfek5r4FzDxyAAAAABJRU5ErkJggg==",
+      "options": [
+        "125 m²",
+        "13.1 m²",
+        "141 m²",
+        "11.3 m²",
+        "3.75 m²"
+      ],
+      "solutionVideoId": "35c8a0f4-8e97-48b7-86a6-676716b77da9",
+      "correctAnswer": "3.75 m²"
+    },
+    {
+      "sourceId": "Y7L28-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A circle has a diameter of 12 cm. Find its area to the nearest square centimetre.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAACzCAIAAABaVCptAAAFZ0lEQVR4nO2d23KkOBAFxcb8/y+zD5ogmOZ2ELpUlTKfHG7bLYnUUYnGsKzrmgAE/hvdAHADroAKroAKroAKroDKn9EN6MeyLC3+7DwbyZiunGrR6KAe3yuqPUuYju2P2dhO2WlJXdy7sh0Ymx0x3rxXeHXF3TFw1+AjzlyJMOJuu+DGlTzEXlqr4K5H1l3xOwtFHBlj1xVHg/gdF5216IqLgWuB8Y6bc2VZzDWpM2aNMXRgzI7REAzOGRMNwpJTrA3LeFcMTiBT2Bmfke2wNm/MYmSghrliZ7p4YfiIDXh7I7PEI2OHrrcrwydHAEaNYddrKBGlCuu6NrrG755+riBKRYbo0skVRKlOf12au7IsC6I0orMubV3JliBKO3rqwoyPQJ+9dMNcGVKrz0kO79YD3tAVEqszrXVp4kquZ1v8ZbinqS71/++QXU9UKucKogynXbTUdAVRjNBIF+6pEZMWulRzhVCxRnVd6riCKDapq0sFVxDFMhV1+eoKoswDtW18akXLJ1cIFS9U0aXcFUTxxXddWIMm4qMuha4QKhNS4gqi+OVLtLAGgcprVwgV7xRHC7kCKu9cIVRiUBYt5AqovHCFUIlEQbSQK6CiukKoxONttJAroCK5QqhE5VW0kCug8uwKoRIbPVrIFVDBFVCj5cEVFiDYIFcgJS1acAVU7lxhAYI95Aqo4Ar85bFkuXSFBQh+qH8PMEPkWXI0fj97mA8ycdegqzj9+f6yXP4k/EtQVx5FWVcS5ch9yRLUlXS7uGwvocsbzusV94XtVeOVTp1WM/vSZ/t6n1ITEDdXFI7F77GaOf2Vn5fmqHgmduVql5Suq5njr8yRKJnQe+YrrtaOHxWuNDr9Ogq5vD2tQOZz5SZOHokoh85ka9AXUabnxBX3m6CP7KvXOYpWkaBr0HGTcrPZ2V7dtsEocsZka9AjP4E6c74eCJorX87FPW5/Uvzd0CnkCvxy9akQroAKroAKroBK0Nq2lP06PfVJpjPIFVC5vH6lczsMwiD8cO7KtPHLGpQ5nSfUK/8wsx+PUK+ACq6ACq6ACq6ACq6ACq6ACq6ACq6AyokrtR4TDk65ujifXAEVXAEVXAEVXAEVXAEVXAGVc1fYNk/LzX+zkyuggiuggiugcukKJcuE3N96h1wBFVwBFVyBvzze++3OFUoW2EOugAquQErazUcfXGEZgg1yBdQ7GuMKqDy7wjIUG/026eQKqEiuEC1RefXsBXIFVFRXiJZ4vH2gC7kCKi9cIVoiUfCUKHJlRsoeJ/bOFaJlZsiV6Sh+RuFrV4iWaSFX5uLLg09LXCFa5qQwV9DFIx+fpswaNAvfH7td7grRMhufcgVdvPA9VBJr0AxUESV9d4VomYcKuYIulqkVKok1KDYVRUm1XCFaDFJXlFQxV9AlPDXXIHSxQ/VQSdXrFXSxQAtRUovalsfWjqWRKKnRPohoGUU7UVIjV1iJhtBUlNTu/Aq6dKa1KKnpuTh06UYHUVLr87bo0oE+oqQO5/jRpSndREl9Pg9Cl0b0FCV1++ww64IxFeksSkqp+/t172E88pTrP4y9r0lgPfpInmxD5tuA61fQpZixqTzmWifKlwKGL9+j3350/10wqkD5bcb4FtgYCLPYmU5m2mFmROxgbRYZOkLWhmYsBiePvQZNb4zZETDnSsbseDXFeK+NupIxPnYVcdFT065kXIxjMY5658CVjKMxFXHXIzeuZLZTvb6avcdvF5y5suFuUiafbd7j1ZXM/hMlmx2x30Id367sMXVU/C40N8RxZU9Pb04/LY85qiF7taf1lQ/hB3AjvitQC+7rBCq4Aiq4Aiq4Aiq4Air/A3IIDhxPNefHAAAAAElFTkSuQmCC",
+      "options": [
+        "15 cm²",
+        "116 cm²",
+        "15.5 cm²",
+        "18 cm²",
+        "113 cm²"
+      ],
+      "solutionVideoId": "ec8d41ac-c824-488f-aa0e-096d62d3f8ed",
+      "correctAnswer": "113 cm²"
+    },
+    {
+      "sourceId": "Y7L28-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Find the area of the figure.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAACRCAIAAAC680jsAAACyElEQVR4nO3d0Y6aUBRAUWj6/79sH2gYqzQSEdzoWk/Uh8kk3eM5OjJ3vFwuA4T9evc3AA9olDqNUqdR6jRK3e93fwObjOPfC29OfLATNzqOP2leX/NhTjzrRfklTtzovWn0zwvAfMGpnXjWD0v76DT0p8enC0+3Z3fuRu/30fkRaX6Mj5r1fKQTN2rd/BInnvXz3jmY7B9t9Nk84k486/kSGqVOo9Tt8ppp9JJ7GIZhsOu/xF6v6/33+EF9FbOeOo1Sp1HqNEqdRqnTKHUapU6j1GmUOo1Sp1HqNEqdRqnTKHUapU6j1GmUOo1Sp1HqNEqdRqnTKHUapU6j1GmUOo1Sp1HqNEqdRqnTKHUapU6j1GmUOo1Sp1HqNEqdRqnTKHUapU6j1GmUuhOfX9/nqLvJxkMPNboXp1FOtv+gmvXUaZQ6jVKnUeqWXzPNa669n7dbaHQcf9K8voa3WJj1oiRl1T46jf55AfDONEdau49OQ396fLrwdMsxlhu930fnR6TJwbz3RN1Co9ZNUhZm/bx3DiY7AQ/20Zt/2ko5nn2UOo1Sp1HqNEqdRqnTKHUapU6j1GmUOvfXc6CnfsmuUY7y7E1IZj1HefZDHhrlcPOT6LqbkDTKsW6m/HwT0vXdSP/SKAe6X0NXfNxToxzl2Rs1NUqd95440PW6ufo5VaMc5T7KdTchmfXUaZQ6jVKnUeo0Sp1GqdModRqlTqPUaZQ6jVKnUeo0Sp1GqdModRqlTqPUaZQ6jVKnUeo0Sp1GqdModRqlTqPUaZQ6jVKnUeo0St1efzdv/M/fNufbXJ49qmE2bv8SsCuznjqNUqfRF7F/70ajr/DsiRmsodHNBLozjW4znyZ4c6Dgo/MFWc+5IpvdnyV8fazgdOGJdgPPoztYcb4g62mUOo1SZx/d5vo4a5N9H35fT51ZT51GqdModRqlTqPU/QE6J5Q1VaRPVgAAAABJRU5ErkJggg==",
+      "options": [
+        "45 m²",
+        "62 m²",
+        "25 m²",
+        "47 m²",
+        "15 m²"
+      ],
+      "solutionVideoId": "aa6f947d-1070-4939-a6b0-0361cf950f55",
+      "correctAnswer": "15 m²"
+    },
+    {
+      "sourceId": "Y7L28-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A rectangle is 60 cm long and 30 cm wide. Find its area.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPYAAABsCAIAAADWjdi6AAACuUlEQVR4nO3dwXLaMBiFUdTps+ah8rLuwh3XCEkQByL3cs50kRqTYfHxV9ZQXJZluUCuX7NfALyWxAknccJJnHASJ9zv2S/g7ZVyuVwut/ta6/GVXa9vMMWn2nc8ON47jQeY4vNs4VZDuprr+v4eU3yScd976wlCP8oUn6q3yL67+G6u1Pfjf/u59156G6b4DFt2pfz9c+zpzb9Wv39w2nuQ+Dkc6G9Z2oP5dovmXef3ykJlnn156yx/pMWq4OZT9L1jisd5+6YrEj8la+jnkfg8zYvCB/dYqgtW+qzFZ9j28gZx98JtPpc+U3ySKujxBeLg5Ob57BT/sY1spjjhJE44iRNO4oQ76aZhsSPGIbfbJydN/NJ6rTDWnIwWKoSTOOEkTjiJE07ihJM44SROOIkTTuKEkzjhJE44iRNO4oSTOOEkTjiJE07ihJM44SROOIkTTuKEkzjhJE44iRNO4oSTOOEkTjiJE07ihGt8M235/Pf1nstH/fWw40fhbK5uZ7XPd7Pv+PaEF1Veivts8WXNbBpTvGq6fJb1yNr39mjz/QBnc7UWXz6W3lTuzW+hc3Kju0QcWJY0V+r78b/9vJ1pQc9LNXZU1sXJgQSrt8TtO2Q7sn/IvwO81J1NwwMjtrfaqZbyx345fNXocnOb5Y+0WJ3ZfIq++XmjKf7cCjXNFFeJ310WW0Pz36mneC/i3gyuju8vKL0HOIOrtfi6l1el2Yu4su0DKptTqad4FfT4AnFwcvN8+Hkn/SiIz6hwQDMbH6YlnMQJJ3HCSZxwEiecxAknccJJnHASJ5zECSdxwkmccBInnMQJJ3HCSZxwEiecxAknccJJnHASJ5zECSdxwkmccBInnMQJJ3HCSZxwEiecxAknccJJnHCjuyfPVYobqvAEbsZAOAsVwkmccBInnMQJJ3HC/QGTP93wsRrrmAAAAABJRU5ErkJggg==",
+      "options": [
+        "1500 cm²",
+        "1200 cm²",
+        "1400 cm²",
+        "1600 cm²",
+        "1800 cm²"
+      ],
+      "solutionVideoId": "c2388101-722f-414e-8df3-90320dbae03f",
+      "correctAnswer": "1800 cm²"
+    },
+    {
+      "sourceId": "Y7L28-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "How many whole squares of side 2 cm fit in a rectangle 7 cm long and 4 cm wide, with their sides parallel to the rectangle?",
+      "diagram": "data:image/png;base64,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t7/P1ze3XDX66a9dvXB51a6apvuWvnLKVtdkAnD+9W/5Ukp33TB+9uSyH72wd8PO2uqG5kzKjC0rvWrC8HvmVJyTa0cB4KxkchZeKaWUMh99/MJfCMDvgR7+V/d1lwDEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxKJ8AMSifADEonwAxFI40AN86mQymYEeAYB+ZM0HQCzKB0AsmVwuN9AzAMD5Y80HQCzKB0AsygdALMoHQCzKB0As/w+bp79RVXQaugAAAABJRU5ErkJggg==",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "9",
+        "6"
+      ],
+      "solutionVideoId": "796965b3-520f-4932-8978-9ced3dd19969",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y7L28-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Find the area of the shape.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAN0AAACZCAIAAAAkb6g3AAADIklEQVR4nO3d0VLiSABA0fTWfqsf5c9mH6hxshCcAYNe6HPKB2xTSuk1naSgM9Z1XSDmn59+ArBDlxTpkiJdUqRLiv796Sfw08bFiOsTAdN3uQixyDxOkS6XZVmW8etjd3z76XbwcnsOostlGcuy/voYe+OXgx8PpPkYurxyfDk249sNdgc52vRdyitp+i5Jmr7L3WPHT7bhW0x//XJ77rL+xTjfYnj9JUHTz+Mk6ZIiXVKkS4pe5Hx8jKe/luMEdOtFulye/O/6Av9XxzKPU6RLinRJkS4p0iVFuqRIlxTpkiJdUqRLinRJkS4p0iVFuqRIlxTpkiJdUqRLinRJkS4p0iVFuqRIlxS9zvvHX83cNxbSZdhMIZ4xj1Oky7ZZbyyky7CJbyyky7CJbyyky6qXyOtuuqRIl1Vz31jI9cuquW8spMuwa9ldjl+e9Dx5suZxinRJkS4p0iVFuqRIlxTpkiJdUqRLinRJkS4p0iVFuqRIlxTpkiJdUqRLinRJkS4p0iVFuqRIlxTpkiJdUqRLinRJ0c46MGO87nJMYU/3a1/XB641s78+0UN/JJee7hf+6P8i8zhFuqRIlxTpkiJdUqRLinRJkS4p0iVFuqRIlxTpkiJdUqRLinRJkS4p0iVFuqRIlxxpjPdDvo8uOcxRUS665ChjvK/r21HfTZcc4JMox3jf7kdPjz8Gr+1idclXfR7lur6t69tZmqftTw9209QlX/LHKE+Pt9vsDp7ZX9cA/t7ZDu+QA01d8iVnCR519mMe5zvcegnJ/pJH2Z7T3LoTHZcrNo2xMwhbj47EPE6RLinSJUW6pEiXFOmSIl1SpEuKdEmRLinSJUW6pEiXFOmSIl1SpEuKdEmRLinaf3/P092jnRfjrTwUmccp0iVFuqRo6nUNLhct2S4LceBqjtxq3i4vVyY5y/TYhUa5ybzz+GVzKuyYt8tb3bfuLffR5b7dOf2OdW+5z7zHl9ec8rp2oHnrurfcR5f/41wnwjz+myg7dHkbB5HfY955/OM8+uxQcrvN6UtfWfeW+3g9EUXmcYp0SZEuKdIlRbqk6D878s1jeITRAwAAAABJRU5ErkJggg==",
+      "options": [
+        "63 cm²",
+        "47 cm²",
+        "65 cm²",
+        "75 cm²",
+        "73 cm²"
+      ],
+      "solutionVideoId": "7f51c67b-93ed-4fed-9ab8-9a984894d736",
+      "correctAnswer": "73 cm²"
+    },
+    {
+      "sourceId": "Y7L28-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A block of land is 45 m long and 15 m wide. Find its area.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAABwCAIAAAC8UCrpAAACaElEQVR4nO3dwW7iMBiFUXs0z8pD9WXdRSqawQmTlIBD7zliESKKWHz95TptU1trBX67P6M/ALyC0IkgdCIInQhCJ8Lf0R+AUmotpZT59td0pmeL7KdM9NHWmuZQJvpQ9ys3v48j9NFaW819fl70j7F0GafWHfnOo6/1++n1eDqwEFoh9EG2FNna12PtS+a573rnPEIfod9muW/xlf2bWN6ss0Z/ucUxXP4Nd2OyKt/MRH9byt7DRH+5PtC9Kxn2M9FP6Wb/xHfCw0z0E7N/chwT/ZT64W2cP6b6UzoSmOhEEDoRhE4EoRNh8PZitYPGE/RbLOP30W37cKzF6WnpQgShE0HoRBA6EYROBKETQehEEDoRhE4EoRNB6EQQOhGETgShE0HoRBA6EYROBKETQehEEDoRhE4EoRNB6EQQOhGETgShE0HoRBA6EYROBKETQehEWP3/6PWjllLapd2c6c1fA+e0PNHXmoY3tTDR71dufvOOlpcu7dLWcp+fFz3vYmHpsj3fefT1o16fXo+nAwshhtu969IubXpMT/uI57n3J2GIn28vLg7+fq/G8oYz2HH7xY3JqpwTOviCkbI5J1dGibAj9Jv9k345Dqf1nwtG238RAM5sx0Tvh7dxzruorY2MtdbBH4DfZzEqP4wSQehEEDoRhE4EoRNB6EQQOhGETgShE0HoRBA6EYROBKETQehEEDoRhE4EoRNB6EQQOhGETgShE0HoRBA6EYROBKETQehEEDoRhE4EoRNB6EQQOhGETgShE0HoRNhxQ90nqdXdv3g6txAigqULEYROBKETQehEEDoRPgEPk4YK/EvozwAAAABJRU5ErkJggg==",
+      "options": [
+        "325 m²",
+        "514 m²",
+        "618 m²",
+        "447 m²",
+        "675 m²"
+      ],
+      "solutionVideoId": "3c18dd1d-27b6-401d-89a1-b511aaa1bf78",
+      "correctAnswer": "675 m²"
+    },
+    {
+      "sourceId": "Y7L28-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Find the total surface area of a closed cylinder of height 10 m and diameter 3 m. Use π = 3.14 and give your answer to one decimal place.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACyCAIAAABKs1PqAAAEZklEQVR4nO2d246cMBAFcZT//2XyYAmRwQxXdx+fqXpa7Sqiuwsb3yBlnucJfPmTHQD0BcHmINgcBJuDYHP+ZgfQoJQSfEXjqUSo4JPm4st9JrBBb4LSL+5t1QatUWXQdN4U/FGCIfJ/whD5via4lI6dwRBoVuBpTMtdHJlbykXPIBjYTcGJmawbimajmZRMXx5F19AT404v2RnWt+CUGvMFwemxfqe25iVIkcZdY0gs3akqqKltdoBrtZOS44WUMh60YDW1lb1n8PKzWsCVlNb8TbBaC/Bg0RxT293NBux2ZXmU9KYtWNlu/FbE0DS6aGW70//3vnKch8QMAxsXEBdsRu9qs+FvDoKT6T3aak+TGMiE0XvW1BbMM9iG3WlScBzQCZ7BmQQsW7YFh62z/DIx09HdFoxjD+iic8jfbJgYS3cjcq3woAWXUuio3yV4Jfhgwz/9xIkTiic6Kmh+SGLpLhy6Q/MN0st1+djsWvOE6R106nPz7cKPc7+TQCYKCFbj6eujmJ60c3/t/eAfND1Epu+/AL41PWmX4BLDJdXxDf/tawfNP4kzbuSVoE84fNSluTqmULtBX+P/Qs5HWJpVU1gTHV3nFqGv7PgVVwG2C81BsDkINgfB5iDYHASbg2BzEGwOgs1BsDkINgfB5iDYHASbg2BzEGwOgs1BsDkINgfB5iDYHASbg2BzEGwOgs1BsDkINgfB5iDYHASbg2BzEGwOgs1BsDkI1qP5rZJS2r8/AsFi7Nmd52mebzhGsBjbL9FUu8tfLzpG8LBU00vXvSMewSOzNO76Q8sxgkdm3XXvgGBzEGwOguVZP1zXI+pzIFiM5pC4Or5ud5L6GClM0/5wafv77Qir9W9pweYg2BwEm4NgcxBsDoLNQbA5CDYHweYg2BwEm4NgcxBsDoLNQbA5CDYHweYg2BwEm4NgcxBsDoLNQbA5CDYHweYg2BwEm4NgcxBsDoLNQbA5CDYHweYg2BwEm4NgcxBsDoLNQbA5CDYHweYg2BwEm4NgcxBsjuLXZsut/yDoCfP1z/SOQqjgk+biy30msEFvgo6Ct1WTrdGZwAZKZ82bgj9KMET+59mmM0S+rwkupWhm2I+PfDUr8FTwchcL5hbMPM+C1bgpWDATBZZq6NTnsuAaenrc4nyYTizXBcHpsY5ILVdi6U4JRu1DEjUfCEbti6Ro/iZYc9w/OovmmNrubjZgtyvrOVVX2oKxa0NbMHYDiGnE7AdnEuAYweYgOJnejRjBEvQb9CA4md4TFgRnEjAdbQgOm4P/ODGLDbvzYBx7sNtF47gr+WvRE+tZ3YhcCT4YZNGIXyd4nf9AcO2o0fwW8bs4Z6/H/tJDso5OXNDG6Y7bJDaPyxdG8yXSy3XzztI596uJTn2edh06mSggWI3Xng3rkbZOegGIJ97l4S+e83MGSrD76G6IdywPGTeL8Hl3a81Eql76EV5CYvlCaqVMoSAvIiEY+sGJDnMQbA6CzUGwOQg25x+2zVkkLZZLdQAAAABJRU5ErkJggg==",
+      "options": [
+        "56 m²",
+        "71 m²",
+        "68 m²",
+        "34 m²",
+        "108.3 m²"
+      ],
+      "solutionVideoId": "f7619a3c-dde4-49a2-bb35-68580ee25bdf",
+      "correctAnswer": "108.3 m²"
+    },
+    {
+      "sourceId": "Y7L28-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Find the area of the T-shaped figure in square centimetres.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOYAAACGCAIAAABG/GG2AAADTElEQVR4nO3dUW+bMBiGUZj2//9ydoFEKcEsJgn4xedcUdJFUfco/UCpPT4ejwFy/Ln6BUAdyRJGsoSRLGEkS5i/V7+AM4zjz/HqBsn00PNdk9J5Lnf/ZMfxV3nLL+fj0vesztOCfgeDZY6Px887cek8jeg32WPG8VfcyzPiPsf9B4PVO+U7v+ifB4bpYKp2OjBIfNv9k92ZZQ8/z84B32YwIIxkCdNvsq/cJShNEa60LnT/WXbn8mt+aNXl5vnl85hcLzT6vCxZ+h0MCCVZwkiWMJIlzMYdg9EtHMouv17fvsl1+cuiTS28nRkMCCNZwkiWMJIljGQJI1nCSJYwkiWMZAkjWcJIljCSJYxkCSNZwkiWMJIlzP3XMeDjdtZzOGGJaclSZ3NN6dWXX11i2mBAnVJzpy0xLVmudGCJaclSbarq/d/y0zNsviXPS0w/M8tSrTTLVjm8xLR3WcJIljCSpU7pqui0JabNstTZWRr6nCWmJUu1ncJKD22efy67dLBkMCCMZAkjWcJIljCSJYxkCSNZwkiWMJIljGQJI1nCSJYwkiWMZAkjWcJIljCSJYxkCSNZwmz/7VcLe5i/7vGRBfWukPVzbsRGslkFpP+vZ/20W2AwIIxkCSNZwkiWMJIljGQJI1nCSJYwkiWMZAkjWcJIljBW8W7P8oM+y/2KVlZbbg4f2iK2eZJtTGn71+GFrTg/skVs8wwGjalt7uNbxDZPslHmrTirvn8+Hl7YIrZ5km3Y5pCw2vX1v/+8dovY5pllm1TaPqvqGY5tEds8ybZn8yoqObLPMhg0po+r/ndINsRy7vzqFrHNMxi0Z1XYVGHt1rGHt4htnmQbc2B/2NJDx7aIbZ7BgDCSJYxkCSNZwkiWMJIljGQJI1nCSJYwkiWMZAkjWcJIljCSJYxkCSNZwkiWMJIljGQJc4e//UrfE5Qqoz1UyWIwIIxkCSNZwtzh8utVm6unWNA9TTfJLterWq1dZUH3KN0MBhZ0v4tukt1nQfcc3QwGQ2GWHXZnhtLzrAaGeR33+cAg8TU9JVs7y26674LuKbofDESWpvtkSdNNsqWrIgu6p+lmli0txG5B9zQ+yUWYbgYD7kKyhJEsYSRLGMkS5h9aCGYv0rKU9wAAAABJRU5ErkJggg==",
+      "options": [
+        "342,510 cm²",
+        "257,200 cm²",
+        "472,200 cm²",
+        "533,400 cm²",
+        "327,500 cm²"
+      ],
+      "solutionVideoId": "fd0c90ea-93e3-4a74-965d-f3ec96854c07",
+      "correctAnswer": "327,500 cm²"
+    },
+    {
+      "sourceId": "Y7L28-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Find the area of the L-shaped region, excluding the inner rectangle.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM4AAACnCAIAAADWhvQBAAADYElEQVR4nO3dy3KbSABAUZiaf803zdcqC1wMQXJix/iKFueUFkgrynXdTevRzLfbbYLv98+zT4CrkBoRqRGRGhGpEbl6avM0754uj2edzwv799kn8Ez3nd2m2/0xh7j0qPbHmJYW1yKNdl9x6dQ+Yhnelll1OXj2GY1Kan+wjnzm0y+SGhGpEbEC/X+xub0UM10ebvbNDhomUCJSIyI1Ig+WBfPsXUr2vn5N/3gFaq3A1iGjjwmUiNSISI2I1IhIjYjUiEiNiNSISI2I1IhIjYjUiEiNiNSISI2I1IhIjUjxO1DfIG+c/LvT0U+OT/5XeAHn/382gRKRGhGpEZEaEakRkRoRqRGRGhGpEZEaf+mz++qne+Gun534mGp0f3G3mm5Um+fpdnt7nP7zOn5n19kH71nTpXY/ki3BrdnpbwhrWNukPnLPmidPoMtQt7y+HJhbz+/+pm8fuWdNmtqusO0rCnt5VqBE0mXBmZ389M5jvSb77CK0m0C3C8+zTZeuET9lV9j9hdrDBNMJdH2zY3363kFp15l18Te5+rXaGtY2qXVdvF0g80WXvnPewrq4cfVRjYzUiFx9Aj3zuvjFXD216a6wk6yLX48JlIjUiEiNiNSIRMuC8++Tw3crUrPjFZMJlIzUiEiNiNSISI2I1IhIjYjUiEiNiNSISI2I1IhIjYjUiEiNiNSIDPbjPN/mHddgqU2+0zssEygRqRGRGhGpEZEaEakRkRoRqRGRGhGpEZEaEakRkRoRqRGRGhGpEZEaEakRkRoRqRGRGhGpEZEaEakRkRoRqREZbyOFNz9+3bzjP7srnN2wqU3yGszIE+iP+e2xPp2m/VNO4yVGtR/z2/FysES2HBj5TmPYUe1hQ+uLCjufYVNjNMOm5lJsNMNeq63XZJPpcgzz/X6f8/zgxZM487nxe8NOoIxGakSkRkRqRKRGRGpEpEZEakSkRkRqRKRGRGpEpEZEakSkRkRqRKRGRGpEpEZEakSkRkRqRKRGRGpEHv+6fZ5tU8DB/FiciAmUiNSISI2I1IgcnZod9njHoanpjPcdl9puO21bu/Or77xWW7d23+7xzlUdlNrDOwTY2p2NI1Jb58rdpAkbR+zwvbtEM4bxiPfViPi4nYhRjYjUiEiNiNSISI3IT0rtyhrXXtFRAAAAAElFTkSuQmCC",
+      "options": [
+        "82 m²",
+        "45 m²",
+        "56 m²",
+        "54 m²",
+        "62 m²"
+      ],
+      "solutionVideoId": "d54b1c09-e258-46a4-bab8-44a5e18b2a51",
+      "correctAnswer": "62 m²"
+    },
+    {
+      "sourceId": "Y7L28-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Find the total surface area of a rectangular prism of length 18 m, breadth 12 m and height 6 m. Use A = 2(LB + BH + HL).",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAAB2CAIAAABwNSl6AAADqUlEQVR4nO3d3XKbMBAGUNTps+ah8rLkgpbxgLD5kYTYnDO5IK7Hhs7HshKyk8ZxHCCiP3fvANQi3IQl3IQl3IQl3IT1t+qrp5Sqvj6PVnumrmK4U0rmGclqU/WqtCUppSnZKjcLczYavFf5yq1gs6VxNgpXbslmS/tsFKvcUwey2HtBZ9jIRgNlwq1gs+XGbBRoS97svQHlb9Zy7Jh1qXLfdbmhfz1czM+Hu4e9p0+dZONkuHfufQ9HSEtdXczPhLuT85Le9BaMY+Hu6rykK70lezgU7hN73+EBU1y3JW9vuMWUrJ6D8TncV87Lbg+b67ot2LMP4e75vORGjwjGuzuUjzgA2ntKMPKVu9QV5yn/C+zUfyvyKhPueUFIkZUhlpdE8pRYT/KVu9QxqNyRPK5O1f30u2RzI1/tQFjCTVh1w/24Lo1IVG7CMqAkLJWbsISbfqXvS2M2A0o6lb7T+HWprVW56dH1ZA/CTYfeJHtqVNJ3mn7m7fyT1xMaFoSQVTYYW6+2Tupr0Kd/nR5ZbK/Ph7pfPg8nLGK6CO7W9poBJWHpuQlLuAnL7Xf6Mn6Nr2PKK3OCBpR05zXfV2a7TQWyV5upwILMlhCWASVhCTdhmS0hLJWbsAwoCUvlJizhJiwDSsJSuQlLuAnLbAlhqdyEZUBJWCo3YQk3YRlQEpbKTVjCTVhmSwhL5SYs4SYssyWEpXITlgElYanchCXchGVASVgqN2EJN2FV/37uqTOZp02yv+5/wtbzPz7hN7xjg12aXX/HBnw/N3sVDEabjFWp3IuzFmYts1El3GJNVuOmwN/EoYVbLubFwq0VYctdo7hi4RZr1u4tedoSarl92u1SuG/fe/q0LtgpDYukvE6dVwrR+XBLNlnrYKxXGC2yvo5+Eedvv0s2a9mSt07K4pFxzJwA1x0Ot4V+ZKWUSl3Mp4il9O9n3j7qWFuiFSGreDDmRmWK9bx96E2OhVuyWSgy2bdO7euvp197V7gVbLKuB2NqNm6bLZFs1q4X7KqxnnwOt2SzUKRgN4iVO5Qc8KwVRPlwm+8j61ys5+m8xY2b1Yuf3q+N933KWQhH+YAwYQk3YQk3YQk3YQk3YZnn/u/9cvqh8s00KhDuYRh2LKfPPkLftCXDMKjKMQn3KaWW01OTcJ81dSmvq+grfViKs/TcG9ZJrbGcnpqEe4MB5fNpSwhLuAlLuAlLzz0MQ245/ccBJd3zYQXC0pYQlnATlnATlnATlnAT1g/BivgibIw9NwAAAABJRU5ErkJggg==",
+      "options": [
+        "695 m²",
+        "972 m²",
+        "579 m²",
+        "297 m²",
+        "792 m²"
+      ],
+      "solutionVideoId": "7f605ebc-5dcd-455f-acc1-f3bc48a56983",
+      "correctAnswer": "792 m²"
+    },
+    {
+      "sourceId": "Y7L28-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Find the surface area of a cylinder with an open top and a closed base. Its diameter is 40 cm and its height is 3 m. Give your answer to the nearest square metre.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJIAAACqCAIAAADJMIEZAAAETUlEQVR4nO2d27KjOgwF8dT5/19mHqhifMBcLclaofsplewKshrZxpjsMs/zBGr8GR0AvAFtkqBNErRJgjZJ/hsdwP8opYQdS3oKHaTtpo/IVN4JKa3a4hTZJilp239O2laYaUvbQkPytNFGWyleVZuZga3uOvB69vlFv09NwEHvU9dfZDwvpyRLuN6B7mcNtcUMJV4HEHk+PdMWGdliJfKSoJP6fJqcU3RXW0x51Yd7dKxNeKvy5Z3gulwPOrll7ELbkIHkhbO9nrpYa4VhuMo70zZyplT1jedh1J/Wf9Z8Mx6ncj/UNtDZZpwfPu/ox7zc20vJoskSmr900qi2zM7queUS5P6dnNgWXOOLMmtTxyq33G+TBG2hWC0gtGeS3xnbg7EafdraGNucsKoHOsk4DOd6h9dtJt8OKxGX21pL7x/ksJPEnCHml8JnYxsTExM8li8upiQUXCdOS04X2ugqe/BbJry+u13fbPSI4CfxztitTQlDbu3rEpCoB1uAKLtLwvLzbOdWvT9iwl9F8An9Zp/kZmfZ9GF/ozLQ9cTN3t/0AYUZGmvzoNSozbmRpGqX/fNtzRKccrT2EZnjd3ws8eiRi5O/GUXm2JrEPQTczEKSJZjMhpoMfnZbLl9J4O62JGiTBG2SoE0StEmCNknQJgnaJEGbJGiTBG2SoE0StEmCNknQJgnaJEGbJGiTBG2SoE0StEmCNknQJgnaJEGbJGiTBG2SoE0StEmCNknQJgnaJEGbJLn+E/DnWJ+BfvhULdrGUco/W/XrG9BJjqPjuXW0JWPpNtfO8+CXJOgkh9Ic25YOc/loebGrS7QNpTm27V/soJOUBG3j6PgFJDrJcawD2MR1mxZ7W/dGODpJSdAmCdokQZskaJMEbZKgTRK0SYI2SdAmCdokQZskaJMEbZKgTRK0SYI2SdAmCdokQZskaJMEbZKgTRK0SYI2SdAmCdokQZskaJMEbZKgTRK0SYI2SdAmCdokQZskaJMEbZKgTRK0SYI2SdAmSaIfbyodPx32grnjx1OHE63txE1wHvNE8gJ3bZvs5MnISSRpY16x15a/zZdsYk7YIjNta9sytMqWI4sDW2qjrZTye7aOWFs6sNXvtdVdx3ec1czzPCoJj7Vl6CLyUCchMjN3tWHrkrrznJwTda0tIIgfY8mVa94utH1qrmHLKs8jgWdrkjjrZzNtseJQG86s8DDX1oYzWxZzhvLaYxvOzKnnKf1wv00StIVi1Y2hTRK0SdLQ5nSpAYZQbXEYLne1tVFw5theCh9WG+YyQycZgfmq05k21kpM8FgpvKg2+slOnFZ3r7+U26TvcM3b3XMBefcJyNWzEkbeOWH5edPzsh1oT/AJ3TVg4m9UBmzmOZ/a6pqhsfbT018twVTtctwzkvBBlUdkjj9uq0/zyj1JLjLH1mTwDq0kqzCZDTVhY50k3AGQBG2SoE0StEmCNkn+Ag8qXB74b6FXAAAAAElFTkSuQmCC",
+      "options": [
+        "5 m²",
+        "3 m²",
+        "6 m²",
+        "4.5 m²",
+        "4 m²"
+      ],
+      "solutionVideoId": "313024fe-afa2-47f1-a9bb-ac7657e4e5b5",
+      "correctAnswer": "4 m²"
+    },
+    {
+      "sourceId": "Y7L28-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A pool is 5 m wide and 12 m long. What fraction of a 300 m² block of land will the pool occupy?",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOsAAACWCAIAAACw1OidAAAEYklEQVR4nO3d23KjOABFUdM1///L9APVHoqLQCCMD16r+iFxMQ4e7yiyHJSu7/sXxPpz9wnAKQomm4LJpmCyKZhs/81v6rru8+cBe8yXzhYKXjwObrc4tppFkE3BZFMw2RRMNgWTTcFkUzDZFEy25Xc0knTda/L+y3jd21szTxde8PxNmknQ8755lvBZxLxOvf6Y8IKrDAN21/3/AfkeXfDiFHm4ZfhAxPnC58FrhjQLcwyTjad4YsFevf2Sx80i5PtjHlcwPyZ8FvFeVZisAY8Zkh8tvOCq9eD5yzhx5zOLIJuCyaZgsimYbI1fydktpcAuHFe4YC3C87TI9/Y1zCLIpmCyKZhsCiabgsmmYLIpmGwKJpuCyaZgsimYbAomm4LJpmCyKZhsCiabgsmmYLIpmGzhe/ZEm1855xLDegq+lWRPM4sgm4LvNvxdj/GMwt/7qKHgWw37xg7/JhH7ex/7KPhWa/Ng+8PupuD7qLMFBZNNwfdZnPhSyXrwfcYv0eR7lIJvtRiuv/dRwyyCbAomm4LJpmCyKZhsCiabgsmmYLIpmGwKJpuCyaZgsimYbAomm4LJpmCyKZhsCiabgsmmYLJdcKWnLZL4oMYF966q5bPMIsimYLIpmGwKJptdp56vG60OfclL7eGUmpyMMbha13VdzorhnlPNekQTxuCf8CVD7xWMwXWyxqqGP6y/loLJpuAK4yEtazB+MPPgNtbinvwEn3Q///leu26wePzkqzRciyh8ucljLzzwtrMaY/BeO+eUa2Pz4uv9QmqFu1q7w6t/LGye7fiWtY/nn55kDG5pc5ox/gZYe16rZimTgbDrur7vF0fHk3ae3p7H3rZgY/Au7//pm0uni7lMSnrfyfxJ3VnbPM1LFxx2nt6ex755J7WMwdsKE4PJk1F+njYnwV++7HUg3w9QcIXCHODw/XCSgje0fVNg/gpdzSeZB59yZiTeXJqouocPvP3W6sFai/icQhZ93+9/Jt4Hr02F1w5YG6TXjj+jsIBQe3pXn+qYMfhDNl+3lT/dvMPxItoVak+v1X+7aeF7yOSM77RYpjGYbAomm4LJpmCyKZhsCiabgsmmYLIpmGwKJpuCyaZgsvntyt9Se0He91PwDxn/btdjfgNRwZfY3OBj86rPncdUeUayE+bBje3ZiKTVLYc9ZgB+Kfgi/T/Dp4tXiZ085rAn5ftScHOTq33WWml1TK2H5fsyDy4r7610+A4Xr5kbph/v6yLLxxz+6g/L96XgS126FV9hx8jnLZkVKLjkWAHzcD+2jcPm1fDX7YJ6FwW3N9lK4mN78m1uL/mMZCcUfInJNpVfu5PDA1iLuFbVZsCH7/+XGYNLmq9F1H6h2mN+kDG4pZ37Y5e/MfYcw5sxuOTwWsTmu2itjkHBLW3uUdnwGAZmEY3t+dsCrW7hZe9Kgti7kgdSMNkUTDYFk03BZFMw2RRMtuX35LyHSQpvXpDNLIJsCiabgsmmYLIpmGx/AWlmJZs9c9OFAAAAAElFTkSuQmCC",
+      "options": [
+        "1/4",
+        "1/3",
+        "1/8",
+        "1/2",
+        "1/5"
+      ],
+      "solutionVideoId": "ffc79e1c-06eb-40a5-9abd-a376e9a901dc",
+      "correctAnswer": "1/5"
+    },
+    {
+      "sourceId": "Y7L28-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Find the area of the parallelogram. Use area = base × perpendicular height.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPcAAABvCAIAAAC/28EqAAAEPklEQVR4nO3d7XKbMBBG4ajTa81F+WbVH2SoAhgLIe2uXs4znY7z0Zbgw0aonTrlnL8AaX+8DwAYjsqhj8qhj8qhj8qhj8rDSSl5H4IaKne2aTqlxN5ud1TuadM0iQ9C5W5o2gyV+9gnTvTjOJ9Z7rTQrD7dv0OPo8YDB5jBclz+O8Ol+ei5YpF/Jt7JOZdP0ubNXn9E398wlKvlsC73sZS9xj0idKzcKn/sIF/lnMu4Cb1SQznMcmeDQueCKflUziAvlaeC03KurRxmuSaulpJD5QxytGkuh1kOfdaVM8ht6N193imHWQ59ppUzyNHmZjnMck1Mk5Jd5QxytLlfDrMc+owqZ5Abk9lj6VIOsxz6LCpnkNvTOOG9ymGWQx+VQ9/wylmuuBC4++xYDrMc+sZWziBHm77lMMs1MVxKAytnkKNN93KY5ZoE7j47GlU5gxxtRpTDLIe+IZUzyN1Nev4HlcMsf5b0Sun1uCV7///zlkEeVvC+y3LeHel3U1nMck37PZbgiQ/VeZYzyCPL3zls64fltE3uPf//pR8G0ivlo2SW6JcPrY/XK+Hwl1gqL8k7x9JzxcIgj+PXa11UzO/1c8pPNhv8NeWUx/JK/99cHy8PDg+Zdbm4clrXf477FF98558fi33BZev7d666Vc4gD2W5+ywndLmHuN9PdEy8ppzDI1q+gvJD7w6cdTmiTO5S5RHVJP7Vq3L+bVBM+3xrFjCW7pRT/0V0WLGQeEBTrB7NyrlbOctxtDkvZ7Nbsl+CX3JrxbIc6Prznd8Kj1JZTq+dzPbKmeKRvXt2NivykzfHrd0rN1U2id85nLulrkdM9KHEfzosy+m2Xx78nD7NRE+HwaHeqjz+wEBMxuXwN/zQ1145gzyyyFte9uUwy6GvsXIGOdq4lMMs18QMKlE59LVUznIFbbzKYZZrirzHYu9y5QxytHEsh1muiUlUulY5gxxtfMthlkPfhcoZ5BMJdffpXg6zHPpqK3e/HDGpCOUwyzW5hxVKVeURLkfMKEg5zHJNoe4+3VE59H2uPMg3HUwnTjnMck1B8griQ+VxLkfMJVQ5zHLoO6s81OWIS3z3WKKVwyyHvreVR7scn2P2re6A5fCKK/7KLDomsrlaopVn6bjygJejqkGJf21eDNHq+0PMcliXe4rZhJ6Dyjn1NjbnWeC0h/0SDg5r9rsfOJqmchjYj72wg1AA63If+1eN4hXIxqFyN2Rthu+SO0t562l5F2K/XW2xe9CAmOW/mQ/XzUQn8RH4u8/CSeIj46Ps0aj8t5yPWy/fSZSzYcVSqMx3cxmk9P896+PlATeXMVB5nZx/fizO5335UUIPgMovejfvNzszJ58Jc6zLP6mPlcSjYpZ3QtaBUTn0Ufknm62S/fob4bEuL5zUzFbJzJjln+zHNoN8NvzbIOhjlkMflUMflUMflUMflUPfP08JMYXu0B5kAAAAAElFTkSuQmCC",
+      "options": [
+        "20 m²",
+        "30 m²",
+        "50 m²",
+        "12 m²",
+        "60 m²"
+      ],
+      "solutionVideoId": "e2407b76-ab07-42a6-8389-0a64c7482776",
+      "correctAnswer": "60 m²"
+    },
+    {
+      "sourceId": "Y7L28-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Find the area of the shaded region.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACXCAIAAACtLeFdAAADHklEQVR4nO3dUW7aQBRAUVx1Sdn/CthT+oFqOcZBRMR4uJyjfFhpJBzpxnpjzHT6/Pw8QdGfo08A9iJussRNlrjJEjdZf48+gXc1Taf5PtU0bfyAu1gPE/cRrmuW8g6MJUeQ8lO4cg9jvpxL/5eIewyrEXx1vOz+cuwP4A7GkvEsaz797/tS83y8uQblK1fuAdy+DC//1QX7J1y5yRI3WeIewGqAXi4oeYCZ+wiXmueIVwtEZf+SyYcVqDKWkCVussRNlrjJEjdZz7sVOHkcgj1d3/d76n3u8/n8zJfjfXx8fFx/01hClrjJEjdZ4iZL3GSJmyxxkyVussRNlrjJEjdZ4iZL3GSJmyxxkyVussRNlrjJEjdZ4iZL3GSJmyxxkyVussRNlrjJEjdZ4iZL3GR1/jezzX0+GcQhG/x24j5t7dDMCI7amt1YQpa4yRI3WeImS9xkiZsscZMlbrLETZa4yRI3WeImS9xkiZsscZMlbrLETZa4yRI3WeImS9xkiZsscZMlbrK+2ZRnmk7LDW5Wm6q8yN43q1+Cd7MV9yrl60ZeoZpXOEf2tTWWrKJ4wUaUzSk5cyubi59vhLls53I8jzHz8XFxXV5/OVgNfLLs64dx35i/p+nL8XHJ3FggjHey7OjuuL+7yi2/M3wjL3WyPOq+uF3ceEF3LCiVzWuq3S1ZLhlP/jDf2/dv4qwWYisDJ7O6JcLb2or7/jdxvlugHd3U5uuPerLspTaWwEzcZImbLHGTJW6yxE2WuMkSN1k/f56bHXhLdQ/iPt7mE+c8zlhysFXNqwe/eIS4yRL3uOanMy9f8zF3EvfBbs8hl6Fl+VlPc8v9LCiPd6NXj+Y+QtxDcLdkD8YSssQ9EJft32UsGYK9r/Yg7iH40OcejCVkiZus1FgyeXuDhU7c5/P56FNgLMYSssRNlrjJEjdZ4iZL3GSJmyxxkyVussRNlrjJEjdZ4iZL3GSJmyxxkyVussRNlrjJEjdZ4iZL3GSJmyxxkyVussRNlrjJEjdZ0+eztjK3BSu7ui75eXHDkxlLyBI3WeImS9xkiZusf6A21pZwUYorAAAAAElFTkSuQmCC",
+      "options": [
+        "115 m²",
+        "116 m²",
+        "162 m²",
+        "156 m²",
+        "126 m²"
+      ],
+      "solutionVideoId": "6f1c159e-e78a-408e-972b-3ef2a2f099d4",
+      "correctAnswer": "126 m²"
+    },
+    {
+      "sourceId": "Y7L28-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Find the area of the shaded region. The circular hole has radius 2 m.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPUAAACYCAIAAACzuTi2AAAEKUlEQVR4nO3dXW6rOhiGUXO0Z9TMfwTpmDgXbCE2JOlPsIHXa6kXEVWbqH3qfpg2GcZxLBDqv6MfAFSkb5Lpm2T6Jpm+Sfbn6AfQpWEoy22rYfjnvXa09qPv5lY1r1p/eITfMp80t2pXyjXpm2T6PpnlcDJNMsPw922+zbfp+0yezeLTwfm2xL/N+eU5TMluZ/HlEZP6z+n7BGyYVGM+OZq4a9I3ycwnzc07Iat9kiUr+k4G/99AMPMJyfRNMn2TTN8k0zfJ9E0yfZOs6fWdwR++UdP2Yk7r65f3+73xPdKJ2+22PWg+IZm+SaZvkumbZPommb5Jpm+S6Ztk+iaZvkmmb5Lpm2T6Jpm+SaZvkumbZPommb5Jpm+S6Ztk+iaZvkmmb5Lpm2T6Jpm+Seb1pc7i4dOLveCZ7r5D30daNv3TF/paPlmp1p/R9zGmst958brlx06tq3xL3629X/bW9NlUvqXvdmqUvaTyLX03crvd2ryU7ly5xIv9wTaaxT0bx/GnGzKRrN911Z5JXhjH0ayi74raL9srZhXzSUXHxj07ycM4hL5rOdX4e6oH05K+qzh8Mlnp9nRT3/s7W9yTPhN3frmzc8Y96XBHxfq9pzPHPRnHsauFXN8k0/duzr94z/pZwvVNMn3v40KL96STJdz+yfUs/nGnlFIu9WPVmr4vZhjWQW+PMDOf7ODj46PZfe2Ycg8jir5Jpu8dDMNw1MnlcjiZ5vJh+Ps2334hfgnX94U9m8Wng/Pt14lnc375rpbD92xKdvs7Y3nESWfR9xXZMPk+88nF7B539gj+qO/tvLY8Z4Hr2MwnD+NenqL71fiv9psn22+R78kzm75X59uroKf3+nIe58XX/tnJZc/fLvM3yd7o+xeXE6Ct9/YH51llKnt5XYE9DNaL97zXtymvsjZnrsE/ReZvkum7d9nPTvhV36+3C+HcnlzfWXa8TFzcXMqj6ztbXx7s+ETzfr8f+Pffb8oeTor5m2z6Jpm++xU/nBR972IawY9+FDyg705d95z4R/Tdr8/Pz6MfQnX63se1RpROFu+i7271sHgXfe/oKkt4P4t30XefOlm8i773df4lvIc97yV97+z8iXdF3x3pbfEu+q7BEn4e+q7ihIl3uHgXfddzqpj6jLvou6qTLOHdxl30XdUZppSe4y6e/7u2OfH2lwyn++057qLvBqbCGl8V73zZnum7kWYLuWV7Sd/tzAt5qVO5srf03VqNypX9jL6Psay8/Db0+cOV/Yy+jzR3+bttRFl/Sd+noNRKXN8hmb5Jpm+S6Ztk+iaZvkmmb5Lpm2T6Jpm+SaZvkumbZPommb5Jpm+S6Ztk+iaZvkmmb5Lpm2T6Jpm+SaZvkumbZPommb5J1vpJ15vdFx3axty0b2jMfEIyfZNM3yTTN8n0TbL/AfiAl4zgq5UlAAAAAElFTkSuQmCC",
+      "options": [
+        "701.44 m²",
+        "117.44 m²",
+        "127.44 m²",
+        "170.44 m²",
+        "107.44 m²"
+      ],
+      "solutionVideoId": "b86105da-4cee-4647-9f09-a32605ffd7cc",
+      "correctAnswer": "107.44 m²"
+    },
+    {
+      "sourceId": "Y7L28-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Find the total area of the L-shaped figure shown below. Give your answer in m²",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABXgAAAUUCAIAAADqX+1BAAA5zklEQVR4nO3dfYyV9Z338XPkmcLAgEYhtVYQG5RhWep2DbDYG3GrXYmyWkWRTCvSxBTBWrJLLFiwbrpg2m3XjSZgtMUVx9SytlstQUmVWumDW5hSl1UKdZFVCERARJ6Z+4+575OzIw8DfGYOzLxef12/H9d15jspZMZ3r3OdYkNDQwEAAAAg4axKDwAAAAC0HUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQ07HSAwBAW7N79+4f/ehHP/vZz+rr6//nf/5n9+7d3bt379+//9ChQz/3uc994QtfqKqqqvSMAAAtpdjQ0FDpGQCglezcufPXv/71r371q5UrV/7617/evn176Y/OPffczZs3n+LrHzhw4Dvf+c4//uM/7tix42jnVFVVfe1rX/v7v//7Ll26nOKXAwA4DQkNALRlhw8fXrt27cqVKxvjwtq1a4/2g+/UQ8PmzZv/9m//duXKlc05efjw4T/+8Y8//vGPn8pXBAA4DQkNALRlS5cuveaaa5pz5imGhq1bt44ePfq//uu/mn/JwIEDf/GLX/Tr1++kvygAwGnIwyAB4FQdPnz45ptvblIZLrvssqeeemrdunUffvjh+vXrn3nmmVGjRpWfsH79+htvvPHgwYOtOywAQMsSGgBoR6qqqsaOHTtr1qyf/vSnL730UuplH3rooZ///OflO7Nnz/7tb387YcKEiy66qFu3bgMGDLjhhht+8YtffPvb3y4Wi6XTXn311W9/+9upMQAATgfeOgFAW/bCCy989atfvfz/u+SSS8466/9F9j/84Q81NTWlM0/6rRM7duy48MILy5/++Hd/93fz5s072vnf+ta37r333tKyR48eGzZsOOecc07iSwMAnIaEBgDaqVRoaBIOLr744vr6+q5dux7t/EOHDv3FX/zFqlWrSjv33Xff3LlzT+JLAwCchrx1AgBOycKFC8uXX//6149RGQqFQocOHb7xjW+U7zz66KOHDx9ukeEAAFqd0AAAJ+9Xv/rVn/70p9KyqqrqxhtvPO5Vf/M3f3PeeeeVlu+8886KFStaZD4AgFYnNADAyVu6dGn5cty4cd27dz/uVR07dmzSI372s5+FJzuSgwcPLlmypLa2tqamplevXh07dqyurh4+fPj06dPL38rxUW+++ebcuXPHjBnTr1+/rl279uzZc9CgQTfddNPixYsPHDjQCpMDAGcQoQEATl6Tj64YOXJkMy9scmaTD604FUuXLi2W+Zd/+ZfG/eeee27QoEE33HDDokWL/vCHP7z//vuHDh3asWPHqlWr/vmf/3n48OG33Xbb+++/3+TVtm7dOnHixMGDB8+ZM+fnP//55s2b9+3b98EHH/zxj3/84Q9/OHHixD/7sz/75S9/mRoeAGgDhAYAOEkNDQ1NbgQYMWJEM69tcubvf//7gwcPxib7iDlz5lx77bVvvfXWMc558sknR40atX379tLOa6+9VlNTs3jx4mM8QmLt2rVjx4594YUXgtMCAGc0oQEATtJ///d/l98CUCwWBw8e3MxrP/GJT1RVVZWW+/btW7duXXi+/2/evHnN/FSLNWvWTJgwofG4vr7+yiuv3LJly3Gv2rt37/jx4zdu3HhKUwIAbYXQAAAnacOGDeXL8847r3Pnzs2//Pzzzz/Gq6W88sorpU/fHDBgwPz58+vr69977729e/du2LBh4cKFF110Ufn5y5Ytq6ur27Fjx/XXX9+YUTp16jRlypTnn39+06ZN+/bt27Zt2/Lly2+99dbyq3bv3j1t2rSWmB8AOON0rPQAAHCmevvtt8uXTcLBcZ1//vmvv/56adlCdwQ8/fTTjQczZsx44IEHunTpUvqjCy+88I477pg4ceK4ceOWL19e2p83b97y5csb32cxZMiQJUuWDBo0qPSnffv2HTNmzJgxY66++ura2tqGhobG/R//+Md//OMfm2QLAKAdckcDAJykbdu2lS/LP7GyOfr163eMV8uaPXv2gw8+WF4ZSrp161ZXV9erV6/SzurVqx999NFCoTB48OAVK1aUV4ZykyZNmjx5cvnOokWLolMDAGckoQEATtKOHTvKl926dTuhy7t27Vq+LH8KY9bIkSPnzJlzjBPOPvvsJsmgUCh06NBh8eLF1dXVx7hw5syZ5csmn8EBALRPQgMAnKQ9e/aUL5uEg+NqEib27t0bmOlI7rvvvrPOOs5P/Ouuu67Jzvjx44cNG3bsqwYOHHjppZeWlqtXry69kwIAaLeEBgA4SQcOHChfnmhoaHL+/v37AzN9RP/+/a+66qrjnlZTU9Nkp7a2tjmvP3To0NLxrl27Nm/efELjAQBtj9AAABnFYvFUzm+hewFGjRrVnMGqq6t79OhRWhaLxREjRjTn9S+44ILy5c6dO090QgCgjREaAOAkderUqXzZ5J0Ux9Xk/BP6aMzmu/jii5t5Zs+ePUvHffv27dOnz4leVSgUGj8REwBoz4QGADhJTd77cKIPWWhy/ok+S7KZevfu3cwzy0vHyV1VaLE3gAAAZxChAQBOUpNPZDjFOxqO/fkOJ+2IH2nZQlcBABSEBgA4aWeffXb5csuWLSd0eZPnJvbt2zcwEwBApQkNAHCSzj///PLlxo0bT+jyJud/4hOfCMwEAFBpQgMAnKQBAwaULzdv3tzkAy+P7e233z7GqwEAnKGEBgA4SRdccEFVVVVp2dDQ8J//+Z/NvHbTpk3lH9DQpUuX5n88BADA6UxoAICTVCwW//zP/7x8Z+XKlc289pe//GX5sqampmPHjrHJAAAqR2gAgJN3xRVXlC+b5INjaHLm//k//yc2EwBARQkNAHDyrr766vLlv//7vzfnQy4PHjz4zDPPlO9cc8014ckAACpEaACAk3f55Zd/8pOfLC137tz5wx/+8LhXPf/88++++25p2a9fvyZ3RgAAnLmEBgA4ecViccqUKeU7//AP/7B3795jXHLo0KE5c+aU79xxxx1nneUnMgDQRvi1BgBOyZ133tmrV6/S8s033/zGN75xjPPnz5+/atWq0rJHjx533XVXC84HANC6hAYAOCXV1dVz584t35k/f/7RWsM//dM/ff3rXy/fmTVr1jnnnNOC8wEAtC6hAYA2bsaMGcUjqampKT9ty5YtRzytWCwuXbr02F/irrvuavKxEffff/9nPvOZurq69evX7927909/+tOSJUtGjx59zz33NDQ0lE4bMWLE1772teA3CwBQcT6yGwBO1VlnnfX000//1V/91RtvvFHa/O1vf3vLLbcc46oBAwY888wzHTv6WQwAtCnuaACAgHPOOeell166/PLLm3n+8OHDX3755X79+rXoVAAArU9oAICM8847b8WKFd/61rd69+59jNN69uw5Z86cV1999eMf/3hrjQYA0HqK5e8UBQBO3QcffPDMM88sXbq0vr5+06ZNH374Yffu3fv37z906NDPfe5zN910U1VVVaVnBABoKUIDAAAAEOOtEwAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMR0rPQA0HqKxWKlRwAAaGsaGhoqPQJwenFHAwAAcPL8fzlAE0ID7UKxWPQjEACghfhFCygnNAAAAAAxQgMAAAAQ42GQtEceWQQAcIq8XQI4Gnc0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUJDq9q8eXOfPn2K/9tnP/vZSs8FAAAAGUJDq7rzzju3b99e6SkAAACgpQgNraeuru7ZZ5+t9BQAAADQgoSGVrJt27Zp06ZVegoAAABoWUJDK7nrrru2bt3aeNy3b9/KDgMAAAAtRGhoDT/5yU/q6uoaj3v37j1r1qzKzgMAAAAtpGOlB2j7duzYceedd5aW8+bNq6qqquA8AAAA0HLc0dDi7rnnnnfeeafxeNSoUVOmTKnsPAAAANByhIaWtWzZsscff7zxuHPnzgsWLCgWi5UdCQAAAFqO0NCCPvjggy9/+cul5cyZMwcPHlzBecodPHhwyZIltbW1NTU1vXr16tixY3V19fDhw6dPn75q1apjXPjmm2/OnTt3zJgx/fr169q1a8+ePQcNGnTTTTctXrz4wIEDrTY/AAAAp6diQ0NDpWdos77yla88/PDDjcef+tSn6uvru3TpUigU6urqbrnlltJpV1xxxUsvvdQSAyxduvSaa64pLR966KGpU6cWCoXnnntu6tSpb7311tEunDhx4sMPP9zkWRJbt269++676+rqDh8+fMSrBg8evHDhwpEjR2amj2pyI4m/9gAAp8jvV8DRuKOhpaxYseKRRx5pPC4WiwsWLGisDBU3Z86ca6+99hiVoVAoPPnkk6NGjdq+fXtp57XXXqupqVm8ePHRKkOhUFi7du3YsWNfeOGF4LQAAACcWYSGFrFnz5477rijlHUnT548evToyo7UaN68eXPnzm3OmWvWrJkwYULjcX19/ZVXXrlly5bjXrV3797x48dv3LjxlKYEAADgjCU0tIjZs2evW7eu8fjcc8+dP39+Zedp9Morr9x7772NxwMGDJg/f359ff177723d+/eDRs2LFy48KKLLio/f9myZXV1dTt27Lj++uvff//9QqHQqVOnKVOmPP/885s2bdq3b9+2bduWL19+6623ll+1e/fuadOmtdo3BQAAwGnFMxryfvOb34wYMeLQoUONy7q6uptvvrn8hEo9o6FkxowZDzzwwEffyrFnz55x48YtX768tDNs2LDLLrvs0UcfLRQKQ4YMWbJkyaBBgz76gk888URtbW3536V169Y1yRaV5T2EAABZfr8CjsYdDWH79++//fbbS5Xh85//fJPKUHGzZ89+8MEHj/jAiG7dutXV1fXq1au0s3r16sbKMHjw4BUrVhyxMhQKhUmTJk2ePLl8Z9GiRdGpAQAAODMIDWHf/OY3X3/99cbjj33sY6VPnThNjBw5cs6cOcc44eyzz26SDAqFQocOHRYvXlxdXX2MC2fOnFm+bKF7NAAAADjNCQ1J9fX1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DQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQAAAECM0AAAAADECA0AAABAjNAAAAAAxAgNAAAAQIzQAAAAAMQIDQCc2caOHVtMuO222yr9rQAAtAVCAwAAABAjNABAoVAoXHjhhZUeAQCgLRAaAKBQLBa/+MUvVnoKAIC2QGgA4Mz24osvNpy4v/7rvy5/kdGjRw8cOLBS3wIAQFsiNADQ7rz99tsvvvhi+c7kyZMrNQwAQBsjNADQ7vzgBz84fPhwaVlVVXXDDTdUcB4AgLZEaACgfWloaPj+979fvjNhwoTu3btXaBwAgLZGaACgfVmxYsX69evLd7xvAgAgSGgAoH157LHHypeXXnrpZz7zmdYc4ODBg0uWLKmtra2pqenVq1fHjh2rq6uHDx8+ffr0VatWHePCN998c+7cuWPGjOnXr1/Xrl179uw5aNCgm266afHixQcOHGi1+QEAjq3Y0NBQ6RkAoJXs2rWrX79+u3fvLu185zvf+epXvxr/QkuXLr3mmmtKy4ceemjq1KmFQuG5556bOnXqW2+9dbQLJ06c+PDDD1dVVZVvbt269e67766rqyt/tES5wYMHL1y4cOTIkZnpW1GxWCxf+rUEziD+/QJH444GANqRp59+urwydOrU6bbbbmu1rz5nzpxrr732GJWhUCg8+eSTo0aN2r59e2nntddeq6mpWbx48dEqQ6FQWLt27dixY1944YXgtAAAJ0doAKAdefzxx8uX48aNO+ecc1rnS8+bN2/u3LnNOXPNmjUTJkxoPK6vr7/yyiu3bNly3Kv27t07fvz4jRs3ntKUAACnTGgAoL144403Xn311fKdVnsM5CuvvHLvvfc2Hg8YMGD+/Pn19fXvvffe3r17N2zYsHDhwosuuqj8/GXLltXV1e3YseP6669///33C4VCp06dpkyZ8vzzz2/atGnfvn3btm1bvnz5rbfeWn7V7t27p02b1jrfEQDA0XhGAwDtxcyZM+fNm1da9u/ff+PGjR06dGiJr9XkGQ0lM2bMeOCBB7p06dJkf8+ePePGjVu+fHlpZ9iwYZdddtmjjz5aKBSGDBmyZMmSQYMGffQFn3jiidra2vKf5uvWrWuSLU5n3uMNZy7/foGjcUcDAO3CoUOHFi1aVL7zxS9+sYUqw9HMnj37wQcf/GhlKBQK3bp1q6ur69WrV2ln9erVjZVh8ODBK1asOGJlKBQKkyZNanJfRpNvEwCglQkNALQLS5cufffdd8t3vvSlL7XmACNHjpwzZ84xTjj77LM/+laODh06LF68uLq6+hgXzpw5s3z50ksvneSIAAAJQgMA7cJjjz1Wvhw9enQrv7/gvvvuO+us4/zYve6665rsjB8/ftiwYce+auDAgZdeemlpuXr1ajcwAwAVJDQA0PZt27btpz/9aflOqz0GslH//v2vuuqq455WU1PTZKe2trY5rz906NDS8a5duzZv3nxC4wEABAkNALR9//qv/7p///7Ssqqq6sYbb2zNAUaNGtXkqWlHVF1d3aNHj9KyWCyOGDGiOa9/wQUXlC937tx5ohMCAKQIDQC0fY8//nj5csKECd27d2/NAS6++OJmntmzZ8/Scd++ffv06XOiVxUKhcZPxAQAqAihAYA27j/+4z9+//vfl+/cfvvtrTxD7969m3lm586dT/GqQqFQfvsGAEArExoAaOOaPAbykksu+cu//MtWnuGIH2nZQlcBAFSW0ABAW7Zv376nnnqqfKeVHwMJANDeCA0AtGX/9m//tn379tKyU6dOkyZNquA8AABtntAAQFvW5DGQ48aNO+eccyo1DABAeyA0ANBmvf322y+++GL5Tus/BhIAoL0RGgBos37wgx8cPny4tOzfv//VV19dwXkAANoDoQGAtqmhoeH73/9++U5tbW2HDh0qNA4AQHshNADQNq1YsWL9+vXlO1/60pcqNQwAQPshNADQNj322GPly9GjRw8aNKhSwwAAtB9CAwBt0K5du370ox+V73gMJABA6xAaAGiDnn766d27d5eWPXv2/MIXvlDBeQAA2g+hAYA26PHHHy9fTpgwoXv37pUaBgCgXREaAGhr3njjjVdffbV8x/smAABajdAAQFvT5HaGSy655PLLL6/UMAAA7Y3QAECbcujQoUWLFpXvuJ0BAKA1CQ0AtClLly599913S8tOnTpNmjSpgvMAALQ3xYaGhkrPAAC0U8VisXzp1xI4g/j3CxyNOxoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACIERoAAACAGKEBAAAAiBEaAAAAgBihAQAAAIgRGgAAAIAYoQEAAACI6VjpAQAA/p9isVjpEQCAU+WOBgAAACBGaAAAAABihAYAoGIaGhoqPQJwqhoaGvxbBsoJDQBAJfnvEwBoY4p+ugMAAAAp7mgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAGi/Nm/e3KdPn+L/9tnPfrbScwFwBhMaAADarzvvvHP79u2VngKANkVoAABop+rq6p599tlKTwFAWyM0AAC0R9u2bZs2bVqlpwCgDRIaAADao7vuumvr1q2Nx3379q3sMAC0JUIDAEC785Of/KSurq7xuHfv3rNmzarsPAC0JR0rPQAAAK1qx44dd955Z2k5b968qqqqCs4DQBvjjgYAgPblnnvueeeddxqPR40aNWXKlMrOA0AbIzQAALQjy5Yte/zxxxuPO3fuvGDBgmKxWNmRAGhjhAYAgPbigw8++PKXv1xazpw5c/DgwRWcp9zBgweXLFlSW1tbU1PTq1evjh07VldXDx8+fPr06atWrTrGhW+++ebcuXPHjBnTr1+/rl279uzZc9CgQTfddNPixYsPHDjQavMDUFJsaGio9AwAALSGr3zlKw8//HDj8ac+9an6+vouXboUCoW6urpbbrmldNoVV1zx0ksvtcQAS5cuveaaa0rLhx56aOrUqYVC4bnnnps6depbb711tAsnTpz48MMPN3mWxNatW+++++66urrDhw8f8arBgwcvXLhw5MiRmekBaB53NAAAtAsrVqx45JFHGo+LxeKCBQsaK0PFzZkz59prrz1GZSgUCk8++eSoUaO2b99e2nnttddqamoWL158tMpQKBTWrl07duzYF154ITgtAMclNAAAtH179uy54447SreyTp48efTo0ZUdqdG8efPmzp3bnDPXrFkzYcKExuP6+vorr7xyy5Ytx71q796948eP37hx4ylNCcCJEBoAANq+2bNnr1u3rvH43HPPnT9/fmXnafTKK6/ce++9jccDBgyYP39+fX39e++9t3fv3g0bNixcuPCiiy4qP3/ZsmV1dXU7duy4/vrr33///UKh0KlTpylTpjz//PObNm3at2/ftm3bli9ffuutt5ZftXv37mnTprXaNwWAZzQAALRxv/nNb0aMGHHo0KHGZV1d3c0331x+QqWe0VAyY8aMBx544KNv5dizZ8+4ceOWL19e2hk2bNhll1326KOPFgqFIUOGLFmyZNCgQR99wSeeeKK2trb8F91169Y1yRYAtBB3NAAAtGX79++//fbbS5Xh85//fJPKUHGzZ89+8MEHj/jAiG7dutXV1fXq1au0s3r16sbKMHjw4BUrVhyxMhQKhUmTJk2ePLl8Z9GiRdGpATgqoQEAoC375je/+frrrzcef+xjHyt96sRpYuTIkXPmzDnGCWeffXaTZFAoFDp06LB48eLq6upjXDhz5szyZQvdowHARwkNAABtVn19/bx580rL+++//4ILLqjgPB913333nXXWcX4jve6665rsjB8/ftiwYce+auDAgZdeemlpuXr1am8ZBmgdQgMAQNt08ODB22+//cCBA43LT3/609OnT6/sSE3079//qquuOu5pNTU1TXZqa2ub8/pDhw4tHe/atWvz5s0nNB4AJ0doAABom+bPn/+73/2u8bhDhw4LFizo0KFDZUdqYtSoUcVi8binVVdX9+jRo7QsFosjRoxozus3uX1j586dJzohACdBaAAAaIPWrl17//33l5Z333338OHDKzjPEV188cXNPLNnz56l4759+/bp0+dEryoUCo2fiAlASxMaAADamsOHD0+ePHnfvn2Ny09+8pPl0eH00bt372ae2blz51O8qlAo7N+/v5kXAnAqhAYAgLbme9/73sqVK0vLRx55pHv37hWc52iO+JGWLXQVAK1GaAAAaFPWr18/a9as0vKWW265+uqrKzgPAO2N0AAA0KY8++yzH374YeNxdXX1d7/73YqOA0C707HSAwAAkNTQ0FA63r59+7nnnnuir/Dyyy83+TCINWvWDBkyJDAcAO2AOxoAAACAGKEBAAAAiBEaAAAAgBihAQCgTZkxY0bDCXrqqafKX+GKK65ocoIHNADQfEIDAAAAECM0AAAAADFCAwAAABAjNAAAAAAxQgMAAAAQIzQAAAAAMUIDAAAAECM0AAAAADHFhoaGSs8AAAAAtBHuaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYoQGAAAAIEZoAAAAAGKEBgAAACBGaAAAAABihAYAAAAgRmgAAAAAYv4vv7blwzxl2iMAAAAASUVORK5CYII=",
+      "options": [
+        "65 m²",
+        "92 m²",
+        "66 m²",
+        "63 m²",
+        "68 m²"
+      ],
+      "solutionVideoId": "fd7a489c-3327-41f2-b037-0b50fee40abd",
+      "correctAnswer": "68 m²"
+    },
+    {
+      "sourceId": "Y7L28-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Find the cost of mowing a lawn 16 m long and 13 m wide at $0.50 per square metre.",
+      "diagram": null,
+      "options": [
+        "$204",
+        "$401",
+        "$201",
+        "$1004",
+        "$104"
+      ],
+      "solutionVideoId": "579ff732-8f70-42b6-be5f-e780cb2bd611",
+      "correctAnswer": "$104"
+    },
+    {
+      "sourceId": "Y7L28-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Find the total area of the figure.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANIAAACiCAIAAAC72QTUAAAC6klEQVR4nO3d0XKaUBRAUW+n///L9MEOzRhqFNGNuNYTafLAmB0OtzGXMU3TCV7rV30CfCLZEZAdAdkRkB2B3/UJ/DVOYz6eThbXB7eL7MZpfE3t4kOOx5AlsOvszpN3nMZ8UJ8R2xg7+S3F4r3d+R+n0/T1wPw9gL3f230/4AB2PWQ5KtkRkB2BXdzbzYuG+cPwZHiBvaxk+SiGLAHZEZAdAdkRWFjJjuFXnzexGltt+T9QvKA/8sP5CEOWgOwIyI6A7AjIjoDsCMiOgOwIyI6A7AjIjoDsCMiOgOwIyI6A7AjIjoDsCMiOgOwIyI6A7AjIjoDsCOxif7u3trh/vC36rpPdoy4Ks5f8LQzZLWnuRrJ7Io9z+R/ZPdd8/TsfKO9MdptZnLAe57JIdgRktw2LibvIjoDsCMhuG4sT1nMi/0d2BGRHQHYEZEdAdgRkR0B2BGRHQHYEZEdAdgRkR0B2BGRHQHYEZEdAdgRkR0B2BGRHQHYEZEdAdgRkR0B2BGRHQHYEZEdAdgRkR0B2BGRHQHYEZEdAdgRkR0B2BJYf7DnGvh6NNU173OB8b6/SU237LRj7/I5eGOM9zvOoNn/9DVkCsiMgOwKyIyA7ArIjIDsCsiMgOwKyIyA7ArIjIDsCsuNRK97/JTsesu49h7JjvTFO696GJztWWmzufPEb49/BItmxxpXr3Pyp88FiebLjbtdn6/ypK1+z/Cc8cN3FNezemzzZcbeLwlYsLAxZArIjIDse9XXCfl9PLM5f2RGQHQHZEZAdAdkRkB0B2RGQHQHZEZAdAdkRkB0B2RGQHQHZEZAdAdkRkB0B2RGQHYG3+TvZj3qc4eF5ciEBQ5aA7AjIjsDbLCney9f1j5vn72S3vYsdkFbvtHpghiwB2b3Ojfv6fgLZvdQt+/p+Atm91C37+n4CS4rtXVzGPrywRbJ7ijm1jx2j18nuWc7BudQtkt32BPcj70AhYCVLQHYEZEdAdgRkR+APvK2RWARww+4AAAAASUVORK5CYII=",
+      "options": [
+        "9360 m²",
+        "39.60 m²",
+        "9063 m²",
+        "3960 m²",
+        "92 m²"
+      ],
+      "solutionVideoId": "1ec6860f-ac58-46c8-97b4-ef98385a0fe6",
+      "correctAnswer": "92 m²"
+    },
+    {
+      "sourceId": "Y7L28-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Find the area of the figure, which consists of a rectangle and a semicircle.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIoAAACuCAIAAABm2AITAAADHklEQVR4nO3d3XKbMBQA4aNM3/+VyQWpQggBmR95Je135bHrKWbRAbczJk3TFKL6ePcGaI950MyDZh4086D9q/0XpvT1YHnFWP7kYOrmSel7X+fH5U+Op+5wO72X55WU11N+sP9S+xjDrfCN0/T19vnBanltvtS46nlOj6z8h3+/a+elxnnlhlY3T18nhgrqDrd8hoifE+nwyVG7Jv/FmsxzD9rGcEujTpIlyFDZPvdANu5dOAeoww3NPGjmQTMPmnnQzINmHjTzoJkHzTxo5kEzD5p50MyDZh4086CZB808aOZBMw+aedDMg2YeNPOgmQfNPGjmQTMPmnnQzINmHjTzoJkHzTxo5kEzD5p50MyDZh4086CZB808aOZBMw+aedDMg2YeNPOgmQfNPGjmQav+I/1NW91Y4Pn72pin2Or3X6vc18bhVubcvr58XxvzPCzfvGZ5F5vDl/4zT4ErY+rafW3McyRPodU4qsJLgyOrq7K6v49vnrOq3Ndm4wYxKY1+1xjOHvDcg2YeNPOgmQfNPGjmQTMPmnnQzINmHjTzoJkHzTxo5kEzD5p50MyDZh4086CZB808aOZBMw+aedDMg2YeNPOgmQfNPGjmQTMPmnnQzINmHjTzoJkHzTxo5kEzD5p50MyDZh4086CZB808aOZBMw+aedDMg2YeNPOgmQfNPGjmQTPPGudXksM8cBt5pmlKde8UoL+4etDMg2aeH1DXBWEeuO08Xh1AuHq+0SZbmAfuzzzON4K91TNUIeBkC4cb3EGeQRYQc+mEqwfuOE/3Cwi7dKJw9XRfCKt0uPVaiLx0YvBzD7xNvJSnswXEbxOvrp7OCvG9PNz6KNTE0olz557WC7XSJk5fGrTy8X5rqE1cuXJrcQG11Sau5GluxDXXJi5+72moUIttIuKGjZ4LYT88fPP23XZMMQ9P5laVu3PrUccpamNOu//gIhywhG24xSMf441Hbh+LJnvwKKu5p/IFZDdhZo8Pgad3XGfLZaXejL6x0/LLVq9hZm84hV7/Jtt3kqVOrnB6NfR/ZvOZB808aOZBMw/aJ42RKV48LiTmAAAAAElFTkSuQmCC",
+      "options": [
+        "553251 mm²",
+        "532515 mm²",
+        "132555 mm²",
+        "125535 mm²",
+        "155325 mm²"
+      ],
+      "solutionVideoId": "6b1ca13a-7bbf-489e-9db0-7e7b836d3587",
+      "correctAnswer": "155325 mm²"
+    },
+    {
+      "sourceId": "Y7L28-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Find the area of the figure, which consists of a rectangle and a semicircle.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJIAAACuCAIAAABSocMPAAADSElEQVR4nO3dyW7bMAAAUTLo//+yclBAqNoXLhpx3qEw3ABJO6VoWyUZh2EIovlp/QPoDrMhmQ3JbEhmQ/pX7TvFGKt9r+ZKvz6vly2U/8O8RIV/oF4kkcyGZDYksyGZDclsSGZDMhuS2ZDMhmQ2JLMhncqWPhqNMfT0Of57HWebNhuGMAyWa+/gxs2YaqtTen75NX3comnm/tyWBl8qND4wWAV72cYBNP1VL7GXbTqYHEOvcuE/JaQJLIWczm2q6VS22ey1fD78P7FZsTTfbiOZDclsSGZDMhuS2ZDMhmQ2JLMhmQ3JbEhmQzIbktmQzIZkNiSzIRXcKWG2YUAn2yTUkTnbNJWdysmZLcZoqjryZBsHmc2qyZPNYJVleCXZ1WZaL/E0m/NZE75vQ3qUzaHWiqMN6cn6NodaM442JLMh3czmFbItRxuS2ZDMhmQ2JLMhmQ3JbEhmQzIb0s1swzB4U7shRxuS2ZDuZ/M62ZCjDelRNgdcK442pKfZHHBNZBht3uauL89F0gG3ZXrgxfLwi9vHYeTJ5qVy1ezAi9lV6clxGNnWt6VyXjOTS38Tl87CyLkscQxmvJlxVF39mjHe1ljMv3Z7Gm/1t7pyptkNpZbcLwt1OPkVahaK7pSgsDZjpZazlyqXzsIwW0E7p10sn7l0FoYfbiGZDclsSGZDMhuS2ZDMhmQ2JLMhmQ3JbEhmQzIbktmQzIZkNiSzIZkNyWxIZkMyG5LZkMyGZDYksyGZDclsSGZDMhuS2ZBWsq0u358+c3t9v3JZybZcUDVrdnt9v3I5Xpa4s/A7XFzfr1weHrv3N/JSoZ0FkMroIFtabhyCV8UXObhIpnFTbtG/bljJNlvQP/Nkfb9yWcm2VevkY6e3Cny7jWQ2JLMhmQ3JbEhmQzIbktmQzIZkNiSzIZkNyWxIZkMyG5LZkMyGZDYksyGZDclsSGZDMhuS2ZDMhmQ2JLMhmQ3JbEhmQ6p6pGyHZzgXEjs8wvwDvEgimQ3JbEhmQzIbktmQqr5vy2h1f6/phinfRs223J5o+eDDqNnO+PDue+y5bWdgfXv3PXa2boGz9TCHbfnO3Dbbem86n32vrncAkMAXyZ6ZDclsSGZDMhvSLxIgDGLbhYaKAAAAAElFTkSuQmCC",
+      "options": [
+        "15305.25 cm²",
+        "13550.25 cm²",
+        "15503.25 cm²",
+        "15530.25 cm²",
+        "15053.25 cm²"
+      ],
+      "solutionVideoId": "b923577b-3f85-4851-9973-2b1ad4963afd",
+      "correctAnswer": "15053.25 cm²"
+    },
+    {
+      "sourceId": "Y7L28-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Find the area of the figure, which consists of a rectangle and a triangle.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIEAAAC0CAIAAAA8ddgZAAAD4UlEQVR4nO3dW3KbMBhAYdHpXrumrJY+EDO2kTEXSedHnDN9SN0mNnwWyDdlGMcxGdof+gaYBgHSgE8DPg34UIN/w8vXz3+9U5zBG8DPmH7GezJABtNOt5RS3PPBdGiah8X0xXxJXwcuwuDrIJgPTdnv6m4MNTdY3qNXet7X89d9AaSU/ra+wuc9uHFA9F5zg2zzjGja429/7b3B503xos6L7pQGfBrwZc7Jw9DPw59dUafG/Lzohidq8J7nsYhPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTg04BPAz4N+DTgi7G2ZpyWa97OiwunWmt9ZtbWHIY7LriZ2erl6s511rz1WPShhksMa3CoosvSa5BrfRCUXpZegxMVWpZegxMV+j0Yzk0XLQ8mlZeld276G7jVHov4NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NODTgE8DPg34NPjSMJRZxHQlDfgyBjdc3JQtY9Bg9EXr0wKzbXZFfhzciuHrCr+190b+fHAfhnWA6Z9q742P5+Q7MGxf47rqOXJtXtQ3w0aABjOUL3PTXhlCrW3//fFBfwyhANLGx2g9MewFCPQ4uQ+GaCNgasdzFVdnOAbAn5Pfui5DzBEwtfs5uysyRAZIx543vRbDSYBA5+S3rsIQfARMHX/9ID7DJQBS9vej7fv+qNtZ/obN97dxceG56zn7OlrM0VAFYHz8GRYXntsBBV7LjMZQFuB302oO9TKvJ8dhqHtsHB73/fX/8DxQ0tMlQ37EFHtNPwJD9ZPT+pFnPjQtL0xreCXfV8EyVAI48jPH3Neff0zh97ZQDNVHwK5t2rkDyv/+5Imh5YS1xdWNubnp+Do3HQ9OVWvd+mYMta+owYbUep9dm4NS2EeIu6r4XsfaDH0ApNrvN63H0Awg3Gs4B6rB0M0ImGrxvuuyDO0nXbWvotF730sxdDYCptp9/uA8Q5cAqfFnQM4wUAA9nJPfOsbQ6wiYAj4LtZehb4BEfR5tOwMO0M+8aNkWBhygTeTnMtcZbgKQ8M/GfmKIA9DhvGjZkiEOQJt4g/TKEAfg+Z5R9wngIBucHtsZ5/akxx2i+stEobb5noU4Ft08Dfg04NOATwO+/x0CrEo0VtV1AAAAAElFTkSuQmCC",
+      "options": [
+        "4300 cm²",
+        "4003 cm²",
+        "3000 cm²",
+        "3004 cm²",
+        "3400 cm²"
+      ],
+      "solutionVideoId": "42a21639-b031-4fd3-a6e2-9be17c42aff3",
+      "correctAnswer": "3400 cm²"
+    },
+    {
+      "sourceId": "Y7L28-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Find the area of the figure, which consists of a trapezium and a semicircle.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACWCAIAAABmcTL4AAAE90lEQVR4nO3dW3LqMBBFUelWZkTmP4IwJt8PVTnGMbKR1A+196p8UIYkQA6HtgwhL8uSgIj+WV8BQArhRliEG2ERboRFuBHWl/UVCCvntC5E5fxy1naBaj2LVavhCLeIXZrTm+zuHgDkeyzGEhHE1APCrSfng0b/e5m0Kf7Ty6OCcCspU8eyXMp3udh6Am0It5Lrg8p6SWabToRbAzE1Qbg1MFqYYClQxLpfWDp7OzpvW/zddgyRo77kNeewNw0XxRxLSLaQPNWAFTDcJFvOsiwT5TtauEm2tInyHSoKs9zpYTgPT6hwF5S3ginu5GhjSZrqeROiAoYb0qao7RQ13JS3qCmSnaKGO83zB4CcsOEGCDfCItwIq+tVgQ73mtmPVOYtAFvt4TaP0eEV8Hxfx2OegbrG6i2dXW6bZp629yY59sDhs/eq980KJeLSN2/NtNv7EQ61hHuXZrl8k2n/dNqtTUu4/96S4bdQf+BBPMOWAscme1kWkj0Lty928PUGYQobAzk6iENhz8tnebtobgobEuybm8KOwWF5G4fb7SoSArAMN8kOxlt528zcDNlQYNPcDNlRuSpvg3D7ufGITTvczNnh+Slv1XCTbGiyX+dGPE7KWy/c1DaUKYWbZN+Nh/LWCDfJhglmbkgxL2/xcFPbsEJzQ5BtecuGm9qGIZobsgzLWzDc1DZs0dwQZ1XeUuGmtmGO5oYGk/IWCTe1DQ9obijRL2/CjbAIN/Qol/f4cDNwwwmaG6o0y5twIyzCDW1q5T043Azc8KMW7uczpZxfvoARdMq7WrQ5P39ezn08dufvv53mxkUKUak298/y+KatIUKhvM//y+tLvmllzIOxBJZEA8NYgrBOmnu/5aynaW58Si4z1ZmbmGJmHKFEWAfhPjh2k3PK+flMz6f+NURwcmuCB2PJ43u/SFLfDvjEWAJ7QuVNuBHWwVjybnmbmQRySnmPXRPs+nGsc2Og4eFhLIEXwyfvk6XA/Wn16wc0O3oi2Lxearv89/jOp4ff320ELhqYH8YShEW44cvAyfZkKXB/esjvBFQMXgqsbwcuGhIhxhKERbjh0ZDJWyTcrHbDA5obTvVXJOFGWFLhZjJBv84U0dwISzDclDf69aSI5kZYsuGmvNGvOUU0N8ISDzfljX5tKdJobvINE0pjCflGp4YI6c3c5BvK2KHEND7tR9VwU97QpN3c5Bs9PsqPwVjCO9Cgw2bmprzR7Hp524Sb4QQKzFZLyDeaXQyP5VIg+YYo43Xukm8ijk9daUb7gzjLslDhkGAf7oJ841OnmfES7sSIgtEchTttRhQijivq5V39eGwj5RBmudIczkSzj5v73QNleNfS4riiUt4fh/vwZ8n9z2IijmaNoSxpXgOnMzwo/zpM5PjjmZqDYjgT0+LYOf4QBFoQUflaCgQGItwIi3BjYtMcfh+Lnc47qB+hjBluPivwPkYexPGPZKPw+NqSHuVBzEyCFC/cieOX93OXsYQ3PdxNZQqNFu5Evu+kvn8VMNyJfN/D6coBCwuurY/Q7V/pcGNl+20F3KEMI+ffmK6nDzdWTt9ZzLEkBgLaiXBPoK2Jy5Syzio33Ach3N71zBjle3P+PXErhNu1zul5/d57TjiE2y/2CzsRboTFUqBr2ym5tPh2dN72+rvtd8ZBHITFWIKwCDfCItwIi3AjLMKNsP4DBF+wTrHAhLMAAAAASUVORK5CYII=",
+      "options": [
+        "34215 m²",
+        "16251 m²",
+        "24521 m²",
+        "34152 m²",
+        "16512 m²"
+      ],
+      "solutionVideoId": "e4fe5457-d8ac-4215-8fc8-e9b777f142d2",
+      "correctAnswer": "16512 m²"
+    },
+    {
+      "sourceId": "Y7L28-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Find the cost of painting an area 15 m by 25 m at $3.15 per square metre.",
+      "diagram": null,
+      "options": [
+        "$8111.25",
+        "$1811.25",
+        "$1185.25",
+        "$1118.25",
+        "$1181.25"
+      ],
+      "solutionVideoId": "406e6d7e-f06b-4352-aabe-6eb92f41c61a",
+      "correctAnswer": "$1181.25"
+    },
+    {
+      "sourceId": "Y7L28-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A gardener sprays a rectangular area 240 m long and 60 m wide. One litre of herbicide covers 12 m² and costs $0.60. Find the total cost.",
+      "diagram": null,
+      "options": [
+        "$270",
+        "$702",
+        "$207",
+        "$700",
+        "$720"
+      ],
+      "solutionVideoId": "6de493ba-113d-401d-bbb8-ad33596c8bc0",
+      "correctAnswer": "$720"
+    },
+    {
+      "sourceId": "Y7L28-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A factory needs 25,000 closed cylindrical aluminium cans, each 150 mm high with a base diameter of 60 mm. Aluminium comes in rolls 1.5 m wide and 200 m long. Each roll costs $550. Ignoring waste, find (i) the number of whole rolls required and (ii) the total cost.",
+      "diagram": "data:image/png;base64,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QMghAIQcAkDIIQCEHAJAyCEAhBwCQMghAIQcAkDIIQCEHAJAyCEAhBwCQMghAIQcAkDIIQCEHAJAyCEAhBwCQMghAIQcAkDIIQCEHAJAyCEAhBwCQMghAIQcAkDIIQCEHAJAyCEARK85/Pzzz9esWXPbbbedccYZw4YNS6VSf/jDH3rd+Nprr031ZuzYsT1X7urqevTRR88999yRI0fW19efd955f/3rXwv7ZgCgf4b3XHTbbbf98Y9/LOyP6erquvbaax977LHMkg0bNmzYsGH9+vWPPvpoYX8WAOSrl9nht771rR/84AeLFy/etGnTxRdffNiXWLZsWdc3vfvuu1nrPPbYY4899tjw4cMffPDBTz75ZN++fb/97W+HDRu2ZMmSv//974V5KwDQX73MDhcvXpz576qqwlxcvPfeeyNiwYIF8+bNSy+ZP3/+vn37fvOb39x7770/+tGPCvJTAKB/huJWmjfeeOPNN9+sqqq68cYbuy//+c9/nkqltm/f/tZbb/X9CqlUavjw4V1dXX/6059OP/30urq60aNHz5o1a8+ePRHR3t7+y1/+csKECbW1tY2NjfPnz+/o6Cjg5gAkX1efLrnkkoh46KGHev3uNddcExFNTU0NDQ3V1dVjx46dOXPmv//976zV0qdDm5qaer7CxIkTI+Kf//xn37sREcOGDfvJT36StfPjx4//6KOPzjzzzKzlzc3NBdy8j73KZQwBKBF9HLcLMDvcvn37hx9+ePDgwXfffXfFihXnn39+99OtEbF79+6I+O53v9tz25NOOiki/vOf/xz2p/zvf//7y1/+8qtf/WrXrl2fffbZqlWrjj322J07d55xxhm7du169NFH9+zZs2/fvkceeWTYsGGPP/741q1bC7g5AMk2oByOGTNm0aJFmzdv3r9//wcffPDMM8+cd955XV1dd9xxxzPPPJNZ7cCBAxExcuTInq9QX18fEZ999lkuP27hwoULFy486aSTRowY8cMf/vDWW2+NiLfffvtvf/vb9ddfP2bMmG9/+9s//elPr7jiioh47rnnCrs5AAk2oBzee++9v/jFL84444z6+vrRo0dfcsklL7744qWXXhrfvB+n+/x0INLnZjMmT54cEaNGjUr/xKzl77//fmE3ByDBCnwrTVVV1Z133hkRL730UqaC6Xlhr1PA1tbWOMTEsecrH3/88d2XjBgxIiK+853vZK2ZXt7Z2VnAzQFItsLfWZoOzBdffJHpX3rJrl27eq6cvqzYs0k9pVKpvJYXdnMAkq3wOXz77bcjYvjw4elpVvz/6cfXX3/9448/7r7mf//73x07dkTE6aefXvDdAIDcFTiHX331VfoT9+edd17mI/ynnHLKhAkTvvrqq4ceeqj7yr///e+7urqamprGjx9f2N0AgLz0P4dr1qy5/PLL//GPf7zxxhttbW179+5du3bt1KlTn3766YhI37eZkb6guGjRot/97neffvrpJ5988sADD9x3330RcccddwzsLQDAQPXykLZnn30261GlN954Y/qBMjU1NZkntnzxxRerVq1atWpV1uZVVVW//vWvL7/88u4Lr7nmmn/961/Lli2bN29e5jltEXHdddf9+Mc/LsQbAYD+6yWHObr00kufeeaZFStWbNq06e233/7yyy8bGxu///3v33DDDWeddVbWyqlUaunSpVOnTv3zn//8+uuvp1Kp733vez/72c+uvfbaAe0+ABRCqlAfCqxAmbtSjSFAWejjuD0Uj/AGgBInhwAghwAghwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABByCAARMbzYO5AEqVSq2LsAwICYHQKAHAJARKqrq6vY+wAARWZ2CAByCAByCAAhhwAQcggAIYcAEHIIACGHABByCAAhhwAQcggAIYcAEHIIACGHABARw4u9A0BypFKp3Ff22+UoKX7fIdBPecUvFw5HFJEcAnkoeAIPxaGJISaHwOHlWMG8jieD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",
+      "options": [
+        "(i) 4 rolls  (ii) $1550",
+        "(i) 3 rolls  (ii) $1250",
+        "(i) 4 rolls  (ii) $1650",
+        "(i) 3 rolls  (ii) $1550",
+        "(i) 3 rolls  (ii) $1650"
+      ],
+      "solutionVideoId": "f2567eac-e2e5-4ad5-987e-0b37e0b5fa5b",
+      "correctAnswer": "(i) 3 rolls  (ii) $1650"
+    },
+    {
+      "sourceId": "Y7L28-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A house measures 25 m by 12 m. What fraction of a block measuring 18 m by 40 m will the house occupy?",
+      "diagram": null,
+      "options": [
+        "3/12",
+        "4/12",
+        "7/12",
+        "1/2",
+        "5/12"
+      ],
+      "solutionVideoId": "80df2952-dcb8-4cba-a175-9a6b9edccbcf",
+      "correctAnswer": "5/12"
+    },
+    {
+      "sourceId": "Y7L28-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Find the total surface area of the triangular prism. The sloping edge is √370 m. Give your answer to two decimal places. Keep the full calculator value until the final step.",
+      "diagram": "data:image/png;base64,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",
+      "options": [
+        "309 m²",
+        "390 m²",
+        "429 m²",
+        "903 m²",
+        "424.41 m²"
+      ],
+      "solutionVideoId": "d0d8b43a-7ba2-48c3-be0e-26da53896405",
+      "correctAnswer": "424.41 m²"
+    }
+  ]
+}
