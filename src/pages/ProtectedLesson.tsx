@@ -328,6 +328,12 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
                 </a>
               </header>
             ) : <h1 className="text-2xl font-bold text-[#1560B0]">{lessonTitle}</h1>}
+            {lesson.data.navigationNextLesson && (
+              <a className="mt-4 inline-block font-semibold text-[#1560B0] underline"
+                href={`/student/lesson?enrollmentId=${enrollmentId}&lessonId=${lesson.data.navigationNextLesson.id}`}>
+                Next lesson: {lesson.data.navigationNextLesson.title || "Continue"}
+              </a>
+            )}
             {isEquivalentFractions && <EquivalentFractionsTeaching />}
             {lesson.data.bunnyLibraryId && lesson.data.bunnyLibraryId > 0 && videoId && /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/.test(videoId)
               ? <Video url={`https://iframe.mediadelivery.net/embed/${lesson.data.bunnyLibraryId}/${videoId}?autoplay=false&loop=false&muted=false&preload=false&responsive=true`} title={lesson.data.title || "Lesson video"} />

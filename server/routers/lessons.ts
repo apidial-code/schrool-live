@@ -87,7 +87,8 @@ const foundationLength = 7;
 async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
   studentId: number, access: Awaited<ReturnType<typeof requireCourseAccess>>) {
   const isYear56 = access.yearLevel === "year5-6";
-  const standard = isYear56 && access.tier === "standard";
+  const isYear7Standard = access.yearLevel === "year7" && access.tier === "standard";
+  const standard = (isYear56 && access.tier === "standard") || isYear7Standard;
   const tutorGuided = isYear56 && access.tier === "elite";
   const rows: CourseLesson[] = await db.select({
     id: lessons.id, title: lessons.title, orderIndex: lessons.orderIndex,
@@ -95,7 +96,7 @@ async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
     .orderBy(asc(lessons.orderIndex), asc(lessons.id));
   const course = rows.filter(lesson => !isYear56 ||
     lesson.title?.trim().toLowerCase() !== "access verification");
-  const passed: { lessonId: number; difficulty: string }[] = isYear56 && course.length
+  const passed: { lessonId: number; difficulty: string }[] = (isYear56 || isYear7Standard) && course.length
     ? await db.selectDistinct({
       lessonId: lessonAttempts.lessonId, difficulty: lessonAttempts.difficulty,
     }).from(lessonAttempts).where(and(
@@ -109,7 +110,7 @@ async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
   return course.map((lesson, index) => {
     const completed = difficulty.options.every(level => passed.some(attempt =>
       attempt.lessonId === lesson.id && attempt.difficulty === level));
-    const unlocked = tutorGuided ? previousApproved : !standard || previousLessonsComplete;
+    const unlocked = tutorGuided ? previousApproved : !standard || isYear7Standard || previousLessonsComplete;
     previousApproved &&= approved.has(lesson.id);
     if (index < foundationLength) previousLessonsComplete &&= completed;
     return { ...lesson, completed, unlocked, standard, tutorGuided, tutorApproved:approved.has(lesson.id) };
@@ -206,7 +207,10 @@ export const lessonsRouter = router({
     }));
   }),
   getById: lessonProcedure.query(async ({ ctx }) => {
-    if (!ctx.guidedPractice) return { ...ctx.lesson, practice: null };
+    const navigationNextLesson = ctx.access.yearLevel === "year7" && ctx.access.tier === "standard" && ctx.following?.unlocked
+      ? { id: ctx.following.id, title: ctx.following.title }
+      : null;
+    if (!ctx.guidedPractice) return { ...ctx.lesson, practice: null, navigationNextLesson };
         const tasks: Pick<
       typeof lessonQuestions.$inferSelect,
       "sourceId" | "difficulty" | "orderIndex" | "questionText" | "solutionVideoId"
@@ -222,6 +226,7 @@ export const lessonsRouter = router({
     if (!libraryId || tasks.length !== 30) unavailable("Construction practice is unavailable.");
     return {
       ...ctx.lesson,
+      navigationNextLesson,
       practice: tasks.map(({ solutionVideoId, ...task }) => ({
         ...task,
         solutionUrl: `https://iframe.mediadelivery.net/embed/${libraryId}/${guid.parse(solutionVideoId)}?autoplay=false&muted=false&preload=false&responsive=true`,
