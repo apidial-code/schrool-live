@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 1,
+  "title": "Percentage Increase and Decrease",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "f790d210-4c3a-40fe-89d2-7e16473e595c",
+  "questions": [
+    {
+      "sourceId": "Y8L1-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Increase 80 by 10%.",
+      "diagram": null,
+      "options": [
+        "8",
+        "72",
+        "81",
+        "90",
+        "88"
+      ],
+      "solutionVideoId": "88201872-4959-4f46-8c3a-499a1e9721b6",
+      "correctAnswer": "88"
+    },
+    {
+      "sourceId": "Y8L1-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Decrease 60 by 10%.",
+      "diagram": null,
+      "options": [
+        "6",
+        "50",
+        "66",
+        "59",
+        "54"
+      ],
+      "solutionVideoId": "417af9ca-c51b-41db-97e4-9a23db398180",
+      "correctAnswer": "54"
+    },
+    {
+      "sourceId": "Y8L1-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Increase 40 by 25%.",
+      "diagram": null,
+      "options": [
+        "10",
+        "30",
+        "45",
+        "65",
+        "50"
+      ],
+      "solutionVideoId": "091dd3cb-9758-4f9d-81d1-4ead8ebbf9cd",
+      "correctAnswer": "50"
+    },
+    {
+      "sourceId": "Y8L1-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Decrease 100 by 20%.",
+      "diagram": null,
+      "options": [
+        "20",
+        "120",
+        "90",
+        "75",
+        "80"
+      ],
+      "solutionVideoId": "9b05ab7f-6a1a-4acb-bf43-588ae626aaae",
+      "correctAnswer": "80"
+    },
+    {
+      "sourceId": "Y8L1-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Increase 200 by 5%.",
+      "diagram": null,
+      "options": [
+        "10",
+        "195",
+        "205",
+        "220",
+        "210"
+      ],
+      "solutionVideoId": "fa5ea688-ba87-4900-9760-b37d2f2d5c5e",
+      "correctAnswer": "210"
+    },
+    {
+      "sourceId": "Y8L1-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A shirt costs $50 before a 30% discount. What is its sale price?",
+      "diagram": null,
+      "options": [
+        "$15",
+        "$20",
+        "$30",
+        "$65",
+        "$35"
+      ],
+      "solutionVideoId": "f6e7c88a-28e8-49c5-aadc-3d2ad768c46c",
+      "correctAnswer": "$35"
+    },
+    {
+      "sourceId": "Y8L1-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A quantity of 150 is increased by 20%. What is the amount of the increase?",
+      "diagram": null,
+      "options": [
+        "170",
+        "180",
+        "20",
+        "120",
+        "30"
+      ],
+      "solutionVideoId": "69761850-832a-4ec9-94ec-4b80a1c2559c",
+      "correctAnswer": "30"
+    },
+    {
+      "sourceId": "Y8L1-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A quantity of 240 is decreased by 25%. What amount is removed?",
+      "diagram": null,
+      "options": [
+        "180",
+        "215",
+        "25",
+        "80",
+        "60"
+      ],
+      "solutionVideoId": "1ce9880a-b51e-40d9-8a30-120db1869d54",
+      "correctAnswer": "60"
+    },
+    {
+      "sourceId": "Y8L1-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which decimal multiplier gives an increase of 12%?",
+      "diagram": null,
+      "options": [
+        "0.12",
+        "0.88",
+        "1.20",
+        "12",
+        "1.12"
+      ],
+      "solutionVideoId": "f59580a5-562a-459d-a5dd-8f9b4e0efc02",
+      "correctAnswer": "1.12"
+    },
+    {
+      "sourceId": "Y8L1-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Which decimal multiplier gives a decrease of 35%?",
+      "diagram": null,
+      "options": [
+        "0.35",
+        "1.35",
+        "0.75",
+        "3.5",
+        "0.65"
+      ],
+      "solutionVideoId": "0eac1f21-8bd0-4e15-b256-dc023731eace",
+      "correctAnswer": "0.65"
+    },
+    {
+      "sourceId": "Y8L1-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Increase $160 by 12.5%.",
+      "diagram": null,
+      "options": [
+        "$20",
+        "$140",
+        "$172.50",
+        "$200",
+        "$180"
+      ],
+      "solutionVideoId": "09fdccbd-a936-4fc1-b817-5c2c8173c69e",
+      "correctAnswer": "$180"
+    },
+    {
+      "sourceId": "Y8L1-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A $240 item is reduced by 15%. What is its new price?",
+      "diagram": null,
+      "options": [
+        "$36",
+        "$225",
+        "$216",
+        "$276",
+        "$204"
+      ],
+      "solutionVideoId": "cc5f7856-40f2-4984-933f-2a4f5dbca695",
+      "correctAnswer": "$204"
+    },
+    {
+      "sourceId": "Y8L1-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A value rises from 80 to 100. What is the percentage increase?",
+      "diagram": null,
+      "options": [
+        "20%",
+        "80%",
+        "125%",
+        "10%",
+        "25%"
+      ],
+      "solutionVideoId": "3d8a0856-57b6-4a6a-b832-aece7ea23c5b",
+      "correctAnswer": "25%"
+    },
+    {
+      "sourceId": "Y8L1-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A value falls from 150 to 120. What is the percentage decrease?",
+      "diagram": null,
+      "options": [
+        "25%",
+        "30%",
+        "80%",
+        "15%",
+        "20%"
+      ],
+      "solutionVideoId": "5a0302a5-d5cb-43e1-84c7-d5a56f8a9344",
+      "correctAnswer": "20%"
+    },
+    {
+      "sourceId": "Y8L1-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A container holds 2.4 litres. Its contents increase by 15%. What is the new volume?",
+      "diagram": null,
+      "options": [
+        "0.36 L",
+        "2.55 L",
+        "2.04 L",
+        "3.60 L",
+        "2.76 L"
+      ],
+      "solutionVideoId": "25ab93a3-d9ff-4b84-9e82-e7dd2b0de6ac",
+      "correctAnswer": "2.76 L"
+    },
+    {
+      "sourceId": "Y8L1-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Decrease 48 by 37.5%.",
+      "diagram": null,
+      "options": [
+        "18",
+        "36",
+        "42",
+        "66",
+        "30"
+      ],
+      "solutionVideoId": "0224abac-7223-4dff-88fc-9b9201d90ef6",
+      "correctAnswer": "30"
+    },
+    {
+      "sourceId": "Y8L1-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "After a 15% increase, a price is $575. What was the original price?",
+      "diagram": null,
+      "options": [
+        "$488.75",
+        "$560",
+        "$590",
+        "$661.25",
+        "$500"
+      ],
+      "solutionVideoId": "6bf6859b-b650-4e87-8cb2-37718fdc2c3c",
+      "correctAnswer": "$500"
+    },
+    {
+      "sourceId": "Y8L1-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "After a 20% discount, an item costs $72. What was its original price?",
+      "diagram": null,
+      "options": [
+        "$57.60",
+        "$86.40",
+        "$80",
+        "$92",
+        "$90"
+      ],
+      "solutionVideoId": "7d2fb5e5-70bd-4f16-82c4-3b5bc9903d4e",
+      "correctAnswer": "$90"
+    },
+    {
+      "sourceId": "Y8L1-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A $90 fee increases by 8%. What is the new fee?",
+      "diagram": null,
+      "options": [
+        "$7.20",
+        "$82.80",
+        "$98.00",
+        "$90.80",
+        "$97.20"
+      ],
+      "solutionVideoId": "06ac3112-db46-4e5a-a25b-da13d8560d59",
+      "correctAnswer": "$97.20"
+    },
+    {
+      "sourceId": "Y8L1-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A $399 item is discounted by 12%. What is its sale price?",
+      "diagram": null,
+      "options": [
+        "$47.88",
+        "$387.00",
+        "$359.10",
+        "$446.88",
+        "$351.12"
+      ],
+      "solutionVideoId": "df32b0b4-4a0d-409a-a3df-80f86132f8d5",
+      "correctAnswer": "$351.12"
+    },
+    {
+      "sourceId": "Y8L1-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A $250 price rises by 20%, then the new price falls by 20%. What is the final price?",
+      "diagram": null,
+      "options": [
+        "$250",
+        "$200",
+        "$260",
+        "$300",
+        "$240"
+      ],
+      "solutionVideoId": "53be296d-4c7c-448b-a927-642006a89446",
+      "correctAnswer": "$240"
+    },
+    {
+      "sourceId": "Y8L1-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A $400 item receives a 10% discount, then a further 10% discount on the reduced price. What is the final price?",
+      "diagram": null,
+      "options": [
+        "$320",
+        "$360",
+        "$380",
+        "$300",
+        "$324"
+      ],
+      "solutionVideoId": "8293c048-d253-408c-88f8-6dcab7004579",
+      "correctAnswer": "$324"
+    },
+    {
+      "sourceId": "Y8L1-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A $500 price falls by 20%, then the reduced price rises by 10%. What is the overall percentage change from $500?",
+      "diagram": null,
+      "options": [
+        "10% decrease",
+        "30% decrease",
+        "12% increase",
+        "8% decrease",
+        "12% decrease"
+      ],
+      "solutionVideoId": "4afe9a01-33e5-4577-982f-153ada2f6619",
+      "correctAnswer": "12% decrease"
+    },
+    {
+      "sourceId": "Y8L1-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "An attendance rate rises from 40% to 50%. What is the percentage increase relative to the original attendance rate?",
+      "diagram": null,
+      "options": [
+        "10%",
+        "20%",
+        "40%",
+        "125%",
+        "25%"
+      ],
+      "solutionVideoId": "eeb0a68a-fea1-4ead-b848-3b87dcd8df84",
+      "correctAnswer": "25%"
+    },
+    {
+      "sourceId": "Y8L1-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A price increases by 10%, then decreases by 20%. The final price is $264. What was the original price?",
+      "diagram": null,
+      "options": [
+        "$240",
+        "$290.40",
+        "$330",
+        "$280",
+        "$300"
+      ],
+      "solutionVideoId": "b1b8c346-7422-407e-ab05-0dd111f1e8f5",
+      "correctAnswer": "$300"
+    },
+    {
+      "sourceId": "Y8L1-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A price falls by 25%. What percentage increase on the reduced price restores the original price? Give your answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "25.00%",
+        "20.00%",
+        "30.00%",
+        "75.00%",
+        "33.33%"
+      ],
+      "solutionVideoId": "fe30806a-0ceb-4a91-896d-33d9af669e14",
+      "correctAnswer": "33.33%"
+    },
+    {
+      "sourceId": "Y8L1-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Offer A is a $200 item discounted by 30%. Offer B is a $180 item discounted by 20%. How much cheaper is the final price of Offer A than Offer B?",
+      "diagram": null,
+      "options": [
+        "$10",
+        "$14",
+        "$20",
+        "$40",
+        "$4"
+      ],
+      "solutionVideoId": "cc8de994-232d-4a6f-9ab7-0a033aece956",
+      "correctAnswer": "$4"
+    },
+    {
+      "sourceId": "Y8L1-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A quantity of 800 increases by 5% in each of two successive months. What is its overall percentage increase?",
+      "diagram": null,
+      "options": [
+        "5%",
+        "10%",
+        "20.5%",
+        "110.25%",
+        "10.25%"
+      ],
+      "solutionVideoId": "31f32a79-3a83-48c4-a1df-357513a40fe1",
+      "correctAnswer": "10.25%"
+    },
+    {
+      "sourceId": "Y8L1-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A $240 price increases by 25%, then is reduced to $255. What percentage decrease was applied to the increased price?",
+      "diagram": null,
+      "options": [
+        "6.25%",
+        "10%",
+        "18.75%",
+        "25%",
+        "15%"
+      ],
+      "solutionVideoId": "53b357bb-a1f4-437a-98af-8d08d54beb3d",
+      "correctAnswer": "15%"
+    },
+    {
+      "sourceId": "Y8L1-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A shop marks a $320 item up by 25%, then discounts the marked price by 15%. By what percentage is the final price above the original $320?",
+      "diagram": null,
+      "options": [
+        "10%",
+        "15%",
+        "21.25%",
+        "25%",
+        "6.25%"
+      ],
+      "solutionVideoId": "356726e7-1808-4c4f-a823-8b987e58ceb1",
+      "correctAnswer": "6.25%"
+    }
+  ]
+}
