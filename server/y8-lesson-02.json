@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 2,
+  "title": "Financial Percentages",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "f98afc06-f2e6-4af2-8a93-c6c257cac11d",
+  "questions": [
+    {
+      "sourceId": "Y8L2-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "What is a 10% discount on a $70 bag?",
+      "diagram": null,
+      "options": [
+        "$7.70",
+        "$63",
+        "$10",
+        "$77",
+        "$7"
+      ],
+      "solutionVideoId": "53f7d9d9-2475-4636-94b0-c6554b4050d6",
+      "correctAnswer": "$7"
+    },
+    {
+      "sourceId": "Y8L2-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A $120 jacket is discounted by 25%. What is its sale price?",
+      "diagram": null,
+      "options": [
+        "$30",
+        "$95",
+        "$100",
+        "$150",
+        "$90"
+      ],
+      "solutionVideoId": "7f13eb52-7fab-4c23-aa58-828a028e1ea6",
+      "correctAnswer": "$90"
+    },
+    {
+      "sourceId": "Y8L2-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A taxable item costs $80 excluding GST. GST is 10%. What is the GST amount?",
+      "diagram": null,
+      "options": [
+        "$88",
+        "$0.80",
+        "$18",
+        "$7.20",
+        "$8"
+      ],
+      "solutionVideoId": "df932bc6-cea5-4e6e-b80f-cab23b5f10f1",
+      "correctAnswer": "$8"
+    },
+    {
+      "sourceId": "Y8L2-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A taxable item costs $150 excluding GST. Add 10% GST. What is the total price?",
+      "diagram": null,
+      "options": [
+        "$15",
+        "$135",
+        "$160",
+        "$151.50",
+        "$165"
+      ],
+      "solutionVideoId": "0b7d5aaa-6641-4107-b32e-12f6eefc8471",
+      "correctAnswer": "$165"
+    },
+    {
+      "sourceId": "Y8L2-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "An item costs a seller $60 and sells for $75. Ignoring other costs and GST, what is the profit?",
+      "diagram": null,
+      "options": [
+        "$135",
+        "$15.75",
+        "$25",
+        "$60",
+        "$15"
+      ],
+      "solutionVideoId": "6d1718d4-7f40-4a5a-bb9e-598f0988504d",
+      "correctAnswer": "$15"
+    },
+    {
+      "sourceId": "Y8L2-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "An item costs a seller $90 and sells for $72. Ignoring other costs and GST, what is the loss?",
+      "diagram": null,
+      "options": [
+        "$162",
+        "$20",
+        "$72",
+        "$9",
+        "$18"
+      ],
+      "solutionVideoId": "342cbf6b-4fa1-4c27-80b0-f9741e69be7b",
+      "correctAnswer": "$18"
+    },
+    {
+      "sourceId": "Y8L2-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A salesperson earns 5% commission on $400 of sales. What commission is earned?",
+      "diagram": null,
+      "options": [
+        "$5",
+        "$80",
+        "$200",
+        "$420",
+        "$20"
+      ],
+      "solutionVideoId": "aa772365-0d32-44ca-8132-eae0f0d0a9f4",
+      "correctAnswer": "$20"
+    },
+    {
+      "sourceId": "Y8L2-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "What simple interest is earned on $500 at 4% per year for one year?",
+      "diagram": null,
+      "options": [
+        "$520",
+        "$40",
+        "$125",
+        "$2",
+        "$20"
+      ],
+      "solutionVideoId": "2ad60ad8-3cde-4f1e-ae03-f09281333524",
+      "correctAnswer": "$20"
+    },
+    {
+      "sourceId": "Y8L2-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A $300 purchase requires a 20% deposit. How much is the deposit?",
+      "diagram": null,
+      "options": [
+        "$240",
+        "$20",
+        "$30",
+        "$360",
+        "$60"
+      ],
+      "solutionVideoId": "e0919da5-80dd-407f-be37-81d1c3866e39",
+      "correctAnswer": "$60"
+    },
+    {
+      "sourceId": "Y8L2-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A shop marks up its $40 cost price by 50%. Ignoring GST and other costs, what is the selling price?",
+      "diagram": null,
+      "options": [
+        "$20",
+        "$50",
+        "$80",
+        "$90",
+        "$60"
+      ],
+      "solutionVideoId": "adfaafaf-d6d7-4419-9b90-9fa457bda42d",
+      "correctAnswer": "$60"
+    },
+    {
+      "sourceId": "Y8L2-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A $240 appliance is discounted by 15%. What is its sale price?",
+      "diagram": null,
+      "options": [
+        "$36",
+        "$225",
+        "$216",
+        "$276",
+        "$204"
+      ],
+      "solutionVideoId": "01672957-9ce3-423b-9168-fb2a60317d9c",
+      "correctAnswer": "$204"
+    },
+    {
+      "sourceId": "Y8L2-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "An item costs $80 and sells for $100. Ignoring other costs and GST, what is the profit as a percentage of cost price?",
+      "diagram": null,
+      "options": [
+        "20%",
+        "80%",
+        "125%",
+        "40%",
+        "25%"
+      ],
+      "solutionVideoId": "952ba834-c354-4064-8755-5c8cb99a9f31",
+      "correctAnswer": "25%"
+    },
+    {
+      "sourceId": "Y8L2-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "An item costs $250 and sells for $200. Ignoring other costs and GST, what is the loss as a percentage of cost price?",
+      "diagram": null,
+      "options": [
+        "25%",
+        "50%",
+        "80%",
+        "10%",
+        "20%"
+      ],
+      "solutionVideoId": "5358dfad-aa66-4f0f-b148-c1c62e0bd7ef",
+      "correctAnswer": "20%"
+    },
+    {
+      "sourceId": "Y8L2-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A taxable item costs $220 including 10% GST. How much GST is included?",
+      "diagram": null,
+      "options": [
+        "$22",
+        "$200",
+        "$24.20",
+        "$2.20",
+        "$20"
+      ],
+      "solutionVideoId": "a7c7a024-7d63-488c-a3ed-731deef80ba6",
+      "correctAnswer": "$20"
+    },
+    {
+      "sourceId": "Y8L2-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A taxable item costs $385 including 10% GST. What is its price excluding GST?",
+      "diagram": null,
+      "options": [
+        "$346.50",
+        "$35",
+        "$423.50",
+        "$375",
+        "$350"
+      ],
+      "solutionVideoId": "e7f76297-a8ec-4569-a794-24e008fbe6d1",
+      "correctAnswer": "$350"
+    },
+    {
+      "sourceId": "Y8L2-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A salesperson earns 2.5% commission on $8,000 of sales. What is the commission?",
+      "diagram": null,
+      "options": [
+        "$20",
+        "$2,000",
+        "$250",
+        "$3,200",
+        "$200"
+      ],
+      "solutionVideoId": "f1b2b590-c9e2-4dab-83a4-07324273baf5",
+      "correctAnswer": "$200"
+    },
+    {
+      "sourceId": "Y8L2-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "What simple interest is earned on $1,200 at 5% per year for 3 years?",
+      "diagram": null,
+      "options": [
+        "$60",
+        "$1,380",
+        "$189.15",
+        "$360",
+        "$180"
+      ],
+      "solutionVideoId": "bc465f0d-5944-4b82-9c67-867b7eb2f507",
+      "correctAnswer": "$180"
+    },
+    {
+      "sourceId": "Y8L2-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "What is the final balance of $2,000 invested at 6% simple interest per year for 9 months? Assume no fees or withdrawals.",
+      "diagram": null,
+      "options": [
+        "$90",
+        "$2,120",
+        "$2,090.90",
+        "$2,900",
+        "$2,090"
+      ],
+      "solutionVideoId": "dcb27c51-dfdf-4d7f-84c5-57f419ece9c1",
+      "correctAnswer": "$2,090"
+    },
+    {
+      "sourceId": "Y8L2-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "After a 20% discount, a bicycle costs $360. What was its original price?",
+      "diagram": null,
+      "options": [
+        "$288",
+        "$432",
+        "$380",
+        "$480",
+        "$450"
+      ],
+      "solutionVideoId": "8345207b-58ba-4f85-b6d9-4514f8b180d5",
+      "correctAnswer": "$450"
+    },
+    {
+      "sourceId": "Y8L2-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A worker receives a $600 base payment plus 4% commission on $5,000 of sales. What is the total payment?",
+      "diagram": null,
+      "options": [
+        "$200",
+        "$624",
+        "$5,600",
+        "$620",
+        "$800"
+      ],
+      "solutionVideoId": "15cb359b-2484-48c6-b2fb-843fa2dcaa68",
+      "correctAnswer": "$800"
+    },
+    {
+      "sourceId": "Y8L2-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A shop marks its $200 cost price up by 40%, then discounts the marked price by 25%. Ignoring GST and other costs, what is the profit as a percentage of cost price?",
+      "diagram": null,
+      "options": [
+        "15%",
+        "10%",
+        "25%",
+        "40%",
+        "5%"
+      ],
+      "solutionVideoId": "1ba0b11e-546d-46dd-83af-982920e530b2",
+      "correctAnswer": "5%"
+    },
+    {
+      "sourceId": "Y8L2-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A taxable item is listed at $500 excluding GST. A 20% discount is applied to that price, then 10% GST is added. What is the final price?",
+      "diagram": null,
+      "options": [
+        "$400",
+        "$450",
+        "$550",
+        "$480",
+        "$440"
+      ],
+      "solutionVideoId": "f7da0092-20c0-432d-a4aa-1276a7fdbd94",
+      "correctAnswer": "$440"
+    },
+    {
+      "sourceId": "Y8L2-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A sale price of $396 includes 10% GST and follows a 10% discount on the original GST exclusive price. What was the original GST exclusive price?",
+      "diagram": null,
+      "options": [
+        "$360",
+        "$435.60",
+        "$440",
+        "$356.40",
+        "$400"
+      ],
+      "solutionVideoId": "03f84092-f720-4e94-9339-7adfd66e1472",
+      "correctAnswer": "$400"
+    },
+    {
+      "sourceId": "Y8L2-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "An investment earns $270 in simple interest at 4.5% per year over 2 years. What was the principal?",
+      "diagram": null,
+      "options": [
+        "$6,000",
+        "$540",
+        "$2,700",
+        "$3,270",
+        "$3,000"
+      ],
+      "solutionVideoId": "b40ec289-5371-45d6-a43d-401ae78404de",
+      "correctAnswer": "$3,000"
+    },
+    {
+      "sourceId": "Y8L2-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "An investment of $2,400 earns $180 in simple interest over 18 months. What is the annual interest rate?",
+      "diagram": null,
+      "options": [
+        "7.5%",
+        "12.5%",
+        "0.05%",
+        "6%",
+        "5%"
+      ],
+      "solutionVideoId": "b115c367-c424-45d3-b6fd-10a469515d08",
+      "correctAnswer": "5%"
+    },
+    {
+      "sourceId": "Y8L2-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A salesperson earns 3% on the first $10,000 of sales and 5% on sales above $10,000. What is the commission on $16,000 of sales?",
+      "diagram": null,
+      "options": [
+        "$800",
+        "$480",
+        "$1,280",
+        "$500",
+        "$600"
+      ],
+      "solutionVideoId": "a41fd9ec-5d2d-4f9c-ae8a-5835eb56adca",
+      "correctAnswer": "$600"
+    },
+    {
+      "sourceId": "Y8L2-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "An item sells for $240. Profit is 25% of the selling price. Ignoring other costs and GST, what was its cost price?",
+      "diagram": null,
+      "options": [
+        "$192",
+        "$60",
+        "$300",
+        "$180.75",
+        "$180"
+      ],
+      "solutionVideoId": "d3e439b3-9962-41b3-8313-f6263e25bfd1",
+      "correctAnswer": "$180"
+    },
+    {
+      "sourceId": "Y8L2-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Two offers apply to the same $300 item. Offer A gives 20% off, then a further 10% off the reduced price. Offer B gives 30% off. How much lower is the final price under Offer B than under Offer A?",
+      "diagram": null,
+      "options": [
+        "$30",
+        "$12",
+        "$90",
+        "$0",
+        "$6"
+      ],
+      "solutionVideoId": "8ce6cc33-e7f7-479d-879f-fbbd6180a2f8",
+      "correctAnswer": "$6"
+    },
+    {
+      "sourceId": "Y8L2-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A $1,800 loan charges 8% simple interest per year for 15 months, plus a single $45 fee. No repayments are made before the end. What total amount is repaid at the end?",
+      "diagram": null,
+      "options": [
+        "$225",
+        "$1,980",
+        "$1,989",
+        "$2,070",
+        "$2,025"
+      ],
+      "solutionVideoId": "e2a50b9c-a4b7-4b20-86eb-366b3c9fe0e1",
+      "correctAnswer": "$2,025"
+    },
+    {
+      "sourceId": "Y8L2-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A shop buys 20 identical items for $25 each. It sells 15 items for $40 each and the other 5 at a 20% discount on $40. Ignoring GST and other costs, what is the total profit as a percentage of total cost?",
+      "diagram": null,
+      "options": [
+        "60%",
+        "32.5%",
+        "50%",
+        "65%",
+        "52%"
+      ],
+      "solutionVideoId": "2fa5cc20-3576-46fc-9c87-bb5c3f26b612",
+      "correctAnswer": "52%"
+    }
+  ]
+}
