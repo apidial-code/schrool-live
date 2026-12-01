@@ -11,11 +11,24 @@ export interface PaymentPart {
   amountCents: number;
 }
 
-export function getYear56Quote(tier: EnrollmentTier, option: PaymentOption) {
+const secondaryCourses = {
+  year7: { name: "Math II Year 7", lessonCount: 28, standardPriceCents: 89700, elitePriceCents: 648700, tutoringWeeks: 32 },
+  year8: { name: "Math III Year 8", lessonCount: null, standardPriceCents: 94700, elitePriceCents: 688700, tutoringWeeks: 39 },
+  year9: { name: "Math IV Year 9", lessonCount: null, standardPriceCents: 99700, elitePriceCents: 698700, tutoringWeeks: 42 },
+} as const;
+
+export type SecondaryCourseKey = keyof typeof secondaryCourses;
+export const enrollmentCourseKeys = ["year5-6", "year7", "year8", "year9"] as const;
+export type EnrollmentCourseKey = typeof enrollmentCourseKeys[number];
+
+export function getEnrollmentQuote(courseKey: EnrollmentCourseKey, tier: EnrollmentTier, option: PaymentOption) {
+  return courseKey === "year5-6" ? getYear56Quote(tier, option) : getSecondaryCourseQuote(courseKey, tier, option);
+}
+
+function getPaymentQuote(basePriceCents: number, tier: EnrollmentTier, option: PaymentOption) {
   if (tier !== "standard" && tier !== "elite") {
     throw new Error("Invalid enrolment product.");
   }
-  const basePriceCents = tier === "standard" ? 74900 : 598700;
   const schedule: PaymentPart[] = [];
   const add = (monthOffset: number, courseAmountCents: number, administrationFeeCents = 0) => {
     schedule.push({ monthOffset, courseAmountCents, administrationFeeCents,
@@ -46,6 +59,23 @@ export function getYear56Quote(tier: EnrollmentTier, option: PaymentOption) {
     throw new Error("This payment option is not available for the selected product.");
   }
   return {
+    basePriceCents,
+    discountCents: option === "full" ? basePriceCents - schedule[0].courseAmountCents : 0,
+    administrationFeeTotalCents: schedule.reduce((total, part) => total + part.administrationFeeCents, 0),
+    totalPayableCents: schedule.reduce((total, part) => total + part.amountCents, 0),
+    dueNowCents: schedule[0].amountCents,
+    schedule,
+  };
+}
+
+function getExtraSessionPolicy(tier: EnrollmentTier) {
+  return tier === "elite"
+      ? "Tutor explains the need through internal parent messaging. Parent agrees to the fee and time. A linked administrator note is recorded. The additional session supplements the regular schedule and is invoiced after completion."
+      : null;
+}
+
+export function getYear56Quote(tier: EnrollmentTier, option: PaymentOption) {
+  return {
     catalogVersion: ENROLLMENT_CATALOG_VERSION,
     courseKey: "year5-6" as const,
     courseName: "Math I Year 5/6",
@@ -62,14 +92,29 @@ export function getYear56Quote(tier: EnrollmentTier, option: PaymentOption) {
     phoneSupport: tier === "standard"
       ? { months: 3, minutesPerWeek: 30, unusedMinutesAccumulate: false }
       : null,
-    extraSessionPolicy: tier === "elite"
-      ? "Tutor explains the need through internal parent messaging. Parent agrees to the fee and time. A linked administrator note is recorded. The additional session supplements the regular schedule and is invoiced after completion."
-      : null,
-    basePriceCents,
-    discountCents: option === "full" ? basePriceCents - schedule[0].courseAmountCents : 0,
-    administrationFeeTotalCents: schedule.reduce((total, part) => total + part.administrationFeeCents, 0),
-    totalPayableCents: schedule.reduce((total, part) => total + part.amountCents, 0),
-    dueNowCents: schedule[0].amountCents,
-    schedule,
+    extraSessionPolicy: getExtraSessionPolicy(tier),
+    ...getPaymentQuote(tier === "standard" ? 74900 : 598700, tier, option),
+  };
+}
+
+export function getSecondaryCourseQuote(courseKey: SecondaryCourseKey, tier: EnrollmentTier, option: PaymentOption) {
+  const course = secondaryCourses[courseKey];
+  const elite = tier === "elite";
+  return {
+    catalogVersion: "Y7-Y9-2026-11-30-v1",
+    courseKey,
+    courseName: course.name,
+    tier,
+    paymentOption: option,
+    currency: "AUD" as const,
+    lessonCount: course.lessonCount,
+    accessMonthsFromEnrolment: elite ? null : 12,
+    tutoringWeeks: elite ? course.tutoringWeeks : 0,
+    weeklySessions: elite ? 2 : 0,
+    includedZoomSessions: elite ? course.tutoringWeeks * 2 : 0,
+    phoneSupport: !elite ? { months: 3, minutesPerWeek: 30, unusedMinutesAccumulate: false } : null,
+    extraSessionPolicy: getExtraSessionPolicy(tier),
+    includedResourcesWeeks: elite ? course.tutoringWeeks + 1 : 0,
+    ...getPaymentQuote(elite ? course.elitePriceCents : course.standardPriceCents, tier, option),
   };
 }

@@ -1,6 +1,8 @@
 import React, { useRef, useState } from "react";
 import { trpc } from "../lib/trpc";
 
+const courseNames = { "year5-6": "Math I Year 5/6", year7: "Math II Year 7", year8: "Math III Year 8", year9: "Math IV Year 9" } as const;
+type CourseKey = keyof typeof courseNames;
 type Tier = "standard" | "elite";
 type PaymentOption = "full" | "deposit50" | "deposit25";
 const field = "mt-2 block w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-slate-900 focus:border-[#1560B0] focus:outline-none focus:ring-2 focus:ring-blue-100";
@@ -274,6 +276,7 @@ function SavedDraftLookup() {
   );
 }
 function EnrolmentForm() {
+  const [courseKey, setCourseKey] = useState<CourseKey>("year5-6");
   const [tier, setTier] = useState<Tier>(() => window.location.pathname === "/enroll/elite" ? "elite" : "standard");
   const [paymentOption, setPaymentOption] = useState<PaymentOption>("full");
   const [review, setReview] = useState(false);
@@ -286,11 +289,11 @@ function EnrolmentForm() {
   const [draftRequestId] = useState(() => crypto.randomUUID());
   const [family, setFamily] = useState({ studentName: "", studentEmail: "", studentAge: "", parentName: "", parentEmail: "", phone: "" });
   const [preferences, setPreferences] = useState({ day1: "", time1: "", day2: "", time2: "", timezone: Intl.DateTimeFormat().resolvedOptions().timeZone || "Australia/Sydney" });
-  const quote = trpc.enrollmentNew.getQuote.useQuery({ courseKey: "year5-6", tier, paymentOption }, {
+  const quote = trpc.enrollmentNew.getQuote.useQuery({ courseKey, tier, paymentOption }, {
     retry: false, staleTime: 0, gcTime: 0, refetchOnWindowFocus: "always",
   });
   const q = quote.data;
-  const quoteReady = !!q && !quote.error && !quote.isFetching && q.tier === tier && q.paymentOption === paymentOption;
+  const quoteReady = !!q && q.courseKey === courseKey && !quote.error && !quote.isFetching && q.tier === tier && q.paymentOption === paymentOption;
   const update = (name: keyof typeof family, value: string) => { setFamily(f => ({ ...f, [name]: value })); setReview(false); setError(""); };
   const preference = (name: keyof typeof preferences, value: string) => { setPreferences(p => ({ ...p, [name]: value })); setReview(false); setError(""); };
   function selectTier(value: Tier) {
@@ -312,7 +315,7 @@ function EnrolmentForm() {
     try {
       await saveDraft.mutateAsync({
         draftRequestId,
-        courseKey: "year5-6",
+        courseKey,
         tier,
         paymentOption,
         family,
@@ -364,7 +367,9 @@ function EnrolmentForm() {
         <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
           <h2 className="text-xl font-semibold">1. Course and package</h2>
           <label className="mt-5 block font-medium" htmlFor="course">Course</label>
-          <select id="course" className={field} value="year5-6" onChange={() => {}}><option value="year5-6">Math I Year 5/6 · 23 lessons</option></select>
+          <select id="course" className={field} value={courseKey} onChange={e => {
+            setCourseKey(e.target.value as CourseKey); setReview(false); setError("");
+          }}>{Object.entries(courseNames).map(([key, name]) => <option key={key} value={key}>{name}</option>)}</select>
           <fieldset className="mt-5"><legend className="font-medium">Package</legend>
             <div className="mt-3 grid gap-4 sm:grid-cols-2">{(["standard", "elite"] as const).map(value =>
               <label key={value} className={`cursor-pointer rounded-lg border p-5 ${tier === value ? "border-[#1560B0] bg-blue-50" : "border-slate-200"}`}>
@@ -377,13 +382,14 @@ function EnrolmentForm() {
           {quoteReady && <div className="mt-5 rounded-lg bg-slate-50 p-5">
             <h3 className="font-semibold">Included in this package</h3>
             {tier === "standard" ? <ul className="mt-3 list-disc space-y-2 pl-5 text-sm">
-              <li>All {q!.lessonCount} lessons, with Easy, Medium and Challenging exercises.</li>
+              <li>All {q!.lessonCount ?? "course"} lessons, with Easy, Medium and Challenging exercises.</li>
               <li>{q!.accessMonthsFromEnrolment} months of access from enrolment for the named student, including revision.</li>
               <li>Up to {q!.phoneSupport?.minutesPerWeek} minutes of phone assistance per week for the first {q!.phoneSupport?.months} months. Unused minutes do not accumulate.</li>
               <li>No five-question submission or tutor-approval requirement.</li>
             </ul> : <><ul className="mt-3 list-disc space-y-2 pl-5 text-sm">
-              <li>{q!.lessonCount} lessons × {q!.sessionsPerLesson} Zoom sessions = <strong>{q!.includedZoomSessions} included sessions</strong>.</li>
-              <li>Normally {q!.weeklySessions} sessions per week, giving {q!.lessonCount} planned teaching weeks. Agreed pauses and scheduling changes can affect the finish date.</li>
+              <li>{q!.lessonCount != null && <>{q!.lessonCount} curriculum lessons. </>}<strong>{q!.includedZoomSessions} included Zoom sessions</strong>.</li>
+              <li>Normally {q!.weeklySessions} sessions per week over {"tutoringWeeks" in q! ? q!.tutoringWeeks : q!.lessonCount} purchased tutoring weeks.</li>
+              {"includedResourcesWeeks" in q! && <li>{q!.includedResourcesWeeks} weeks of included resources access.</li>}
               <li>Five student-created questions with worked answers per lesson, guided and approved by the tutor.</li>
             </ul><p className="mt-4 text-sm leading-relaxed"><strong>Additional sessions: </strong>{q!.extraSessionPolicy} The extra-session fee must be confirmed before the parent agrees.</p></>}
           </div>}

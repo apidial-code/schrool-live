@@ -3,7 +3,7 @@
 export const ENROLLMENT_TERMS_VERSION = "2026-11-04-staging-v1";
 export const ELITE_TERMS_VERSION = "2026-11-20-staging-v2";
 
-export function getEnrollmentTerms(tier: "standard" | "elite") {
+export function getEnrollmentTerms(tier: "standard" | "elite", tutoringWeeks?: number) {
   const sections = [
     {
       title: "Your enrolment package",
@@ -53,7 +53,7 @@ export function getEnrollmentTerms(tier: "standard" | "elite") {
   if (tier === "elite") {
     sections.push({
       title: "Elite teaching and course completion",
-      text: "Your Elite package includes 46 one-hour tutor-assisted Zoom teaching sessions, normally two per week across 23 teaching weeks. " +
+      text: tutoringWeeks ? `Your Elite package includes ${tutoringWeeks} purchased tutoring weeks, normally two one-hour Zoom sessions per week. Included resources access is ${tutoringWeeks + 1} weeks. Your tutor guides weekly progress and confirms the course requirements.` : "Your Elite package includes 46 one-hour tutor-assisted Zoom teaching sessions, normally two per week across 23 teaching weeks. " +
         "Your tutor guides weekly progress and confirms the course requirements. Learning access ends when course completion is confirmed; " +
         "Elite does not include 12 months of continuing course access. Any optional end-of-course discussion is separate from teaching and learning access.",
     });
@@ -84,7 +84,7 @@ export function getEnrollmentTerms(tier: "standard" | "elite") {
   });
 
   return {
-    version: tier === "elite" ? ELITE_TERMS_VERSION : ENROLLMENT_TERMS_VERSION,
+    version: tier === "elite" ? (tutoringWeeks ? "2026-12-01-staging-secondary-elite-v1" : ELITE_TERMS_VERSION) : ENROLLMENT_TERMS_VERSION,
     sections,
   };
 }

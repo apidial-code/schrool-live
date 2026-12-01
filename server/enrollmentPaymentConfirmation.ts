@@ -9,6 +9,7 @@ import { getDb } from "./db.js";
 import { getTestStripe } from "./_core/stripeTest.js";
 import { sendStudentWelcomeEmail, sendAdminEnrollmentEmail } from "./_core/signInEmail.js";
 import { enrollmentSnapshotSchema } from "./enrollmentAgreement.js";
+import { enrollmentCourseKeys } from "./enrollmentCatalog.js";
 
 export async function recordInitialTestPayment(sessionId: string) {
   if (!/^cs_test_[A-Za-z0-9]+$/.test(sessionId)) {
@@ -106,8 +107,10 @@ export async function recordInitialTestPayment(sessionId: string) {
     }
 
     const paidAt = payment.paidAt ?? new Date();
-          if (
-      row.yearLevel === "year5-6" &&
+    if (row.yearLevel !== "year5-6" && (!enrollmentCourseKeys.some(key => key === row.yearLevel) || row.courseId == null)) {
+      throw new Error("The staging enrolment does not identify an available course.");
+    }
+    if (
       (row.tier === "standard" || row.tier === "elite") &&
       row.status === "draft" &&
       row.paymentStatus === "unpaid" &&
@@ -118,10 +121,10 @@ export async function recordInitialTestPayment(sessionId: string) {
         id: courses.id,
         title: courses.title,
       }).from(courses)
-        .where(eq(courses.id, 2))
+        .where(eq(courses.id, row.courseId ?? 2))
         .limit(1);
 
-      if (course?.title !== "Math I Year 5/6") {
+      if (!course || course.title !== snapshot.quote.courseName) {
         throw new Error("The staging course access test record is unavailable.");
       }
 

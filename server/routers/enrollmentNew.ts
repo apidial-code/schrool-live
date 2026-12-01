@@ -5,9 +5,9 @@ import {
 } from "../_core/trpc.js";
 import { enrollmentSnapshotSchema } from "../enrollmentAgreement.js";
 import { getEnrollmentTerms } from "../enrollmentTerms.js";
-import { getYear56Quote } from "../enrollmentCatalog.js";
+import { enrollmentCourseKeys, getEnrollmentQuote } from "../enrollmentCatalog.js";
 import {
-  enrollments, enrollmentPayments, users,
+  courses, enrollments, enrollmentPayments, lessons, users,
 } from "../../drizzle/schema.js";
 import { eq } from "drizzle-orm";
 import {
@@ -631,7 +631,7 @@ export const enrollmentNewRouter = router({
     saveDraft: consultantProcedure
     .input(z.object({
       draftRequestId: z.string().uuid(),
-      courseKey: z.literal("year5-6"),
+      courseKey: z.enum(enrollmentCourseKeys),
       tier: z.enum(["standard", "elite"]),
       paymentOption: z.enum(["full", "deposit50", "deposit25"]),
       family: z.object({
@@ -711,7 +711,7 @@ export const enrollmentNewRouter = router({
       }
 
       // Always calculate prices here. Client-supplied prices are rejected.
-      const quote = getYear56Quote(input.tier, input.paymentOption);
+      const quote = getEnrollmentQuote(input.courseKey, input.tier, input.paymentOption);
       const savedAt = new Date();
 
       const requestFingerprint = createHash("sha256")
@@ -730,7 +730,7 @@ export const enrollmentNewRouter = router({
           input.tier === "elite" ? input.preferences : null,
         zoomScheduleConfirmed: false,
         parentAccepted: false,
-        terms: getEnrollmentTerms(input.tier),
+        terms: getEnrollmentTerms(input.tier, "tutoringWeeks" in quote ? quote.tutoringWeeks : undefined),
       };
 
             const db = await getDb();
@@ -791,6 +791,22 @@ export const enrollmentNewRouter = router({
           };
         }
 
+        let courseId: number | null = null;
+        if (input.courseKey !== "year5-6") {
+          const matching: { id: number }[] = await tx.select({ id: courses.id }).from(courses)
+            .where(eq(courses.title, quote.courseName)).limit(2);
+          if (matching.length !== 1) {
+            throw new TRPCError({ code: "PRECONDITION_FAILED", message: "This course is not yet available for enrolment." });
+          }
+          courseId = matching[0].id;
+          const courseLessons = await tx.select({ orderIndex: lessons.orderIndex }).from(lessons)
+            .where(eq(lessons.courseId, courseId));
+          const positions = new Set(courseLessons.map((lesson: { orderIndex: number | null }) => lesson.orderIndex));
+          if (quote.lessonCount == null || courseLessons.length !== quote.lessonCount ||
+              !Array.from({ length: quote.lessonCount }, (_, index) => index + 1).every(index => positions.has(index))) {
+            throw new TRPCError({ code: "PRECONDITION_FAILED", message: "This course is not yet ready for enrolment." });
+          }
+        }
         // Create a new draft only when this reference has not been saved.
         const [result] = await tx.insert(enrollments).values({
         consultantId: ctx.user.id,
@@ -807,7 +823,7 @@ export const enrollmentNewRouter = router({
         userId: null,
         parentId: null,
         studentId: null,
-        courseId: null,
+        courseId,
         termsVersion: snapshot.terms.version,
         acceptedAt: null,
         acceptanceLinkExpiresAt: null,
@@ -891,7 +907,7 @@ export const enrollmentNewRouter = router({
     }),
     getQuote: consultantProcedure
     .input(z.object({
-      courseKey: z.literal("year5-6"),
+      courseKey: z.enum(enrollmentCourseKeys),
       tier: z.enum(["standard", "elite"]),
       paymentOption: z.enum(["full", "deposit50", "deposit25"]),
     }))
@@ -915,7 +931,7 @@ export const enrollmentNewRouter = router({
         });
       }
 
-      return getYear56Quote(input.tier, input.paymentOption);
+      return getEnrollmentQuote(input.courseKey, input.tier, input.paymentOption);
     }),
   createCheckoutSession: publicProcedure
     .input(z.object({
