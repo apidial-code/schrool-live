@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 3,
+  "title": "Ratio Problems and Sharing in a Ratio",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "1b782371-df45-4401-9afa-01d7e737943d",
+  "questions": [
+    {
+      "sourceId": "Y8L3-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Write the ratio 10 : 15 in its simplest whole-number form.",
+      "diagram": null,
+      "options": [
+        "3 : 2",
+        "1 : 5",
+        "2 : 5",
+        "5 : 3",
+        "2 : 3"
+      ],
+      "solutionVideoId": "f82ad867-81c2-4b7a-a4fe-3adb32c0b989",
+      "correctAnswer": "2 : 3"
+    },
+    {
+      "sourceId": "Y8L3-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "There are 4 cats and 7 dogs at a shelter. What is the ratio of cats to dogs?",
+      "diagram": null,
+      "options": [
+        "7 : 4",
+        "4 : 11",
+        "7 : 11",
+        "3 : 7",
+        "4 : 7"
+      ],
+      "solutionVideoId": "3b7e84c2-326a-4c2e-9a90-2ed7d6a9d09b",
+      "correctAnswer": "4 : 7"
+    },
+    {
+      "sourceId": "Y8L3-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Share 20 counters between Ava and Ben in the ratio 1 : 3. How many counters does Ava receive?",
+      "diagram": null,
+      "options": [
+        "4",
+        "10",
+        "15",
+        "6",
+        "5"
+      ],
+      "solutionVideoId": "f01a96f6-0580-4fc8-9d03-12f98572c44f",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y8L3-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Share 36 stickers between Mia and Noah in the ratio 2 : 7. How many stickers does Noah receive?",
+      "diagram": null,
+      "options": [
+        "8",
+        "18",
+        "21",
+        "30",
+        "28"
+      ],
+      "solutionVideoId": "a48d2987-6cf8-45ff-b11a-353a566fccff",
+      "correctAnswer": "28"
+    },
+    {
+      "sourceId": "Y8L3-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Share $60 between Ali and Beth in the ratio 2 : 3. How much does Ali receive?",
+      "diagram": null,
+      "options": [
+        "$20",
+        "$30",
+        "$36",
+        "$40",
+        "$24"
+      ],
+      "solutionVideoId": "12f86288-5929-41d5-aeee-e73b8486fbee",
+      "correctAnswer": "$24"
+    },
+    {
+      "sourceId": "Y8L3-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "The ratio of red beads to blue beads is 3 : 5. There are 12 red beads. How many blue beads are there?",
+      "diagram": null,
+      "options": [
+        "8",
+        "15",
+        "18",
+        "24",
+        "20"
+      ],
+      "solutionVideoId": "10dc2a87-d0c3-498f-9d81-b5120fd5c7e9",
+      "correctAnswer": "20"
+    },
+    {
+      "sourceId": "Y8L3-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "The ratio of boys to girls in a group is 4 : 7. There are 21 girls. How many boys are there?",
+      "diagram": null,
+      "options": [
+        "7",
+        "16",
+        "18",
+        "28",
+        "12"
+      ],
+      "solutionVideoId": "87f514c4-77b0-4d30-8566-3c20f0e03390",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y8L3-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Share 30 pencils among three students in the ratio 1 : 2 : 3. How many pencils does the student with 2 parts receive?",
+      "diagram": null,
+      "options": [
+        "5",
+        "6",
+        "12",
+        "15",
+        "10"
+      ],
+      "solutionVideoId": "2a1f3a80-9474-42ef-9ab0-0aafb23790e9",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y8L3-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "The ratio of orange counters to purple counters is 2 : 5. What fraction of all the counters is orange?",
+      "diagram": null,
+      "options": [
+        "2/5",
+        "5/7",
+        "5/2",
+        "2/3",
+        "2/7"
+      ],
+      "solutionVideoId": "76356ed2-dab9-4a97-80c8-ae90d1c26a00",
+      "correctAnswer": "2/7"
+    },
+    {
+      "sourceId": "Y8L3-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Write the ratio 15 : 25 in its simplest whole-number form.",
+      "diagram": null,
+      "options": [
+        "5 : 3",
+        "1 : 5",
+        "3 : 8",
+        "5 : 8",
+        "3 : 5"
+      ],
+      "solutionVideoId": "ee169952-1af1-4d08-824b-c715848f1f45",
+      "correctAnswer": "3 : 5"
+    },
+    {
+      "sourceId": "Y8L3-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Share $180 among Kai, Lily and Max in the ratio 2 : 3 : 4. How much does Max receive?",
+      "diagram": null,
+      "options": [
+        "$40",
+        "$60",
+        "$72",
+        "$90",
+        "$80"
+      ],
+      "solutionVideoId": "0f5f9519-af78-4a38-a98e-b4287c8bde2b",
+      "correctAnswer": "$80"
+    },
+    {
+      "sourceId": "Y8L3-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Write the ratio 1.5 L : 600 mL in its simplest whole-number form.",
+      "diagram": null,
+      "options": [
+        "1 : 400",
+        "2 : 5",
+        "3 : 4",
+        "5 : 4",
+        "5 : 2"
+      ],
+      "solutionVideoId": "b6eb9c76-5d58-4339-9aa7-40d9ad607671",
+      "correctAnswer": "5 : 2"
+    },
+    {
+      "sourceId": "Y8L3-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Share $63 between Erin and Finn in the ratio 2 : 5. How much more does Finn receive than Erin?",
+      "diagram": null,
+      "options": [
+        "$9",
+        "$18",
+        "$36",
+        "$45",
+        "$27"
+      ],
+      "solutionVideoId": "6e314d44-bf62-48d8-8135-708c45047b86",
+      "correctAnswer": "$27"
+    },
+    {
+      "sourceId": "Y8L3-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "The ratio of green marbles to yellow marbles is 5 : 8. There are 35 green marbles. How many marbles are there altogether?",
+      "diagram": null,
+      "options": [
+        "56",
+        "63",
+        "70",
+        "104",
+        "91"
+      ],
+      "solutionVideoId": "45eef8c3-8237-49b7-9132-0117ca59d362",
+      "correctAnswer": "91"
+    },
+    {
+      "sourceId": "Y8L3-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Share 64 cards among three players in the ratio 1 : 2 : 5. How many cards are in the largest share?",
+      "diagram": null,
+      "options": [
+        "8",
+        "16",
+        "32",
+        "48",
+        "40"
+      ],
+      "solutionVideoId": "bfe0bc2a-45d8-4b84-bfbe-d1b9183a352b",
+      "correctAnswer": "40"
+    },
+    {
+      "sourceId": "Y8L3-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Write the ratio 0.75 : 1.25 in its simplest whole-number form.",
+      "diagram": null,
+      "options": [
+        "5 : 3",
+        "3 : 8",
+        "1 : 2",
+        "15 : 20",
+        "3 : 5"
+      ],
+      "solutionVideoId": "d148f509-7185-4f15-a878-1e2f7fd284df",
+      "correctAnswer": "3 : 5"
+    },
+    {
+      "sourceId": "Y8L3-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Write the ratio 1/2 : 3/4 in its simplest whole-number form.",
+      "diagram": null,
+      "options": [
+        "1 : 3",
+        "3 : 2",
+        "2 : 5",
+        "4 : 3",
+        "2 : 3"
+      ],
+      "solutionVideoId": "76696906-e829-4f5a-93a0-ff02dab1de07",
+      "correctAnswer": "2 : 3"
+    },
+    {
+      "sourceId": "Y8L3-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Divide 4.8 kg of rice into two bags in the ratio 3 : 5. What mass is in the smaller bag?",
+      "diagram": null,
+      "options": [
+        "0.6 kg",
+        "1.6 kg",
+        "2.4 kg",
+        "3 kg",
+        "1.8 kg"
+      ],
+      "solutionVideoId": "5ffdae28-624b-4724-bc75-c01811e933a1",
+      "correctAnswer": "1.8 kg"
+    },
+    {
+      "sourceId": "Y8L3-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A recipe uses flour and sugar in the ratio 6 : 5 by mass. How much sugar is needed with 300 g of flour?",
+      "diagram": null,
+      "options": [
+        "200 g",
+        "240 g",
+        "300 g",
+        "360 g",
+        "250 g"
+      ],
+      "solutionVideoId": "524104a6-e3fa-41d2-9875-1da7a9f1aa7a",
+      "correctAnswer": "250 g"
+    },
+    {
+      "sourceId": "Y8L3-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Share $135 between Priya and Quinn in the ratio 4 : 5. How much does Priya receive?",
+      "diagram": null,
+      "options": [
+        "$15",
+        "$54",
+        "$67.50",
+        "$75",
+        "$60"
+      ],
+      "solutionVideoId": "ebdfe5f8-2250-4741-922c-1cee49ebdca5",
+      "correctAnswer": "$60"
+    },
+    {
+      "sourceId": "Y8L3-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Two amounts are in the ratio 3 : 7. The larger amount is 28 greater than the smaller. What is their total?",
+      "diagram": null,
+      "options": [
+        "28",
+        "42",
+        "56",
+        "98",
+        "70"
+      ],
+      "solutionVideoId": "c0b14aea-f2a1-45c6-a02c-b3c662ffb6d1",
+      "correctAnswer": "70"
+    },
+    {
+      "sourceId": "Y8L3-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Ava, Ben and Cara share $350. Ava : Ben = 2 : 3 and Ben : Cara = 4 : 5. How much does Cara receive?",
+      "diagram": null,
+      "options": [
+        "$80",
+        "$100",
+        "$120",
+        "$175",
+        "$150"
+      ],
+      "solutionVideoId": "937b0943-1af6-4add-8f6f-bfd30db9966a",
+      "correctAnswer": "$150"
+    },
+    {
+      "sourceId": "Y8L3-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A club initially has boys and girls in the ratio 3 : 5. After 10 more girls join, the ratio of boys to girls is 1 : 2. No boys join or leave. How many members were there initially?",
+      "diagram": null,
+      "options": [
+        "30",
+        "50",
+        "60",
+        "90",
+        "80"
+      ],
+      "solutionVideoId": "1f5370a6-7e6c-48c4-a2c7-5312fb1ad3b5",
+      "correctAnswer": "80"
+    },
+    {
+      "sourceId": "Y8L3-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A bag initially contains red and blue counters in the ratio 2 : 3. After 8 red counters are added, the ratio becomes 4 : 5. No blue counters are added or removed. How many counters were in the bag initially?",
+      "diagram": null,
+      "options": [
+        "40",
+        "60",
+        "80",
+        "120",
+        "100"
+      ],
+      "solutionVideoId": "db00e35f-011e-4f4a-8e1c-cce9e1fcf9f8",
+      "correctAnswer": "100"
+    },
+    {
+      "sourceId": "Y8L3-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Two ribbon lengths are in the ratio 4 : 7. The longer ribbon is 18 cm longer than the shorter ribbon. What is the combined length?",
+      "diagram": null,
+      "options": [
+        "42 cm",
+        "48 cm",
+        "60 cm",
+        "78 cm",
+        "66 cm"
+      ],
+      "solutionVideoId": "3fbbe606-4db6-4d6f-b73f-90dea9815a51",
+      "correctAnswer": "66 cm"
+    },
+    {
+      "sourceId": "Y8L3-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A 3.5 L drink contains juice and water in the ratio 2 : 5. A further 1.5 L of water is added. What is the new ratio of juice to water in simplest form?",
+      "diagram": null,
+      "options": [
+        "2 : 5",
+        "2 : 7",
+        "1 : 5",
+        "3 : 7",
+        "1 : 4"
+      ],
+      "solutionVideoId": "e5b6ed1e-45da-4e1d-9236-34a964ac26f4",
+      "correctAnswer": "1 : 4"
+    },
+    {
+      "sourceId": "Y8L3-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Share $252 among Arlo, Bea and Chloe in the ratio 1/2 : 2/3 : 7/6. How much does Bea receive?",
+      "diagram": null,
+      "options": [
+        "$54",
+        "$63",
+        "$84",
+        "$126",
+        "$72"
+      ],
+      "solutionVideoId": "b4cd083f-8e00-4326-acbc-c2ad6516f466",
+      "correctAnswer": "$72"
+    },
+    {
+      "sourceId": "Y8L3-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Three lengths A, B and C total 106 cm. A : B = 3 : 4 and A : C = 5 : 6. Find length B.",
+      "diagram": null,
+      "options": [
+        "30 cm",
+        "36 cm",
+        "48 cm",
+        "53 cm",
+        "40 cm"
+      ],
+      "solutionVideoId": "6706d2c8-3689-4814-aff9-5a6564e42101",
+      "correctAnswer": "40 cm"
+    },
+    {
+      "sourceId": "Y8L3-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 12 m rope is cut into three pieces in the ratio 2 : 3 : 7. How much longer is the longest piece than the shortest?",
+      "diagram": null,
+      "options": [
+        "2 m",
+        "3 m",
+        "4 m",
+        "7 m",
+        "5 m"
+      ],
+      "solutionVideoId": "c8953643-5e09-4bc7-89c4-3beaa5a7f765",
+      "correctAnswer": "5 m"
+    },
+    {
+      "sourceId": "Y8L3-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Alex and Blair share $156 in the ratio 5 : 8. Blair then gives $12 to Alex. What is the new ratio of Alex’s money to Blair’s money in simplest form?",
+      "diagram": null,
+      "options": [
+        "5 : 8",
+        "8 : 5",
+        "7 : 6",
+        "3 : 4",
+        "6 : 7"
+      ],
+      "solutionVideoId": "bafd97ef-416e-4cea-a000-71cef09d7b90",
+      "correctAnswer": "6 : 7"
+    }
+  ]
+}
