@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 4,
+  "title": "Rates, Unit Prices and Best Buys",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "e5464117-1ebf-493a-97bd-ef281e8da073",
+  "questions": [
+    {
+      "sourceId": "Y8L4-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Six identical pens cost $3. What is the price per pen?",
+      "diagram": null,
+      "options": [
+        "$2",
+        "$0.05",
+        "$1.50",
+        "$18",
+        "$0.50"
+      ],
+      "solutionVideoId": "a5872133-77bc-4530-b45d-d3dd6ea958bf",
+      "correctAnswer": "$0.50"
+    },
+    {
+      "sourceId": "Y8L4-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Three kilograms of apples cost $9. What is the price per kilogram?",
+      "diagram": null,
+      "options": [
+        "$27",
+        "$6",
+        "$0.33",
+        "$12",
+        "$3"
+      ],
+      "solutionVideoId": "ea670e9b-36d8-4149-91e0-d3206c4327b1",
+      "correctAnswer": "$3"
+    },
+    {
+      "sourceId": "Y8L4-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A 2 L bottle of juice costs $4.80. What is the price per litre?",
+      "diagram": null,
+      "options": [
+        "$9.60",
+        "$0.24",
+        "$4.80",
+        "$3.20",
+        "$2.40"
+      ],
+      "solutionVideoId": "628069d3-284f-4853-a322-dedaefa0ca96",
+      "correctAnswer": "$2.40"
+    },
+    {
+      "sourceId": "Y8L4-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A worker earns $18 per hour. How much is earned for 3 hours at this constant rate?",
+      "diagram": null,
+      "options": [
+        "$6",
+        "$21",
+        "$36",
+        "$72",
+        "$54"
+      ],
+      "solutionVideoId": "2dd7cc62-caf3-4d7d-ae07-b20255647274",
+      "correctAnswer": "$54"
+    },
+    {
+      "sourceId": "Y8L4-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A tap releases 12 L of water in 3 minutes at a constant rate. What is its rate in litres per minute?",
+      "diagram": null,
+      "options": [
+        "36 L/min",
+        "9 L/min",
+        "0.25 L/min",
+        "6 L/min",
+        "4 L/min"
+      ],
+      "solutionVideoId": "c443c803-864d-4995-a74f-d61cb70a0189",
+      "correctAnswer": "4 L/min"
+    },
+    {
+      "sourceId": "Y8L4-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A car travels 180 km in 3 hours. What is its average speed in kilometres per hour?",
+      "diagram": null,
+      "options": [
+        "540 km/h",
+        "177 km/h",
+        "90 km/h",
+        "30 km/h",
+        "60 km/h"
+      ],
+      "solutionVideoId": "d23b657d-be72-4d2f-8264-bc7c4e6acfa7",
+      "correctAnswer": "60 km/h"
+    },
+    {
+      "sourceId": "Y8L4-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Ribbon costs $2.50 per metre. What is the cost of 4 metres at the same rate?",
+      "diagram": null,
+      "options": [
+        "$6.50",
+        "$0.63",
+        "$8",
+        "$12.50",
+        "$10"
+      ],
+      "solutionVideoId": "66501820-18c9-47b1-b899-17e28918c9b2",
+      "correctAnswer": "$10"
+    },
+    {
+      "sourceId": "Y8L4-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A 750 g packet of oats costs $4.50. What is the price per 100 g?",
+      "diagram": null,
+      "options": [
+        "$6",
+        "$0.06",
+        "$3.38",
+        "$0.75",
+        "$0.60"
+      ],
+      "solutionVideoId": "ee35e8b6-3c7f-4e64-92ab-14e2296bd732",
+      "correctAnswer": "$0.60"
+    },
+    {
+      "sourceId": "Y8L4-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "An eraser costs $0.35. What do 8 erasers cost at this rate?",
+      "diagram": null,
+      "options": [
+        "$0.43",
+        "$28",
+        "$2.40",
+        "$3.15",
+        "$2.80"
+      ],
+      "solutionVideoId": "f7e1aaef-b3e8-453d-9186-e6df78103520",
+      "correctAnswer": "$2.80"
+    },
+    {
+      "sourceId": "Y8L4-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "These rice packs have equivalent quality. Which pack has the lowest price per kilogram?",
+      "diagram": null,
+      "options": [
+        "200 g for $2.00",
+        "300 g for $2.70",
+        "400 g for $4.00",
+        "500 g for $4.25",
+        "600 g for $4.80"
+      ],
+      "solutionVideoId": "6174762c-2b33-4b30-bbb9-9cd9074f7f52",
+      "correctAnswer": "600 g for $4.80"
+    },
+    {
+      "sourceId": "Y8L4-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A 1.5 kg bag of flour costs $6.60. What is its price per kilogram?",
+      "diagram": null,
+      "options": [
+        "$9.90",
+        "$0.44",
+        "$5.10",
+        "$6.60",
+        "$4.40"
+      ],
+      "solutionVideoId": "24318582-08c0-4774-8376-fad69f3fecd7",
+      "correctAnswer": "$4.40"
+    },
+    {
+      "sourceId": "Y8L4-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A 375 mL bottle costs $3. What is its price per litre?",
+      "diagram": null,
+      "options": [
+        "$0.01",
+        "$1.13",
+        "$6",
+        "$12.50",
+        "$8"
+      ],
+      "solutionVideoId": "581548df-fa40-4f0a-ae0c-50c7d03132f3",
+      "correctAnswer": "$8"
+    },
+    {
+      "sourceId": "Y8L4-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A bus travels 90 km in 1 hour 30 minutes. What is its average speed?",
+      "diagram": null,
+      "options": [
+        "69.23 km/h",
+        "135 km/h",
+        "90 km/h",
+        "45 km/h",
+        "60 km/h"
+      ],
+      "solutionVideoId": "b1de6846-0de2-48d8-b215-ef39a2a84c9a",
+      "correctAnswer": "60 km/h"
+    },
+    {
+      "sourceId": "Y8L4-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A pump moves 45 L in 2.5 minutes at a constant rate. What is its rate in litres per minute?",
+      "diagram": null,
+      "options": [
+        "112.5 L/min",
+        "42.5 L/min",
+        "15 L/min",
+        "20 L/min",
+        "18 L/min"
+      ],
+      "solutionVideoId": "9c9884bc-eefd-49f9-8af2-37e8897d8e3d",
+      "correctAnswer": "18 L/min"
+    },
+    {
+      "sourceId": "Y8L4-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Twelve pens cost $15.60, while four equivalent pens cost $5.60. How much lower is the price per pen in the twelve-pack?",
+      "diagram": null,
+      "options": [
+        "$1",
+        "$0.40",
+        "$0.20",
+        "$10",
+        "$0.10"
+      ],
+      "solutionVideoId": "e6ce10ce-63f4-42dc-b08f-88fecc3a79a2",
+      "correctAnswer": "$0.10"
+    },
+    {
+      "sourceId": "Y8L4-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Cereal costs $5.40 for 750 g or $7.60 for 1 kg. How much lower is the price per kilogram for the 750 g pack?",
+      "diagram": null,
+      "options": [
+        "$2.20",
+        "$0.04",
+        "$0.20",
+        "$1.60",
+        "$0.40"
+      ],
+      "solutionVideoId": "49692506-5e30-4d33-b66d-07131aaf0b79",
+      "correctAnswer": "$0.40"
+    },
+    {
+      "sourceId": "Y8L4-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Juice costs $4.80 for 2 L or $1.65 for 750 mL. What is the lower price per litre?",
+      "diagram": null,
+      "options": [
+        "$1.65",
+        "$2.40",
+        "$0.22",
+        "$3.30",
+        "$2.20"
+      ],
+      "solutionVideoId": "5740187c-e846-45f4-a8ef-9df800a632b4",
+      "correctAnswer": "$2.20"
+    },
+    {
+      "sourceId": "Y8L4-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A pack of six 330 mL cans costs $4.95. What is the price per litre for the whole pack?",
+      "diagram": null,
+      "options": [
+        "$0.83",
+        "$15",
+        "$1.50",
+        "$2.48",
+        "$2.50"
+      ],
+      "solutionVideoId": "cfaa808b-c038-4f35-8761-9e6c93b6fcff",
+      "correctAnswer": "$2.50"
+    },
+    {
+      "sourceId": "Y8L4-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A 5 kg bag of rice normally costs $18. It is discounted by 10%. What is its sale price per kilogram?",
+      "diagram": null,
+      "options": [
+        "$3.60",
+        "$3.42",
+        "$0.36",
+        "$16.20",
+        "$3.24"
+      ],
+      "solutionVideoId": "f1ac8bd0-dceb-45e7-8764-029e3190edd7",
+      "correctAnswer": "$3.24"
+    },
+    {
+      "sourceId": "Y8L4-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A data plan costs $24 for 8 GB. At the same price per GB, what would 14 GB cost?",
+      "diagram": null,
+      "options": [
+        "$42.86",
+        "$38",
+        "$3",
+        "$112",
+        "$42"
+      ],
+      "solutionVideoId": "b4f81d62-ac84-4884-adfc-9c22be42d279",
+      "correctAnswer": "$42"
+    },
+    {
+      "sourceId": "Y8L4-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Three equivalent coffee offers are 250 g for $4.50, 400 g for $6.80 and 1 kg for $18. What is the lowest price per kilogram?",
+      "diagram": null,
+      "options": [
+        "$18",
+        "$16.50",
+        "$6.80",
+        "$17.50",
+        "$17"
+      ],
+      "solutionVideoId": "d6e10d0c-a5bf-445d-beda-a74a3a7fb63a",
+      "correctAnswer": "$17"
+    },
+    {
+      "sourceId": "Y8L4-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Detergent comes in 1 L bottles at $4.80 each, with a buy two get one free offer. What is the effective price per litre when you receive exactly three bottles under this offer?",
+      "diagram": null,
+      "options": [
+        "$4.80",
+        "$2.40",
+        "$1.60",
+        "$3.60",
+        "$3.20"
+      ],
+      "solutionVideoId": "ef09bf7e-a0bd-4a06-92fa-42c1f3d92992",
+      "correctAnswer": "$3.20"
+    },
+    {
+      "sourceId": "Y8L4-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Offer Small is two 600 g packs for $8.40 in total. Offer Large is one 1.5 kg pack for $11.25. How much lower is the price per kilogram under Offer Small?",
+      "diagram": null,
+      "options": [
+        "$2.85",
+        "$0.05",
+        "$0.75",
+        "$1.50",
+        "$0.50"
+      ],
+      "solutionVideoId": "eb5e7587-c0b4-4e5c-9553-a1f6b6614bca",
+      "correctAnswer": "$0.50"
+    },
+    {
+      "sourceId": "Y8L4-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A 1.2 kg pack of cereal costs $9 and has 20% off. A 750 g pack of equivalent cereal costs $4.80 with no discount. How much lower is the sale price per kilogram for the 1.2 kg pack?",
+      "diagram": null,
+      "options": [
+        "$0.20",
+        "$1.80",
+        "$0.04",
+        "$0.80",
+        "$0.40"
+      ],
+      "solutionVideoId": "28255cfd-14d8-4d99-b213-ff9d3de299f4",
+      "correctAnswer": "$0.40"
+    },
+    {
+      "sourceId": "Y8L4-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Rice packs are 750 g for $4.80 or 1 kg for $6.20. You need at least 2 kg. Whole packs may be mixed. What is the minimum total cost?",
+      "diagram": null,
+      "options": [
+        "$14.40",
+        "$11",
+        "$15.80",
+        "$12.60",
+        "$12.40"
+      ],
+      "solutionVideoId": "2277e48f-5bbe-4521-aaf3-901b588c7133",
+      "correctAnswer": "$12.40"
+    },
+    {
+      "sourceId": "Y8L4-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "You need exactly 18 identical notebooks. They are sold only in packs of 4 for $6 or packs of 6 for $8. You may mix pack sizes. What is the minimum total cost?",
+      "diagram": null,
+      "options": [
+        "$27",
+        "$26",
+        "$28",
+        "$20",
+        "$24"
+      ],
+      "solutionVideoId": "73e64422-6e11-437a-98a9-cb6081edfe17",
+      "correctAnswer": "$24"
+    },
+    {
+      "sourceId": "Y8L4-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A 2 L detergent bottle costs $12 and provides 40 washes. A 1.5 L concentrated bottle costs $11.20 and provides 56 washes. At the stated doses, how much lower is the cost per wash for the concentrated product?",
+      "diagram": null,
+      "options": [
+        "$0.20",
+        "$0.80",
+        "$0.05",
+        "$0.15",
+        "$0.10"
+      ],
+      "solutionVideoId": "a5809490-4910-48f2-b636-aa58f6e50260",
+      "correctAnswer": "$0.10"
+    },
+    {
+      "sourceId": "Y8L4-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Supplier Local charges $6 per kg with no delivery fee. Supplier Delivery charges $5.20 per kg plus a single $4 delivery fee per order. For a 6 kg order, how much cheaper is Supplier Delivery in total?",
+      "diagram": null,
+      "options": [
+        "$4.80",
+        "$0.08",
+        "$4",
+        "$1.20",
+        "$0.80"
+      ],
+      "solutionVideoId": "7abff023-c85c-424f-8884-911d6c22013b",
+      "correctAnswer": "$0.80"
+    },
+    {
+      "sourceId": "Y8L4-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 1 kg pack costs $7.20. A 750 g pack normally costs $6 but has 15% off. At the sale prices, what percentage lower is the smaller pack price per kilogram than the larger pack price per kilogram? Give the answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "5.88%",
+        "15%",
+        "0.40%",
+        "6.67%",
+        "5.56%"
+      ],
+      "solutionVideoId": "471916e4-443a-41ce-95f5-0468a6cfb536",
+      "correctAnswer": "5.56%"
+    },
+    {
+      "sourceId": "Y8L4-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A 500 g bag costs $4. A 1.5 kg bag of the same product costs $9, but you will use only 1 kg from the large bag and discard the rest. Small bags would be used completely. For 1 kg actually used, how much less would two small bags cost than one large bag?",
+      "diagram": null,
+      "options": [
+        "$2",
+        "$3",
+        "$0.50",
+        "$4",
+        "$1"
+      ],
+      "solutionVideoId": "bb3a6aed-12e5-470c-8a9e-3a447266adeb",
+      "correctAnswer": "$1"
+    }
+  ]
+}
