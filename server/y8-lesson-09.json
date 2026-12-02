@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 9,
+  "title": "Pythagoras Applications and Converse",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "e25ab913-8645-46d2-9a26-a8d8c9b346c7",
+  "questions": [
+    {
+      "sourceId": "Y8L9-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "In a right-angled triangle, which side is the hypotenuse?",
+      "diagram": null,
+      "options": [
+        "The shortest side",
+        "Either side touching the right angle",
+        "The vertical side in every diagram",
+        "The side labelled a in every triangle",
+        "The side opposite the right angle"
+      ],
+      "solutionVideoId": "b1b245e2-aa6f-470e-9fc4-3e42ed833369",
+      "correctAnswer": "The side opposite the right angle"
+    },
+    {
+      "sourceId": "Y8L9-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A right-angled triangle has perpendicular sides 3 cm and 4 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "1 cm",
+        "7 cm",
+        "12 cm",
+        "25 cm",
+        "5 cm"
+      ],
+      "solutionVideoId": "9bf2c5ba-861c-4bf3-ac2a-dac2d2e5cb50",
+      "correctAnswer": "5 cm"
+    },
+    {
+      "sourceId": "Y8L9-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A right-angled triangle has perpendicular sides 6 m and 8 m. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "2 m",
+        "14 m",
+        "48 m",
+        "100 m",
+        "10 m"
+      ],
+      "solutionVideoId": "32f6fad2-c064-4bdf-a80c-32576d6eff3a",
+      "correctAnswer": "10 m"
+    },
+    {
+      "sourceId": "Y8L9-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A right-angled triangle has hypotenuse 13 cm and one shorter side 5 cm. Find the other shorter side.",
+      "diagram": null,
+      "options": [
+        "8 cm",
+        "18 cm",
+        "√194 cm",
+        "144 cm",
+        "12 cm"
+      ],
+      "solutionVideoId": "d6a7f19c-ccd4-498e-8488-16be5f09fce3",
+      "correctAnswer": "12 cm"
+    },
+    {
+      "sourceId": "Y8L9-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A right-angled triangle has perpendicular sides 5 cm and 12 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "17 cm",
+        "60 cm",
+        "169 cm",
+        "13 cm"
+      ],
+      "solutionVideoId": "101a7fe4-03af-44d0-b2d9-08cf345b9629",
+      "correctAnswer": "13 cm"
+    },
+    {
+      "sourceId": "Y8L9-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A right-angled triangle has hypotenuse 10 m and one shorter side 6 m. Find the other shorter side.",
+      "diagram": null,
+      "options": [
+        "4 m",
+        "16 m",
+        "√136 m",
+        "64 m",
+        "8 m"
+      ],
+      "solutionVideoId": "af2f81d1-e52a-42b3-a35c-24fc4bb0c0cc",
+      "correctAnswer": "8 m"
+    },
+    {
+      "sourceId": "Y8L9-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A triangle has exact side lengths 6 cm, 8 cm and 10 cm. Is it right-angled?",
+      "diagram": null,
+      "options": [
+        "No, because 6 + 8 is not 10.",
+        "No, because 6² + 8² is less than 10².",
+        "No, because 6² + 8² is greater than 10².",
+        "It cannot be decided from the side lengths.",
+        "Yes, because 6² + 8² = 10²."
+      ],
+      "solutionVideoId": "b0e2130f-72f3-4566-a852-d47e10e4ba56",
+      "correctAnswer": "Yes, because 6² + 8² = 10²."
+    },
+    {
+      "sourceId": "Y8L9-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A triangle has exact side lengths 4 cm, 5 cm and 6 cm. Is it right-angled?",
+      "diagram": null,
+      "options": [
+        "Yes, because 4 + 5 is greater than 6.",
+        "Yes, because 4² + 5² = 6².",
+        "Yes, because 6 is the longest side.",
+        "It cannot be decided from the side lengths.",
+        "No, because 4² + 5² = 41, while 6² = 36."
+      ],
+      "solutionVideoId": "77c23389-4e35-47aa-bf62-1376b894ffe9",
+      "correctAnswer": "No, because 4² + 5² = 41, while 6² = 36."
+    },
+    {
+      "sourceId": "Y8L9-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A right-angled triangle has hypotenuse 25 cm and one shorter side 7 cm. Find the other shorter side.",
+      "diagram": null,
+      "options": [
+        "18 cm",
+        "32 cm",
+        "√674 cm",
+        "576 cm",
+        "24 cm"
+      ],
+      "solutionVideoId": "eb309982-9236-4156-bc24-f279b4022ab6",
+      "correctAnswer": "24 cm"
+    },
+    {
+      "sourceId": "Y8L9-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A right-angled triangle has perpendicular sides 1 cm and 1 cm. Find its exact hypotenuse.",
+      "diagram": null,
+      "options": [
+        "1 cm",
+        "2 cm",
+        "1/2 cm",
+        "√3 cm",
+        "√2 cm"
+      ],
+      "solutionVideoId": "d660eee6-e95c-4676-b6fc-5561e538269e",
+      "correctAnswer": "√2 cm"
+    },
+    {
+      "sourceId": "Y8L9-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A 13 m ladder rests against a vertical wall on level ground. Its foot is 5 m from the wall. How high up the wall does it reach?",
+      "diagram": null,
+      "options": [
+        "5 m",
+        "8 m",
+        "13 m",
+        "18 m",
+        "12 m"
+      ],
+      "solutionVideoId": "19b73f67-6670-46dc-b44c-29a84eb66a66",
+      "correctAnswer": "12 m"
+    },
+    {
+      "sourceId": "Y8L9-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A rectangle is 9 cm long and 12 cm wide. Find its diagonal.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "21 cm",
+        "108 cm",
+        "225 cm",
+        "15 cm"
+      ],
+      "solutionVideoId": "85d5b318-d345-48b9-9871-a3a1503a7742",
+      "correctAnswer": "15 cm"
+    },
+    {
+      "sourceId": "Y8L9-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A student walks 9 m north, then 12 m east on level ground. What is the straight-line distance from the starting point?",
+      "diagram": null,
+      "options": [
+        "3 m",
+        "21 m",
+        "108 m",
+        "225 m",
+        "15 m"
+      ],
+      "solutionVideoId": "be0e2767-2cd5-40cf-9bb0-fe00b0100f5c",
+      "correctAnswer": "15 m"
+    },
+    {
+      "sourceId": "Y8L9-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A vertical pole is 24 m high. A straight guy wire runs from its top to an anchor 7 m horizontally from its base on level ground. Find the wire length.",
+      "diagram": null,
+      "options": [
+        "17 m",
+        "24 m",
+        "31 m",
+        "625 m",
+        "25 m"
+      ],
+      "solutionVideoId": "76865a23-31d3-4709-b4b7-7cb988fa8140",
+      "correctAnswer": "25 m"
+    },
+    {
+      "sourceId": "Y8L9-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A 6 m ladder rests against a vertical wall with its foot 2 m from the wall on level ground. How high does it reach? Give your answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "4.00 m",
+        "6.32 m",
+        "8.00 m",
+        "32.00 m",
+        "5.66 m"
+      ],
+      "solutionVideoId": "66901844-0b23-411a-9cd2-b72211975cb1",
+      "correctAnswer": "5.66 m"
+    },
+    {
+      "sourceId": "Y8L9-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A rectangle is 10 m long and 15 m wide. Find its diagonal to two decimal places.",
+      "diagram": null,
+      "options": [
+        "5.00 m",
+        "11.18 m",
+        "25.00 m",
+        "325.00 m",
+        "18.03 m"
+      ],
+      "solutionVideoId": "0757ad4c-ea62-4f67-b537-cb9e18b6c47d",
+      "correctAnswer": "18.03 m"
+    },
+    {
+      "sourceId": "Y8L9-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A triangle has exact side lengths 9 m, 12 m and 16 m. Which statement is correct?",
+      "diagram": null,
+      "options": [
+        "It is right-angled because 9 + 12 > 16.",
+        "It is right-angled because 9² + 12² = 16².",
+        "It is right-angled because 16 is the longest side.",
+        "The lengths cannot form a triangle.",
+        "It is not right-angled because 225 ≠ 256."
+      ],
+      "solutionVideoId": "688c2f6c-91c1-4e2e-98f3-c45467bec7ee",
+      "correctAnswer": "It is not right-angled because 225 ≠ 256."
+    },
+    {
+      "sourceId": "Y8L9-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A triangle has exact side lengths 7 cm, 24 cm and 25 cm. Which angle is a right angle?",
+      "diagram": null,
+      "options": [
+        "The angle opposite 7 cm",
+        "The angle opposite 24 cm",
+        "Every angle",
+        "No angle",
+        "The angle opposite 25 cm"
+      ],
+      "solutionVideoId": "52198037-fca0-44e6-8be3-f86dab857158",
+      "correctAnswer": "The angle opposite 25 cm"
+    },
+    {
+      "sourceId": "Y8L9-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A straight ramp rises 1.5 m vertically over a horizontal distance of 2 m. Find the ramp length.",
+      "diagram": null,
+      "options": [
+        "0.5 m",
+        "1.75 m",
+        "3.5 m",
+        "6.25 m",
+        "2.5 m"
+      ],
+      "solutionVideoId": "a6cbe6e2-b997-47ea-89fc-f12895780f5c",
+      "correctAnswer": "2.5 m"
+    },
+    {
+      "sourceId": "Y8L9-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "On a coordinate grid with units in metres, A is (1, 2) and B is (7, 10). Find the straight-line distance AB.",
+      "diagram": null,
+      "options": [
+        "6 m",
+        "8 m",
+        "14 m",
+        "100 m",
+        "10 m"
+      ],
+      "solutionVideoId": "80c9a96a-2a84-46f8-af92-003b790b2a56",
+      "correctAnswer": "10 m"
+    },
+    {
+      "sourceId": "Y8L9-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A rectangle has diagonal 17 cm and width 8 cm. Find its area.",
+      "diagram": null,
+      "options": [
+        "25 cm²",
+        "68 cm²",
+        "136 cm²",
+        "225 cm²",
+        "120 cm²"
+      ],
+      "solutionVideoId": "39d4841b-9695-450c-a0af-c5b0f44dc4a6",
+      "correctAnswer": "120 cm²"
+    },
+    {
+      "sourceId": "Y8L9-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A 25 m ladder rests against a vertical wall on level ground. Its foot is moved from 7 m to 15 m away from the wall while the top stays against the wall. By how much does the top move down?",
+      "diagram": null,
+      "options": [
+        "2 m",
+        "8 m",
+        "11 m",
+        "20 m",
+        "4 m"
+      ],
+      "solutionVideoId": "e027903a-f6fd-4ac8-900b-1e93a60fb0d8",
+      "correctAnswer": "4 m"
+    },
+    {
+      "sourceId": "Y8L9-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A rectangular field is 60 m by 80 m. A student walks between opposite corners. How much shorter is the diagonal route than walking along two adjacent edges?",
+      "diagram": null,
+      "options": [
+        "20 m",
+        "60 m",
+        "100 m",
+        "140 m",
+        "40 m"
+      ],
+      "solutionVideoId": "f2c751eb-3b1d-4cb3-b9f5-b3dd205230df",
+      "correctAnswer": "40 m"
+    },
+    {
+      "sourceId": "Y8L9-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "An isosceles triangle has equal sides 13 cm and base 10 cm. Find its area.",
+      "diagram": null,
+      "options": [
+        "30 cm²",
+        "50 cm²",
+        "65 cm²",
+        "120 cm²",
+        "60 cm²"
+      ],
+      "solutionVideoId": "56b0f236-8c8d-4a9a-ac22-fc1ed4526d8e",
+      "correctAnswer": "60 cm²"
+    },
+    {
+      "sourceId": "Y8L9-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A rhombus has diagonals 10 cm and 24 cm. Its diagonals bisect each other at right angles. Find the length of one side.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "17 cm",
+        "26 cm",
+        "34 cm",
+        "13 cm"
+      ],
+      "solutionVideoId": "c2603512-17ed-4c3e-b882-94da345fb557",
+      "correctAnswer": "13 cm"
+    },
+    {
+      "sourceId": "Y8L9-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A triangular frame has exact side lengths 0.9 m, 1.2 m and 1.5 m. Is the angle between the two shorter sides a right angle?",
+      "diagram": null,
+      "options": [
+        "No, because the lengths are decimals.",
+        "No, because 0.9 + 1.2 ≠ 1.5.",
+        "No, because 0.9² + 1.2² = 2.1.",
+        "It cannot be decided without measuring the angle.",
+        "Yes, because 0.9² + 1.2² = 1.5²."
+      ],
+      "solutionVideoId": "d7f30a9c-a6e2-413b-8c0b-ef3f0d8664c4",
+      "correctAnswer": "Yes, because 0.9² + 1.2² = 1.5²."
+    },
+    {
+      "sourceId": "Y8L9-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A triangle has exact side lengths 8 cm, 15 cm and 16.9 cm. Can the converse prove it is right-angled?",
+      "diagram": null,
+      "options": [
+        "Yes, because 16.9 rounds to 17.",
+        "Yes, because 8² + 15² = 16.9².",
+        "Yes, because the longest side is close to 17.",
+        "The side lengths cannot form a triangle.",
+        "No. The squared lengths are 289 and 285.61, which are unequal."
+      ],
+      "solutionVideoId": "a8b9a428-c286-46e2-aabb-aef1f00e27b1",
+      "correctAnswer": "No. The squared lengths are 289 and 285.61, which are unequal."
+    },
+    {
+      "sourceId": "Y8L9-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A rectangular box has internal dimensions 3 cm, 4 cm and 12 cm. Find the straight-line distance between opposite interior corners.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "12 cm",
+        "17 cm",
+        "19 cm",
+        "13 cm"
+      ],
+      "solutionVideoId": "15f87aea-f66f-4587-b13c-72a9d3316374",
+      "correctAnswer": "13 cm"
+    },
+    {
+      "sourceId": "Y8L9-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Two straight wires run from the top of a 12 m vertical pole to ground anchors on opposite sides of its base. The anchors are 5 m and 9 m horizontally from the base on level ground. Find the total wire length.",
+      "diagram": null,
+      "options": [
+        "14 m",
+        "24 m",
+        "26 m",
+        "38 m",
+        "28 m"
+      ],
+      "solutionVideoId": "3af5ff2b-753c-4e9a-bf12-ea56c7250987",
+      "correctAnswer": "28 m"
+    },
+    {
+      "sourceId": "Y8L9-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A rectangle has length 8 m and diagonal 10 m. Find its perimeter.",
+      "diagram": null,
+      "options": [
+        "14 m",
+        "24 m",
+        "36 m",
+        "48 m",
+        "28 m"
+      ],
+      "solutionVideoId": "3a31d00d-c2db-4b8c-92e2-0ab3af115023",
+      "correctAnswer": "28 m"
+    }
+  ]
+}
