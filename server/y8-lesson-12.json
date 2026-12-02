@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 12,
+  "title": "Census, Samples and Statistical Conclusions",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "f1278504-f26c-4969-b36c-b188de934b39",
+  "questions": [
+    {
+      "sourceId": "Y8L12-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A school wants to know the preferred lunch of all its 720 students. What is the target population?",
+      "diagram": null,
+      "options": [
+        "The teachers",
+        "Only students who buy lunch",
+        "The students selected for a survey",
+        "Only students who like the current menu",
+        "All 720 students at the school"
+      ],
+      "solutionVideoId": "99a99ed2-820c-463d-85f8-20eb1b934adf",
+      "correctAnswer": "All 720 students at the school"
+    },
+    {
+      "sourceId": "Y8L12-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A researcher selects 60 of a school’s 600 students for a survey. Which group is the sample?",
+      "diagram": null,
+      "options": [
+        "All 600 students",
+        "The 540 students not selected",
+        "All schools in the area",
+        "Only students who answer yes",
+        "The 60 selected students"
+      ],
+      "solutionVideoId": "ca28fa72-d832-4571-b062-f797050209bd",
+      "correctAnswer": "The 60 selected students"
+    },
+    {
+      "sourceId": "Y8L12-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Every one of the 28 students in a class is asked and answers the same question. The class is the target population. What type of collection is this?",
+      "diagram": null,
+      "options": [
+        "A voluntary sample",
+        "A convenience sample",
+        "A random sample of the class",
+        "An experiment",
+        "A census of the class"
+      ],
+      "solutionVideoId": "f1740b0c-9d86-40a1-b398-199cc03a40a9",
+      "correctAnswer": "A census of the class"
+    },
+    {
+      "sourceId": "Y8L12-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A library has 500 members. It surveys 50 selected members about opening hours. Is this a census or a sample survey?",
+      "diagram": null,
+      "options": [
+        "A census because 50 people is many",
+        "A census because the library selected them",
+        "Neither, because opinions are not data",
+        "Both a census and a sample of all members",
+        "A sample survey of the membership"
+      ],
+      "solutionVideoId": "03ea182a-a89a-499e-ae77-86908e134a6a",
+      "correctAnswer": "A sample survey of the membership"
+    },
+    {
+      "sourceId": "Y8L12-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Which is a common practical advantage of a sample survey over a census?",
+      "diagram": null,
+      "options": [
+        "It always gives the exact population result",
+        "It removes all measurement mistakes",
+        "It guarantees everyone is represented equally",
+        "It never needs a clear question",
+        "It can require less time and money"
+      ],
+      "solutionVideoId": "f84eba6b-ce1d-48c7-b304-3d7b616b5df3",
+      "correctAnswer": "It can require less time and money"
+    },
+    {
+      "sourceId": "Y8L12-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Which method is a simple random sample of 30 students from a complete school list?",
+      "diagram": null,
+      "options": [
+        "Ask the first 30 friends you meet",
+        "Take the first 30 names alphabetically",
+        "Ask 30 volunteers on a sports page",
+        "Let a teacher pick 30 keen students",
+        "Randomly draw 30 distinct student IDs from the full list"
+      ],
+      "solutionVideoId": "e2bbeb81-ea04-4315-a874-bff17e85a089",
+      "correctAnswer": "Randomly draw 30 distinct student IDs from the full list"
+    },
+    {
+      "sourceId": "Y8L12-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A school surveys only its basketball team about which sport all students prefer. What is the main concern?",
+      "diagram": null,
+      "options": [
+        "The school used a question",
+        "A team is too easy to count",
+        "Sports preferences cannot be studied",
+        "Every team member must give the same answer",
+        "The team may not represent all students"
+      ],
+      "solutionVideoId": "971e9cdc-827e-4233-a9e4-6fae7c49dc24",
+      "correctAnswer": "The team may not represent all students"
+    },
+    {
+      "sourceId": "Y8L12-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Which survey question is the most neutral?",
+      "diagram": null,
+      "options": [
+        "Don’t you agree our excellent library needs longer hours?",
+        "Why are the library hours so inconvenient?",
+        "Wouldn’t everyone benefit from longer hours?",
+        "Do you support fixing the terrible opening hours?",
+        "Would you prefer longer, shorter or unchanged library hours?"
+      ],
+      "solutionVideoId": "67e852ce-25a0-4af8-b70c-23b56f770e5f",
+      "correctAnswer": "Would you prefer longer, shorter or unchanged library hours?"
+    },
+    {
+      "sourceId": "Y8L12-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "In a sample of 40 students, 18 walk to school. What percentage of the sample walks?",
+      "diagram": null,
+      "options": [
+        "18%",
+        "22%",
+        "40%",
+        "55%",
+        "45%"
+      ],
+      "solutionVideoId": "44ffe4e6-de31-48da-9595-68cc0d091ca8",
+      "correctAnswer": "45%"
+    },
+    {
+      "sourceId": "Y8L12-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A census finds that 84 of a club’s 120 members prefer Saturday meetings. What percentage of club members is this?",
+      "diagram": null,
+      "options": [
+        "30%",
+        "84%",
+        "60%",
+        "36%",
+        "70%"
+      ],
+      "solutionVideoId": "32695a95-c3c4-4600-9230-a7e7720bf4c7",
+      "correctAnswer": "70%"
+    },
+    {
+      "sourceId": "Y8L12-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A representative sample finds that 36 of 60 students favour a proposal. Using this sample proportion, estimate how many of the school’s 900 students favour it.",
+      "diagram": null,
+      "options": [
+        "36 students",
+        "360 students",
+        "600 students",
+        "864 students",
+        "540 students"
+      ],
+      "solutionVideoId": "6ff796a5-b533-41a6-aae3-d2ce394f5465",
+      "correctAnswer": "540 students"
+    },
+    {
+      "sourceId": "Y8L12-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "In a survey, 72 of the 120 selected people respond. What is the response rate?",
+      "diagram": null,
+      "options": [
+        "72%",
+        "40%",
+        "48%",
+        "120%",
+        "60%"
+      ],
+      "solutionVideoId": "c948cc5a-fc54-449a-ad93-ac72b2352152",
+      "correctAnswer": "60%"
+    },
+    {
+      "sourceId": "Y8L12-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A school invites every student to an online poll, but only 40% reply. Which conclusion is justified?",
+      "diagram": null,
+      "options": [
+        "The replies are automatically a complete census",
+        "The silent 60% agree with the replies",
+        "The result must represent every year group",
+        "A large invitation list removes non-response concerns",
+        "The respondents may differ from the students who did not reply"
+      ],
+      "solutionVideoId": "dc35ae0f-abd0-4a26-877c-7618f8b992bb",
+      "correctAnswer": "The respondents may differ from the students who did not reply"
+    },
+    {
+      "sourceId": "Y8L12-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A population has 300 junior and 200 senior students. For a proportional stratified sample of 50, how many should be randomly selected from the senior group?",
+      "diagram": null,
+      "options": [
+        "10 students",
+        "25 students",
+        "30 students",
+        "40 students",
+        "20 students"
+      ],
+      "solutionVideoId": "bf4a920b-7555-456a-b32b-1e19dfaab1cc",
+      "correctAnswer": "20 students"
+    },
+    {
+      "sourceId": "Y8L12-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A researcher numbers a list from 1 to 200, chooses a random start from 1 to 10, then selects every tenth name. What sampling method is this?",
+      "diagram": null,
+      "options": [
+        "Convenience sampling",
+        "Voluntary-response sampling",
+        "A census",
+        "Selecting only one year group",
+        "Systematic sampling with a random start"
+      ],
+      "solutionVideoId": "f6e00769-d1c0-4c7c-9ac2-9d7ab3bb9af6",
+      "correctAnswer": "Systematic sampling with a random start"
+    },
+    {
+      "sourceId": "Y8L12-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Two properly selected random samples from the same population report 48% and 53% support. Which explanation is reasonable?",
+      "diagram": null,
+      "options": [
+        "One sample must have been fabricated",
+        "The population must have changed",
+        "Random samples must give identical percentages",
+        "The larger percentage proves the other sample is biased",
+        "Ordinary sampling variation could explain the difference"
+      ],
+      "solutionVideoId": "c8afb156-5999-49b3-a5bc-2e3fc73a7aff",
+      "correctAnswer": "Ordinary sampling variation could explain the difference"
+    },
+    {
+      "sourceId": "Y8L12-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A biased voluntary poll grows from 100 responses to 10,000 responses using the same recruitment method. What is the best assessment?",
+      "diagram": null,
+      "options": [
+        "It automatically becomes a random sample",
+        "Its result must now be exact",
+        "Selection bias has necessarily disappeared",
+        "Every population member now has the same selection chance",
+        "The larger size does not by itself remove selection bias"
+      ],
+      "solutionVideoId": "a852a1dd-91bf-40da-897a-869648e22ac3",
+      "correctAnswer": "The larger size does not by itself remove selection bias"
+    },
+    {
+      "sourceId": "Y8L12-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Every member of a small population is measured in a census. Which statement is correct?",
+      "diagram": null,
+      "options": [
+        "No kind of error is possible",
+        "A census always uses fewer resources than a sample",
+        "All answers must be truthful",
+        "The population definition no longer matters",
+        "There is no sampling error, but measurement or recording errors can remain"
+      ],
+      "solutionVideoId": "b86c3bdd-28a7-47ca-8993-453761cda559",
+      "correctAnswer": "There is no sampling error, but measurement or recording errors can remain"
+    },
+    {
+      "sourceId": "Y8L12-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "An observational survey finds that students who attend a revision club have higher test scores. What can the survey alone establish?",
+      "diagram": null,
+      "options": [
+        "The club definitely caused the higher scores",
+        "Every club member improved",
+        "Not attending causes lower ability",
+        "The same result must hold in every school",
+        "Club attendance is associated with higher scores in the surveyed data"
+      ],
+      "solutionVideoId": "c778542e-fce3-4a83-9bcf-3e2a305e379f",
+      "correctAnswer": "Club attendance is associated with higher scores in the surveyed data"
+    },
+    {
+      "sourceId": "Y8L12-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A sample study estimates 420 supporters in a population of 700. Which report best states the result?",
+      "diagram": null,
+      "options": [
+        "Exactly 420 people are confirmed supporters",
+        "All 700 people were surveyed",
+        "The other 280 people certainly oppose it",
+        "There is no uncertainty because the estimate is a whole number",
+        "The study estimates about 420 supporters, subject to sampling and other limitations"
+      ],
+      "solutionVideoId": "77ed8c04-d166-47f9-874b-f2ffa5e64b72",
+      "correctAnswer": "The study estimates about 420 supporters, subject to sampling and other limitations"
+    },
+    {
+      "sourceId": "Y8L12-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A school has 600 junior and 400 senior students. Random samples estimate support at 70% among juniors and 40% among seniors. Using these subgroup estimates, what is the estimated percentage supporting the proposal across the school?",
+      "diagram": null,
+      "options": [
+        "55%",
+        "60%",
+        "70%",
+        "40%",
+        "58%"
+      ],
+      "solutionVideoId": "0f11c0b9-2d53-49be-9e00-ba36e2a34dc6",
+      "correctAnswer": "58%"
+    },
+    {
+      "sourceId": "Y8L12-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A population is 80% urban and 20% rural. Researchers survey 50 urban and 50 rural people. Sample support is 60% urban and 30% rural. Using the population shares, what is the weighted estimate of overall support?",
+      "diagram": null,
+      "options": [
+        "45%",
+        "50%",
+        "48%",
+        "30%",
+        "54%"
+      ],
+      "solutionVideoId": "16c87f75-89d1-4b29-b880-c0ee52a96ee0",
+      "correctAnswer": "54%"
+    },
+    {
+      "sourceId": "Y8L12-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A school website poll receives 900 votes, but the site allows repeated voting by the same person. What most directly prevents treating 900 as the sample size of distinct students?",
+      "diagram": null,
+      "options": [
+        "Nine hundred is too large a number",
+        "Online data can never be analysed",
+        "A sample must contain exactly 100 people",
+        "All students must have voted equally often",
+        "The 900 votes may include repeated responses from the same students"
+      ],
+      "solutionVideoId": "247c85c2-5a92-4e39-a6df-bf0fba0d2512",
+      "correctAnswer": "The 900 votes may include repeated responses from the same students"
+    },
+    {
+      "sourceId": "Y8L12-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A random sample of 200 people gives 112 yes responses, 48 no responses and 40 undecided responses. What percentage of the full sample said yes?",
+      "diagram": null,
+      "options": [
+        "70%",
+        "44%",
+        "80%",
+        "112%",
+        "56%"
+      ],
+      "solutionVideoId": "c26e5a72-9140-4d0b-9a1a-3de382848633",
+      "correctAnswer": "56%"
+    },
+    {
+      "sourceId": "Y8L12-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A random sample of 100 students contains 58 supporters. The analyst knows nothing about the 900 other students in the 1,000-student population. What is the smallest possible total number of supporters consistent with these observations?",
+      "diagram": null,
+      "options": [
+        "0 supporters",
+        "42 supporters",
+        "100 supporters",
+        "580 supporters",
+        "58 supporters"
+      ],
+      "solutionVideoId": "97ffc5e0-fe73-4085-88c2-d5c2f2fa7d90",
+      "correctAnswer": "58 supporters"
+    },
+    {
+      "sourceId": "Y8L12-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Using the same observations of 58 supporters among 100 sampled students and no information about the other 900 students, what is the largest possible total number of supporters in the 1,000-student population?",
+      "diagram": null,
+      "options": [
+        "1,000 supporters",
+        "900 supporters",
+        "580 supporters",
+        "942 supporters",
+        "958 supporters"
+      ],
+      "solutionVideoId": "624c7e7f-1f82-4f21-9710-77038de5ee0c",
+      "correctAnswer": "958 supporters"
+    },
+    {
+      "sourceId": "Y8L12-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Every tenth student is selected from a list after a random start. The list repeats a pattern of nine non-captains followed by one sports captain. Why could this design be problematic for a survey of sport preferences?",
+      "diagram": null,
+      "options": [
+        "A random start guarantees every subgroup appears",
+        "Captains cannot answer survey questions",
+        "A fixed interval always gives a complete census",
+        "A list cannot contain more than one subgroup",
+        "The interval can repeatedly select the same position in the pattern"
+      ],
+      "solutionVideoId": "c9d05e29-849e-4e8c-aead-0365b87c72c8",
+      "correctAnswer": "The interval can repeatedly select the same position in the pattern"
+    },
+    {
+      "sourceId": "Y8L12-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A school wants the views of all 800 students about evening activities. It has a complete student list, but some students have no internet access. Which plan best addresses both selection and access?",
+      "diagram": null,
+      "options": [
+        "Use only the school’s social-media followers",
+        "Take the first 80 online volunteers",
+        "Survey only students already attending evening clubs",
+        "Ask teachers to choose students who will reply quickly",
+        "Randomly select from the full list and offer online or paper responses with follow-up"
+      ],
+      "solutionVideoId": "397e0057-0d15-488d-9184-59e8040c4498",
+      "correctAnswer": "Randomly select from the full list and offer online or paper responses with follow-up"
+    },
+    {
+      "sourceId": "Y8L12-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Students at a school choose for themselves whether to use a new study app. App users later have higher scores. Which change would give stronger evidence about the app’s causal effect?",
+      "diagram": null,
+      "options": [
+        "Survey more self-selected app users only",
+        "Remove all students with low scores",
+        "Compare only students who already like the app",
+        "Replace test scores with opinions about the app",
+        "Randomly assign consenting students to app and comparison groups under otherwise similar conditions"
+      ],
+      "solutionVideoId": "388d6def-96d9-4f3f-8273-1b6535349d94",
+      "correctAnswer": "Randomly assign consenting students to app and comparison groups under otherwise similar conditions"
+    },
+    {
+      "sourceId": "Y8L12-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "An anonymous voluntary poll receives one reply from each of 80 distinct club members; 60 support a proposal. No information is available about the members who did not reply. Which statement is most defensible?",
+      "diagram": null,
+      "options": [
+        "75% of all club members definitely support it",
+        "Exactly 60 members in the entire club support it",
+        "The proposal caused members to become more interested",
+        "All non-respondents oppose the proposal",
+        "75% of respondents support it; the result may not represent all members"
+      ],
+      "solutionVideoId": "77ca0895-503f-4da4-ae1d-a18339fa923a",
+      "correctAnswer": "75% of respondents support it; the result may not represent all members"
+    }
+  ]
+}
