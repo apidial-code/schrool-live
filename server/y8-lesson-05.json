@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 5,
+  "title": "Speed, Distance and Time",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "8d441cf9-906e-4bd9-a38d-d49c2f0cb2af",
+  "questions": [
+    {
+      "sourceId": "Y8L5-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A car travels 120 km in 2 hours. What is its average speed?",
+      "diagram": null,
+      "options": [
+        "30 km/h",
+        "50 km/h",
+        "80 km/h",
+        "240 km/h",
+        "60 km/h"
+      ],
+      "solutionVideoId": "6d635d89-29ed-4f72-b7a2-38c560d5553f",
+      "correctAnswer": "60 km/h"
+    },
+    {
+      "sourceId": "Y8L5-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A bus travels at a constant speed of 50 km/h for 3 hours. How far does it travel?",
+      "diagram": null,
+      "options": [
+        "100 km",
+        "125 km",
+        "175 km",
+        "200 km",
+        "150 km"
+      ],
+      "solutionVideoId": "1eabf42c-e69e-4f39-b8a8-8729a242f667",
+      "correctAnswer": "150 km"
+    },
+    {
+      "sourceId": "Y8L5-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A train travels 180 km at a constant speed of 60 km/h. How long does the journey take?",
+      "diagram": null,
+      "options": [
+        "2 h",
+        "2.5 h",
+        "4 h",
+        "5 h",
+        "3 h"
+      ],
+      "solutionVideoId": "5e9b3da8-af4d-416d-82fc-9a3503567372",
+      "correctAnswer": "3 h"
+    },
+    {
+      "sourceId": "Y8L5-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A runner covers 100 m in 20 seconds. What is the runner’s average speed?",
+      "diagram": null,
+      "options": [
+        "2 m/s",
+        "4 m/s",
+        "10 m/s",
+        "20 m/s",
+        "5 m/s"
+      ],
+      "solutionVideoId": "969d7dad-63a0-4128-9941-2dc945f550fa",
+      "correctAnswer": "5 m/s"
+    },
+    {
+      "sourceId": "Y8L5-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A toy car moves at a constant speed of 4 m/s for 15 seconds. How far does it travel?",
+      "diagram": null,
+      "options": [
+        "19 m",
+        "30 m",
+        "45 m",
+        "75 m",
+        "60 m"
+      ],
+      "solutionVideoId": "f8870d92-7197-40e1-9d15-f60e8b106666",
+      "correctAnswer": "60 m"
+    },
+    {
+      "sourceId": "Y8L5-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A cyclist travels 72 m at a constant speed of 6 m/s. How long does this take?",
+      "diagram": null,
+      "options": [
+        "6 s",
+        "9 s",
+        "18 s",
+        "24 s",
+        "12 s"
+      ],
+      "solutionVideoId": "7af20cab-4973-4677-a98a-37e586bfff3d",
+      "correctAnswer": "12 s"
+    },
+    {
+      "sourceId": "Y8L5-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A walker covers 20 km in 4 hours. What is the walker’s average speed?",
+      "diagram": null,
+      "options": [
+        "4 km/h",
+        "8 km/h",
+        "16 km/h",
+        "80 km/h",
+        "5 km/h"
+      ],
+      "solutionVideoId": "0448631e-72bd-436c-a185-168aebc5a3f8",
+      "correctAnswer": "5 km/h"
+    },
+    {
+      "sourceId": "Y8L5-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A car travels at a constant speed of 80 km/h for 2 hours. What distance does it cover?",
+      "diagram": null,
+      "options": [
+        "40 km",
+        "82 km",
+        "120 km",
+        "180 km",
+        "160 km"
+      ],
+      "solutionVideoId": "1a0eb184-87d0-42c3-bd42-6932acf5d97b",
+      "correctAnswer": "160 km"
+    },
+    {
+      "sourceId": "Y8L5-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A coach travels 250 km at a constant speed of 50 km/h. How long does it take?",
+      "diagram": null,
+      "options": [
+        "3 h",
+        "4 h",
+        "6 h",
+        "10 h",
+        "5 h"
+      ],
+      "solutionVideoId": "6edcbafd-4b06-4363-b65f-3e8d9cf405fd",
+      "correctAnswer": "5 h"
+    },
+    {
+      "sourceId": "Y8L5-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A student walks 300 m in 5 minutes. What is the average speed in metres per minute?",
+      "diagram": null,
+      "options": [
+        "30 m/min",
+        "50 m/min",
+        "75 m/min",
+        "150 m/min",
+        "60 m/min"
+      ],
+      "solutionVideoId": "3ce903b8-5a5d-4ef8-a814-541e21bceb41",
+      "correctAnswer": "60 m/min"
+    },
+    {
+      "sourceId": "Y8L5-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A van travels 90 km in 1 hour 30 minutes. What is its average speed?",
+      "diagram": null,
+      "options": [
+        "45 km/h",
+        "50 km/h",
+        "67.5 km/h",
+        "90 km/h",
+        "60 km/h"
+      ],
+      "solutionVideoId": "1fa9e88c-9b31-4ae5-a82b-b3872a2767b0",
+      "correctAnswer": "60 km/h"
+    },
+    {
+      "sourceId": "Y8L5-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A car travels at a constant speed of 72 km/h for 25 minutes. How far does it travel?",
+      "diagram": null,
+      "options": [
+        "18 km",
+        "24 km",
+        "36 km",
+        "45 km",
+        "30 km"
+      ],
+      "solutionVideoId": "748fef81-d68d-43b9-aec9-a022701eedcb",
+      "correctAnswer": "30 km"
+    },
+    {
+      "sourceId": "Y8L5-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A cyclist travels 15 km at a constant speed of 12 km/h. How many minutes does the journey take?",
+      "diagram": null,
+      "options": [
+        "60 min",
+        "65 min",
+        "80 min",
+        "90 min",
+        "75 min"
+      ],
+      "solutionVideoId": "8950baeb-892f-48cc-984b-f93f69115c40",
+      "correctAnswer": "75 min"
+    },
+    {
+      "sourceId": "Y8L5-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Convert 10 m/s to kilometres per hour.",
+      "diagram": null,
+      "options": [
+        "2.78 km/h",
+        "10 km/h",
+        "30 km/h",
+        "60 km/h",
+        "36 km/h"
+      ],
+      "solutionVideoId": "425419a5-8bfd-4b2f-9831-e58285cb2dfa",
+      "correctAnswer": "36 km/h"
+    },
+    {
+      "sourceId": "Y8L5-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Convert 54 km/h to metres per second.",
+      "diagram": null,
+      "options": [
+        "12 m/s",
+        "18 m/s",
+        "20 m/s",
+        "194.4 m/s",
+        "15 m/s"
+      ],
+      "solutionVideoId": "de310022-46d1-40ff-89c0-9a7cc4023391",
+      "correctAnswer": "15 m/s"
+    },
+    {
+      "sourceId": "Y8L5-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A runner covers 1500 m in 6 minutes. What is the average speed in km/h?",
+      "diagram": null,
+      "options": [
+        "9 km/h",
+        "12 km/h",
+        "18 km/h",
+        "25 km/h",
+        "15 km/h"
+      ],
+      "solutionVideoId": "48ac490b-f374-4ae4-bf38-c9daae893cfd",
+      "correctAnswer": "15 km/h"
+    },
+    {
+      "sourceId": "Y8L5-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A vehicle travels at a constant speed of 80 km/h for 2 hours 15 minutes. How far does it travel?",
+      "diagram": null,
+      "options": [
+        "160 km",
+        "172 km",
+        "200 km",
+        "240 km",
+        "180 km"
+      ],
+      "solutionVideoId": "751d18ae-5159-4171-91ad-11371f09ef37",
+      "correctAnswer": "180 km"
+    },
+    {
+      "sourceId": "Y8L5-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A train leaves at 09:20 and travels 270 km at a constant speed of 90 km/h, with no stops. When does it arrive?",
+      "diagram": null,
+      "options": [
+        "11:20",
+        "12:00",
+        "12:30",
+        "13:20",
+        "12:20"
+      ],
+      "solutionVideoId": "fe5e7318-6043-4967-b8cd-d6904b228642",
+      "correctAnswer": "12:20"
+    },
+    {
+      "sourceId": "Y8L5-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Alex cycles 12 km in 30 minutes. Sam cycles at 450 m/min. Whose speed is greater, and by how much in km/h?",
+      "diagram": null,
+      "options": [
+        "Alex, by 3 km/h",
+        "Alex, by 6 km/h",
+        "Sam, by 6 km/h",
+        "Their speeds are equal.",
+        "Sam, by 3 km/h"
+      ],
+      "solutionVideoId": "5b2d4b6d-a5e1-49b4-b632-01e67d09080b",
+      "correctAnswer": "Sam, by 3 km/h"
+    },
+    {
+      "sourceId": "Y8L5-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A car travels 40 km in the first hour and 60 km in the second hour. What is its average speed over the two hours?",
+      "diagram": null,
+      "options": [
+        "40 km/h",
+        "45 km/h",
+        "55 km/h",
+        "60 km/h",
+        "50 km/h"
+      ],
+      "solutionVideoId": "01590156-1262-4292-ad40-1871dcfe96c1",
+      "correctAnswer": "50 km/h"
+    },
+    {
+      "sourceId": "Y8L5-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A car travels 60 km at 30 km/h, then another 60 km at 60 km/h. There are no stops. What is the average speed for the whole journey?",
+      "diagram": null,
+      "options": [
+        "30 km/h",
+        "45 km/h",
+        "50 km/h",
+        "60 km/h",
+        "40 km/h"
+      ],
+      "solutionVideoId": "1bbe3abd-3805-460a-a6f6-e2291536f764",
+      "correctAnswer": "40 km/h"
+    },
+    {
+      "sourceId": "Y8L5-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A bus travels 120 km in 2 hours of driving and stops for 30 minutes during the journey. What is its average speed for the whole journey, including the stop?",
+      "diagram": null,
+      "options": [
+        "40 km/h",
+        "50 km/h",
+        "60 km/h",
+        "80 km/h",
+        "48 km/h"
+      ],
+      "solutionVideoId": "e6fe535b-2fb6-4e56-8bee-ad9e3bb7a1a9",
+      "correctAnswer": "48 km/h"
+    },
+    {
+      "sourceId": "Y8L5-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A car must travel 90 km. It travels the first 50 km at 50 km/h and the remaining distance at 80 km/h, without stopping. What is the total travel time?",
+      "diagram": null,
+      "options": [
+        "1 h 15 min",
+        "1 h 40 min",
+        "1 h 45 min",
+        "2 h",
+        "1 h 30 min"
+      ],
+      "solutionVideoId": "0ccbbf2e-20ed-4299-9fbf-0b6146f04d96",
+      "correctAnswer": "1 h 30 min"
+    },
+    {
+      "sourceId": "Y8L5-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A driver plans to cover 180 km in 3 hours. After 1.5 hours, only 60 km has been covered. What constant speed is needed for the remaining journey to finish on time?",
+      "diagram": null,
+      "options": [
+        "60 km/h",
+        "70 km/h",
+        "90 km/h",
+        "120 km/h",
+        "80 km/h"
+      ],
+      "solutionVideoId": "55ac44c1-ae5e-4a10-99b9-e510509a9e25",
+      "correctAnswer": "80 km/h"
+    },
+    {
+      "sourceId": "Y8L5-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Two towns are 210 km apart. At the same time, two cars leave the towns and travel towards each other on the same road at constant speeds of 60 km/h and 45 km/h. How long until they meet?",
+      "diagram": null,
+      "options": [
+        "1 h",
+        "1.5 h",
+        "2.5 h",
+        "3 h",
+        "2 h"
+      ],
+      "solutionVideoId": "145a5c29-03e6-4865-b1c8-28acedf6c15a",
+      "correctAnswer": "2 h"
+    },
+    {
+      "sourceId": "Y8L5-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Liam starts walking at 6 km/h. Half an hour later, Noah starts from the same place, follows the same route and travels at 9 km/h. Both keep constant speeds. How long after Noah starts does he catch Liam?",
+      "diagram": null,
+      "options": [
+        "20 min",
+        "30 min",
+        "45 min",
+        "90 min",
+        "60 min"
+      ],
+      "solutionVideoId": "575f9fe5-85d9-4c47-bbc7-4e3ea5f58562",
+      "correctAnswer": "60 min"
+    },
+    {
+      "sourceId": "Y8L5-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A walker covers 4.5 km at 3 km/h, rests for 30 minutes, then covers 7.5 km at 5 km/h. What is the average speed for the whole journey? Give your answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "3.00 km/h",
+        "4.00 km/h",
+        "4.29 km/h",
+        "4.50 km/h",
+        "3.43 km/h"
+      ],
+      "solutionVideoId": "7293099c-22f7-4d0d-8630-37824f89525c",
+      "correctAnswer": "3.43 km/h"
+    },
+    {
+      "sourceId": "Y8L5-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A 96 km journey was planned at a constant speed of 80 km/h. Instead, the traveller maintains 64 km/h, with no stops. How many minutes longer does the journey take?",
+      "diagram": null,
+      "options": [
+        "12 min",
+        "15 min",
+        "24 min",
+        "30 min",
+        "18 min"
+      ],
+      "solutionVideoId": "96c16807-40a0-47ec-9cf5-5b74f134b2dd",
+      "correctAnswer": "18 min"
+    },
+    {
+      "sourceId": "Y8L5-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A cyclist travels at 12 m/s for 2 minutes, then at 18 km/h for 6 minutes. There are no stops. What total distance is travelled in kilometres?",
+      "diagram": null,
+      "options": [
+        "2.16 km",
+        "2.64 km",
+        "3.60 km",
+        "4.32 km",
+        "3.24 km"
+      ],
+      "solutionVideoId": "16b357f9-48ef-4176-b64f-8ad0de63fa56",
+      "correctAnswer": "3.24 km"
+    },
+    {
+      "sourceId": "Y8L5-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A cyclist rides 24 km to a town at 12 km/h and returns along the same route at 8 km/h. The cyclist also rests for 30 minutes at the town. What is the average speed for the entire outing, including the rest? Give your answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "8.00 km/h",
+        "9.60 km/h",
+        "10.00 km/h",
+        "12.00 km/h",
+        "8.73 km/h"
+      ],
+      "solutionVideoId": "fda2d87c-d19d-424c-ae3c-8fab6915b6c5",
+      "correctAnswer": "8.73 km/h"
+    }
+  ]
+}
