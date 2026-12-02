@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 7,
+  "title": "Pythagoras: Finding the Hypotenuse",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "dfa7af9e-b158-4639-bec8-deb82b57f953",
+  "questions": [
+    {
+      "sourceId": "Y8L7-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Which side of a right-angled triangle is the hypotenuse?",
+      "diagram": null,
+      "options": [
+        "The shortest side",
+        "Either side meeting at the right angle",
+        "The horizontal side in every diagram",
+        "The vertical side in every diagram",
+        "The side opposite the right angle"
+      ],
+      "solutionVideoId": "a6fee83f-e6d1-4515-8f6a-33c79941e03a",
+      "correctAnswer": "The side opposite the right angle"
+    },
+    {
+      "sourceId": "Y8L7-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "In a right-angled triangle, a and b are the perpendicular side lengths and c is the hypotenuse. Which formula gives c?",
+      "diagram": null,
+      "options": [
+        "c = a + b",
+        "c = a² + b²",
+        "c = √(a² − b²)",
+        "c = 2ab",
+        "c = √(a² + b²)"
+      ],
+      "solutionVideoId": "267f6f3e-3bdb-4623-98d8-b83addf810ab",
+      "correctAnswer": "c = √(a² + b²)"
+    },
+    {
+      "sourceId": "Y8L7-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A right-angled triangle has perpendicular sides 3 cm and 4 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "1 cm",
+        "7 cm",
+        "12 cm",
+        "25 cm",
+        "5 cm"
+      ],
+      "solutionVideoId": "229c8f6b-6686-4744-b1e1-4c032ee0a9c6",
+      "correctAnswer": "5 cm"
+    },
+    {
+      "sourceId": "Y8L7-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A right-angled triangle has perpendicular sides 6 cm and 8 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "2 cm",
+        "14 cm",
+        "48 cm",
+        "100 cm",
+        "10 cm"
+      ],
+      "solutionVideoId": "dcddd5bd-5828-46b5-9ed8-4d7ca8eb2f9a",
+      "correctAnswer": "10 cm"
+    },
+    {
+      "sourceId": "Y8L7-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A right-angled triangle has perpendicular sides 5 cm and 12 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "17 cm",
+        "60 cm",
+        "169 cm",
+        "13 cm"
+      ],
+      "solutionVideoId": "d401dbd5-30a0-4cad-b001-d624d7812c0e",
+      "correctAnswer": "13 cm"
+    },
+    {
+      "sourceId": "Y8L7-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A right-angled triangle has perpendicular sides 8 cm and 15 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "23 cm",
+        "120 cm",
+        "289 cm",
+        "17 cm"
+      ],
+      "solutionVideoId": "c6da541e-e844-4643-9d1a-87b3b10347d8",
+      "correctAnswer": "17 cm"
+    },
+    {
+      "sourceId": "Y8L7-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A right-angled triangle has perpendicular sides 7 cm and 24 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "17 cm",
+        "31 cm",
+        "168 cm",
+        "625 cm",
+        "25 cm"
+      ],
+      "solutionVideoId": "bfb7b991-0993-4309-8333-a9c587fbfeab",
+      "correctAnswer": "25 cm"
+    },
+    {
+      "sourceId": "Y8L7-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A right-angled triangle has perpendicular sides 9 cm and 12 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "21 cm",
+        "108 cm",
+        "225 cm",
+        "15 cm"
+      ],
+      "solutionVideoId": "cd5c94c3-9feb-40bc-8b1f-c51dbe666ae6",
+      "correctAnswer": "15 cm"
+    },
+    {
+      "sourceId": "Y8L7-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A right-angled triangle has perpendicular sides 12 cm and 16 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "4 cm",
+        "28 cm",
+        "192 cm",
+        "400 cm",
+        "20 cm"
+      ],
+      "solutionVideoId": "37e19cd1-da09-4cc5-b267-43bdf363f514",
+      "correctAnswer": "20 cm"
+    },
+    {
+      "sourceId": "Y8L7-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A right-angled triangle has perpendicular sides 15 cm and 20 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "35 cm",
+        "300 cm",
+        "625 cm",
+        "25 cm"
+      ],
+      "solutionVideoId": "3f163056-4c3b-4379-a89a-94404b98abef",
+      "correctAnswer": "25 cm"
+    },
+    {
+      "sourceId": "Y8L7-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A right-angled triangle has perpendicular sides 1.5 m and 2 m. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "0.5 m",
+        "1.75 m",
+        "3.5 m",
+        "6.25 m",
+        "2.5 m"
+      ],
+      "solutionVideoId": "732e0334-9b03-4552-a075-ff2bdd3512fe",
+      "correctAnswer": "2.5 m"
+    },
+    {
+      "sourceId": "Y8L7-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A right-angled triangle has perpendicular sides 0.6 m and 0.8 m. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "0.2 m",
+        "0.48 m",
+        "1.4 m",
+        "2 m",
+        "1 m"
+      ],
+      "solutionVideoId": "c6b41ba8-1db6-4e49-9e2e-43168adeb9cb",
+      "correctAnswer": "1 m"
+    },
+    {
+      "sourceId": "Y8L7-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A right-angled triangle has perpendicular sides 2.4 cm and 3.2 cm. Find its hypotenuse.",
+      "diagram": null,
+      "options": [
+        "0.8 cm",
+        "5.6 cm",
+        "7.68 cm",
+        "16 cm",
+        "4 cm"
+      ],
+      "solutionVideoId": "38023258-a64b-4c12-85aa-d09a532f96e4",
+      "correctAnswer": "4 cm"
+    },
+    {
+      "sourceId": "Y8L7-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A right-angled triangle has perpendicular sides 2 m and 3 m. Find its hypotenuse to two decimal places.",
+      "diagram": null,
+      "options": [
+        "1.00 m",
+        "2.24 m",
+        "5.00 m",
+        "13.00 m",
+        "3.61 m"
+      ],
+      "solutionVideoId": "c084c948-eaee-463c-b935-71676b236fb3",
+      "correctAnswer": "3.61 m"
+    },
+    {
+      "sourceId": "Y8L7-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A right-angled triangle has perpendicular sides 5 cm and 7 cm. Find its hypotenuse to two decimal places.",
+      "diagram": null,
+      "options": [
+        "2.00 cm",
+        "4.90 cm",
+        "12.00 cm",
+        "74.00 cm",
+        "8.60 cm"
+      ],
+      "solutionVideoId": "a9628e9c-56a2-4269-ba61-e3127b3dbe02",
+      "correctAnswer": "8.60 cm"
+    },
+    {
+      "sourceId": "Y8L7-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A right-angled triangle has perpendicular sides 1 cm and 1 cm. Find its exact hypotenuse.",
+      "diagram": null,
+      "options": [
+        "1 cm",
+        "2 cm",
+        "1/2 cm",
+        "√3 cm",
+        "√2 cm"
+      ],
+      "solutionVideoId": "9788d821-9e78-4113-8b94-5fa7b3a74c62",
+      "correctAnswer": "√2 cm"
+    },
+    {
+      "sourceId": "Y8L7-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A right-angled triangle has perpendicular sides 3 cm and 3 cm. Find its exact hypotenuse in simplest surd form.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "6 cm",
+        "9 cm",
+        "√6 cm",
+        "3√2 cm"
+      ],
+      "solutionVideoId": "dab319fc-3823-4580-8bfe-9454442ebef1",
+      "correctAnswer": "3√2 cm"
+    },
+    {
+      "sourceId": "Y8L7-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A right-angled triangle has perpendicular sides 30 mm and 4 cm. Find its hypotenuse in centimetres.",
+      "diagram": null,
+      "options": [
+        "3.4 cm",
+        "7 cm",
+        "√916 cm",
+        "50 cm",
+        "5 cm"
+      ],
+      "solutionVideoId": "ca0a7368-3ffa-4785-8a57-b2ced6ea8db9",
+      "correctAnswer": "5 cm"
+    },
+    {
+      "sourceId": "Y8L7-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A rectangle is 8 cm long and 6 cm wide. Find the length of its diagonal.",
+      "diagram": null,
+      "options": [
+        "2 cm",
+        "14 cm",
+        "48 cm",
+        "100 cm",
+        "10 cm"
+      ],
+      "solutionVideoId": "88550e65-c081-4306-a42b-adeeed5300a5",
+      "correctAnswer": "10 cm"
+    },
+    {
+      "sourceId": "Y8L7-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A ladder rests against a vertical wall on level ground. Its top is 12 m above the ground and its foot is 5 m from the wall. Find the ladder length.",
+      "diagram": null,
+      "options": [
+        "7 m",
+        "17 m",
+        "60 m",
+        "169 m",
+        "13 m"
+      ],
+      "solutionVideoId": "40da347c-d143-4160-866e-56e9185efd9a",
+      "correctAnswer": "13 m"
+    },
+    {
+      "sourceId": "Y8L7-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A right-angled triangle has perpendicular sides 3/4 m and 1 m. Find its exact hypotenuse as a simplest fraction.",
+      "diagram": null,
+      "options": [
+        "1/4 m",
+        "7/4 m",
+        "9/16 m",
+        "25/16 m",
+        "5/4 m"
+      ],
+      "solutionVideoId": "93e7a3f5-c20b-4069-996a-e3d93975eaad",
+      "correctAnswer": "5/4 m"
+    },
+    {
+      "sourceId": "Y8L7-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A straight cable joins the top of a 7.2 m vertical pole to a ground anchor 9.6 m horizontally from its base on level ground. Find the cable length.",
+      "diagram": null,
+      "options": [
+        "2.4 m",
+        "16.8 m",
+        "69.12 m",
+        "144 m",
+        "12 m"
+      ],
+      "solutionVideoId": "8e458d05-fab8-439c-b064-75cd9817ad22",
+      "correctAnswer": "12 m"
+    },
+    {
+      "sourceId": "Y8L7-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A right-angled triangle has perpendicular sides 1.2 m and 90 cm. Find its hypotenuse in metres.",
+      "diagram": null,
+      "options": [
+        "0.3 m",
+        "2.1 m",
+        "15 m",
+        "150 m",
+        "1.5 m"
+      ],
+      "solutionVideoId": "896f48f8-d07c-45ed-a446-f5ee2f9e4f19",
+      "correctAnswer": "1.5 m"
+    },
+    {
+      "sourceId": "Y8L7-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "On a coordinate grid measured in metres, A is (−3, −2) and B is (5, 13). Find the straight-line distance AB.",
+      "diagram": null,
+      "options": [
+        "7 m",
+        "8 m",
+        "15 m",
+        "23 m",
+        "17 m"
+      ],
+      "solutionVideoId": "6354f445-d872-4325-9b37-af9a5f524f9a",
+      "correctAnswer": "17 m"
+    },
+    {
+      "sourceId": "Y8L7-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A square has area 98 cm². Find its diagonal.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "7√2 cm",
+        "28 cm",
+        "98√2 cm",
+        "14 cm"
+      ],
+      "solutionVideoId": "6a25db40-b197-40f4-9b8e-d2dc8a255c7b",
+      "correctAnswer": "14 cm"
+    },
+    {
+      "sourceId": "Y8L7-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A right-angled triangle has perpendicular sides √5 cm and √11 cm. Find its exact hypotenuse.",
+      "diagram": null,
+      "options": [
+        "√6 cm",
+        "√55 cm",
+        "√5 + √11 cm",
+        "16 cm",
+        "4 cm"
+      ],
+      "solutionVideoId": "6176e0cf-9601-439c-8e57-e246d92f55c9",
+      "correctAnswer": "4 cm"
+    },
+    {
+      "sourceId": "Y8L7-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A right-angled triangle has perpendicular sides 2x cm and 3x cm, where x = 4. Find its exact hypotenuse in simplest surd form.",
+      "diagram": null,
+      "options": [
+        "4√5 cm",
+        "8√13 cm",
+        "20 cm",
+        "52 cm",
+        "4√13 cm"
+      ],
+      "solutionVideoId": "71449e67-5428-44a0-aff5-08f2a76e296e",
+      "correctAnswer": "4√13 cm"
+    },
+    {
+      "sourceId": "Y8L7-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A rectangular box has internal dimensions 3 cm, 4 cm and 12 cm. Find its straight-line internal space diagonal between opposite corners.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "12 cm",
+        "17 cm",
+        "19 cm",
+        "13 cm"
+      ],
+      "solutionVideoId": "3143cf6a-077c-44ef-bea7-a3fe16634b9f",
+      "correctAnswer": "13 cm"
+    },
+    {
+      "sourceId": "Y8L7-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A walker travels 1.8 km north and then 2.4 km east on level ground. Find the straight-line distance from the starting point in metres.",
+      "diagram": null,
+      "options": [
+        "600 m",
+        "300 m",
+        "4200 m",
+        "5400 m",
+        "3000 m"
+      ],
+      "solutionVideoId": "f9c714c5-995d-4da7-8f87-6817af661150",
+      "correctAnswer": "3000 m"
+    },
+    {
+      "sourceId": "Y8L7-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "The perpendicular sides of a right-angled triangle are in the ratio 5 : 12. Their lengths add to 51 cm. Find the hypotenuse.",
+      "diagram": null,
+      "options": [
+        "13 cm",
+        "17 cm",
+        "36 cm",
+        "51 cm",
+        "39 cm"
+      ],
+      "solutionVideoId": "d229f97c-0758-4d35-a012-176728b1d64f",
+      "correctAnswer": "39 cm"
+    }
+  ]
+}
