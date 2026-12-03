@@ -87,8 +87,9 @@ const foundationLength = 7;
 async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
   studentId: number, access: Awaited<ReturnType<typeof requireCourseAccess>>) {
   const isYear56 = access.yearLevel === "year5-6";
-  const isYear7Standard = access.yearLevel === "year7" && access.tier === "standard";
-  const standard = (isYear56 && access.tier === "standard") || isYear7Standard;
+  const isSecondaryStandard = (access.yearLevel === "year7" || access.yearLevel === "year8") &&
+    access.tier === "standard";
+  const standard = (isYear56 && access.tier === "standard") || isSecondaryStandard;
   const tutorGuided = isYear56 && access.tier === "elite";
   const rows: CourseLesson[] = await db.select({
     id: lessons.id, title: lessons.title, orderIndex: lessons.orderIndex,
@@ -96,7 +97,7 @@ async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
     .orderBy(asc(lessons.orderIndex), asc(lessons.id));
   const course = rows.filter(lesson => !isYear56 ||
     lesson.title?.trim().toLowerCase() !== "access verification");
-  const passed: { lessonId: number; difficulty: string }[] = (isYear56 || isYear7Standard) && course.length
+  const passed: { lessonId: number; difficulty: string }[] = (isYear56 || isSecondaryStandard) && course.length
     ? await db.selectDistinct({
       lessonId: lessonAttempts.lessonId, difficulty: lessonAttempts.difficulty,
     }).from(lessonAttempts).where(and(
@@ -110,7 +111,7 @@ async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
   return course.map((lesson, index) => {
     const completed = difficulty.options.every(level => passed.some(attempt =>
       attempt.lessonId === lesson.id && attempt.difficulty === level));
-    const unlocked = tutorGuided ? previousApproved : !standard || isYear7Standard || previousLessonsComplete;
+    const unlocked = tutorGuided ? previousApproved : !standard || isSecondaryStandard || previousLessonsComplete;
     previousApproved &&= approved.has(lesson.id);
     if (index < foundationLength) previousLessonsComplete &&= completed;
     return { ...lesson, completed, unlocked, standard, tutorGuided, tutorApproved:approved.has(lesson.id) };
