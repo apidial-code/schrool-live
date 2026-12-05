@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 19,
+  "title": "Composite Areas",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "d1e52de7-3d47-4581-a652-9c2747a0d3c5",
+  "questions": [
+    {
+      "sourceId": "Y8L19-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Two rectangles, 7 cm by 4 cm and 3 cm by 2 cm, touch along their boundaries without overlapping. What is their total area?",
+      "diagram": null,
+      "options": [
+        "28 cm²",
+        "40 cm²",
+        "39 cm²",
+        "45 cm²",
+        "34 cm²"
+      ],
+      "solutionVideoId": "b1ffd5b6-61a7-4915-a608-ede0558c3c57",
+      "correctAnswer": "34 cm²"
+    },
+    {
+      "sourceId": "Y8L19-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A 9 cm by 6 cm rectangle has a 3 cm by 2 cm rectangle cut from one corner. What area remains?",
+      "diagram": null,
+      "options": [
+        "54 cm²",
+        "60 cm²",
+        "51 cm²",
+        "50 cm²",
+        "48 cm²"
+      ],
+      "solutionVideoId": "706ee6df-5c8c-45dc-9615-1dafdc6d63b3",
+      "correctAnswer": "48 cm²"
+    },
+    {
+      "sourceId": "Y8L19-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A shape consists of an 8 m by 5 m rectangle with a triangle attached along its 8 m side. The triangle’s perpendicular height is 3 m. What is the total area?",
+      "diagram": null,
+      "options": [
+        "40 m²",
+        "12 m²",
+        "64 m²",
+        "59 m²",
+        "52 m²"
+      ],
+      "solutionVideoId": "d7143a5f-ae47-467b-90bf-40d5e32e574d",
+      "correctAnswer": "52 m²"
+    },
+    {
+      "sourceId": "Y8L19-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Two rectangles, 9 m by 5 m and 4 m by 3 m, touch along their boundaries without overlapping. What is their total area?",
+      "diagram": null,
+      "options": [
+        "45 m²",
+        "69 m²",
+        "62 m²",
+        "68 m²",
+        "57 m²"
+      ],
+      "solutionVideoId": "9bc1e980-28e7-45fb-8037-aa8ead98e9a1",
+      "correctAnswer": "57 m²"
+    },
+    {
+      "sourceId": "Y8L19-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "An 11 m by 7 m rectangle has a 4 m by 3 m rectangle cut from the centre. What area remains?",
+      "diagram": null,
+      "options": [
+        "77 m²",
+        "89 m²",
+        "69 m²",
+        "68 m²",
+        "65 m²"
+      ],
+      "solutionVideoId": "fdf3bb7f-c2e8-4404-8395-f724b0b2635d",
+      "correctAnswer": "65 m²"
+    },
+    {
+      "sourceId": "Y8L19-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A shape consists of a 10 cm by 4 cm rectangle with a triangle attached along its 10 cm side. The triangle’s perpendicular height is 6 cm. What is the total area?",
+      "diagram": null,
+      "options": [
+        "40 cm²",
+        "30 cm²",
+        "100 cm²",
+        "77 cm²",
+        "70 cm²"
+      ],
+      "solutionVideoId": "b90ca7bd-d4e1-4db5-8384-68e2de6414a5",
+      "correctAnswer": "70 cm²"
+    },
+    {
+      "sourceId": "Y8L19-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A 12 cm by 8 cm rectangle has a 5 cm by 3 cm rectangle cut from one corner. What area remains?",
+      "diagram": null,
+      "options": [
+        "96 cm²",
+        "111 cm²",
+        "86 cm²",
+        "84 cm²",
+        "81 cm²"
+      ],
+      "solutionVideoId": "6c2ce3f1-6623-471e-90cf-698de88063eb",
+      "correctAnswer": "81 cm²"
+    },
+    {
+      "sourceId": "Y8L19-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Two rectangles, 8 cm by 6 cm and 5 cm by 4 cm, touch along their boundaries without overlapping. What is their total area?",
+      "diagram": null,
+      "options": [
+        "48 cm²",
+        "88 cm²",
+        "73 cm²",
+        "79 cm²",
+        "68 cm²"
+      ],
+      "solutionVideoId": "7589767d-c8dd-4d41-8c81-ed1a18102176",
+      "correctAnswer": "68 cm²"
+    },
+    {
+      "sourceId": "Y8L19-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A shape consists of a 6 m by 4 m rectangle with a triangle attached along its 6 m side. The triangle’s perpendicular height is 5 m. What is the total area?",
+      "diagram": null,
+      "options": [
+        "24 m²",
+        "15 m²",
+        "54 m²",
+        "46 m²",
+        "39 m²"
+      ],
+      "solutionVideoId": "ba5130a4-b08a-45be-91cd-03e47241034b",
+      "correctAnswer": "39 m²"
+    },
+    {
+      "sourceId": "Y8L19-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A 15 cm by 9 cm rectangle has a 4 cm by 4 cm rectangle cut from the centre. What area remains?",
+      "diagram": null,
+      "options": [
+        "105 cm²",
+        "147 cm²",
+        "133 cm²",
+        "161 cm²",
+        "119 cm²"
+      ],
+      "solutionVideoId": "a022847d-ace9-47b7-af47-d71623a18a5f",
+      "correctAnswer": "119 cm²"
+    },
+    {
+      "sourceId": "Y8L19-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "An L-shaped floor fits inside a 13 m by 9 m rectangle. Its bottom edge is 13 m, its right outer vertical edge is 4 m, and its top edge is 5 m. The removed rectangle is at the upper right. What is the floor area?",
+      "diagram": null,
+      "options": [
+        "68 m²",
+        "95 m²",
+        "86 m²",
+        "104 m²",
+        "77 m²"
+      ],
+      "solutionVideoId": "e63bd61e-84ce-4fdc-b6d9-cf99f955626e",
+      "correctAnswer": "77 m²"
+    },
+    {
+      "sourceId": "Y8L19-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A rectangular frame measures 18 cm by 12 cm on the outside. Its border is 2 cm wide all the way around. What is the area of the border?",
+      "diagram": null,
+      "options": [
+        "91 cm²",
+        "130 cm²",
+        "117 cm²",
+        "143 cm²",
+        "104 cm²"
+      ],
+      "solutionVideoId": "98adf87e-3f5e-47c6-8275-f67af6823c4c",
+      "correctAnswer": "104 cm²"
+    },
+    {
+      "sourceId": "Y8L19-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A 14 cm by 9 cm rectangle has a triangular notch removed from the middle of a 14 cm side. The notch has base 8 cm and perpendicular depth 5 cm. What is the remaining area?",
+      "diagram": null,
+      "options": [
+        "93 cm²",
+        "132 cm²",
+        "119 cm²",
+        "145 cm²",
+        "106 cm²"
+      ],
+      "solutionVideoId": "ec6f9389-376d-45ca-b6b6-fa1256e19b4a",
+      "correctAnswer": "106 cm²"
+    },
+    {
+      "sourceId": "Y8L19-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A rectangle measures 15 cm by 8 cm. A semicircle is attached outside the rectangle along one short side, using the entire short side as its diameter. Find the area of the resulting shape to two decimal places.",
+      "diagram": null,
+      "options": [
+        "120.00 cm²",
+        "94.87 cm²",
+        "150.13 cm²",
+        "140.13 cm²",
+        "145.13 cm²"
+      ],
+      "solutionVideoId": "09768665-3363-481d-9e72-489deca05c62",
+      "correctAnswer": "145.13 cm²"
+    },
+    {
+      "sourceId": "Y8L19-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A rectangular frame measures 16 m by 11 m on the outside. Its border is 1 m wide all the way around. What is the area of the border?",
+      "diagram": null,
+      "options": [
+        "44 m²",
+        "62 m²",
+        "56 m²",
+        "68 m²",
+        "50 m²"
+      ],
+      "solutionVideoId": "750bdace-542d-4d79-a6af-02eec8a4d207",
+      "correctAnswer": "50 m²"
+    },
+    {
+      "sourceId": "Y8L19-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A shape consists of a 10 cm by 5 cm rectangle and a right triangle. One leg of the triangle is the entire 5 cm side of the rectangle. The other leg is 7 cm long. The interiors do not overlap. What is the total area?",
+      "diagram": null,
+      "options": [
+        "50 cm²",
+        "85 cm²",
+        "70 cm²",
+        "52.5 cm²",
+        "67.5 cm²"
+      ],
+      "solutionVideoId": "9d693cc0-22f6-46a3-a836-edc4e28937fa",
+      "correctAnswer": "67.5 cm²"
+    },
+    {
+      "sourceId": "Y8L19-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A 21 cm by 10 cm rectangle has a triangular notch removed from the middle of a 21 cm side. The notch has base 9 cm and perpendicular depth 6 cm. What is the remaining area?",
+      "diagram": null,
+      "options": [
+        "161 cm²",
+        "227 cm²",
+        "205 cm²",
+        "249 cm²",
+        "183 cm²"
+      ],
+      "solutionVideoId": "b2091fed-cbef-49a4-8f5c-4c3e7b12743a",
+      "correctAnswer": "183 cm²"
+    },
+    {
+      "sourceId": "Y8L19-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A 20 m by 12 m lawn contains two separate rectangular beds, one 4 m by 3 m and the other 5 m by 4 m. What is the area of the lawn outside the beds?",
+      "diagram": null,
+      "options": [
+        "240 m²",
+        "228 m²",
+        "220 m²",
+        "272 m²",
+        "208 m²"
+      ],
+      "solutionVideoId": "b1463868-5184-43df-a3c4-c0f4c870cc77",
+      "correctAnswer": "208 m²"
+    },
+    {
+      "sourceId": "Y8L19-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A rectangle measures 18 m by 10 m. A semicircular notch is cut into one short side of the rectangle, using the entire short side as its diameter. Find the area of the resulting shape to two decimal places.",
+      "diagram": null,
+      "options": [
+        "180.00 m²",
+        "219.27 m²",
+        "145.73 m²",
+        "135.73 m²",
+        "140.73 m²"
+      ],
+      "solutionVideoId": "a9e7bd0f-2300-4584-bb89-a72a4ea4c4b6",
+      "correctAnswer": "140.73 m²"
+    },
+    {
+      "sourceId": "Y8L19-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Two rectangles overlap. The first measures 12 cm by 7 cm, the second measures 9 cm by 6 cm, and their shared rectangle measures 3 cm by 4 cm. What is the area covered by at least one rectangle?",
+      "diagram": null,
+      "options": [
+        "138 cm²",
+        "114 cm²",
+        "150 cm²",
+        "96 cm²",
+        "126 cm²"
+      ],
+      "solutionVideoId": "c289542b-b52d-4401-9731-1c3d6740e85c",
+      "correctAnswer": "126 cm²"
+    },
+    {
+      "sourceId": "Y8L19-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A 14 m by 8 m swimming pool is surrounded by a uniform paved path. The outer edge of the paving forms a rectangle. The paving area is 104 m². How wide is the path?",
+      "diagram": null,
+      "options": [
+        "1 m",
+        "3 m",
+        "4 m",
+        "5 m",
+        "2 m"
+      ],
+      "solutionVideoId": "7d9b1167-6a7b-47a4-876b-a592092a78c8",
+      "correctAnswer": "2 m"
+    },
+    {
+      "sourceId": "Y8L19-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A stadium-shaped garden consists of a 22 m by 8 m rectangle and two semicircles attached to its short sides. A 3 m by 4 m rectangle inside it is paved. How many square metres remain unpaved? Give your answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "164.00 m²",
+        "226.27 m²",
+        "189.13 m²",
+        "264.53 m²",
+        "214.27 m²"
+      ],
+      "solutionVideoId": "3152c577-b003-458e-906b-80279c24c7d8",
+      "correctAnswer": "214.27 m²"
+    },
+    {
+      "sourceId": "Y8L19-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A 12 cm by 10 cm rectangle has a quarter-circle of radius 6 cm removed from one corner. The straight edges of the quarter-circle lie along the sides of the rectangle. What area remains, to two decimal places?",
+      "diagram": null,
+      "options": [
+        "63.45 cm²",
+        "111.00 cm²",
+        "28.27 cm²",
+        "148.27 cm²",
+        "91.73 cm²"
+      ],
+      "solutionVideoId": "4d2e4d55-0f6f-4095-9831-8420b6dc4b13",
+      "correctAnswer": "91.73 cm²"
+    },
+    {
+      "sourceId": "Y8L19-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A rectangular courtyard measures 9 m by 6 m. A 320 cm by 250 cm rectangular planting bed lies entirely within it. What is the area of the courtyard outside the bed, in square metres?",
+      "diagram": null,
+      "options": [
+        "54 m²",
+        "53.2 m²",
+        "62 m²",
+        "45 m²",
+        "46 m²"
+      ],
+      "solutionVideoId": "0251be5a-d5f1-4426-997e-fa0abc4f7b2a",
+      "correctAnswer": "46 m²"
+    },
+    {
+      "sourceId": "Y8L19-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A plaque is made from a rectangle 12 cm wide and 8 cm high and a triangle attached along the full top edge of the rectangle. A 2 cm by 3 cm hole is cut in the rectangle. The finished plaque has area 126 cm². What is the perpendicular height of the triangle?",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "5 cm",
+        "7 cm",
+        "12 cm",
+        "6 cm"
+      ],
+      "solutionVideoId": "0737aa93-bb5a-4dbd-8f2f-2b0507be006c",
+      "correctAnswer": "6 cm"
+    },
+    {
+      "sourceId": "Y8L19-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A floor plan uses a scale of 1:200. On the plan, a 7 cm by 5 cm rectangle has a 2 cm by 1.5 cm rectangle removed at one corner. What is the actual floor area?",
+      "diagram": null,
+      "options": [
+        "32 m²",
+        "64 m²",
+        "140 m²",
+        "152 m²",
+        "128 m²"
+      ],
+      "solutionVideoId": "6450bbd0-db11-4074-bf40-d24ea3cfdd0e",
+      "correctAnswer": "128 m²"
+    },
+    {
+      "sourceId": "Y8L19-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A 16 m by 12 m rectangular lawn has a paved strip 2 m wide running across its full length and a second paved strip 3 m wide running across its full width. The strips cross at right angles. What area is left as grass?",
+      "diagram": null,
+      "options": [
+        "124 m²",
+        "118 m²",
+        "136 m²",
+        "156 m²",
+        "130 m²"
+      ],
+      "solutionVideoId": "970916f1-ad17-452f-92c9-f6682c9e5d1d",
+      "correctAnswer": "130 m²"
+    },
+    {
+      "sourceId": "Y8L19-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A trapezium with parallel sides of 14 cm and 8 cm and perpendicular height 6 cm has a circle of radius 2 cm cut out of its interior. What area remains, to two decimal places?",
+      "diagram": null,
+      "options": [
+        "59.72 cm²",
+        "66.00 cm²",
+        "78.57 cm²",
+        "12.57 cm²",
+        "53.43 cm²"
+      ],
+      "solutionVideoId": "826f1363-9638-43a2-a34a-df2a247a6de2",
+      "correctAnswer": "53.43 cm²"
+    },
+    {
+      "sourceId": "Y8L19-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A wall has a rectangular section 8 m wide and 4 m high, topped by a triangle of perpendicular height 3 m and base 8 m. Two 1.2 m by 1.5 m windows and one 0.9 m by 2.1 m door are excluded. What area needs painting?",
+      "diagram": null,
+      "options": [
+        "40.4 m²",
+        "42.11 m²",
+        "40.31 m²",
+        "44 m²",
+        "38.51 m²"
+      ],
+      "solutionVideoId": "a37de109-d9ed-4e66-89ff-8aa2f632231c",
+      "correctAnswer": "38.51 m²"
+    },
+    {
+      "sourceId": "Y8L19-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "An L-shaped floor comes from a 12 m by 9 m rectangle with a 4 m by 3 m corner removed. The floor is tiled with square tiles of side 50 cm. The installer buys 10% extra tiles. How many whole tiles should be bought?",
+      "diagram": null,
+      "options": [
+        "384 tiles",
+        "394 tiles",
+        "422 tiles",
+        "432 tiles",
+        "423 tiles"
+      ],
+      "solutionVideoId": "ecaf4e41-e181-46d2-aa30-4e478fcdd20b",
+      "correctAnswer": "423 tiles"
+    }
+  ]
+}
