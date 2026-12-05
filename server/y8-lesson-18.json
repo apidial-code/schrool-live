@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 18,
+  "title": "Areas of Circles and Sectors",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "fc1b6d43-1cb8-4cc2-a24e-4b61a4296e79",
+  "questions": [
+    {
+      "sourceId": "Y8L18-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A circle has a radius of 6 cm. Find the area of the circle in terms of π.",
+      "diagram": null,
+      "options": [
+        "6π cm²",
+        "72π cm²",
+        "144π cm²",
+        "18π cm²",
+        "36π cm²"
+      ],
+      "solutionVideoId": "0d78aad0-a7a9-4aef-8cfd-f09b74746bef",
+      "correctAnswer": "36π cm²"
+    },
+    {
+      "sourceId": "Y8L18-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A circle has a diameter of 10 m. Find the area of the circle in terms of π.",
+      "diagram": null,
+      "options": [
+        "5π m²",
+        "50π m²",
+        "100π m²",
+        "25π/2 m²",
+        "25π m²"
+      ],
+      "solutionVideoId": "24f5486b-c85e-4731-b930-ec8860d19e62",
+      "correctAnswer": "25π m²"
+    },
+    {
+      "sourceId": "Y8L18-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A circle has a radius of 8 cm. Find the area of a 90° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "8π cm²",
+        "32π cm²",
+        "48π cm²",
+        "64π cm²",
+        "16π cm²"
+      ],
+      "solutionVideoId": "a4b4886e-6231-4575-8417-e1b81003d60a",
+      "correctAnswer": "16π cm²"
+    },
+    {
+      "sourceId": "Y8L18-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A circle has a radius of 7 mm. Find the area of a 180° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "49π/4 mm²",
+        "49π mm²",
+        "147π/2 mm²",
+        "98π mm²",
+        "49π/2 mm²"
+      ],
+      "solutionVideoId": "548233d2-79cc-48c1-9050-083256f211fc",
+      "correctAnswer": "49π/2 mm²"
+    },
+    {
+      "sourceId": "Y8L18-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A circle has a radius of 9 cm. Find the area of the circle in terms of π.",
+      "diagram": null,
+      "options": [
+        "9π cm²",
+        "162π cm²",
+        "324π cm²",
+        "81π/2 cm²",
+        "81π cm²"
+      ],
+      "solutionVideoId": "73037303-a166-4711-99df-ecdd280ced85",
+      "correctAnswer": "81π cm²"
+    },
+    {
+      "sourceId": "Y8L18-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A circle has a radius of 12 m. Find the area of a 60° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "12π m²",
+        "48π m²",
+        "72π m²",
+        "96π m²",
+        "24π m²"
+      ],
+      "solutionVideoId": "59c94791-0b71-4f93-890d-d49b526a7d83",
+      "correctAnswer": "24π m²"
+    },
+    {
+      "sourceId": "Y8L18-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A circle has a radius of 6 cm. Find the area of a 120° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "6π cm²",
+        "24π cm²",
+        "36π cm²",
+        "48π cm²",
+        "12π cm²"
+      ],
+      "solutionVideoId": "9cb3bde7-7c7a-4626-b75d-3edd81702163",
+      "correctAnswer": "12π cm²"
+    },
+    {
+      "sourceId": "Y8L18-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A circle has a diameter of 20 m. Find the area of a 90° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "25π/2 m²",
+        "50π m²",
+        "75π m²",
+        "100π m²",
+        "25π m²"
+      ],
+      "solutionVideoId": "9215d86d-82b8-4325-a7a7-c592a538557b",
+      "correctAnswer": "25π m²"
+    },
+    {
+      "sourceId": "Y8L18-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A circle has a diameter of 8 cm. Find the area of a 180° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "4π cm²",
+        "16π cm²",
+        "24π cm²",
+        "32π cm²",
+        "8π cm²"
+      ],
+      "solutionVideoId": "c832942f-9402-4c3e-a259-d763c7f83cb3",
+      "correctAnswer": "8π cm²"
+    },
+    {
+      "sourceId": "Y8L18-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A circle has a radius of 12 mm. Find the area of a 45° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "9π mm²",
+        "36π mm²",
+        "54π mm²",
+        "72π mm²",
+        "18π mm²"
+      ],
+      "solutionVideoId": "c0988e32-8740-4792-8d6a-5a30880c396f",
+      "correctAnswer": "18π mm²"
+    },
+    {
+      "sourceId": "Y8L18-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A circle has area 81π cm². What is its diameter?",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "12 cm",
+        "27 cm",
+        "81 cm",
+        "18 cm"
+      ],
+      "solutionVideoId": "4ccea314-a654-4f37-be82-fcb2de8f5f3c",
+      "correctAnswer": "18 cm"
+    },
+    {
+      "sourceId": "Y8L18-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A 72° sector has area 20π m². What is its radius?",
+      "diagram": null,
+      "options": [
+        "4 m",
+        "5 m",
+        "20 m",
+        "100 m",
+        "10 m"
+      ],
+      "solutionVideoId": "d721ee88-0139-4885-8acf-d16b412ccdbb",
+      "correctAnswer": "10 m"
+    },
+    {
+      "sourceId": "Y8L18-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A sector has area 27π cm² and radius 9 cm. What is its central angle?",
+      "diagram": null,
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "240°",
+        "120°"
+      ],
+      "solutionVideoId": "0f40379f-3107-4927-8e6b-8dfc60b0eb22",
+      "correctAnswer": "120°"
+    },
+    {
+      "sourceId": "Y8L18-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A circle has a diameter of 28 cm. Find the area of a 135° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "147π/4 cm²",
+        "147π cm²",
+        "441π/2 cm²",
+        "294π cm²",
+        "147π/2 cm²"
+      ],
+      "solutionVideoId": "aa894063-fb99-4563-8ef0-c25f5f64a4fb",
+      "correctAnswer": "147π/2 cm²"
+    },
+    {
+      "sourceId": "Y8L18-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Two radii form a minor sector of 75° in a circle of radius 12 m. Find the area of the major sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "30π m²",
+        "69π m²",
+        "105π m²",
+        "144π m²",
+        "114π m²"
+      ],
+      "solutionVideoId": "b45aeeee-4cd3-4cfc-8833-e32a97034b39",
+      "correctAnswer": "114π m²"
+    },
+    {
+      "sourceId": "Y8L18-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A circular mat has diameter 13 cm. Find its area to two decimal places.",
+      "diagram": null,
+      "options": [
+        "40.84 cm²",
+        "42.25 cm²",
+        "84.50 cm²",
+        "530.93 cm²",
+        "132.73 cm²"
+      ],
+      "solutionVideoId": "b3296b4f-2ae9-4b23-b1a0-4aba7defac94",
+      "correctAnswer": "132.73 cm²"
+    },
+    {
+      "sourceId": "Y8L18-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A sector has radius 8 cm and central angle 110°. Find its area to two decimal places.",
+      "diagram": null,
+      "options": [
+        "19.56 cm²",
+        "30.72 cm²",
+        "69.12 cm²",
+        "201.06 cm²",
+        "61.44 cm²"
+      ],
+      "solutionVideoId": "f471f70b-9762-4d79-bd9b-277a4cbf4188",
+      "correctAnswer": "61.44 cm²"
+    },
+    {
+      "sourceId": "Y8L18-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A circular ring has outer radius 9 cm and inner radius 5 cm. Find its area in terms of π.",
+      "diagram": null,
+      "options": [
+        "16π cm²",
+        "25π cm²",
+        "81π cm²",
+        "106π cm²",
+        "56π cm²"
+      ],
+      "solutionVideoId": "4b2efc13-84a4-4013-80e2-fefaa1339b8f",
+      "correctAnswer": "56π cm²"
+    },
+    {
+      "sourceId": "Y8L18-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A 40° sector has area 9π cm². What is the area of a 140° sector of the same circle, in terms of π?",
+      "diagram": null,
+      "options": [
+        "18π cm²",
+        "27π cm²",
+        "36π cm²",
+        "81π cm²",
+        "63π/2 cm²"
+      ],
+      "solutionVideoId": "85587428-04e4-4c56-9315-2d907dbeab92",
+      "correctAnswer": "63π/2 cm²"
+    },
+    {
+      "sourceId": "Y8L18-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A 90° sector with a radius of 7 cm is removed from its original circle. Find the area that remains in terms of π.",
+      "diagram": null,
+      "options": [
+        "49π/4 cm²",
+        "49π/2 cm²",
+        "49π cm²",
+        "196π/3 cm²",
+        "147π/4 cm²"
+      ],
+      "solutionVideoId": "9816fa54-3e03-4414-a7c0-2545f300a0da",
+      "correctAnswer": "147π/4 cm²"
+    },
+    {
+      "sourceId": "Y8L18-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A circle has circumference 18π cm. Find the area of a 160° sector in terms of π.",
+      "diagram": null,
+      "options": [
+        "16π cm²",
+        "40π cm²",
+        "72π cm²",
+        "81π cm²",
+        "36π cm²"
+      ],
+      "solutionVideoId": "a8d090e0-f117-4597-b400-887e93770253",
+      "correctAnswer": "36π cm²"
+    },
+    {
+      "sourceId": "Y8L18-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A ring-shaped sector has outer radius 12 cm, inner radius 8 cm and central angle 135°. Find its exact area in terms of π.",
+      "diagram": null,
+      "options": [
+        "6π cm²",
+        "24π cm²",
+        "54π cm²",
+        "80π cm²",
+        "30π cm²"
+      ],
+      "solutionVideoId": "35ea4be7-3b2f-405b-a2db-6bfb0eb6ecf0",
+      "correctAnswer": "30π cm²"
+    },
+    {
+      "sourceId": "Y8L18-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A 150° sector of radius 6 cm has the same area as a sector of radius 10 cm. Find the angle of the sector with radius 10 cm.",
+      "diagram": null,
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "150°",
+        "54°"
+      ],
+      "solutionVideoId": "90c9ccb6-2a61-4ce0-b10e-b9add5e5fed6",
+      "correctAnswer": "54°"
+    },
+    {
+      "sourceId": "Y8L18-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A sector has an arc length of 8π m and radius 12 m. Find the sector area in terms of π.",
+      "diagram": null,
+      "options": [
+        "24π m²",
+        "36π m²",
+        "72π m²",
+        "96π m²",
+        "48π m²"
+      ],
+      "solutionVideoId": "499aa118-40f4-4d79-b26b-3a8ec6a8e9d8",
+      "correctAnswer": "48π m²"
+    },
+    {
+      "sourceId": "Y8L18-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A full circular sign has radius 15 cm. Its coloured region is a ring with area 125π cm². The uncoloured centre is a circle. What is the radius of the uncoloured centre?",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "11 cm",
+        "12 cm",
+        "20 cm",
+        "10 cm"
+      ],
+      "solutionVideoId": "9c624ee7-25a9-48a1-b2e2-63358b5c8fd7",
+      "correctAnswer": "10 cm"
+    },
+    {
+      "sourceId": "Y8L18-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A 120° garden sector has radius 9 m. A concentric 120° sector of radius 3 m lies entirely within the garden and is paved. Find the unpaved area to two decimal places.",
+      "diagram": null,
+      "options": [
+        "25.13 m²",
+        "65.97 m²",
+        "84.82 m²",
+        "226.19 m²",
+        "75.40 m²"
+      ],
+      "solutionVideoId": "c655f4fa-8e4b-4431-a4e5-a4834c3b1e8b",
+      "correctAnswer": "75.40 m²"
+    },
+    {
+      "sourceId": "Y8L18-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "On a plan drawn at 1:200 scale, a 90° sector has radius 3.5 cm. Find the actual area in square metres to two decimal places.",
+      "diagram": null,
+      "options": [
+        "9.62 m²",
+        "19.24 m²",
+        "76.97 m²",
+        "153.94 m²",
+        "38.48 m²"
+      ],
+      "solutionVideoId": "f084fc08-2e12-44d9-96b3-3f0876c4eede",
+      "correctAnswer": "38.48 m²"
+    },
+    {
+      "sourceId": "Y8L18-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Three non-overlapping sectors of 45°, 75° and 120° are shaded in a circle of radius 9 cm. Find the total unshaded area in terms of π.",
+      "diagram": null,
+      "options": [
+        "9π cm²",
+        "18π cm²",
+        "54π cm²",
+        "81π cm²",
+        "27π cm²"
+      ],
+      "solutionVideoId": "a89f98a8-1781-4136-96ac-6d09d67386fd",
+      "correctAnswer": "27π cm²"
+    },
+    {
+      "sourceId": "Y8L18-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 90° sector has area 36π cm². Its angle is doubled and its radius is reduced by one third. What is the new sector area in terms of π?",
+      "diagram": null,
+      "options": [
+        "16π cm²",
+        "24π cm²",
+        "48π cm²",
+        "72π cm²",
+        "32π cm²"
+      ],
+      "solutionVideoId": "6975c81a-8f7a-48b1-81fd-897805f3e006",
+      "correctAnswer": "32π cm²"
+    },
+    {
+      "sourceId": "Y8L18-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A circular board has radius 10 cm. A 60° slice is removed. A circular hole of radius 2 cm is also drilled wholly within the remaining board. Find the final area to two decimal places.",
+      "diagram": null,
+      "options": [
+        "261.80 cm²",
+        "301.59 cm²",
+        "314.16 cm²",
+        "52.36 cm²",
+        "249.23 cm²"
+      ],
+      "solutionVideoId": "7c2bbff4-cfc9-48fb-828f-ef23f81dbe78",
+      "correctAnswer": "249.23 cm²"
+    }
+  ]
+}
