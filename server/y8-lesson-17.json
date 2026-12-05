@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 17,
+  "title": "Arc Length and Sector Perimeter",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "8fc31024-0eda-46e2-bae9-984f578f4347",
+  "questions": [
+    {
+      "sourceId": "Y8L17-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A circle has a radius of 8 cm. A sector has a central angle of 90°. Find the exact arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "2π cm",
+        "8π cm",
+        "12π cm",
+        "16π cm",
+        "4π cm"
+      ],
+      "solutionVideoId": "e68ca9d3-b03b-4bdb-acf2-5a04732af6a8",
+      "correctAnswer": "4π cm"
+    },
+    {
+      "sourceId": "Y8L17-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A circle has a radius of 6 m. A sector has a central angle of 180°. Find the exact arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "3π m",
+        "12π m",
+        "18π m",
+        "24π m",
+        "6π m"
+      ],
+      "solutionVideoId": "ec3846a1-1792-4d51-89c8-3b2004b16a0c",
+      "correctAnswer": "6π m"
+    },
+    {
+      "sourceId": "Y8L17-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A circle has a radius of 12 cm. A sector has a central angle of 60°. Find the exact arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "2π cm",
+        "8π cm",
+        "12π cm",
+        "16π cm",
+        "4π cm"
+      ],
+      "solutionVideoId": "8c71f373-cc71-452e-8e45-ccc9cd0d71d8",
+      "correctAnswer": "4π cm"
+    },
+    {
+      "sourceId": "Y8L17-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A circle has a radius of 16 mm. A sector has a central angle of 45°. Find the exact arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "2π mm",
+        "8π mm",
+        "12π mm",
+        "16π mm",
+        "4π mm"
+      ],
+      "solutionVideoId": "51e65bb4-fbed-40e0-b6a6-8a4f8c266dce",
+      "correctAnswer": "4π mm"
+    },
+    {
+      "sourceId": "Y8L17-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A circle has a radius of 9 cm. A sector has a central angle of 120°. Find the exact arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "3π cm",
+        "12π cm",
+        "18π cm",
+        "24π cm",
+        "6π cm"
+      ],
+      "solutionVideoId": "41a8921e-0f22-4895-a68e-78527e3750bf",
+      "correctAnswer": "6π cm"
+    },
+    {
+      "sourceId": "Y8L17-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A circle has a radius of 10 m. A sector has a central angle of 90°. Find the exact sector perimeter in terms of π.",
+      "diagram": null,
+      "options": [
+        "5π m",
+        "(10 + 5π) m",
+        "(20 + 5π/2) m",
+        "(20 + 10π) m",
+        "(20 + 5π) m"
+      ],
+      "solutionVideoId": "d54e905a-6092-44b6-bbb7-3894f59f4a40",
+      "correctAnswer": "(20 + 5π) m"
+    },
+    {
+      "sourceId": "Y8L17-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A circle has a radius of 7 cm. A sector has a central angle of 180°. Find the exact sector perimeter in terms of π.",
+      "diagram": null,
+      "options": [
+        "7π cm",
+        "(7 + 7π) cm",
+        "(14 + 7π/2) cm",
+        "(14 + 14π) cm",
+        "(14 + 7π) cm"
+      ],
+      "solutionVideoId": "67203ac8-d0f6-49b1-a2ea-fbc9d6f0f006",
+      "correctAnswer": "(14 + 7π) cm"
+    },
+    {
+      "sourceId": "Y8L17-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A circle has a radius of 18 mm. A sector has a central angle of 60°. Find the exact sector perimeter in terms of π.",
+      "diagram": null,
+      "options": [
+        "6π mm",
+        "(18 + 6π) mm",
+        "(36 + 3π) mm",
+        "(36 + 12π) mm",
+        "(36 + 6π) mm"
+      ],
+      "solutionVideoId": "e2703349-9c83-4fd6-8bf1-6be80cafd0c5",
+      "correctAnswer": "(36 + 6π) mm"
+    },
+    {
+      "sourceId": "Y8L17-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A circle has a radius of 8 m. A sector has a central angle of 135°. Find the exact arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "3π m",
+        "12π m",
+        "18π m",
+        "24π m",
+        "6π m"
+      ],
+      "solutionVideoId": "ebae3dee-2030-4fab-b09e-9d18baf84247",
+      "correctAnswer": "6π m"
+    },
+    {
+      "sourceId": "Y8L17-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A circle has a radius of 15 cm. A sector has a central angle of 72°. Find the exact sector perimeter in terms of π.",
+      "diagram": null,
+      "options": [
+        "6π cm",
+        "(15 + 6π) cm",
+        "(30 + 3π) cm",
+        "(30 + 12π) cm",
+        "(30 + 6π) cm"
+      ],
+      "solutionVideoId": "db9f2cbb-31c5-4db6-a8d1-6d8563322c26",
+      "correctAnswer": "(30 + 6π) cm"
+    },
+    {
+      "sourceId": "Y8L17-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A circle has a diameter of 24 mm. A sector has a central angle of 150°. Find the exact arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "5π mm",
+        "20π mm",
+        "30π mm",
+        "40π mm",
+        "10π mm"
+      ],
+      "solutionVideoId": "d060c8bd-957c-4af8-8f87-be13359cb9ac",
+      "correctAnswer": "10π mm"
+    },
+    {
+      "sourceId": "Y8L17-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A circle has a diameter of 12 cm. A sector has a central angle of 210°. Find the exact sector perimeter in terms of π.",
+      "diagram": null,
+      "options": [
+        "7π cm",
+        "(6 + 7π) cm",
+        "(12 + 7π/2) cm",
+        "(12 + 14π) cm",
+        "(12 + 7π) cm"
+      ],
+      "solutionVideoId": "48f975ff-f01f-499d-8d1d-aab0acd8a871",
+      "correctAnswer": "(12 + 7π) cm"
+    },
+    {
+      "sourceId": "Y8L17-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A circle has a diameter of 20 cm. The minor central angle is 60°. Find the exact major arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "25π/3 cm",
+        "100π/3 cm",
+        "50π cm",
+        "200π/3 cm",
+        "50π/3 cm"
+      ],
+      "solutionVideoId": "face4f80-8ca9-4349-9d2f-916930e3ea95",
+      "correctAnswer": "50π/3 cm"
+    },
+    {
+      "sourceId": "Y8L17-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A circle has a diameter of 28 m. A sector has a central angle of 225°. Find the exact sector perimeter in terms of π.",
+      "diagram": null,
+      "options": [
+        "35π/2 m",
+        "(14 + 35π/2) m",
+        "(28 + 35π/4) m",
+        "(28 + 35π) m",
+        "(28 + 35π/2) m"
+      ],
+      "solutionVideoId": "d795a063-82e2-4dd8-a580-a3048197d41f",
+      "correctAnswer": "(28 + 35π/2) m"
+    },
+    {
+      "sourceId": "Y8L17-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A sector has radius 12 cm and arc length 8π cm. What is its central angle?",
+      "diagram": null,
+      "options": [
+        "60°",
+        "240°",
+        "150°",
+        "210°",
+        "120°"
+      ],
+      "solutionVideoId": "475a6096-7fc3-464b-8cc2-ea313ba11dec",
+      "correctAnswer": "120°"
+    },
+    {
+      "sourceId": "Y8L17-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A sector has radius 15 m and arc length 5π m. What is its central angle?",
+      "diagram": null,
+      "options": [
+        "30°",
+        "120°",
+        "90°",
+        "150°",
+        "60°"
+      ],
+      "solutionVideoId": "d3a279bf-1bd9-4ad5-9352-38fa4f86cf6e",
+      "correctAnswer": "60°"
+    },
+    {
+      "sourceId": "Y8L17-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A 90° sector has an arc length of 6π cm. What is its radius?",
+      "diagram": null,
+      "options": [
+        "6 cm",
+        "24 cm",
+        "7 cm",
+        "13 cm",
+        "12 cm"
+      ],
+      "solutionVideoId": "91b59c69-4079-4834-bd29-7c0c47203bcd",
+      "correctAnswer": "12 cm"
+    },
+    {
+      "sourceId": "Y8L17-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A 150° sector has an arc length of 10π mm. What is its radius?",
+      "diagram": null,
+      "options": [
+        "6 mm",
+        "24 mm",
+        "11 mm",
+        "13 mm",
+        "12 mm"
+      ],
+      "solutionVideoId": "f55699cd-bca9-423c-8dce-6f15a2c33811",
+      "correctAnswer": "12 mm"
+    },
+    {
+      "sourceId": "Y8L17-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A sector has radius 11 cm and central angle 80°. Find its arc length to the nearest hundredth.",
+      "diagram": null,
+      "options": [
+        "7.68 cm",
+        "30.72 cm",
+        "16.36 cm",
+        "14.36 cm",
+        "15.36 cm"
+      ],
+      "solutionVideoId": "6c488c1a-fe13-4921-86e8-28136ce969e4",
+      "correctAnswer": "15.36 cm"
+    },
+    {
+      "sourceId": "Y8L17-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A sector has radius 6 m and central angle 140°. Find its sector perimeter to the nearest hundredth.",
+      "diagram": null,
+      "options": [
+        "13.33 m",
+        "53.32 m",
+        "27.66 m",
+        "25.66 m",
+        "26.66 m"
+      ],
+      "solutionVideoId": "71296e59-2bde-415b-a643-d94935f976bb",
+      "correctAnswer": "26.66 m"
+    },
+    {
+      "sourceId": "Y8L17-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A sector has radius 9 cm and perimeter (18 + 5π) cm. What is its central angle?",
+      "diagram": null,
+      "options": [
+        "50°",
+        "80°",
+        "120°",
+        "180°",
+        "100°"
+      ],
+      "solutionVideoId": "0ed8114a-61b4-4249-a21a-69a3b7282b3d",
+      "correctAnswer": "100°"
+    },
+    {
+      "sourceId": "Y8L17-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A 120° sector has perimeter (30 + 10π) cm. What is its radius?",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "10 cm",
+        "20 cm",
+        "30 cm",
+        "15 cm"
+      ],
+      "solutionVideoId": "b7056e50-a5a1-4e13-bb47-57986b56f692",
+      "correctAnswer": "15 cm"
+    },
+    {
+      "sourceId": "Y8L17-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A circle has a diameter of 30 m. The minor central angle is 72°. Find the exact major arc length in terms of π.",
+      "diagram": null,
+      "options": [
+        "12π m",
+        "48π m",
+        "72π m",
+        "96π m",
+        "24π m"
+      ],
+      "solutionVideoId": "6ee3ba72-c797-4673-a8e1-62d2163548ab",
+      "correctAnswer": "24π m"
+    },
+    {
+      "sourceId": "Y8L17-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A garden bed is a 135° sector of radius 8 m. A 2 m opening lies entirely along one straight side. How much edging is needed for the rest of the boundary?",
+      "diagram": null,
+      "options": [
+        "(16 + 6π) m",
+        "(6 + 6π) m",
+        "(14 + 3π) m",
+        "(14 + 8π) m",
+        "(14 + 6π) m"
+      ],
+      "solutionVideoId": "836732b9-4a5a-4d36-8008-1f22160ff6ed",
+      "correctAnswer": "(14 + 6π) m"
+    },
+    {
+      "sourceId": "Y8L17-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Two circles have radii 6 cm and 10 cm. A 150° arc on the smaller circle has the same length as an arc on the larger circle. What is the central angle of the arc on the larger circle?",
+      "diagram": null,
+      "options": [
+        "60°",
+        "100°",
+        "150°",
+        "250°",
+        "90°"
+      ],
+      "solutionVideoId": "35d23032-d40e-4fca-8c27-04b64455fde5",
+      "correctAnswer": "90°"
+    },
+    {
+      "sourceId": "Y8L17-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A ring-shaped sector has outer radius 12 cm, inner radius 8 cm and central angle 90°. Find the exact perimeter of the ring-shaped sector.",
+      "diagram": null,
+      "options": [
+        "(8 + 6π) cm",
+        "(4 + 10π) cm",
+        "(8 + 2π) cm",
+        "(20 + 10π) cm",
+        "(8 + 10π) cm"
+      ],
+      "solutionVideoId": "953713c0-4a96-4214-9aa4-4d579a29b5cc",
+      "correctAnswer": "(8 + 10π) cm"
+    },
+    {
+      "sourceId": "Y8L17-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A circle of radius 14 m is cut along two radii to form a 135° sector and a 225° sector. By how much does the perimeter of the larger sector exceed the perimeter of the smaller sector?",
+      "diagram": null,
+      "options": [
+        "14π m",
+        "3.5π m",
+        "17.5π m",
+        "(28 + 7π) m",
+        "7π m"
+      ],
+      "solutionVideoId": "f0305f33-508e-4407-9f40-d6e10385ffc2",
+      "correctAnswer": "7π m"
+    },
+    {
+      "sourceId": "Y8L17-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Two different circles have sectors with equal perimeters. The first sector has radius 12 cm and angle 60°. The second sector has angle 120°. What is its radius to the nearest hundredth?",
+      "diagram": null,
+      "options": [
+        "6.00 cm",
+        "8.00 cm",
+        "9.50 cm",
+        "12.00 cm",
+        "8.93 cm"
+      ],
+      "solutionVideoId": "dfa96ae4-1892-4a59-8c8d-1adb10959731",
+      "correctAnswer": "8.93 cm"
+    },
+    {
+      "sourceId": "Y8L17-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A sector of radius 18 cm has arc length 15π cm. What is the exact perimeter of the other sector formed by the same two radii?",
+      "diagram": null,
+      "options": [
+        "(36 + 15π) cm",
+        "(18 + 21π) cm",
+        "21π cm",
+        "(36 + 36π) cm",
+        "(36 + 21π) cm"
+      ],
+      "solutionVideoId": "a3f1e573-9461-4728-9acc-5d1a47b6d83b",
+      "correctAnswer": "(36 + 21π) cm"
+    },
+    {
+      "sourceId": "Y8L17-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A 75° sector has a perimeter of 94 cm. Find its arc length to the nearest hundredth.",
+      "diagram": null,
+      "options": [
+        "28.46 cm",
+        "33.33 cm",
+        "56.81 cm",
+        "47.00 cm",
+        "37.19 cm"
+      ],
+      "solutionVideoId": "cbfba79b-afe7-43f9-aaa7-d821592edc36",
+      "correctAnswer": "37.19 cm"
+    }
+  ]
+}
