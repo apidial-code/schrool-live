@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 14,
+  "title": "Theoretical Probability and Complements",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "d91a154d-7e51-46d9-8978-76e8efad8940",
+  "questions": [
+    {
+      "sourceId": "Y8L14-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A fair coin is tossed once. What is the theoretical probability of heads?",
+      "diagram": null,
+      "options": [
+        "0",
+        "1/4",
+        "3/4",
+        "1",
+        "1/2"
+      ],
+      "solutionVideoId": "7c5fcf37-2d13-48f9-a909-9b9f625d7ed8",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y8L14-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A fair six-sided die numbered 1 to 6 is rolled once. What is the probability of rolling a 6?",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "5/6",
+        "1/6"
+      ],
+      "solutionVideoId": "4d27077f-cc34-4425-b504-8a63d1c39616",
+      "correctAnswer": "1/6"
+    },
+    {
+      "sourceId": "Y8L14-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A fair six-sided die numbered 1 to 6 is rolled once. What is the probability of an even number?",
+      "diagram": null,
+      "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "5/6",
+        "1/2"
+      ],
+      "solutionVideoId": "11959b3e-21e6-413c-aa42-38a86e0e6de9",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y8L14-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A bag contains 3 red counters and 2 blue counters, identical except for colour. One counter is selected uniformly at random. What is the probability it is red?",
+      "diagram": null,
+      "options": [
+        "1/5",
+        "2/5",
+        "3/2",
+        "4/5",
+        "3/5"
+      ],
+      "solutionVideoId": "a5e758a6-b9f1-4104-b2ee-30cab153de4b",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y8L14-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A fair six-sided die numbered 1 to 6 is rolled once. What is the probability of rolling a 7?",
+      "diagram": null,
+      "options": [
+        "1/7",
+        "1/6",
+        "1/2",
+        "1",
+        "0"
+      ],
+      "solutionVideoId": "0501acc8-1436-4e3b-a02e-de833bf072dd",
+      "correctAnswer": "0"
+    },
+    {
+      "sourceId": "Y8L14-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A fair six-sided die numbered 1 to 6 is rolled once. What is the probability that its result is at most 6?",
+      "diagram": null,
+      "options": [
+        "0",
+        "1/6",
+        "1/2",
+        "5/6",
+        "1"
+      ],
+      "solutionVideoId": "d784e289-7044-4e7b-be0e-f41b28e749b7",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y8L14-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A fair spinner has 8 equal sectors, 3 green and 5 orange. What is the probability of not landing on green?",
+      "diagram": null,
+      "options": [
+        "1/8",
+        "3/8",
+        "1/2",
+        "3/5",
+        "5/8"
+      ],
+      "solutionVideoId": "42bc99c3-86f1-40aa-abb1-5acccdc55bb6",
+      "correctAnswer": "5/8"
+    },
+    {
+      "sourceId": "Y8L14-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "In a probability model, the probability of winning is 0.3. What is the probability of not winning?",
+      "diagram": null,
+      "options": [
+        "0.3",
+        "0.03",
+        "0.5",
+        "1.3",
+        "0.7"
+      ],
+      "solutionVideoId": "a73243ef-5dc9-4219-8022-3bdfffc39513",
+      "correctAnswer": "0.7"
+    },
+    {
+      "sourceId": "Y8L14-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A probability model assigns a 25% chance of rain during a specified period. What probability does this model assign to no rain during that period?",
+      "diagram": null,
+      "options": [
+        "25%",
+        "50%",
+        "0.25%",
+        "125%",
+        "75%"
+      ],
+      "solutionVideoId": "6cfa581c-ba50-4cc5-98f6-5f901f33da86",
+      "correctAnswer": "75%"
+    },
+    {
+      "sourceId": "Y8L14-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "One card is selected uniformly at random from cards numbered 1 to 10. What is the probability that its number is not a multiple of 5?",
+      "diagram": null,
+      "options": [
+        "1/5",
+        "1/2",
+        "3/5",
+        "9/10",
+        "4/5"
+      ],
+      "solutionVideoId": "84969a9d-8b56-42da-92e3-1ad6d6ea71a4",
+      "correctAnswer": "4/5"
+    },
+    {
+      "sourceId": "Y8L14-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A fair six-sided die numbered 1 to 6 is rolled once. What is the probability that the result is not prime?",
+      "diagram": null,
+      "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "5/6",
+        "1/2"
+      ],
+      "solutionVideoId": "e3d66627-adb8-4167-9d69-0bf982c40d81",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y8L14-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "One ticket is selected uniformly at random from tickets numbered 1 to 20. What is the probability that its number is not a multiple of 3?",
+      "diagram": null,
+      "options": [
+        "3/10",
+        "1/3",
+        "2/3",
+        "4/5",
+        "7/10"
+      ],
+      "solutionVideoId": "9c6acf66-6c56-4ac2-962a-5784778688d6",
+      "correctAnswer": "7/10"
+    },
+    {
+      "sourceId": "Y8L14-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A bag contains 5 red, 3 blue and 2 green counters, identical except for colour. One counter is selected uniformly at random. What is the probability it is not red?",
+      "diagram": null,
+      "options": [
+        "1/5",
+        "3/10",
+        "7/10",
+        "4/5",
+        "1/2"
+      ],
+      "solutionVideoId": "41e3eb57-fd74-4e98-a4e8-9afdac3c2eda",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y8L14-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A fair spinner has 10 equal sectors: 3 labelled A, 2 labelled B and 5 labelled C. What is the probability of landing on neither A nor B?",
+      "diagram": null,
+      "options": [
+        "1/5",
+        "3/10",
+        "7/10",
+        "4/5",
+        "1/2"
+      ],
+      "solutionVideoId": "01d23800-473a-45ac-8309-163632cd7d2d",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y8L14-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A probability model has exactly three outcomes A, B and C, with probabilities 0.15, 0.35 and 0.50. What is the probability of not B?",
+      "diagram": null,
+      "options": [
+        "0.15",
+        "0.35",
+        "0.50",
+        "0.85",
+        "0.65"
+      ],
+      "solutionVideoId": "b380423f-2cf1-414b-8a24-cbffa272618a",
+      "correctAnswer": "0.65"
+    },
+    {
+      "sourceId": "Y8L14-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A fair six-sided die numbered 1 to 6 is rolled once. Which set of results is the complement of scoring at least 4?",
+      "diagram": null,
+      "options": [
+        "{4, 5, 6}",
+        "{1, 2}",
+        "{1, 2, 3, 4}",
+        "{2, 3, 4}",
+        "{1, 2, 3}"
+      ],
+      "solutionVideoId": "298b6908-9fe8-41aa-8ddb-bb40dcbb78da",
+      "correctAnswer": "{1, 2, 3}"
+    },
+    {
+      "sourceId": "Y8L14-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "For one roll of a fair six-sided die numbered 1 to 6, consider the events “even” and “greater than 3”. Which statement is correct?",
+      "diagram": null,
+      "options": [
+        "They are complementary because each has probability 1/2",
+        "They are complementary because their probabilities total 1",
+        "They cannot occur together",
+        "Together they include every possible outcome",
+        "They are not complementary because they overlap and do not cover all outcomes"
+      ],
+      "solutionVideoId": "e20a938d-93d9-4b7e-801b-407d13eccdc9",
+      "correctAnswer": "They are not complementary because they overlap and do not cover all outcomes"
+    },
+    {
+      "sourceId": "Y8L14-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Two fair coins are tossed independently. What is the probability of at least one head?",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "1/2",
+        "2/3",
+        "1",
+        "3/4"
+      ],
+      "solutionVideoId": "46457ebe-4007-4a64-ac55-264b86ac4a0f",
+      "correctAnswer": "3/4"
+    },
+    {
+      "sourceId": "Y8L14-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Two fair six-sided dice, each numbered 1 to 6, are rolled independently. What is the probability that their sum is not 7?",
+      "diagram": null,
+      "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "35/36",
+        "5/6"
+      ],
+      "solutionVideoId": "938ff2e0-1d4c-4228-8570-3f3d18097db1",
+      "correctAnswer": "5/6"
+    },
+    {
+      "sourceId": "Y8L14-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "One card is selected uniformly at random from cards numbered 1 to 30. What is the probability that its number is neither a multiple of 2 nor a multiple of 3?",
+      "diagram": null,
+      "options": [
+        "1/6",
+        "1/2",
+        "2/3",
+        "5/6",
+        "1/3"
+      ],
+      "solutionVideoId": "5e71a5da-b752-476a-9112-f710d44453b4",
+      "correctAnswer": "1/3"
+    },
+    {
+      "sourceId": "Y8L14-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A fair coin is tossed independently three times. What is the probability of at least one head?",
+      "diagram": null,
+      "options": [
+        "1/8",
+        "3/8",
+        "1/2",
+        "3/4",
+        "7/8"
+      ],
+      "solutionVideoId": "bb40e029-0b15-4193-b749-5837d5fd37b9",
+      "correctAnswer": "7/8"
+    },
+    {
+      "sourceId": "Y8L14-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two fair six-sided dice, each numbered 1 to 6, are rolled independently. What is the probability of at least one 6?",
+      "diagram": null,
+      "options": [
+        "1/36",
+        "5/36",
+        "1/3",
+        "25/36",
+        "11/36"
+      ],
+      "solutionVideoId": "b0704aec-1762-4f0b-8a43-6b75c993c6ec",
+      "correctAnswer": "11/36"
+    },
+    {
+      "sourceId": "Y8L14-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A bag contains 3 red and 2 blue counters, identical except for colour. A counter is drawn uniformly at random, replaced, and the bag mixed before an independent second draw. What is the probability of at least one red counter?",
+      "diagram": null,
+      "options": [
+        "4/25",
+        "6/25",
+        "9/25",
+        "3/5",
+        "21/25"
+      ],
+      "solutionVideoId": "30ff4f96-30ab-479e-944f-ea67c435109e",
+      "correctAnswer": "21/25"
+    },
+    {
+      "sourceId": "Y8L14-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A bag contains 3 red and 2 blue counters, identical except for colour. Two counters are drawn successively, each uniformly at random from those remaining, without replacement. What is the probability of at least one red counter?",
+      "diagram": null,
+      "options": [
+        "1/10",
+        "2/5",
+        "3/5",
+        "21/25",
+        "9/10"
+      ],
+      "solutionVideoId": "3dd1d76f-cca3-4578-ae37-f5dcd01a5abe",
+      "correctAnswer": "9/10"
+    },
+    {
+      "sourceId": "Y8L14-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A bag contains 4 red and 6 blue counters, identical except for colour. Two counters are drawn successively, each uniformly at random from those remaining, without replacement. What is the probability that they are not both red?",
+      "diagram": null,
+      "options": [
+        "2/15",
+        "3/5",
+        "4/5",
+        "21/25",
+        "13/15"
+      ],
+      "solutionVideoId": "fd6ad2ae-bd4f-4809-b3f5-5a40b055352b",
+      "correctAnswer": "13/15"
+    },
+    {
+      "sourceId": "Y8L14-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "One ticket is selected uniformly at random from tickets numbered 1 to 50. What is the probability that its number is neither a multiple of 2 nor a multiple of 5?",
+      "diagram": null,
+      "options": [
+        "1/5",
+        "3/10",
+        "1/2",
+        "3/5",
+        "2/5"
+      ],
+      "solutionVideoId": "f5a1f036-cc47-413b-8a94-3e948baf0b3d",
+      "correctAnswer": "2/5"
+    },
+    {
+      "sourceId": "Y8L14-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "In a probability model, each of three trials succeeds with probability 4/5, independently of the other trials. What is the probability of at least one failure?",
+      "diagram": null,
+      "options": [
+        "1/125",
+        "3/5",
+        "64/125",
+        "4/5",
+        "61/125"
+      ],
+      "solutionVideoId": "6698e1fc-9b30-4dac-a231-fdcf0c251543",
+      "correctAnswer": "61/125"
+    },
+    {
+      "sourceId": "Y8L14-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "The probability of the complement of event A is three times the probability of A. What is P(A)?",
+      "diagram": null,
+      "options": [
+        "3/4",
+        "1/3",
+        "2/3",
+        "1/2",
+        "1/4"
+      ],
+      "solutionVideoId": "b0bc7d30-3176-4d19-be14-9966c7ac0d34",
+      "correctAnswer": "1/4"
+    },
+    {
+      "sourceId": "Y8L14-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A bag contains only red and blue counters, identical except for colour. It has 6 red counters. When one counter is selected uniformly at random, P(not red) = 3/5. How many blue counters are in the bag?",
+      "diagram": null,
+      "options": [
+        "6",
+        "10",
+        "12",
+        "15",
+        "9"
+      ],
+      "solutionVideoId": "f9afc98c-8c63-4411-af24-435b775baf93",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y8L14-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Two fair six-sided dice, each numbered 1 to 6, are rolled independently. What is the probability that the result does not contain exactly one 6?",
+      "diagram": null,
+      "options": [
+        "1/36",
+        "5/18",
+        "11/36",
+        "5/6",
+        "13/18"
+      ],
+      "solutionVideoId": "d9a62f14-caf4-4d5d-8245-ceb198efbaf3",
+      "correctAnswer": "13/18"
+    }
+  ]
+}
