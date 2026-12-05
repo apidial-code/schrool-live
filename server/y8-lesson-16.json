@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 16,
+  "title": "Circumference of Circles",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "5f56848e-f4f3-4b6e-9813-d75644101b6e",
+  "questions": [
+    {
+      "sourceId": "Y8L16-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A circle has diameter 10 cm. Find its circumference. Give your answer in terms of π.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAEOCAIAAACW/TFBAAAW50lEQVR4nO3deVDU9R/H8c+XY2FRghBLEE1CGye1Y6zJSLPGoywr7NDSJEvLygbN0rJDp+KnjMWgk11aCROaHaYNlt0WlUdWBpWliaZiOJYHyrGi+P398Z22nb3YXXb38z2ej7++7vfz/X4/32tfvr/HoqiqKgAAQHTFyO4AAABWRAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIECe7A4A5KYoS2oSqqoa3JwD0SeFsB9op5KwNHOcpYD4EMBC0KCSuf5y2gAkQwEBAgg3dkM+sqC0IgFwEMOBPIHEYhZNIJ90AEEYEMOCF/8CTftbovHsAAkEAA//xE2y6PVOM2GcAggAGNL5izEAniAlWAbAUAhiWZsrQMuVKAeZDAMOivKaUyU4HK6wjYFwEMCzHarFktfUFjIIAhoVYOYqsvO6APhHAsATiR8N2APSDAIb5eaaOxQ97NgigBwQwzIyk8YONA8hFAMOcSJcAsaEAWQhgmJBbqHCQt4ktBkRfjOwOAGFGloTAbStJ/3uLgBVQAcM8iN72YxsCUUMFDJMgOcKCUhiIGipgmIFrTnBIhwWbFIg0AhjGRuEbOWxbIKK4BA0DIyEiisvRQERRAcOouEYaNWxqIBKogGFIREI0uW5h6mAgXAhgGA/pG31kMBB2BDAMhvSVhQwGwosAhpGQvnKRwUAYEcAwDNJXD8hgIFx4ChrG4Pyu54jVCfYI0E5UwDAAvut1yLkvqIOB0BDA0Du+3/WPfQSEgACGrnHfV8+4Hwy0BwEM/SJ99Y8MBkJGAEOnSF+jIIOB0BDA0CPS11jIYCAEBDB0jfQ1CvYUECwCGLrDS0cGxYtJQFAIYOgL393mwH4E2kQAQ0e49Wt03AwGAkcAQ49IX+Ni3wEBIoChF9z6NQ1uBgOBIIChC3xTmxV7FvCFAIZ83Po1H24GA20igKEjpK+ZsDcB/whgSEZ5ZAXsZcATAQy9oGAyH/Yp4AcBDJl48tn0eCIa8IUAhjR8I1sNexxwRQBDPspfc2P/Al4RwJCDYsia2O+AEwEMySiPrIC9DHgigCEBZZCVsfcBDQEMmSiMrIN9DbghgBFtFEDgGAAEAQyJKImshj0OuCKAEVWUPtBwJAAEMOSgGLIm9jvgRAADACABAYzoaecvP5eWliqKoijK6tWrw9ktRBe/Dg1oCGAgPBobG9evX//CCy9MmjSpf//+CQkJ2n8XCgsLA5lcVdU333zz2muvzcrKSkxMzMzMHD58+NKlS1tbWyPdcwBSxMnuAKzC9H/4aMyYMR988EFo0x46dOjmm29et26d85O6urq6urpPP/30lVdeee+99zIzM8PUTV1QVVU7HhRFMevxALSJChiQrKWl5YYbbnBNX1ebNm265pprGhoaotwrAJFGAAPh0bFjx0svvfT+++9fsmTJ5s2bi4qKApzwhRde+Oabb4QQiqIUFBT8/vvvDodj586djz/+eGxsrBCiqqoq8LkBMAouQSMaTH/9WQixYsUK139qmdqmEydOzJ07VxueN2/eI488og1nZ2cXFhZmZ2dPmjRJCFFSUjJjxoyUlJSwdlkmrkIDVMCATJ9//vk///wjhMjJyZkxY4bb2IkTJ1588cVCiKampjVr1kjoH4CIIYChO++8886IESPOPPPMxMTE7Ozs/Pz877//XnanIuWjjz7SBsaPHx8T4+V8nDBhglvLoNTX15eUlIwYMSIrK8tut6empp577rmjRo0qKys7cuSIaze0Z7YXLFgghNi6devkyZNzcnLsdnu3bt1uueWWLVu2OBurqvruu+8OHz68a9euiYmJZ5999tSpUw8cOBBC9wBLU4EIC/xga2pquu666zyP0tjY2Oeff37p0qXaP1etWhX5XrdXSUmJ1ttnnnnGT7MhQ4Zozb744guvDX799VetwQUXXBBsH8rLy/1ctR43bpyz5dq1a7UPS0pKVqxYYbfb3RrHxcWtXLlSVdWGhoa8vDzPuWVlZe3atSvYHvJFBCujAoaO3H777RUVFZ6ft7a2FhQUfPbZZ6HNtm/fvkrwOnbs2L61Ccj27du1gXPOOcdrg549e2qVsbNlgBYuXHj77bfX19cHNdXmzZvz8/Obm5vdPj958uS4cePq6uruuusurz+EUltbe9dddwW1LMDiCGDoxcqVK9977z1t+MYbb/zmm28aGhoaGxs3bdp02223qaq6bNkyuT2MBOd14IyMDK8NbDZbWlqaEKKpqenEiRMBzvaHH3546KGHtOEePXo8//zz27Zta2pqOnr06NatW1etWpWfn3/66ad7Trh8+fITJ05MmTJly5Ytzc3N+/fvX7lyZbdu3YQQDofjmmuuefvttzMyMl555ZU9e/Y4HI7t27c/9thj2tPa69atq6qqCm79ASuTXYLD5AI/0gYOHKi1nD59uufY2bNnO2dlpkvQWnWbkJDgp0337t21WR06dCjApTuv5F9++eVHjx5ts73zErQQYunSpW5jf/vtN+f96czMzNraWrcGDzzwgDa2uLg4wB468V0Ey6IChi7U19evX79eCJGRkTFv3jzPBnPmzMnJyYl6v3RBDfItnaampo8//lgIkZiYuHz58uTk5MCnHTBggPOxL6fevXv3799fG549e3bXrl3dGtx5553aQLDXyQErI4ChC9XV1adOnRJCjBw50mazeTaIiYnx+uyP0XXo0EEIcfz4cW31vXLekQ3wtnRVVVVLS4sQYtiwYZ5h6d/QoUO9fq5dhfbVoEePHtqA65PVAPwjgKELBw8e1AbOPvtsX21MWQGnpqZqA3V1dV4btLS0HDp0SAiRlJQUHx8fyDz//vtvbaB3797B9qdTp05eP3cu2muDpKQkbeDkyZPBLhGwLAIYERTeH8AKeSZ6fgra+fCzr4u3O3bs0IpjX49J+2GIv/en8tcJYVUEMHTBWVft3LnTV5tdu3ZFqzvR07dvX22gsrLSa4Mvv/zSrWWbzjjjDG3gt99+a1fnAEQSAQxdOO+887TnbNesWaPdv3Rz6tSpVatWhTbzX375JYQHFKPzB4iuuuoqbeCNN97wehu4tLTUrWWbzj///ISEBCHEp59+um/fvjD0EkAEEMDQhZSUlEsvvVQIUVdX99hjj3k2eOqpp2pqaqLer4gbMmSIVv3X1NQ8++yzbmNfe+21zZs3CyHsdvvIkSMDnKfdbh8xYoQQwuFwjB079tixY2HtMoDwIIChF9OmTdMGiouLb7755vXr1zc1NTU3N3/33Xfjxo17+umnpfYuUmw226xZs7ThWbNmTZ06ddu2bcePH9+1a9eTTz45efJkbdS0adOcj2sFYvbs2dqPY1RWVp533nmLFi3avn27w+FoaGj4/fffV69ePWHChIKCgnCvDYBghPWtYuA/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",
+      "options": [
+        "5π cm",
+        "20π cm",
+        "12π cm",
+        "8π cm",
+        "10π cm"
+      ],
+      "solutionVideoId": "a218d2b1-4d0c-4967-9f11-e90930cc6b1b",
+      "correctAnswer": "10π cm"
+    },
+    {
+      "sourceId": "Y8L16-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A circle has radius 4 cm. Find its circumference. Give your answer in terms of π.",
+      "diagram": "data:image/png;base64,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Yvbs2a4vTpw4sUuXLpcuXbpz505I2hD0WqZNm+ZwOKZMmZKfn3/z5k23qceOHRNCaHnpS1lZ2bx58/r372+z2bTb0q+//roQoqKiwtdbioqKhBBjx46Njo6OioqKiopq1aqVoijffPONEKK8vLypj9siBDAAmESHDh2WLl16+/btnJwcz6laKvfo0cPt9Z49ezqntlzQa1myZElubm5lZWVqamqnTp369++/bNmyyspKbaqW3H369PH19tLS0mHDhu3cubOsrMzhcLhOcvunKy3pGxoaGhoaGhsbtfrbOTXcj3URwABgHllZWR07dty0aZNnEdm+fXshxLVr19xe1wpEbWrLBb0WRVHS0tKOHTt2586dwsLCWbNmffTRRyNHjtSiNyEhQQhx+fJlX2/fsGFDVVXVrFmzfv/99+rq6oaGBlVVt27dGkhry8vLvXYRjx49OqDPHCwCGADMw263r1ixoqamZsOGDW6Thg4dKoRwG2z87bff3rhxo2/fvlrCRUdHCyECeWTI15yBrKXJjzBmzJg1a9asWLGivLy8oKBACDFy5EghxJYtW3y968KFC0KITZs2DRkyxG63awObv/76a//r0ha7bdu2JlsVFmG9wwwACB+3QVia2trarl27xsfH22w214v8Dz/8IP4dn3z16tVbt27t27evU6dOwmXcVm1traIo3bp1O3funFZE+uJrzkDW4tWYMWM2bNhw8uTJqqqq2traoqKiwYMHCyHy8vJUVS0pKdFGQb/00kslJSW1tbUXL17cuXOncxT0jBkzhBCZmZnXrl2rq6srKSmZNWuWFnMbN250rsVtENapU6eio6MVRVm0aFFxcXFNTc0///zz66+/rl27dtKkSU1u/xYigAHAqLwGsKqqmzdv9lplLV261LMMGzNmzP37953zjB071nWq1+eA/c8ZyFo8aWO23fTr16+6ulqb4cMPP/TzHPBPP/3kNjUqKkobC+YngFVV3bNnT0xMjOeqBw4c6Ke1IUEXNACYzfz583v16uX5ek5OTl5e3qhRo9q2bdu6deuBAweuXbv2u+++i42Ndc6zZ8+eKVOmJCYmNvlLSr7mDGQtno4ePbpixYqhQ4e2a9euffv2gwYNWrNmzc8//2y327UZFi5cWFhYmJqa2rlz59atWw8YMGD+/Pkff/yxNnXUqFGHDh164okntLePGzfuyJEj48aNa3JbzZ49+/jx42lpab17946Nje3cufPw4cNXr16tPToVVorq49tDAABA+FABAwAgAQEMAIAE/we0PMRfO9PeEQAAAABJRU5ErkJggg==",
+      "options": [
+        "4π cm",
+        "16π cm",
+        "10π cm",
+        "6π cm",
+        "8π cm"
+      ],
+      "solutionVideoId": "50aa0dd4-b2aa-4d4d-9ed6-bd9ec3b00583",
+      "correctAnswer": "8π cm"
+    },
+    {
+      "sourceId": "Y8L16-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A circle has diameter 7 m. Find its circumference. Give your answer in terms of π.",
+      "diagram": null,
+      "options": [
+        "3.5π m",
+        "14π m",
+        "9π m",
+        "5π m",
+        "7π m"
+      ],
+      "solutionVideoId": "713eca93-b25f-468c-9f69-b8f253b03fe0",
+      "correctAnswer": "7π m"
+    },
+    {
+      "sourceId": "Y8L16-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A circle has radius 6 m. Find its circumference. Give your answer in terms of π.",
+      "diagram": null,
+      "options": [
+        "6π m",
+        "24π m",
+        "14π m",
+        "10π m",
+        "12π m"
+      ],
+      "solutionVideoId": "5cd1d35c-7d46-4080-950c-2d71e61684e9",
+      "correctAnswer": "12π m"
+    },
+    {
+      "sourceId": "Y8L16-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A circle has diameter 12 cm. Find its circumference. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "18.85 cm",
+        "75.40 cm",
+        "12.00 cm",
+        "452.39 cm",
+        "37.70 cm"
+      ],
+      "solutionVideoId": "6a629527-cefb-47d9-b28a-3eea2f88d329",
+      "correctAnswer": "37.70 cm"
+    },
+    {
+      "sourceId": "Y8L16-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A circle has radius 3 cm. Find its circumference. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "9.42 cm",
+        "37.70 cm",
+        "3.00 cm",
+        "28.27 cm",
+        "18.85 cm"
+      ],
+      "solutionVideoId": "94c9e6a7-d348-415c-92a5-3dee6a3a47dd",
+      "correctAnswer": "18.85 cm"
+    },
+    {
+      "sourceId": "Y8L16-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A circle has diameter 8 m. Find its circumference. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "12.57 m",
+        "50.27 m",
+        "8.00 m",
+        "201.06 m",
+        "25.13 m"
+      ],
+      "solutionVideoId": "d4f585d4-7076-484a-bda1-f4961cdc4573",
+      "correctAnswer": "25.13 m"
+    },
+    {
+      "sourceId": "Y8L16-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A circle has radius 5 m. Find its circumference. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "15.71 m",
+        "62.83 m",
+        "5.00 m",
+        "78.54 m",
+        "31.42 m"
+      ],
+      "solutionVideoId": "313fc9ab-11c6-43f3-af68-e44a16f4ccd2",
+      "correctAnswer": "31.42 m"
+    },
+    {
+      "sourceId": "Y8L16-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A circle has diameter 20 mm. Find its circumference. Give your answer in terms of π.",
+      "diagram": null,
+      "options": [
+        "10π mm",
+        "40π mm",
+        "22π mm",
+        "18π mm",
+        "20π mm"
+      ],
+      "solutionVideoId": "76ff8bd8-1fd8-42fe-b359-ba663beee51b",
+      "correctAnswer": "20π mm"
+    },
+    {
+      "sourceId": "Y8L16-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A circle has radius 7 mm. Find its circumference. Give your answer in terms of π.",
+      "diagram": null,
+      "options": [
+        "7π mm",
+        "28π mm",
+        "16π mm",
+        "12π mm",
+        "14π mm"
+      ],
+      "solutionVideoId": "8a968da3-66b9-4faa-b52d-91f539876ed5",
+      "correctAnswer": "14π mm"
+    },
+    {
+      "sourceId": "Y8L16-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A circle has diameter 2.5 m. Find its circumference. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "3.93 m",
+        "15.71 m",
+        "2.50 m",
+        "19.63 m",
+        "7.85 m"
+      ],
+      "solutionVideoId": "6f77e536-9d93-4750-b7bb-4b2496919cb3",
+      "correctAnswer": "7.85 m"
+    },
+    {
+      "sourceId": "Y8L16-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A circle has radius 4.2 cm. Find its circumference. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "13.19 cm",
+        "52.78 cm",
+        "4.20 cm",
+        "55.42 cm",
+        "26.39 cm"
+      ],
+      "solutionVideoId": "1345b9eb-9240-4e8a-8a44-807efdb97d24",
+      "correctAnswer": "26.39 cm"
+    },
+    {
+      "sourceId": "Y8L16-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A circle has circumference 18π cm. Find its diameter.",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "36 cm",
+        "6 cm",
+        "54 cm",
+        "18 cm"
+      ],
+      "solutionVideoId": "cb60ad30-57d0-4771-bf15-1a874909c81a",
+      "correctAnswer": "18 cm"
+    },
+    {
+      "sourceId": "Y8L16-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A circle has circumference 24π m. Find its radius.",
+      "diagram": null,
+      "options": [
+        "24 m",
+        "48 m",
+        "6 m",
+        "36 m",
+        "12 m"
+      ],
+      "solutionVideoId": "fd8f787b-5de7-42bd-bc5e-4e409bba24b3",
+      "correctAnswer": "12 m"
+    },
+    {
+      "sourceId": "Y8L16-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A circle has circumference 75 cm. Find its diameter. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "11.94 cm",
+        "235.62 cm",
+        "47.75 cm",
+        "25.00 cm",
+        "23.87 cm"
+      ],
+      "solutionVideoId": "599d86d5-40af-4bd1-908c-75a92daa8b7a",
+      "correctAnswer": "23.87 cm"
+    },
+    {
+      "sourceId": "Y8L16-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A circle has circumference 50 m. Find its radius. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "15.92 m",
+        "31.83 m",
+        "78.54 m",
+        "50.00 m",
+        "7.96 m"
+      ],
+      "solutionVideoId": "d71a3970-44b0-4bc3-84cd-e8db0f619e8c",
+      "correctAnswer": "7.96 m"
+    },
+    {
+      "sourceId": "Y8L16-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A wheel has diameter 60 cm. It rolls without slipping through one complete revolution. How far does it travel in metres? Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "188.50 m",
+        "0.94 m",
+        "3.77 m",
+        "0.60 m",
+        "1.88 m"
+      ],
+      "solutionVideoId": "885f3b6b-63fa-4f44-a274-5ea4bdfb3006",
+      "correctAnswer": "1.88 m"
+    },
+    {
+      "sourceId": "Y8L16-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A circular track has radius 35 m. A runner completes 3 full laps. Find the total distance. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "219.91 m",
+        "329.87 m",
+        "1319.47 m",
+        "210.00 m",
+        "659.73 m"
+      ],
+      "solutionVideoId": "cff2398c-ebbe-46b6-a5e9-905e72195732",
+      "correctAnswer": "659.73 m"
+    },
+    {
+      "sourceId": "Y8L16-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A circular pool has diameter 8 m. A rope goes once around its edge, with an extra 2 m for tying. Find the required rope length. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "25.13 m",
+        "52.27 m",
+        "14.57 m",
+        "31.42 m",
+        "27.13 m"
+      ],
+      "solutionVideoId": "2085ce33-5252-4a94-b528-f23c517eb968",
+      "correctAnswer": "27.13 m"
+    },
+    {
+      "sourceId": "Y8L16-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Two circles have radii 8 cm and 5 cm. How much greater is the larger circumference? Give your answer in terms of π.",
+      "diagram": null,
+      "options": [
+        "3π cm",
+        "13π cm",
+        "26π cm",
+        "12π cm",
+        "6π cm"
+      ],
+      "solutionVideoId": "89dcf0b4-6fb3-40c3-b9c2-ac9075795c66",
+      "correctAnswer": "6π cm"
+    },
+    {
+      "sourceId": "Y8L16-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A circular garden has radius 12 m. Fencing covers its boundary except for a 3 m opening. Find the fencing length. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "75.40 m",
+        "78.40 m",
+        "34.70 m",
+        "147.80 m",
+        "72.40 m"
+      ],
+      "solutionVideoId": "2b82ba00-1d8c-432a-9108-a7f04b73aa6b",
+      "correctAnswer": "72.40 m"
+    },
+    {
+      "sourceId": "Y8L16-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A circular pond has radius 5 m. A path of uniform width 1.5 m surrounds it. Find the circumference of the outer edge of the path. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": "data:image/png;base64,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B0dvdc72UR5++OGVK1cePHiwqqqqf//+ZWVljz322MGDB61breQuLS1Ndvfm5uaRI0fW1ta2tLSEw+HYm+J+jWUl/enTp0+fPn3mzBmr/o7eKvttXQQwAPjH3Llz+/Xrt2TJksQisqioSAixb9++uL9bBaJ1q3O2jxIKhaZOnbp58+bDhw83NDRMmTLl7bffHjVqlBW9ffv2FULs2rUr2d0XLVp05MiRKVOm/Prrr0ePHj19+nQkElm2bFkmrd29e3eXU8SjR4/O6JztIoABwD8KCwvnz59/7NixRYsWxd1UUVEhhIhbbPz5558fOnTo/PPPtxIuNzdXCJHJW4aSbZnJUdKewpgxYxYuXDh//vzdu3d/8cUXQohRo0YJIZYuXZrsXjt27BBCLFmyZMSIEYWFhdbC5k8//TT1sazdvvnmm2lbJYXUK8wAAHniFmFZOjo6BgwYUFBQ0LNnz9hB/ptvvhH/W5+8d+/ef/75p66urn///iJm3VZHR0coFDrnnHO2b99uFZHJJNsyk6N0acyYMYsWLdqyZcuRI0c6Ojo2bdp0ySWXCCFWrVoViUSampqsVdD33XdfU1NTR0fHzp07a2tro6ug77zzTiHEI488sm/fvhMnTjQ1NU2ZMsWKuVdeeSV6lLhFWL///ntubm4oFHrwwQe3bt167Nixv/766+eff66urr7lllvS9r9DBDAAeFWXARyJRF599dUuq6xHH300sQwbM2bMyZMno9tcc801sbd2+T7g1FtmcpRE1prtOEOHDj169Ki1wRtvvJHifcDff/993K05OTnWWrAUARyJRFasWNG9e/fEQ5eXl6dorSuYggYAv5k9e/aQIUMS/7548eJVq1ZVVlb27t07Ly+vvLy8urr6yy+/7NGjR3SbFStWTJgwobi4OO03KSXbMpOjJPr222/nz59fUVHRp0+foqKiiy++eOHChT/++GNhYaG1wZw5cxoaGqqqqkpKSvLy8oYNGzZ79ux3333XurWysnLjxo1XX321dfdx48bV19ePGzcubV/dc889jY2NU6dOPffcc3v06FFSUnL55Zc/88wz1lunpApFknx6CAAAkIcKGAAADQhgAAA0+D8rpcWeR8q9ZgAAAABJRU5ErkJggg==",
+      "options": [
+        "31.42 m",
+        "36.13 m",
+        "50.27 m",
+        "20.42 m",
+        "40.84 m"
+      ],
+      "solutionVideoId": "104f305a-06a1-45f2-a6d6-947ffc7ab55d",
+      "correctAnswer": "40.84 m"
+    },
+    {
+      "sourceId": "Y8L16-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A wheel has diameter 70 cm. It rolls without slipping for 250 complete revolutions. Find the distance travelled in metres. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "274.89 m",
+        "1099.56 m",
+        "54977.87 m",
+        "175.00 m",
+        "549.78 m"
+      ],
+      "solutionVideoId": "5c81398e-6bed-4d8e-b634-7bdcfc58e69b",
+      "correctAnswer": "549.78 m"
+    },
+    {
+      "sourceId": "Y8L16-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A wheel has diameter 80 cm. It rolls 100 m without slipping, starting at the beginning of a revolution. How many complete revolutions has it finished? Use the calculator π key.",
+      "diagram": null,
+      "options": [
+        "40",
+        "79",
+        "125",
+        "398",
+        "39"
+      ],
+      "solutionVideoId": "a9da6b5a-7553-458c-a230-3b2ed613f3af",
+      "correctAnswer": "39"
+    },
+    {
+      "sourceId": "Y8L16-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A circle has circumference 18π cm. Its diameter is doubled. Find the new circumference in terms of π.",
+      "diagram": null,
+      "options": [
+        "18π cm",
+        "72π cm",
+        "9π cm",
+        "324π cm",
+        "36π cm"
+      ],
+      "solutionVideoId": "853665e0-3099-4ba4-90b0-4ab8eb85f8b5",
+      "correctAnswer": "36π cm"
+    },
+    {
+      "sourceId": "Y8L16-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A semicircle has diameter 14 cm. Find its total perimeter, including the straight edge. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": "data:image/png;base64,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+c4IGNrJ0aNHv/a1r4UQevToEXtbgPiMgKEJV1111Uc/+tExY8aMGTPmIx/5yIsvvvjII4+0Yjlz5sw5c+bM5MmTu3btumXLloxvJ5BfBBiasHnz5pr//M1vftOKhWzZsmXbtm3l5eWrV6+eP39+hjYNyGNOQUPWnThxYu7cuSGEZcuWDRw4MPbmADlBgCHr5s2bd/z48YkTJ86ePTtTyzx9+vSKFSsmT548YMCAsrKy7t27X3/99VOnTt2wYcOpU6fSs+3YsSN1xfXKlStDCBUVFbNnzx48eHBZWdnAgQM/+9nP7tmzJz1zMpn82c9+9olPfKJ///6lpaUf+tCHHnzwwePHj2dqm4H/kQRaYsWKFalj5/HHH2/O/KnfNSorKztw4EDqnmnTpqWWsH379tZtw8aNG7t169bQQX3XXXel59y+fXvqzhUrVmzevLmsrKzWzB06dNi6dWsymTx37tyUKVPqLm3AgAFvvvlm67YTaIQRMGRRVVVVatT7rW99a8iQIRlZ5pNPPvn5z3/+9OnTLXrUK6+8MmPGjPPnz9e6/+LFi3fdddc777xzzz33PPvss3UfeOTIkXvuuafVWws0RIAhixYuXHjo0KEbbrhh3rx5GVngn/70p69+9aup24MGDfre977397///b333jtz5kxFRcXPf/7zGTNmXH311XUfuGnTpn//+98PPPDAnj17zp8/f+zYsa1bt6Y+kK6urv7kJz/505/+tG/fvqtXrz58+HB1dfX+/fsXLlxYUlISQnjppZf27t2bke0H0lwFDdmye/fuVatWdezYcd26damStd03v/nNS5cuhRA+/vGPP/fcc+Xl5elJw4cPHz58eL2nkVOeeeaZmTNnpm6XlpZ++tOfvv7660eMGHH58uXXXnutX79+f/jDH/r375+aYejQoUuWLDlz5syqVatCCC+++OLo0aMz8iMAKUbAkBUXLlyYNWvW5cuXFy5cOGrUqIws87333nvhhRdCCKWlpZs2bapZ3yaNGzcuXd+0YcOGjR07NnV70aJF6fqmfeELX0jd2L9/f+u2GWiIAENWLFmypKKiYuTIkQsXLszUMvfu3XvhwoUQwi233FI3lo2bNGlSvfenfy2q3hkGDRqUulHzymogIwQYMu/1119funRpSUnJunXrOnXqlKnF/vOf/0zdGDZsWEsf27Nnz3rv79ixYyMzdOnSJXXj4sWLLV0j0DgBhszbuHHjhQsXLl26dOONNybqSH8P5eTJk1P3PP300y1afiKRyMJWA+1KgCHzkslkNhZ7zTXXpG789a9/zcbygfYkwJA3Ro8e3blz5xDCr371q6NHj8beHKBNBBgyb+nSpY18/U3db8K6//77m7PYsrKyyZMnhxCqq6vvvPPOs2fPZvFnALJMgCGfLFq0KPUrxTt37vzwhz+8atWq/fv3V1dXnzt37m9/+9uzzz47c+bM1B9+AHKcAEMT0n/PICX9nVbf+MY3at5f7/c4ZtyYMWO++93vpm6/9dZbX/nKV6677rqysrLy8vLhw4en/hjDyZMn22FLgDYSYMgzc+fO3bBhQ4u+hQPIQb6KEvLPjBkzbr311rVr177wwgsVFRUnT54sLy/v27fvddddd/vtt992222xNxBoWiJLvy8BADTCKWgAiECAASACAQaACAQYACIQYACIQIABIAIBBoAIBBgAIhBgAIhAgAEgAgEGgAgEGAAiEGAAiECAASACAQaACAQYACIQYACIQIABIAIBBoAIBBgAIhBgAIhAgAEgAgEGgAgEGAAiEGAAiECAASACAQaACAQYACIQYACIQIAB8lV1dXUikUgkEkOGDLl48WKtqb169UokElE2LGcdOXIkkUhMmTIl9oaEIMAABaCysvJHP/pR25dz8ODBRCLxuc99LoNz0hABBshv5eXlnTp1Wrx48YULF2JvCy0gwAD5rUePHrNmzTp8+PCaNWtibwstIMAAee/RRx8tLS399re/ff78+cbn3Lx584QJE7p27VpWVjZq1KilS5e+//77qUlLly4dOnRoCGHLli2J/9q4cWPdhTQ5ZyNracT27dtvueWWfv36denSZdiwYbNmzXr99ddrzrB79+477rijX79+paWlQ4cOve+++yorK9NTX3311S996UsjR4688soru3fvPnHixK1btza50hDCrl27PvOZz/Tp06dTp079+/efOXPmG2+80ZwHtlUSgPyUyu0HP/jBZDI5b968EMJ3vvOd9NSePXvWepOfP39+3QpMnDjxwoULyWTyiSeeqDv1xz/+cd31Nj5n42tpyIYNG+o+avDgwekZnnrqqSuuqD1onDhxYnqGehu3fPnymmt5++23Qwi33357+p41a9bUXWz37t3//Oc/N/X0t5UAA+SrmgE+fvz4lVde2bt377Nnz6am1grwzp07QwgdO3Z84oknDh8+fOLEiU2bNvXo0SOEsGTJktQ8Bw4cCCFMmzatyVU3NGdz1lKv8ePHhxAef/zxI0eOVFdXHzx4cP369VOmTElN3bt3b0lJSSKRuPfee/ft23fu3LnKyso1a9bMmjUrvYQbb7zxJz/5yYEDB6qrq995551169aVl5d36dLl3XffTc9TK8AVFRUdO3bs06fPhg0b/vGPf1RXV1dWVj788MMhhJtuuqnJJ6GNBBggX9UMcDKZ/PrXvx5CWLx4ceqftQI8c+bMEMKjjz5acwnbtm0LIVx77bWpf7Y9wM1ZS73Gjx9fWlp6+fLleqfef//9IYQ5c+Y0uWE1LV26NISwbdu29D21AvzlL385hPDyyy/XeuCnPvWpEMKxY8datLqW8hkwQIGYP39+t27dli9ffvr06bpTX3311RDC3XffXfPOW2+99ZprrnnzzTdPnTqVkW1o9VruuOOO6urqqVOnbtu27cSJE7Wm7t69O4SQ6mVDKisr77vvviFDhpSVlaU+ln7kkUdCCEeOHGnoIbt27Qoh3HzzzR06dCgpKSkpKbniiisSicTzzz8fQjh06FBTP26bCDBAgbj66qsfeuihd999d/ny5XWnpqrcv3//WvcPGDAgPbXtWr2WuXPnbtiw4dixY1OmTOnVq9eQIUMefvjhY8eOpaamyj1o0KCGHl5RUTF27Ni1a9dWVlZWV1fXnFTrnzWlSn/p0qVLly5dvnw5Nf5OT832r3UJMEDhmDdvXs+ePVeuXFl3ENmtW7cQwtGjR2vdnxogpqa2XavXkkgkZsyYsXv37lOnTu3cuXP69Ok//OEPx40bl0pv9+7dQwhvvfVWQw9ftmzZ6dOnp0+f/tprr505c+bSpUvJZPKpp55qztYeOnSo3lPEN910U7N+5tYSYIDCUV5evmDBgrNnzy5btqzWpDFjxoQQal1s/Itf/OL48ePXXnttqnAdOnQIITTnV4YamrM5a2nyR5gwYcJjjz22YMGCQ4cObd++PYQwbty4EMKqVasaetTBgwdDCCtXrhw9enR5eXnqwubnnnuu8XWlFvv00083uVVZkdVPmAHInloXYaVUVVX16dOnS5cuZWVlNd/kf/3rX4f/Xp/89ttvnzx5cvPmzb169Qo1rtuqqqpKJBJ9+/bdv39/ahDZkIbmbM5a6jVhwoRly5bt2bPn9OnTVVVVu3btGjVqVAhh48aNyWRy3759qaugv/jFL+7bt6+qquqNN95Yu3Zt+iroO++8M4Tw4IMPHj169Pz58/v27Zs+fXoqcytWrEivpdZFWH/5y186dOiQSCQeeOCBvXv3nj179l//+tcf//jHxYsX33bbbU0+/20kwAD5qt4AJ5PJJ598st5R1kMPPVR3GDZhwoT3338/Pc/NN99cc2q9vwfc+JzNWUtdqWu2axk8ePCZM2dSM/zgBz9o5PeAf/vb39aaWlJSkroWrJEAJ5PJ9evXd+zYse6qR4wY0cjWZoRT0ACFZvbs2QMHDqx7//Llyzdu3Dh+/Pirrrqqc+fOI0aMWLx48S9/+ctOnTql51m/fv3UqVN79OjR5F9SamjO5qylrpdffnnBggVjxozp2rVrt27dRo4c+dhjj/3+978vLy9PzTBnzpydO3dOmTKld+/enTt3Hjp06OzZs5955pnU1PHjx+/YseNjH/tY6uGTJk166aWXJk2a1ORzdffdd7/yyiszZsz4wAc+0KlTp969e99www2LFi1K/epUViWSDXx7CACQPUbAABCBAANABP8BOOw31a2L97UAAAAASUVORK5CYII=",
+      "options": [
+        "21.99 cm",
+        "43.98 cm",
+        "28.99 cm",
+        "57.98 cm",
+        "35.99 cm"
+      ],
+      "solutionVideoId": "4536aaff-c12c-459f-9621-ffb1c5e3f214",
+      "correctAnswer": "35.99 cm"
+    },
+    {
+      "sourceId": "Y8L16-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A quarter-circle sector has radius 8 m. Find its total perimeter, including both straight edges. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": "data:image/png;base64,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aQUFBXfccUfq8YkTJ3r0zIDuIcCQFUaMGNH6gPT9kiNHjmz/bjdt2pRIJBKJxPLly0MI+/btW7hw4YQJEwYOHFhcXHz77bfv2rWr4SF+/OMf33LLLWPHji0oKBg/fvz999+f/j8DILPcBQ1Z4cSJE+PGjTt79uy4ceP27t1bVFTUcGt9ff2UKVP27NmTSCT+9re/tX8JetOmTR/+8IdDCE8//fTo0aPnz59/5syZhgPy8/NffPHFT37yk7W1tZ/97Gd/+tOfNtrD5ZdfvmXLliuvvLLTXxrQLDNgyAqXXXbZ17/+9RBCVVVVSUnJunXrqqqq6uvrq6ur169ff+ONN+7ZsyeE8OUvf7lzF4B37Ngxd+7cRvUNIZw7d+6OO+44duzYXXfd1bS+IYTq6uq77rqrE0cE2pAEssbKlSuHDRvW7D/VoqKi8vLyju5w48aN6T0kEol77713165dZ86cOX78+Pr164uLi1ObUndZjx49+tlnn62qqqqrq9u/f/9Xv/rVvLy81IBXX321O75eyGUCDNnllVdeabree9lll23YsOHChQsd3VvDAD///PONtv71r3/t1++/y2Bjxoyprq5uNOC+++5Lba2oqOj0VwQ0yxI0ZIt//OMfN998880333z48OFGm06cODFz5sz3v//9R48e7dzOS0pK5s2b1+jJq6++evLkyanHjz322NixYxsNmD9/furB/v37O3dcoCUCDFnh5MmTJSUlv//970MI73vf+1566aXKysozZ84cPnz45z//+bRp00IIO3fu/MAHPnDs2LFO7H/GjBnNPp9ehW52QHoufvLkyU4cFGiFAENWKC8vP3ToUAihrKxsx44dt99++/jx4wsKCq644oqZM2du2bJlwYIFIYTjx49/4xvf6MT+hw8f3uzz/fv3b2VAYWFh6sG5c+c6cVCgFQIMWSF9B/Ljjz+evi7b0BNPPJF68LOf/azHzgroPgIMWaG6ujr1YPz48c0OuPTSS1NvDj527FhLvy4J6EUEGLLCxRdfnHqQWohuqqam5vTp0yGEwsLCZqfIQO/inzFkhWuuuSb1YMmSJc1OcB955JFGI4FeTYAhK8yePTv14Cc/+UlJScn69esPHz5cX19fVVW1YcOG0tLS5557LjVg1qxZ8U4TyBi/jhCywvz581etWrVjx44Qwo4dOz71qU81O+yaa65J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",
+      "options": [
+        "12.57 m",
+        "20.57 m",
+        "50.27 m",
+        "41.13 m",
+        "28.57 m"
+      ],
+      "solutionVideoId": "e22d9ac2-b312-4b30-b257-c5cba282bd6f",
+      "correctAnswer": "28.57 m"
+    },
+    {
+      "sourceId": "Y8L16-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A running track consists of two straight sections, each 50 m long, joined by two semicircular ends, each of diameter 20 m. Find the total distance around the track. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": "data:image/png;base64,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",
+      "options": [
+        "131.42 m",
+        "112.83 m",
+        "225.66 m",
+        "140.00 m",
+        "162.83 m"
+      ],
+      "solutionVideoId": "46481d45-a967-4a45-a141-5e47e2b24cf1",
+      "correctAnswer": "162.83 m"
+    },
+    {
+      "sourceId": "Y8L16-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 4 m wire is bent into a circle with no overlap or gap. Find the circle’s diameter in centimetres. Use the calculator π key and round only the final answer to two decimal places.",
+      "diagram": null,
+      "options": [
+        "63.66 cm",
+        "1.27 cm",
+        "1256.64 cm",
+        "254.65 cm",
+        "127.32 cm"
+      ],
+      "solutionVideoId": "253e8662-1381-4b5b-a4b8-dc695329fd21",
+      "correctAnswer": "127.32 cm"
+    },
+    {
+      "sourceId": "Y8L16-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A circular garden has radius 9 m. Fencing costs $18.50 per metre, with no gate, wastage or other charges. Find the total cost. Use the calculator π key and round only the final cost to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$523.08",
+        "$2,092.30",
+        "$56.55",
+        "$333.00",
+        "$1,046.15"
+      ],
+      "solutionVideoId": "4d7c30ac-85ef-4e59-8394-e93a2985535e",
+      "correctAnswer": "$1,046.15"
+    }
+  ]
+}
