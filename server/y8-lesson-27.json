@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 27,
+  "title": "Two-Step Linear Equations",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "ea909840-6ebb-4559-8a4c-888c13e3cdff",
+  "questions": [
+    {
+      "sourceId": "Y8L27-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Solve for x. 2x + 3 = 15",
+      "diagram": null,
+      "options": [
+        "x = 9",
+        "x = 12",
+        "x = 5",
+        "x = 4",
+        "x = 6"
+      ],
+      "solutionVideoId": "b4e711fa-1f3b-4c39-b31a-7c2a885e36f3",
+      "correctAnswer": "x = 6"
+    },
+    {
+      "sourceId": "Y8L27-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Solve for x. 3x + 4 = 25",
+      "diagram": null,
+      "options": [
+        "x = 9",
+        "x = 21",
+        "x = 6",
+        "x = 8",
+        "x = 7"
+      ],
+      "solutionVideoId": "090675cd-6cae-40e4-95c7-04108f49bd2a",
+      "correctAnswer": "x = 7"
+    },
+    {
+      "sourceId": "Y8L27-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Solve for x. 4x − 5 = 19",
+      "diagram": null,
+      "options": [
+        "x = 3.5",
+        "x = 24",
+        "x = 5",
+        "x = 7",
+        "x = 6"
+      ],
+      "solutionVideoId": "f7d7b1b6-ef7f-467f-9252-c94f9cb265e1",
+      "correctAnswer": "x = 6"
+    },
+    {
+      "sourceId": "Y8L27-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Solve for x. 5x + 2 = 42",
+      "diagram": null,
+      "options": [
+        "x = 10",
+        "x = 40",
+        "x = 7",
+        "x = 9",
+        "x = 8"
+      ],
+      "solutionVideoId": "0bc1274b-f221-4e18-925f-dec637acbb22",
+      "correctAnswer": "x = 8"
+    },
+    {
+      "sourceId": "Y8L27-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Solve for x. 6x − 7 = 23",
+      "diagram": null,
+      "options": [
+        "x = 16",
+        "x = 4",
+        "x = 6",
+        "x = 30",
+        "x = 5"
+      ],
+      "solutionVideoId": "032696ce-de7a-460f-80b3-d4f8aee71f72",
+      "correctAnswer": "x = 5"
+    },
+    {
+      "sourceId": "Y8L27-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Solve for x. 7x + 6 = 27",
+      "diagram": null,
+      "options": [
+        "x = 21",
+        "x = 4",
+        "x = 5",
+        "x = 6",
+        "x = 3"
+      ],
+      "solutionVideoId": "4c025518-740b-4cba-9106-0ca611bc84ec",
+      "correctAnswer": "x = 3"
+    },
+    {
+      "sourceId": "Y8L27-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Solve for x. x ÷ 3 + 2 = 6",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "x = 8",
+        "x = 18",
+        "x = 24",
+        "x = 12"
+      ],
+      "solutionVideoId": "f8b6742e-ecfe-4165-ae4a-12f47e061f60",
+      "correctAnswer": "x = 12"
+    },
+    {
+      "sourceId": "Y8L27-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Solve for x. x ÷ 4 − 3 = 2",
+      "diagram": null,
+      "options": [
+        "x = −4",
+        "x = 5",
+        "x = 8",
+        "x = 11",
+        "x = 20"
+      ],
+      "solutionVideoId": "325816d2-1e86-4f88-8361-7c06f1d334d8",
+      "correctAnswer": "x = 20"
+    },
+    {
+      "sourceId": "Y8L27-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Solve for x. (x + 5) ÷ 2 = 8",
+      "diagram": null,
+      "options": [
+        "x = 3",
+        "x = 6",
+        "x = 13",
+        "x = 21",
+        "x = 11"
+      ],
+      "solutionVideoId": "b2cb1fde-3039-4e2d-b641-5a9c5dcbe264",
+      "correctAnswer": "x = 11"
+    },
+    {
+      "sourceId": "Y8L27-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Solve for x. (x − 4) ÷ 3 = 5",
+      "diagram": null,
+      "options": [
+        "x = 7",
+        "x = 11",
+        "x = 15",
+        "x = 23",
+        "x = 19"
+      ],
+      "solutionVideoId": "a73643fd-8cab-4b90-9046-ac289f6d0b8b",
+      "correctAnswer": "x = 19"
+    },
+    {
+      "sourceId": "Y8L27-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Solve for x. −2x + 5 = 17",
+      "diagram": null,
+      "options": [
+        "x = 6",
+        "x = −11",
+        "x = 11",
+        "x = −12",
+        "x = −6"
+      ],
+      "solutionVideoId": "ed24d95c-561f-45e0-8668-a6ea1a95fbd9",
+      "correctAnswer": "x = −6"
+    },
+    {
+      "sourceId": "Y8L27-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Solve for x. 3x − 7 = −22",
+      "diagram": null,
+      "options": [
+        "x = −15",
+        "x = −29",
+        "x = 5",
+        "x = −9",
+        "x = −5"
+      ],
+      "solutionVideoId": "588da657-e423-49bb-b631-12eff6ad7980",
+      "correctAnswer": "x = −5"
+    },
+    {
+      "sourceId": "Y8L27-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Solve for x. −4x − 3 = 13",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "x = −2.5",
+        "x = −16",
+        "x = 2.5",
+        "x = −4"
+      ],
+      "solutionVideoId": "3a6ef1f8-7d27-4e9c-88f1-2d12ae1d141f",
+      "correctAnswer": "x = −4"
+    },
+    {
+      "sourceId": "Y8L27-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Solve for x. 5x + 8 = −12",
+      "diagram": null,
+      "options": [
+        "x = −20",
+        "x = −0.8",
+        "x = 4",
+        "x = −2",
+        "x = −4"
+      ],
+      "solutionVideoId": "8a90abbf-4d79-4341-9d7e-0a6400437a83",
+      "correctAnswer": "x = −4"
+    },
+    {
+      "sourceId": "Y8L27-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Solve for x. −6x + 7 = −23",
+      "diagram": null,
+      "options": [
+        "x = −5",
+        "x = 30",
+        "x = −30",
+        "x = 4",
+        "x = 5"
+      ],
+      "solutionVideoId": "25a2b25d-34f4-4b9b-9658-706814191d6a",
+      "correctAnswer": "x = 5"
+    },
+    {
+      "sourceId": "Y8L27-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Solve for x. x ÷ (−3) + 4 = 9",
+      "diagram": null,
+      "options": [
+        "x = 15",
+        "x = −39",
+        "x = 5",
+        "x = −5",
+        "x = −15"
+      ],
+      "solutionVideoId": "858a844f-9fa7-4de2-8512-2ad0b4d1b503",
+      "correctAnswer": "x = −15"
+    },
+    {
+      "sourceId": "Y8L27-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Solve for x. x ÷ 5 − 6 = −8",
+      "diagram": null,
+      "options": [
+        "x = 10",
+        "x = −70",
+        "x = −2",
+        "x = 70",
+        "x = −10"
+      ],
+      "solutionVideoId": "fe7bbdd4-6bf4-4875-b7bc-79b92f503488",
+      "correctAnswer": "x = −10"
+    },
+    {
+      "sourceId": "Y8L27-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Solve for x. (x − 7) ÷ (−2) = 6",
+      "diagram": null,
+      "options": [
+        "x = 5",
+        "x = −19",
+        "x = 19",
+        "x = −12",
+        "x = −5"
+      ],
+      "solutionVideoId": "eb2645f4-9810-4b84-b3be-55840388a7df",
+      "correctAnswer": "x = −5"
+    },
+    {
+      "sourceId": "Y8L27-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Solve for x. (x + 9) ÷ 4 = −2",
+      "diagram": null,
+      "options": [
+        "x = 17",
+        "x = 1",
+        "x = −1",
+        "x = −8",
+        "x = −17"
+      ],
+      "solutionVideoId": "c36eb068-bda2-45fd-8569-00a5ab3fa7bf",
+      "correctAnswer": "x = −17"
+    },
+    {
+      "sourceId": "Y8L27-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Solve for x. −7x − 5 = −26",
+      "diagram": null,
+      "options": [
+        "x = −3",
+        "x = 21",
+        "x = −21",
+        "x = 4",
+        "x = 3"
+      ],
+      "solutionVideoId": "3f0ff97c-ed94-482d-8c62-7cb421d1b37a",
+      "correctAnswer": "x = 3"
+    },
+    {
+      "sourceId": "Y8L27-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Solve for x. 0.5x + 1.2 = 4.7",
+      "diagram": null,
+      "options": [
+        "x = 3.5",
+        "x = 11.8",
+        "x = 5.9",
+        "x = 6",
+        "x = 7"
+      ],
+      "solutionVideoId": "a5b1f228-5b6d-49cb-9ff3-32482b6f8bff",
+      "correctAnswer": "x = 7"
+    },
+    {
+      "sourceId": "Y8L27-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Solve for x. 1.5x − 2.4 = 3.9",
+      "diagram": null,
+      "options": [
+        "x = 1",
+        "x = 6.3",
+        "x = −4.2",
+        "x = 2.6",
+        "x = 4.2"
+      ],
+      "solutionVideoId": "71f0ac5b-c258-47ee-832c-88557d6e0111",
+      "correctAnswer": "x = 4.2"
+    },
+    {
+      "sourceId": "Y8L27-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Solve for x. −0.4x + 2.6 = 4.4",
+      "diagram": null,
+      "options": [
+        "x = 4.5",
+        "x = −17.5",
+        "x = 1.8",
+        "x = −2",
+        "x = −4.5"
+      ],
+      "solutionVideoId": "1ae0a4be-8c61-41f4-9a62-e161cf3274ce",
+      "correctAnswer": "x = −4.5"
+    },
+    {
+      "sourceId": "Y8L27-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Solve for x. 2.5x + 1.75 = −4.5",
+      "diagram": null,
+      "options": [
+        "x = 2.5",
+        "x = −1.1",
+        "x = −6.25",
+        "x = 1.1",
+        "x = −2.5"
+      ],
+      "solutionVideoId": "fd89c0d3-9635-4df2-8ddd-87b78a7051cf",
+      "correctAnswer": "x = −2.5"
+    },
+    {
+      "sourceId": "Y8L27-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Solve for x. (x + 1.8) ÷ 0.6 = −2",
+      "diagram": null,
+      "options": [
+        "x = 3",
+        "x = −0.6",
+        "x = 0.6",
+        "x = −1.2",
+        "x = −3"
+      ],
+      "solutionVideoId": "42fe307d-890f-4757-89e7-28d4a93a9248",
+      "correctAnswer": "x = −3"
+    },
+    {
+      "sourceId": "Y8L27-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Solve for x. (x − 2.5) ÷ 1.5 = −3",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = −7",
+        "x = 7",
+        "x = −4.5",
+        "x = −2"
+      ],
+      "solutionVideoId": "2b7e01a5-1357-455c-b403-e9df28969159",
+      "correctAnswer": "x = −2"
+    },
+    {
+      "sourceId": "Y8L27-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Solve for x. x ÷ 0.8 + 1.5 = −2",
+      "diagram": null,
+      "options": [
+        "x = 2.8",
+        "x = −0.4",
+        "x = −4.375",
+        "x = −3.5",
+        "x = −2.8"
+      ],
+      "solutionVideoId": "cd8cf6df-0acc-444d-866f-6adba0833a62",
+      "correctAnswer": "x = −2.8"
+    },
+    {
+      "sourceId": "Y8L27-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Solve for x. −1.2x − 0.6 = 2.4",
+      "diagram": null,
+      "options": [
+        "x = 2.5",
+        "x = −1.5",
+        "x = 1.5",
+        "x = −3",
+        "x = −2.5"
+      ],
+      "solutionVideoId": "fdb79130-61f9-4eb0-9779-c59807101bd4",
+      "correctAnswer": "x = −2.5"
+    },
+    {
+      "sourceId": "Y8L27-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Solve for x. 0.25x − 1.1 = 0.4",
+      "diagram": null,
+      "options": [
+        "x = −2.8",
+        "x = 1.5",
+        "x = 0.375",
+        "x = −6",
+        "x = 6"
+      ],
+      "solutionVideoId": "c91b650b-613a-4901-81d6-f060bbe7d622",
+      "correctAnswer": "x = 6"
+    },
+    {
+      "sourceId": "Y8L27-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Solve for x. (x + 0.75) ÷ (−0.5) = 2.5",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = −0.5",
+        "x = 0.5",
+        "x = 1.25",
+        "x = −2"
+      ],
+      "solutionVideoId": "326ea174-99d1-481b-b3e2-39b04843adee",
+      "correctAnswer": "x = −2"
+    }
+  ]
+}
