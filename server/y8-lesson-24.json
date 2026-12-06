@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 24,
+  "title": "Linear Number Patterns and Rules",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "c71750bc-34cc-4dca-ab60-e0d2b0c41a98",
+  "questions": [
+    {
+      "sourceId": "Y8L24-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "The pattern continues by adding the same amount each time: 4, 7, 10, 13, … What is the next term?",
+      "diagram": null,
+      "options": [
+        "14",
+        "15",
+        "17",
+        "19",
+        "16"
+      ],
+      "solutionVideoId": "4ef3c09f-b141-4436-9c47-a8bdc808ba4e",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y8L24-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "The pattern continues by subtracting the same amount each time: 25, 21, 17, 13, … What is the next term?",
+      "diagram": null,
+      "options": [
+        "7",
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "solutionVideoId": "1beb8fcd-dfe1-441a-bcab-a1c27250d422",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y8L24-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Find the missing term in this constant-step pattern: 6, 11, __, 21, 26.",
+      "diagram": null,
+      "options": [
+        "12",
+        "14",
+        "15",
+        "17",
+        "16"
+      ],
+      "solutionVideoId": "ce81582d-ccdc-479e-b510-5d809170f6a3",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y8L24-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "What is the common difference in the pattern 3, 9, 15, 21, …?",
+      "diagram": null,
+      "options": [
+        "3",
+        "5",
+        "9",
+        "12",
+        "6"
+      ],
+      "solutionVideoId": "f5df5a4c-8d37-467b-bbd6-1466bb08f0a1",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y8L24-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "What is the common difference in the pattern 14, 9, 4, −1, …?",
+      "diagram": null,
+      "options": [
+        "5",
+        "−4",
+        "−9",
+        "4",
+        "−5"
+      ],
+      "solutionVideoId": "f52edb30-387f-4d4c-9a30-33820ca5bedb",
+      "correctAnswer": "−5"
+    },
+    {
+      "sourceId": "Y8L24-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A pattern starts at 2 and adds 6 each time. What is its fourth term?",
+      "diagram": null,
+      "options": [
+        "14",
+        "18",
+        "24",
+        "26",
+        "20"
+      ],
+      "solutionVideoId": "2291be0c-e7cb-4c3f-8e7d-dab44d04053f",
+      "correctAnswer": "20"
+    },
+    {
+      "sourceId": "Y8L24-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "For the rule Tₙ = 3n + 2, what is the first term?",
+      "diagram": null,
+      "options": [
+        "2",
+        "3",
+        "6",
+        "8",
+        "5"
+      ],
+      "solutionVideoId": "4daa607a-ff4d-490d-887b-82d3d441a930",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y8L24-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "For the rule Tₙ = 4n, what is the fifth term?",
+      "diagram": null,
+      "options": [
+        "9",
+        "16",
+        "21",
+        "24",
+        "20"
+      ],
+      "solutionVideoId": "5f9f27e8-3bb5-49b5-90aa-5575e0169da5",
+      "correctAnswer": "20"
+    },
+    {
+      "sourceId": "Y8L24-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A rule multiplies the position number by 2, then adds 1. What value is at position 6?",
+      "diagram": null,
+      "options": [
+        "7",
+        "11",
+        "12",
+        "14",
+        "13"
+      ],
+      "solutionVideoId": "25eff1ac-e960-4dbb-adb3-2edbd9d23fa4",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y8L24-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Which pattern has a constant difference of +4?",
+      "diagram": null,
+      "options": [
+        "2, 4, 8, 16",
+        "20, 16, 12, 8",
+        "1, 4, 9, 16",
+        "3, 6, 9, 12",
+        "5, 9, 13, 17"
+      ],
+      "solutionVideoId": "8f3ffeaa-ac60-4268-bf4a-a6385ae86b8c",
+      "correctAnswer": "5, 9, 13, 17"
+    },
+    {
+      "sourceId": "Y8L24-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Positions begin at n = 1. Which rule generates 5, 8, 11, 14, …?",
+      "diagram": null,
+      "options": [
+        "Tₙ = 3n",
+        "Tₙ = 5n",
+        "Tₙ = 3n + 5",
+        "Tₙ = 2n + 3",
+        "Tₙ = 3n + 2"
+      ],
+      "solutionVideoId": "ba402803-fc13-49e1-a361-d5f5a2443dc1",
+      "correctAnswer": "Tₙ = 3n + 2"
+    },
+    {
+      "sourceId": "Y8L24-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Positions begin at n = 1. Which rule generates 20, 16, 12, 8, …?",
+      "diagram": null,
+      "options": [
+        "Tₙ = 20 − 4n",
+        "Tₙ = 4n + 16",
+        "Tₙ = 24 + 4n",
+        "Tₙ = 20n − 4",
+        "Tₙ = 24 − 4n"
+      ],
+      "solutionVideoId": "41a2ea8b-9ca2-4655-a7ba-a69ee21765db",
+      "correctAnswer": "Tₙ = 24 − 4n"
+    },
+    {
+      "sourceId": "Y8L24-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "For Tₙ = 7n − 3, find the twelfth term.",
+      "diagram": null,
+      "options": [
+        "74",
+        "78",
+        "84",
+        "87",
+        "81"
+      ],
+      "solutionVideoId": "885353ce-f0e5-4f6b-bf23-7d1664c576ea",
+      "correctAnswer": "81"
+    },
+    {
+      "sourceId": "Y8L24-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A constant-step pattern begins −8, −3, 2, 7, … Find its tenth term.",
+      "diagram": null,
+      "options": [
+        "32",
+        "42",
+        "45",
+        "47",
+        "37"
+      ],
+      "solutionVideoId": "5b27521b-5672-497d-8842-78ea72832973",
+      "correctAnswer": "37"
+    },
+    {
+      "sourceId": "Y8L24-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "For Tₙ = 4n + 1, which position has value 49?",
+      "diagram": null,
+      "options": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "solutionVideoId": "408b1181-b694-4e63-b4fb-1b4e1119029f",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y8L24-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "The linear pattern has values 7, 12 and 17 at positions 1, 2 and 3. What is the value at position 20?",
+      "diagram": null,
+      "options": [
+        "95",
+        "100",
+        "107",
+        "112",
+        "102"
+      ],
+      "solutionVideoId": "318095f0-ab6b-4039-8982-b6f6d7d5f794",
+      "correctAnswer": "102"
+    },
+    {
+      "sourceId": "Y8L24-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A linear pattern has term 3 equal to 14 and term 4 equal to 18. What is term 1?",
+      "diagram": null,
+      "options": [
+        "2",
+        "4",
+        "8",
+        "10",
+        "6"
+      ],
+      "solutionVideoId": "dd6ba4ab-b080-434a-82ed-65fbe372641d",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y8L24-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A pattern starts at 1.5 and adds 0.75 each time. What is its sixth term?",
+      "diagram": null,
+      "options": [
+        "4.5",
+        "4.75",
+        "5.5",
+        "6",
+        "5.25"
+      ],
+      "solutionVideoId": "da3d777c-107c-4e05-939e-e220e93444a6",
+      "correctAnswer": "5.25"
+    },
+    {
+      "sourceId": "Y8L24-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "For Tₙ = 30 − 3n, which position has value 0?",
+      "diagram": null,
+      "options": [
+        "8",
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "solutionVideoId": "feaaa539-3577-4af6-9c15-df6fca5ec531",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y8L24-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A row of n joined squares uses matchsticks, with each new square sharing one side with the previous square. One square uses 4 matchsticks. How many matchsticks make 15 squares?",
+      "diagram": null,
+      "options": [
+        "45",
+        "48",
+        "49",
+        "60",
+        "46"
+      ],
+      "solutionVideoId": "4b8da3ae-7f51-45d5-bc90-ad8672f7026e",
+      "correctAnswer": "46"
+    },
+    {
+      "sourceId": "Y8L24-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "In a linear pattern, T₄ = 19 and T₉ = 44. Find T₂₀.",
+      "diagram": null,
+      "options": [
+        "94",
+        "104",
+        "109",
+        "114",
+        "99"
+      ],
+      "solutionVideoId": "26981f3f-f599-49b7-b06d-8c2ede2ba25f",
+      "correctAnswer": "99"
+    },
+    {
+      "sourceId": "Y8L24-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "In a linear pattern, T₃ = 18 and T₈ = −2. Find its rule.",
+      "diagram": null,
+      "options": [
+        "Tₙ = 18 − 4n",
+        "Tₙ = 4n + 6",
+        "Tₙ = 30 + 4n",
+        "Tₙ = 26 − 4n",
+        "Tₙ = 30 − 4n"
+      ],
+      "solutionVideoId": "0d32f02f-f30a-41da-ac40-b115e50e1990",
+      "correctAnswer": "Tₙ = 30 − 4n"
+    },
+    {
+      "sourceId": "Y8L24-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "The pattern 7, 12, 17, 22, … continues with a constant difference. Which statement about 103 is correct?",
+      "diagram": null,
+      "options": [
+        "103 is term 19",
+        "103 is term 20",
+        "103 is term 21",
+        "103 is term 22",
+        "103 is not a term"
+      ],
+      "solutionVideoId": "bec7627c-ae7d-4a33-ade8-05c807c9f8a1",
+      "correctAnswer": "103 is not a term"
+    },
+    {
+      "sourceId": "Y8L24-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Pattern A has rule Aₙ = 3n + 8. Pattern B has rule Bₙ = 5n − 6. At which position do they have the same value?",
+      "diagram": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "solutionVideoId": "07eb9555-af91-4dd7-b02c-f0e4a7d7f7dc",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y8L24-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A hall has 12 seats in row 1. Each new row has 3 more seats than the previous row. Which row has 57 seats?",
+      "diagram": null,
+      "options": [
+        "14",
+        "15",
+        "17",
+        "19",
+        "16"
+      ],
+      "solutionVideoId": "8eb61246-c94d-40ca-84bd-13f2d182654f",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y8L24-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A linear pattern has T₂ = 4.5 and T₆ = 10.5. Find T₁₂.",
+      "diagram": null,
+      "options": [
+        "16.5",
+        "18",
+        "21",
+        "22.5",
+        "19.5"
+      ],
+      "solutionVideoId": "b0988e8a-9ca6-4cca-97cb-74304bb83d42",
+      "correctAnswer": "19.5"
+    },
+    {
+      "sourceId": "Y8L24-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "In a linear pattern, T₅ = 11 and T₁₃ = 35. What is the first term?",
+      "diagram": null,
+      "options": [
+        "−4",
+        "0",
+        "2",
+        "3",
+        "−1"
+      ],
+      "solutionVideoId": "b7ba3b77-199c-4438-b0a7-30405d2a0a96",
+      "correctAnswer": "−1"
+    },
+    {
+      "sourceId": "Y8L24-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "For Tₙ = 80 − 6n, what is the last positive term, and its position?",
+      "diagram": null,
+      "options": [
+        "8 at position 12",
+        "0 at position 13",
+        "−4 at position 14",
+        "2 at position 14",
+        "2 at position 13"
+      ],
+      "solutionVideoId": "aeb17a66-c874-46bc-9386-e62387415ba7",
+      "correctAnswer": "2 at position 13"
+    },
+    {
+      "sourceId": "Y8L24-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A pattern of joined hexagons uses matchsticks. One hexagon uses 6 matchsticks. Each added hexagon shares exactly one complete side with the previous hexagon and no other sides. How many hexagons use 101 matchsticks?",
+      "diagram": null,
+      "options": [
+        "18",
+        "19",
+        "21",
+        "22",
+        "20"
+      ],
+      "solutionVideoId": "c84ebb05-e0d5-4959-b1fd-56bbdd01e3c5",
+      "correctAnswer": "20"
+    },
+    {
+      "sourceId": "Y8L24-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "In a linear pattern, T₇ = −5 and T₁₇ = 20. Which position has value 50?",
+      "diagram": null,
+      "options": [
+        "27",
+        "28",
+        "30",
+        "31",
+        "29"
+      ],
+      "solutionVideoId": "813d93cc-e9f2-452a-8ac0-2596cfea3b82",
+      "correctAnswer": "29"
+    }
+  ]
+}
