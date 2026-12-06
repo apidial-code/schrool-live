@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 29,
+  "title": "Word Problems and Equations from Formulas",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "20ae6d4e-03ca-45f7-af8c-e20ddca328af",
+  "questions": [
+    {
+      "sourceId": "Y8L29-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A number increased by 7 is 19. What is the number?",
+      "diagram": null,
+      "options": [
+        "10",
+        "11",
+        "13",
+        "26",
+        "12"
+      ],
+      "solutionVideoId": "6ce2ab8c-d7c4-4615-829e-352303e96441",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y8L29-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Five identical notebooks cost $35 altogether. Let x be the price of one notebook in dollars. Which equation represents this?",
+      "diagram": null,
+      "options": [
+        "x + 5 = 35",
+        "x ÷ 5 = 35",
+        "35x = 5",
+        "5x = 7",
+        "5x = 35"
+      ],
+      "solutionVideoId": "a9cb3a0a-ba64-42c0-959e-8c3df6693ddb",
+      "correctAnswer": "5x = 35"
+    },
+    {
+      "sourceId": "Y8L29-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Tickets cost $4 each. Use C = 4n, where C is the total cost in dollars and n is the number of tickets. Find the cost of 6 tickets.",
+      "diagram": null,
+      "options": [
+        "$10",
+        "$16",
+        "$20",
+        "$28",
+        "$24"
+      ],
+      "solutionVideoId": "57c31923-db5d-402b-8a42-104dc62c4885",
+      "correctAnswer": "$24"
+    },
+    {
+      "sourceId": "Y8L29-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A cyclist travels at a constant speed of 12 km/h for 2 hours. Use d = st to find the distance.",
+      "diagram": null,
+      "options": [
+        "6 km",
+        "10 km",
+        "14 km",
+        "26 km",
+        "24 km"
+      ],
+      "solutionVideoId": "965cf7e7-10b9-4601-832b-6d5b9239913d",
+      "correctAnswer": "24 km"
+    },
+    {
+      "sourceId": "Y8L29-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A rectangle is 8 cm long and 3 cm wide. Use P = 2(L + w) to find its perimeter.",
+      "diagram": null,
+      "options": [
+        "11 cm",
+        "16 cm",
+        "19 cm",
+        "24 cm",
+        "22 cm"
+      ],
+      "solutionVideoId": "fc470843-0cb4-4679-8faa-03e6e5953e02",
+      "correctAnswer": "22 cm"
+    },
+    {
+      "sourceId": "Y8L29-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A rectangle is 7 cm long and 4 cm wide. Use A = Lw to find its area.",
+      "diagram": null,
+      "options": [
+        "11 cm²",
+        "14 cm²",
+        "22 cm²",
+        "32 cm²",
+        "28 cm²"
+      ],
+      "solutionVideoId": "98524abd-8b7a-40e2-ba96-34d53df58c4c",
+      "correctAnswer": "28 cm²"
+    },
+    {
+      "sourceId": "Y8L29-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A delivery has a fixed fee of $5 plus $2 per item. Use C = 5 + 2n to find the total cost for 8 items.",
+      "diagram": null,
+      "options": [
+        "$13",
+        "$16",
+        "$18",
+        "$26",
+        "$21"
+      ],
+      "solutionVideoId": "b4357969-1bf2-4d39-823c-be2cfa2a4537",
+      "correctAnswer": "$21"
+    },
+    {
+      "sourceId": "Y8L29-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Mia saves $6 each week, starting with no savings. Use S = 6w to find her savings after 7 weeks.",
+      "diagram": null,
+      "options": [
+        "$13",
+        "$36",
+        "$48",
+        "$49",
+        "$42"
+      ],
+      "solutionVideoId": "40343f4c-3ab1-4482-8ef7-e70395f04c88",
+      "correctAnswer": "$42"
+    },
+    {
+      "sourceId": "Y8L29-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A dot pattern follows T = 3n + 2, where n is the stage number and T is the number of dots. How many dots are in stage 4?",
+      "diagram": null,
+      "options": [
+        "9",
+        "10",
+        "12",
+        "16",
+        "14"
+      ],
+      "solutionVideoId": "fb53eb05-f755-4ef5-87e3-002a9221c5d3",
+      "correctAnswer": "14"
+    },
+    {
+      "sourceId": "Y8L29-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Half of a number is 9. What is the number?",
+      "diagram": null,
+      "options": [
+        "4.5",
+        "9",
+        "11",
+        "27",
+        "18"
+      ],
+      "solutionVideoId": "6b2a8900-e8f8-4cfc-a07c-39103ba67526",
+      "correctAnswer": "18"
+    },
+    {
+      "sourceId": "Y8L29-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A group booking costs C = 8 + 3n dollars, where n is the number of participants. The total is $44. How many participants are there?",
+      "diagram": null,
+      "options": [
+        "10",
+        "11",
+        "14",
+        "16",
+        "12"
+      ],
+      "solutionVideoId": "712f0155-a7d7-4738-91e0-e5be0e852810",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y8L29-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A rectangle has perimeter 30 cm and length 9 cm. Use P = 2(L + w) to find its width.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "5 cm",
+        "12 cm",
+        "21 cm",
+        "6 cm"
+      ],
+      "solutionVideoId": "6c4e6302-7119-4a8a-a44e-92c5b55589ea",
+      "correctAnswer": "6 cm"
+    },
+    {
+      "sourceId": "Y8L29-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A triangle has area 42 cm² and base 12 cm. Use A = bh ÷ 2 to find its perpendicular height.",
+      "diagram": null,
+      "options": [
+        "3.5 cm",
+        "5 cm",
+        "6 cm",
+        "14 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "878a32bc-8d5c-421d-a075-b50e498e162e",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y8L29-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A car travels 135 km at a constant speed of 90 km/h. Use d = st to find the travel time in hours.",
+      "diagram": null,
+      "options": [
+        "0.5 hours",
+        "1 hour",
+        "2 hours",
+        "2.5 hours",
+        "1.5 hours"
+      ],
+      "solutionVideoId": "0a7e44cd-7a78-4a6c-8387-0948ba042127",
+      "correctAnswer": "1.5 hours"
+    },
+    {
+      "sourceId": "Y8L29-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A rectangular prism has volume 168 cm³, length 8 cm and width 3 cm. Use V = Lwh to find its height.",
+      "diagram": null,
+      "options": [
+        "6 cm",
+        "8 cm",
+        "9 cm",
+        "21 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "5227182a-d805-485e-9472-10e6a937d38d",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y8L29-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Three times a number, then subtract 5, gives 22. What is the number?",
+      "diagram": null,
+      "options": [
+        "5",
+        "7",
+        "8",
+        "11",
+        "9"
+      ],
+      "solutionVideoId": "337d9b0e-9cec-481e-874a-da1080a5044a",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y8L29-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Use C = (5 ÷ 9)(F − 32) to convert 77 degrees Fahrenheit to degrees Celsius.",
+      "diagram": null,
+      "options": [
+        "15°C",
+        "20°C",
+        "30°C",
+        "45°C",
+        "25°C"
+      ],
+      "solutionVideoId": "2f1eba3d-89b1-480b-a406-54e0da7e975a",
+      "correctAnswer": "25°C"
+    },
+    {
+      "sourceId": "Y8L29-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A uniform stack of identical books has height H = nt. Here H is the total height in centimetres, n is the number of books and t is the thickness of one book. If H = 18 and n = 12, find t.",
+      "diagram": null,
+      "options": [
+        "0.5 cm",
+        "1.2 cm",
+        "2 cm",
+        "6 cm",
+        "1.5 cm"
+      ],
+      "solutionVideoId": "52ffcd18-b9f2-4f3e-9119-22907c05908f",
+      "correctAnswer": "1.5 cm"
+    },
+    {
+      "sourceId": "Y8L29-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A club charges a fixed fee f plus $4 per visit: C = f + 4v. Six visits cost $35 in total. Find f.",
+      "diagram": null,
+      "options": [
+        "$7",
+        "$9",
+        "$13",
+        "$24",
+        "$11"
+      ],
+      "solutionVideoId": "338d19dc-865c-4be2-934c-ccc7f1449541",
+      "correctAnswer": "$11"
+    },
+    {
+      "sourceId": "Y8L29-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "The sum of three consecutive whole numbers is 72. Let the smallest be x, so the numbers are x, x + 1 and x + 2. Find the smallest.",
+      "diagram": null,
+      "options": [
+        "21",
+        "22",
+        "24",
+        "25",
+        "23"
+      ],
+      "solutionVideoId": "3004a5e8-c067-4de8-93dc-82f1a138925c",
+      "correctAnswer": "23"
+    },
+    {
+      "sourceId": "Y8L29-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A rectangle has perimeter 54 cm. Its length is 3 cm more than twice its width. Use P = 2(L + w) and L = 2w + 3. Find the width.",
+      "diagram": null,
+      "options": [
+        "6 cm",
+        "7 cm",
+        "9 cm",
+        "11 cm",
+        "8 cm"
+      ],
+      "solutionVideoId": "dfd798c4-8616-4541-8557-cf8d8f7efe80",
+      "correctAnswer": "8 cm"
+    },
+    {
+      "sourceId": "Y8L29-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two hire plans charge C₁ = 12 + 4h and C₂ = 30 + 2h dollars for h hours. At how many hours do their costs match?",
+      "diagram": null,
+      "options": [
+        "6 hours",
+        "8 hours",
+        "10 hours",
+        "12 hours",
+        "9 hours"
+      ],
+      "solutionVideoId": "57d525eb-aafa-4ed2-a79d-b23537da3f17",
+      "correctAnswer": "9 hours"
+    },
+    {
+      "sourceId": "Y8L29-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A tank starts with 240 L and drains steadily at 15 L/min. Use V = 240 − 15t, where t is time in minutes. How long until 90 L remain?",
+      "diagram": null,
+      "options": [
+        "6 minutes",
+        "8 minutes",
+        "12 minutes",
+        "16 minutes",
+        "10 minutes"
+      ],
+      "solutionVideoId": "d5e1f0d4-5679-4b7e-b73f-c62f498d6b2e",
+      "correctAnswer": "10 minutes"
+    },
+    {
+      "sourceId": "Y8L29-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A runner covers 1500 m at a constant speed of 12 km/h. Use d = st. How many minutes does the run take?",
+      "diagram": null,
+      "options": [
+        "5 minutes",
+        "6 minutes",
+        "8 minutes",
+        "12.5 minutes",
+        "7.5 minutes"
+      ],
+      "solutionVideoId": "a7b48a87-4f9b-4ffc-8882-5911af77c676",
+      "correctAnswer": "7.5 minutes"
+    },
+    {
+      "sourceId": "Y8L29-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A trapezium has parallel sides of 8 cm and b cm, perpendicular height 6 cm and area 66 cm². Use A = (a + b)h ÷ 2. Find b.",
+      "diagram": null,
+      "options": [
+        "10 cm",
+        "12 cm",
+        "16 cm",
+        "22 cm",
+        "14 cm"
+      ],
+      "solutionVideoId": "dc8d4c00-598e-40b5-9f86-df6de65dad9b",
+      "correctAnswer": "14 cm"
+    },
+    {
+      "sourceId": "Y8L29-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Four adult tickets cost $12 each. The remaining tickets are child tickets costing $7 each. The total bill is $132. Use C = 12a + 7c to find the number of child tickets.",
+      "diagram": null,
+      "options": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "solutionVideoId": "e32269f8-9421-469f-ba8d-b9489ac89de1",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y8L29-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Two identical group sessions cost $120 altogether. Each session costs $9 plus $3 per participant. The same n participants attend each session. Use 2(9 + 3n) = 120 to find n.",
+      "diagram": null,
+      "options": [
+        "14",
+        "16",
+        "18",
+        "20",
+        "17"
+      ],
+      "solutionVideoId": "052b28a2-f971-4277-b4e4-9bf1098bc717",
+      "correctAnswer": "17"
+    },
+    {
+      "sourceId": "Y8L29-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Sam is 4 years older than Lee. In 3 years, their ages will add to 40 years. Let Lee’s current age be x. Use (x + 3) + (x + 4 + 3) = 40. How old is Lee now?",
+      "diagram": null,
+      "options": [
+        "12 years",
+        "14 years",
+        "16 years",
+        "18 years",
+        "15 years"
+      ],
+      "solutionVideoId": "a90e56e1-ee03-4ca3-8afa-bd492bb37b10",
+      "correctAnswer": "15 years"
+    },
+    {
+      "sourceId": "Y8L29-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "The mean of four scores is m = (a + b + c + d) ÷ 4. Three scores are 12, 16 and 18, and the mean is 17. Find the fourth score.",
+      "diagram": null,
+      "options": [
+        "18",
+        "20",
+        "24",
+        "26",
+        "22"
+      ],
+      "solutionVideoId": "5a1ccdbb-ba07-45b3-be86-920d4afe4636",
+      "correctAnswer": "22"
+    },
+    {
+      "sourceId": "Y8L29-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A rectangular prism has width 3 cm, height 4 cm and volume V = 3 × 4 × L = 180 cm³. Find its length L, then use S = 2(Lw + Lh + wh) to find its total surface area.",
+      "diagram": null,
+      "options": [
+        "180 cm²",
+        "204 cm²",
+        "222 cm²",
+        "264 cm²",
+        "234 cm²"
+      ],
+      "solutionVideoId": "60071195-9e7f-472f-ac55-91d2f001c28c",
+      "correctAnswer": "234 cm²"
+    }
+  ]
+}
