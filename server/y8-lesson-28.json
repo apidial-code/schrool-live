@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 28,
+  "title": "Linear Equations with Unknowns on Both Sides",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "0a529567-9294-4809-b649-e50435bc57f7",
+  "questions": [
+    {
+      "sourceId": "Y8L28-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Solve 2x + 3 = x + 8.",
+      "diagram": null,
+      "options": [
+        "x = 3",
+        "x = 8",
+        "x = 11",
+        "x = −5",
+        "x = 5"
+      ],
+      "solutionVideoId": "e365d66c-f828-4a7e-9e05-d1a6d7406eb3",
+      "correctAnswer": "x = 5"
+    },
+    {
+      "sourceId": "Y8L28-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Solve 3x + 1 = x + 9.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 5",
+        "x = 8",
+        "x = −4",
+        "x = 4"
+      ],
+      "solutionVideoId": "bb2519ad-f20c-4a70-9b75-069c1e807b62",
+      "correctAnswer": "x = 4"
+    },
+    {
+      "sourceId": "Y8L28-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Solve 4x − 2 = 2x + 10.",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "x = 5",
+        "x = 8",
+        "x = −6",
+        "x = 6"
+      ],
+      "solutionVideoId": "7aed2438-299a-4f16-90f7-155add5eca87",
+      "correctAnswer": "x = 6"
+    },
+    {
+      "sourceId": "Y8L28-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Solve 5x + 4 = 3x + 10.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 5",
+        "x = 6",
+        "x = −3",
+        "x = 3"
+      ],
+      "solutionVideoId": "403c3e3f-d188-48bf-88f2-52879bdd85f0",
+      "correctAnswer": "x = 3"
+    },
+    {
+      "sourceId": "Y8L28-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Solve 6x − 5 = 4x + 9.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 4",
+        "x = 9",
+        "x = −7",
+        "x = 7"
+      ],
+      "solutionVideoId": "3e1a8275-8062-47ba-970b-33be7184482d",
+      "correctAnswer": "x = 7"
+    },
+    {
+      "sourceId": "Y8L28-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Solve 7x + 2 = 5x + 18.",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "x = 6",
+        "x = 9",
+        "x = −8",
+        "x = 8"
+      ],
+      "solutionVideoId": "7faece87-e581-4bc7-af97-7663f997d8a4",
+      "correctAnswer": "x = 8"
+    },
+    {
+      "sourceId": "Y8L28-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Solve 3x + 8 = 2x + 10.",
+      "diagram": null,
+      "options": [
+        "x = 1",
+        "x = 3",
+        "x = 8",
+        "x = −2",
+        "x = 2"
+      ],
+      "solutionVideoId": "b233ff66-2431-4e36-992c-78c6d29c01e7",
+      "correctAnswer": "x = 2"
+    },
+    {
+      "sourceId": "Y8L28-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Solve 4x + 7 = x + 10.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 3",
+        "x = 10",
+        "x = −1",
+        "x = 1"
+      ],
+      "solutionVideoId": "3aa24f3f-cb11-4745-9eec-7f5734b6ce10",
+      "correctAnswer": "x = 1"
+    },
+    {
+      "sourceId": "Y8L28-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Solve 5x − 6 = 2x + 21.",
+      "diagram": null,
+      "options": [
+        "x = 5",
+        "x = 7",
+        "x = 15",
+        "x = −9",
+        "x = 9"
+      ],
+      "solutionVideoId": "139974f1-c2ef-42cf-8e04-b9a07d6bcc2b",
+      "correctAnswer": "x = 9"
+    },
+    {
+      "sourceId": "Y8L28-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Solve 8x + 3 = 6x + 23.",
+      "diagram": null,
+      "options": [
+        "x = 5",
+        "x = 8",
+        "x = 13",
+        "x = −10",
+        "x = 10"
+      ],
+      "solutionVideoId": "a9f331f1-10d3-4200-8a2f-7986918d07f6",
+      "correctAnswer": "x = 10"
+    },
+    {
+      "sourceId": "Y8L28-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Solve 2x + 9 = 5x + 3.",
+      "diagram": null,
+      "options": [
+        "x = −2",
+        "x = 3",
+        "x = 4",
+        "x = 6",
+        "x = 2"
+      ],
+      "solutionVideoId": "32ca9d1d-bc14-4549-970d-8e84ce212ecd",
+      "correctAnswer": "x = 2"
+    },
+    {
+      "sourceId": "Y8L28-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Solve 3x − 7 = 5x + 1.",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "x = −3",
+        "x = −8",
+        "x = 3",
+        "x = −4"
+      ],
+      "solutionVideoId": "fdeef7ef-9db9-4e84-88a6-354aa452874b",
+      "correctAnswer": "x = −4"
+    },
+    {
+      "sourceId": "Y8L28-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Solve 7 − 2x = 3x + 22.",
+      "diagram": null,
+      "options": [
+        "x = 3",
+        "x = −5",
+        "x = 5",
+        "x = −15",
+        "x = −3"
+      ],
+      "solutionVideoId": "b3b0ffcc-c156-45b7-9f18-3d5474162ab5",
+      "correctAnswer": "x = −3"
+    },
+    {
+      "sourceId": "Y8L28-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Solve 4x + 9 = 7x + 9.",
+      "diagram": null,
+      "options": [
+        "x = 1",
+        "x = 3",
+        "x = −3",
+        "x = 9",
+        "x = 0"
+      ],
+      "solutionVideoId": "162a5925-486e-4cd8-a21f-cccef00f1dc1",
+      "correctAnswer": "x = 0"
+    },
+    {
+      "sourceId": "Y8L28-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Solve 3(x + 2) = x + 14.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 6",
+        "x = 8",
+        "x = −4",
+        "x = 4"
+      ],
+      "solutionVideoId": "41f5051b-47fd-4c21-9afb-d84edb9def23",
+      "correctAnswer": "x = 4"
+    },
+    {
+      "sourceId": "Y8L28-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Solve 2(x − 3) = x + 5.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 5",
+        "x = 8",
+        "x = −11",
+        "x = 11"
+      ],
+      "solutionVideoId": "ae6ed03a-992c-4479-b99b-e3dcd80ad52e",
+      "correctAnswer": "x = 11"
+    },
+    {
+      "sourceId": "Y8L28-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Solve 5x − 2 = 2(x + 8).",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 4",
+        "x = 9",
+        "x = −6",
+        "x = 6"
+      ],
+      "solutionVideoId": "2bd2074e-b99b-4874-bd75-04c55b055b29",
+      "correctAnswer": "x = 6"
+    },
+    {
+      "sourceId": "Y8L28-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Solve 4(x + 1) = 2x − 6.",
+      "diagram": null,
+      "options": [
+        "x = 5",
+        "x = −1",
+        "x = −3",
+        "x = −10",
+        "x = −5"
+      ],
+      "solutionVideoId": "6e33edb9-5c5d-4662-93ca-75ab9503d87c",
+      "correctAnswer": "x = −5"
+    },
+    {
+      "sourceId": "Y8L28-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Solve 0.5x + 4 = 1.5x + 1.",
+      "diagram": null,
+      "options": [
+        "x = −3",
+        "x = 2",
+        "x = 5",
+        "x = 6",
+        "x = 3"
+      ],
+      "solutionVideoId": "ef6ac386-ce18-44d2-bc2f-36168a90b9dd",
+      "correctAnswer": "x = 3"
+    },
+    {
+      "sourceId": "Y8L28-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Solve 2.5x − 1 = 1.5x + 3.5.",
+      "diagram": null,
+      "options": [
+        "x = 2.5",
+        "x = 3.5",
+        "x = −4.5",
+        "x = 9",
+        "x = 4.5"
+      ],
+      "solutionVideoId": "2f775d1a-c100-43aa-be84-798c64cd31d9",
+      "correctAnswer": "x = 4.5"
+    },
+    {
+      "sourceId": "Y8L28-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Solve 3(2x − 1) = 2(x + 7).",
+      "diagram": null,
+      "options": [
+        "x = 2.75",
+        "x = 3.5",
+        "x = 5",
+        "x = −4.25",
+        "x = 4.25"
+      ],
+      "solutionVideoId": "b4a66c47-3505-44bc-a6d4-263b01ca6fc0",
+      "correctAnswer": "x = 4.25"
+    },
+    {
+      "sourceId": "Y8L28-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Solve 5 − 2(3x − 4) = 3(x + 1) − 8.",
+      "diagram": null,
+      "options": [
+        "x = −2",
+        "x = 1",
+        "x = 3",
+        "x = 6",
+        "x = 2"
+      ],
+      "solutionVideoId": "fdf5fb1d-bec6-4950-8440-0f7883271d26",
+      "correctAnswer": "x = 2"
+    },
+    {
+      "sourceId": "Y8L28-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Solve (x + 4) / 3 = (x − 2) / 2.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 6",
+        "x = 10",
+        "x = −14",
+        "x = 14"
+      ],
+      "solutionVideoId": "8c4f44d6-d4e1-4deb-b166-c13bcca04221",
+      "correctAnswer": "x = 14"
+    },
+    {
+      "sourceId": "Y8L28-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Solve (2x − 1) / 4 = (x + 5) / 3.",
+      "diagram": null,
+      "options": [
+        "x = 5.5",
+        "x = 9.5",
+        "x = 23",
+        "x = −11.5",
+        "x = 11.5"
+      ],
+      "solutionVideoId": "55d1ead8-7ac8-44a4-8e93-316561e3eb46",
+      "correctAnswer": "x = 11.5"
+    },
+    {
+      "sourceId": "Y8L28-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Solve (x) / 2 + 3 = (x) / 3 + 5.",
+      "diagram": null,
+      "options": [
+        "x = 6",
+        "x = 8",
+        "x = 18",
+        "x = −12",
+        "x = 12"
+      ],
+      "solutionVideoId": "d0b0db7d-2544-4389-822d-3ce54882ed5c",
+      "correctAnswer": "x = 12"
+    },
+    {
+      "sourceId": "Y8L28-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Solve 0.4(x + 5) = 0.7x − 1.",
+      "diagram": null,
+      "options": [
+        "x = −10",
+        "x = 5",
+        "x = 7",
+        "x = 15",
+        "x = 10"
+      ],
+      "solutionVideoId": "f6c26e29-bda6-4371-9971-368fc42fa097",
+      "correctAnswer": "x = 10"
+    },
+    {
+      "sourceId": "Y8L28-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Solve 3(x − 2) + 4 = 2(2x + 1) − 9.",
+      "diagram": null,
+      "options": [
+        "x = −5",
+        "x = 1",
+        "x = 3",
+        "x = 7",
+        "x = 5"
+      ],
+      "solutionVideoId": "f9f5c6f9-5a80-4a39-90d6-653453d6d7aa",
+      "correctAnswer": "x = 5"
+    },
+    {
+      "sourceId": "Y8L28-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Hire plan A costs $12 plus $3 per hour. Plan B costs $4 plus $5 per hour. For how many hours, h, do the plans have the same total cost?",
+      "diagram": null,
+      "options": [
+        "2 hours",
+        "3 hours",
+        "6 hours",
+        "8 hours",
+        "4 hours"
+      ],
+      "solutionVideoId": "c403618f-f106-46bb-ac87-1d7ac7d5bcc7",
+      "correctAnswer": "4 hours"
+    },
+    {
+      "sourceId": "Y8L28-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Which statement describes the solutions of 4(x + 2) = 4x + 11?",
+      "diagram": null,
+      "options": [
+        "The only solution is x = 0.",
+        "The only solution is x = 3.",
+        "The only solution is x = 8.",
+        "Every real number is a solution.",
+        "There is no solution."
+      ],
+      "solutionVideoId": "75e15a39-207a-4ee7-b9c1-6373e0d5f3ae",
+      "correctAnswer": "There is no solution."
+    },
+    {
+      "sourceId": "Y8L28-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Which statement describes the solutions of 3(2x − 1) = 6x − 3?",
+      "diagram": null,
+      "options": [
+        "There is no solution.",
+        "The only solution is x = 0.",
+        "The only solution is x = 1.",
+        "The only solution is x = −3.",
+        "Every real number is a solution."
+      ],
+      "solutionVideoId": "9c3f636e-c2d2-46b6-9f6c-1a2519dea684",
+      "correctAnswer": "Every real number is a solution."
+    }
+  ]
+}
