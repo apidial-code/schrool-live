@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 30,
+  "title": "Expanding Brackets",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "a4e182c3-37a5-4f72-a601-5631509d58e4",
+  "questions": [
+    {
+      "sourceId": "Y8L30-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Expand and simplify. 3(x + 4)",
+      "diagram": null,
+      "options": [
+        "3x + 4",
+        "x + 12",
+        "7x",
+        "12x",
+        "3x + 12"
+      ],
+      "solutionVideoId": "575b26e4-f73c-49ee-9552-58df9f74d5ef",
+      "correctAnswer": "3x + 12"
+    },
+    {
+      "sourceId": "Y8L30-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Expand and simplify. 5(x + 2)",
+      "diagram": null,
+      "options": [
+        "5x + 2",
+        "x + 10",
+        "7x",
+        "10x",
+        "5x + 10"
+      ],
+      "solutionVideoId": "bbc82e92-5309-46ab-b5bb-ca6b373b7a15",
+      "correctAnswer": "5x + 10"
+    },
+    {
+      "sourceId": "Y8L30-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Expand and simplify. 2(x − 7)",
+      "diagram": null,
+      "options": [
+        "2x − 7",
+        "2x + 14",
+        "x − 14",
+        "−12x",
+        "2x − 14"
+      ],
+      "solutionVideoId": "8e3acad3-82a1-4324-9305-f7e7af9ec870",
+      "correctAnswer": "2x − 14"
+    },
+    {
+      "sourceId": "Y8L30-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Expand and simplify. 4(2x + 3)",
+      "diagram": null,
+      "options": [
+        "8x + 3",
+        "6x + 12",
+        "8x + 7",
+        "20x",
+        "8x + 12"
+      ],
+      "solutionVideoId": "cbce1f44-0c5e-4928-87e8-0fc8e167c3e9",
+      "correctAnswer": "8x + 12"
+    },
+    {
+      "sourceId": "Y8L30-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Expand and simplify. 6(x − 2)",
+      "diagram": null,
+      "options": [
+        "6x − 2",
+        "6x + 12",
+        "x − 12",
+        "4x",
+        "6x − 12"
+      ],
+      "solutionVideoId": "756ea6f7-a3ad-4bb3-85ce-98c295c1ee19",
+      "correctAnswer": "6x − 12"
+    },
+    {
+      "sourceId": "Y8L30-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Expand and simplify. 3(4x − 5)",
+      "diagram": null,
+      "options": [
+        "12x − 5",
+        "7x − 15",
+        "12x + 15",
+        "−3x",
+        "12x − 15"
+      ],
+      "solutionVideoId": "d432690f-5e7c-4e52-8aed-b218e28bb3f6",
+      "correctAnswer": "12x − 15"
+    },
+    {
+      "sourceId": "Y8L30-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Expand and simplify. 7(2x + 1)",
+      "diagram": null,
+      "options": [
+        "14x + 1",
+        "9x + 7",
+        "14x + 8",
+        "21x",
+        "14x + 7"
+      ],
+      "solutionVideoId": "0cacbd0a-605f-4908-a8bd-cefe023f842a",
+      "correctAnswer": "14x + 7"
+    },
+    {
+      "sourceId": "Y8L30-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Expand and simplify. 2(3x + 8)",
+      "diagram": null,
+      "options": [
+        "6x + 8",
+        "5x + 16",
+        "6x + 10",
+        "22x",
+        "6x + 16"
+      ],
+      "solutionVideoId": "c7fe3fc6-e2e6-43dd-afc1-75c71de9df81",
+      "correctAnswer": "6x + 16"
+    },
+    {
+      "sourceId": "Y8L30-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Expand and simplify. 5(3x − 2)",
+      "diagram": null,
+      "options": [
+        "15x − 2",
+        "8x − 10",
+        "15x + 10",
+        "5x",
+        "15x − 10"
+      ],
+      "solutionVideoId": "209fd55c-202f-451f-8bae-b13666d29a7a",
+      "correctAnswer": "15x − 10"
+    },
+    {
+      "sourceId": "Y8L30-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Expand and simplify. 4(2x − 9)",
+      "diagram": null,
+      "options": [
+        "8x − 9",
+        "6x − 36",
+        "8x + 36",
+        "−28x",
+        "8x − 36"
+      ],
+      "solutionVideoId": "eae80243-8230-43b2-9ba6-6398efb86759",
+      "correctAnswer": "8x − 36"
+    },
+    {
+      "sourceId": "Y8L30-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Expand and simplify. −3(x + 4)",
+      "diagram": null,
+      "options": [
+        "12 − 3x",
+        "4 − 3x",
+        "3x − 12",
+        "−x − 12",
+        "−3x − 12"
+      ],
+      "solutionVideoId": "f1fece45-47a5-4d6e-8ee2-f76cebc5e0ff",
+      "correctAnswer": "−3x − 12"
+    },
+    {
+      "sourceId": "Y8L30-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Expand and simplify. −2(x − 5)",
+      "diagram": null,
+      "options": [
+        "−2x − 10",
+        "−2x − 5",
+        "2x + 10",
+        "10 − x",
+        "10 − 2x"
+      ],
+      "solutionVideoId": "5d677c5b-6549-4ce5-a72a-bebfd9154aa4",
+      "correctAnswer": "10 − 2x"
+    },
+    {
+      "sourceId": "Y8L30-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Expand and simplify. −4(3x − 2)",
+      "diagram": null,
+      "options": [
+        "−12x − 8",
+        "−12x − 2",
+        "12x + 8",
+        "8 − 7x",
+        "8 − 12x"
+      ],
+      "solutionVideoId": "e6f790c7-71af-42e2-b599-39cc5b24c5fc",
+      "correctAnswer": "8 − 12x"
+    },
+    {
+      "sourceId": "Y8L30-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Expand and simplify. 6 − (x + 5)",
+      "diagram": null,
+      "options": [
+        "x + 1",
+        "11 − x",
+        "5x + 1",
+        "−x − 1",
+        "1 − x"
+      ],
+      "solutionVideoId": "b8a7a6b6-1d57-4202-b46b-b9c4e0b15a87",
+      "correctAnswer": "1 − x"
+    },
+    {
+      "sourceId": "Y8L30-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Expand and simplify. 4x + 3(x − 2)",
+      "diagram": null,
+      "options": [
+        "7x − 2",
+        "7x + 6",
+        "12x − 6",
+        "4x − 6",
+        "7x − 6"
+      ],
+      "solutionVideoId": "b99755ea-fb3b-4f8f-b85c-3aecde8abecc",
+      "correctAnswer": "7x − 6"
+    },
+    {
+      "sourceId": "Y8L30-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Expand and simplify. 5(2x + 1) − 3x",
+      "diagram": null,
+      "options": [
+        "7x + 1",
+        "13x + 5",
+        "10x + 2",
+        "7x − 5",
+        "7x + 5"
+      ],
+      "solutionVideoId": "aaa741f5-6471-4367-b7fc-219b1eee7190",
+      "correctAnswer": "7x + 5"
+    },
+    {
+      "sourceId": "Y8L30-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Expand and simplify. 2(3x − 4) + 3(x + 2)",
+      "diagram": null,
+      "options": [
+        "9x − 14",
+        "9x + 14",
+        "6x − 2",
+        "9x + 2",
+        "9x − 2"
+      ],
+      "solutionVideoId": "8a5e9312-63e0-4b9b-9161-8d361de2e4d2",
+      "correctAnswer": "9x − 2"
+    },
+    {
+      "sourceId": "Y8L30-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Expand and simplify. 3(2x + 5) − 2(x − 4)",
+      "diagram": null,
+      "options": [
+        "4x + 7",
+        "8x + 23",
+        "4x − 23",
+        "6x + 11",
+        "4x + 23"
+      ],
+      "solutionVideoId": "9a012eb3-f58b-4ed7-a86b-b71ef18519eb",
+      "correctAnswer": "4x + 23"
+    },
+    {
+      "sourceId": "Y8L30-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Expand and simplify. 2x(x + 3)",
+      "diagram": null,
+      "options": [
+        "2x² + 3",
+        "2x² + 6",
+        "8x",
+        "2x² + 3x",
+        "2x² + 6x"
+      ],
+      "solutionVideoId": "ab5ae12e-258a-4008-974b-72fa9a9a510f",
+      "correctAnswer": "2x² + 6x"
+    },
+    {
+      "sourceId": "Y8L30-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Expand and simplify. −3x(2x − 5)",
+      "diagram": null,
+      "options": [
+        "−6x² − 15x",
+        "5 − 6x²",
+        "6x² + 15x",
+        "9x",
+        "−6x² + 15x"
+      ],
+      "solutionVideoId": "2e462a68-f0db-4bcf-b90f-6be3f5d3ca67",
+      "correctAnswer": "−6x² + 15x"
+    },
+    {
+      "sourceId": "Y8L30-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Expand and simplify. (x + 3)(x + 2)",
+      "diagram": null,
+      "options": [
+        "x² + 6",
+        "x² + 5x + 5",
+        "x² + 6x + 6",
+        "2x² + 5x + 6",
+        "x² + 5x + 6"
+      ],
+      "solutionVideoId": "78b81d36-3c42-442f-a1b5-54568cbe8551",
+      "correctAnswer": "x² + 5x + 6"
+    },
+    {
+      "sourceId": "Y8L30-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Expand and simplify. (x + 5)(x − 2)",
+      "diagram": null,
+      "options": [
+        "x² + 7x − 10",
+        "x² + 3x + 10",
+        "x² − 10",
+        "x² − 3x − 10",
+        "x² + 3x − 10"
+      ],
+      "solutionVideoId": "e78bb215-329f-46f0-aaf3-39bac8388505",
+      "correctAnswer": "x² + 3x − 10"
+    },
+    {
+      "sourceId": "Y8L30-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Expand and simplify. (x − 4)(x + 6)",
+      "diagram": null,
+      "options": [
+        "x² + 10x − 24",
+        "x² + 2x + 24",
+        "x² − 2x − 24",
+        "x² − 24",
+        "x² + 2x − 24"
+      ],
+      "solutionVideoId": "c459cb0b-18a3-45c3-9427-88ecbd077cb3",
+      "correctAnswer": "x² + 2x − 24"
+    },
+    {
+      "sourceId": "Y8L30-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Expand and simplify. (x − 3)(x − 7)",
+      "diagram": null,
+      "options": [
+        "x² − 10x − 21",
+        "x² + 10x + 21",
+        "x² − 4x + 21",
+        "x² + 21",
+        "x² − 10x + 21"
+      ],
+      "solutionVideoId": "7a32df3b-3f95-4693-80a8-09aa10a4506f",
+      "correctAnswer": "x² − 10x + 21"
+    },
+    {
+      "sourceId": "Y8L30-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Expand and simplify. (2x + 1)(x + 4)",
+      "diagram": null,
+      "options": [
+        "2x² + 8x + 4",
+        "2x² + 9x + 5",
+        "2x² + 5x + 4",
+        "2x² + 4",
+        "2x² + 9x + 4"
+      ],
+      "solutionVideoId": "9783c396-a0a7-4e0a-8854-e227f09bf046",
+      "correctAnswer": "2x² + 9x + 4"
+    },
+    {
+      "sourceId": "Y8L30-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Expand and simplify. (3x − 2)(x + 5)",
+      "diagram": null,
+      "options": [
+        "3x² + 17x − 10",
+        "3x² + 13x + 10",
+        "3x² + 3x − 10",
+        "3x² − 10",
+        "3x² + 13x − 10"
+      ],
+      "solutionVideoId": "bc814ff6-5924-484b-9d38-b78d92acb8ac",
+      "correctAnswer": "3x² + 13x − 10"
+    },
+    {
+      "sourceId": "Y8L30-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Expand and simplify. (2x − 3)(3x + 4)",
+      "diagram": null,
+      "options": [
+        "6x² + 17x − 12",
+        "6x² − x + 12",
+        "6x² + x − 12",
+        "6x² − 12",
+        "6x² − x − 12"
+      ],
+      "solutionVideoId": "3dbbb115-94ad-4517-93ca-ce88591272d3",
+      "correctAnswer": "6x² − x − 12"
+    },
+    {
+      "sourceId": "Y8L30-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Expand and simplify. (x + 4)²",
+      "diagram": null,
+      "options": [
+        "x² + 16",
+        "x² + 4x + 16",
+        "x² + 8x + 8",
+        "2x² + 16",
+        "x² + 8x + 16"
+      ],
+      "solutionVideoId": "8533983b-ea5d-4664-aea0-7201c1d23993",
+      "correctAnswer": "x² + 8x + 16"
+    },
+    {
+      "sourceId": "Y8L30-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Expand and simplify. (x + 6)(x − 6)",
+      "diagram": null,
+      "options": [
+        "x² + 36",
+        "x² − 12x − 36",
+        "x² + 12x − 36",
+        "x² − 6",
+        "x² − 36"
+      ],
+      "solutionVideoId": "7d67a77e-0d7c-42d6-a09c-894a690d7af2",
+      "correctAnswer": "x² − 36"
+    },
+    {
+      "sourceId": "Y8L30-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Expand and simplify. (2x − 3)(x + 4) − (x − 2)(x + 5)",
+      "diagram": null,
+      "options": [
+        "x² + 2x − 22",
+        "3x² + 8x − 22",
+        "x² + 8x − 2",
+        "x² − 2x − 2",
+        "x² + 2x − 2"
+      ],
+      "solutionVideoId": "c59f2778-2219-4358-a693-405dd68b1a11",
+      "correctAnswer": "x² + 2x − 2"
+    }
+  ]
+}
