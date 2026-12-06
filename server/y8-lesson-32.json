@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 32,
+  "title": "Simple Quadratic Equations",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "1271b7a5-8200-4118-a8c8-882176c54121",
+  "questions": [
+    {
+      "sourceId": "Y8L32-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Solve x² = 9. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 3",
+        "x = 9",
+        "x = −4 or x = 4",
+        "x = −9 or x = 9",
+        "x = −3 or x = 3"
+      ],
+      "solutionVideoId": "c9a9dbd1-473d-452e-aee0-28f44b0b28b4",
+      "correctAnswer": "x = −3 or x = 3"
+    },
+    {
+      "sourceId": "Y8L32-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Solve x² = 16. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "x = 16",
+        "x = −5 or x = 5",
+        "x = −16 or x = 16",
+        "x = −4 or x = 4"
+      ],
+      "solutionVideoId": "33579c6f-992b-46ff-8e81-822917b4d783",
+      "correctAnswer": "x = −4 or x = 4"
+    },
+    {
+      "sourceId": "Y8L32-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Solve x² = 25. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 5",
+        "x = 25",
+        "x = −6 or x = 6",
+        "x = −25 or x = 25",
+        "x = −5 or x = 5"
+      ],
+      "solutionVideoId": "bea738b2-0a73-41d9-b2c8-95ec984f39e1",
+      "correctAnswer": "x = −5 or x = 5"
+    },
+    {
+      "sourceId": "Y8L32-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Solve x² = 49. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 7",
+        "x = 49",
+        "x = −8 or x = 8",
+        "x = −49 or x = 49",
+        "x = −7 or x = 7"
+      ],
+      "solutionVideoId": "5f02b80e-c769-4003-9277-34642158a3c3",
+      "correctAnswer": "x = −7 or x = 7"
+    },
+    {
+      "sourceId": "Y8L32-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Solve x² = 81. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 9",
+        "x = 81",
+        "x = −10 or x = 10",
+        "x = −81 or x = 81",
+        "x = −9 or x = 9"
+      ],
+      "solutionVideoId": "544d18c0-a3fc-4f07-8e8d-098bdb98866a",
+      "correctAnswer": "x = −9 or x = 9"
+    },
+    {
+      "sourceId": "Y8L32-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Solve x² − 36 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 6",
+        "x = 36",
+        "x = −7 or x = 7",
+        "x = −36 or x = 36",
+        "x = −6 or x = 6"
+      ],
+      "solutionVideoId": "3edb17d4-9344-40fa-8b2e-319683c57404",
+      "correctAnswer": "x = −6 or x = 6"
+    },
+    {
+      "sourceId": "Y8L32-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Solve x² + 7 = 32. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 5",
+        "x = 25",
+        "x = −6 or x = 6",
+        "x = −25 or x = 25",
+        "x = −5 or x = 5"
+      ],
+      "solutionVideoId": "5e8a8c78-592d-4f1c-8f26-eee4d405b961",
+      "correctAnswer": "x = −5 or x = 5"
+    },
+    {
+      "sourceId": "Y8L32-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Solve 2x² = 50. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 5",
+        "x = 25",
+        "x = −6 or x = 6",
+        "x = −25 or x = 25",
+        "x = −5 or x = 5"
+      ],
+      "solutionVideoId": "0ad4edf1-3787-4198-93ca-b4ac245632cc",
+      "correctAnswer": "x = −5 or x = 5"
+    },
+    {
+      "sourceId": "Y8L32-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Solve 3x² − 12 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 4",
+        "x = −3 or x = 3",
+        "x = −4 or x = 4",
+        "x = −2 or x = 2"
+      ],
+      "solutionVideoId": "989841d5-eec4-4ee7-be05-42857defa4a3",
+      "correctAnswer": "x = −2 or x = 2"
+    },
+    {
+      "sourceId": "Y8L32-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Solve x² = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 1",
+        "x = −1",
+        "x = −1 or x = 1",
+        "x = 2",
+        "x = 0"
+      ],
+      "solutionVideoId": "95f3fcba-d0ae-4762-8dc6-47bdabe8c716",
+      "correctAnswer": "x = 0"
+    },
+    {
+      "sourceId": "Y8L32-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Solve (x − 2)(x − 5) = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = 5",
+        "x = −5 or x = −2",
+        "x = 1 or x = 6",
+        "x = 2 or x = 5"
+      ],
+      "solutionVideoId": "0f258088-8019-43d2-90ed-7077e1272a0c",
+      "correctAnswer": "x = 2 or x = 5"
+    },
+    {
+      "sourceId": "Y8L32-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Solve (x + 3)(x − 4) = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −3",
+        "x = 4",
+        "x = −4 or x = 3",
+        "x = −4 or x = 5",
+        "x = −3 or x = 4"
+      ],
+      "solutionVideoId": "4a85edb6-3abe-4a79-8fe8-5575d11a8660",
+      "correctAnswer": "x = −3 or x = 4"
+    },
+    {
+      "sourceId": "Y8L32-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Solve (x + 2)(x + 7) = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −7",
+        "x = −2",
+        "x = 2 or x = 7",
+        "x = −8 or x = −1",
+        "x = −7 or x = −2"
+      ],
+      "solutionVideoId": "18b345b7-5c02-4ba2-af7d-1b9aba162fc6",
+      "correctAnswer": "x = −7 or x = −2"
+    },
+    {
+      "sourceId": "Y8L32-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Solve x(x − 6) = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 0",
+        "x = 6",
+        "x = −6 or x = 0",
+        "x = −1 or x = 7",
+        "x = 0 or x = 6"
+      ],
+      "solutionVideoId": "d370d3b2-80a1-47ac-8842-10f98375bdac",
+      "correctAnswer": "x = 0 or x = 6"
+    },
+    {
+      "sourceId": "Y8L32-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Solve x(x + 9) = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −9",
+        "x = 0",
+        "x = 0 or x = 9",
+        "x = −10 or x = 1",
+        "x = −9 or x = 0"
+      ],
+      "solutionVideoId": "23c7bf06-0a7b-4439-8f06-43056e2d4d7a",
+      "correctAnswer": "x = −9 or x = 0"
+    },
+    {
+      "sourceId": "Y8L32-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Solve x² − 8x = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 0",
+        "x = 8",
+        "x = −8 or x = 0",
+        "x = −1 or x = 9",
+        "x = 0 or x = 8"
+      ],
+      "solutionVideoId": "9987cdc8-1b64-40d5-84a6-c1403c7f0be7",
+      "correctAnswer": "x = 0 or x = 8"
+    },
+    {
+      "sourceId": "Y8L32-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Solve 2x² + 10x = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −5",
+        "x = 0",
+        "x = 0 or x = 5",
+        "x = −6 or x = 1",
+        "x = −5 or x = 0"
+      ],
+      "solutionVideoId": "bb8b400b-876f-44f0-a670-1e1d10eb1672",
+      "correctAnswer": "x = −5 or x = 0"
+    },
+    {
+      "sourceId": "Y8L32-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Solve x² − 64 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 8",
+        "x = 64",
+        "x = −9 or x = 9",
+        "x = −64 or x = 64",
+        "x = −8 or x = 8"
+      ],
+      "solutionVideoId": "6a3415a4-c436-4b89-a9f4-ac07fbdadb51",
+      "correctAnswer": "x = −8 or x = 8"
+    },
+    {
+      "sourceId": "Y8L32-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Solve (x − 3)² = 16. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 7",
+        "x = −1",
+        "x = −4 or x = 4",
+        "x = −7 or x = 1",
+        "x = −1 or x = 7"
+      ],
+      "solutionVideoId": "85a14c72-8ce5-413b-8a48-51e8098b1c57",
+      "correctAnswer": "x = −1 or x = 7"
+    },
+    {
+      "sourceId": "Y8L32-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Solve (x + 2)² = 9. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 1",
+        "x = −5",
+        "x = −3 or x = 3",
+        "x = −1 or x = 5",
+        "x = −5 or x = 1"
+      ],
+      "solutionVideoId": "fff7f604-c39c-4968-9e1e-ea62013a3586",
+      "correctAnswer": "x = −5 or x = 1"
+    },
+    {
+      "sourceId": "Y8L32-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Solve x² + 5x + 6 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −3",
+        "x = −2",
+        "x = 2 or x = 3",
+        "x = −4 or x = −1",
+        "x = −3 or x = −2"
+      ],
+      "solutionVideoId": "8ab59c12-029a-46fa-9c77-d427c11e5fc5",
+      "correctAnswer": "x = −3 or x = −2"
+    },
+    {
+      "sourceId": "Y8L32-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Solve x² − 7x + 12 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 3",
+        "x = 4",
+        "x = −4 or x = −3",
+        "x = 2 or x = 5",
+        "x = 3 or x = 4"
+      ],
+      "solutionVideoId": "24deacd9-67c2-40c6-bb54-ed2989250d8a",
+      "correctAnswer": "x = 3 or x = 4"
+    },
+    {
+      "sourceId": "Y8L32-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Solve x² + x − 12 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −4",
+        "x = 3",
+        "x = −3 or x = 4",
+        "x = −5 or x = 4",
+        "x = −4 or x = 3"
+      ],
+      "solutionVideoId": "cb4c5e53-be4a-4c6c-83ac-6cc56311b593",
+      "correctAnswer": "x = −4 or x = 3"
+    },
+    {
+      "sourceId": "Y8L32-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Solve x² − 2x − 15 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −3",
+        "x = 5",
+        "x = −5 or x = 3",
+        "x = −4 or x = 6",
+        "x = −3 or x = 5"
+      ],
+      "solutionVideoId": "59e9eec6-04d4-4c74-b4bb-234f9afd89d0",
+      "correctAnswer": "x = −3 or x = 5"
+    },
+    {
+      "sourceId": "Y8L32-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Solve x² − 6x + 9 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = −3",
+        "x = −3 or x = 3",
+        "x = 9",
+        "x = 0",
+        "x = 3"
+      ],
+      "solutionVideoId": "f6542005-b51c-4230-a193-7e7b9483b102",
+      "correctAnswer": "x = 3"
+    },
+    {
+      "sourceId": "Y8L32-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Solve x² + 4x = 12. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = −6",
+        "x = −2 or x = 6",
+        "x = −4 or x = 3",
+        "x = −6 or x = 2"
+      ],
+      "solutionVideoId": "aa57c01a-6c44-49bd-9a32-ab2172095cc2",
+      "correctAnswer": "x = −6 or x = 2"
+    },
+    {
+      "sourceId": "Y8L32-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Solve (x − 4)² = 49. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 11",
+        "x = −3",
+        "x = −7 or x = 7",
+        "x = −11 or x = 3",
+        "x = −3 or x = 11"
+      ],
+      "solutionVideoId": "2f1dc110-69e8-495f-9ea6-486cc41fda9e",
+      "correctAnswer": "x = −3 or x = 11"
+    },
+    {
+      "sourceId": "Y8L32-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Solve 4x² − 9 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 3/2",
+        "x = −3/2",
+        "x = −3 or x = 3",
+        "x = −9/4 or x = 9/4",
+        "x = −3/2 or x = 3/2"
+      ],
+      "solutionVideoId": "4b516e4b-4a4b-403f-8998-ca8fcc947915",
+      "correctAnswer": "x = −3/2 or x = 3/2"
+    },
+    {
+      "sourceId": "Y8L32-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Solve x² + 4 = 0. Find all real solutions.",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = −2",
+        "x = −2 or x = 2",
+        "x = 0",
+        "No real solution"
+      ],
+      "solutionVideoId": "86bb283a-0375-4596-934c-220573f2df74",
+      "correctAnswer": "No real solution"
+    },
+    {
+      "sourceId": "Y8L32-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A rectangle has area 48 cm². Its length is 2 cm more than its width. Find its width.",
+      "diagram": null,
+      "options": [
+        "4 cm",
+        "8 cm",
+        "12 cm",
+        "24 cm",
+        "6 cm"
+      ],
+      "solutionVideoId": "7a9d6ea8-5777-4970-8c89-c9860b458191",
+      "correctAnswer": "6 cm"
+    }
+  ]
+}
