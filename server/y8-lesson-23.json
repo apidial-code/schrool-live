@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8",
+  "sourceLessonNumber": 23,
+  "title": "Positive and Zero Indices",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "0549745b-0be4-4b73-84a0-5b3c07868544",
+  "questions": [
+    {
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Write as a single power of 2: 2³ × 2²",
+      "diagram": null,
+      "options": [
+        "2⁶",
+        "4⁵",
+        "2¹",
+        "2⁴",
+        "2⁵"
+      ],
+      "correctAnswer": "2⁵",
+      "sourceId": "Y8L23-E1",
+      "solutionVideoId": "1ffbe731-848b-4442-a39a-1b9b5197107f"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Simplify: x² × x³ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "x⁴",
+        "x⁶",
+        "2x⁵",
+        "x⁷",
+        "x⁵"
+      ],
+      "correctAnswer": "x⁵",
+      "sourceId": "Y8L23-E2",
+      "solutionVideoId": "ffa235e1-4b19-428f-9163-273d08c02719"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify: a⁴ × a Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "a⁴",
+        "a⁶",
+        "2a⁵",
+        "a⁷",
+        "a⁵"
+      ],
+      "correctAnswer": "a⁵",
+      "sourceId": "Y8L23-E3",
+      "solutionVideoId": "ed0072b4-bfb9-476a-9f40-a3c3d099fc93"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify: (m⁷) / (m³) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "m¹⁰",
+        "m²¹",
+        "4m",
+        "m⁵",
+        "m⁴"
+      ],
+      "correctAnswer": "m⁴",
+      "sourceId": "Y8L23-E4",
+      "solutionVideoId": "003b65fe-7b6d-4568-8d3c-6aaf80bfa256"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify: (y⁶) / (y²) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "y⁸",
+        "y¹²",
+        "4y",
+        "y⁵",
+        "y⁴"
+      ],
+      "correctAnswer": "y⁴",
+      "sourceId": "Y8L23-E5",
+      "solutionVideoId": "5590f290-66c6-454f-8936-de4a512768ff"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Simplify: (x²)³ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "x⁵",
+        "x⁷",
+        "3x²",
+        "x⁸",
+        "x⁶"
+      ],
+      "correctAnswer": "x⁶",
+      "sourceId": "Y8L23-E6",
+      "solutionVideoId": "d15f42fe-9437-4d13-8b12-b6411796fb3c"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Simplify: (a³)² Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "a⁵",
+        "a⁷",
+        "2a³",
+        "a⁸",
+        "a⁶"
+      ],
+      "correctAnswer": "a⁶",
+      "sourceId": "Y8L23-E7",
+      "solutionVideoId": "f4046b55-4365-46ac-bb07-da74d4212a84"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Evaluate: 7⁰",
+      "diagram": null,
+      "options": [
+        "0",
+        "7",
+        "49",
+        "70",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "sourceId": "Y8L23-E8",
+      "solutionVideoId": "b87c5e63-3cfd-4804-815b-9d8e71c9151c"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify: p⁰ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "0",
+        "p",
+        "p²",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "sourceId": "Y8L23-E9",
+      "solutionVideoId": "6b88d3c6-29e3-4645-987f-d268204c1a96"
+    },
+    {
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Evaluate: 5² × 5⁰",
+      "diagram": null,
+      "options": [
+        "0",
+        "5",
+        "10",
+        "50",
+        "25"
+      ],
+      "correctAnswer": "25",
+      "sourceId": "Y8L23-E10",
+      "solutionVideoId": "2bab3edb-9a8e-4e9f-a859-7e9c8fde0cf0"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify: 3x² × 4x³ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "7x⁵",
+        "12x⁶",
+        "7x⁶",
+        "12x",
+        "12x⁵"
+      ],
+      "correctAnswer": "12x⁵",
+      "sourceId": "Y8L23-M1",
+      "solutionVideoId": "6c710834-0a63-4a2d-9e3f-839b7ec1ebc5"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Simplify: (15a⁷) / (5a²) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "10a⁵",
+        "3a⁹",
+        "3a¹⁴",
+        "75a⁵",
+        "3a⁵"
+      ],
+      "correctAnswer": "3a⁵",
+      "sourceId": "Y8L23-M2",
+      "solutionVideoId": "04511223-adf9-4d84-a449-b24b6af7bc26"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify: (2x³)² Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "2x⁶",
+        "4x⁵",
+        "4x⁹",
+        "2x⁵",
+        "4x⁶"
+      ],
+      "correctAnswer": "4x⁶",
+      "sourceId": "Y8L23-M3",
+      "solutionVideoId": "161b7234-2b1b-4c14-9541-90737199418a"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify: (3a²b)² Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "3a⁴b²",
+        "9a⁴b",
+        "9a²b²",
+        "6a⁴b²",
+        "9a⁴b²"
+      ],
+      "correctAnswer": "9a⁴b²",
+      "sourceId": "Y8L23-M4",
+      "solutionVideoId": "10f8d1bb-fdf9-4a3a-9b4c-752020fbb450"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify: (x³y²)(x²y⁴) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "x⁶y⁸",
+        "2x⁵y⁶",
+        "x⁵y⁸",
+        "x⁶y⁶",
+        "x⁵y⁶"
+      ],
+      "correctAnswer": "x⁵y⁶",
+      "sourceId": "Y8L23-M5",
+      "solutionVideoId": "92816d80-bdf1-455e-9289-c6d5ebcf4832"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Simplify: (12m⁶n⁵) / (3m²n³) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "9m⁴n²",
+        "4m⁸n⁸",
+        "4m³n²",
+        "4m⁴n³",
+        "4m⁴n²"
+      ],
+      "correctAnswer": "4m⁴n²",
+      "sourceId": "Y8L23-M6",
+      "solutionVideoId": "281f3c98-210d-40f9-8110-ed4f57ab797d"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Simplify: (x⁴)² × x³ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "x⁹",
+        "x¹⁴",
+        "x²⁴",
+        "2x¹¹",
+        "x¹¹"
+      ],
+      "correctAnswer": "x¹¹",
+      "sourceId": "Y8L23-M7",
+      "solutionVideoId": "4be6ca5f-1758-46bf-8d1d-23700cffa2ff"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Simplify: (a⁹) / (a² × a³) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "a¹⁰",
+        "a¹⁴",
+        "a⁶",
+        "a³",
+        "a⁴"
+      ],
+      "correctAnswer": "a⁴",
+      "sourceId": "Y8L23-M8",
+      "solutionVideoId": "5fccd102-4ec6-4cf6-942a-96374f9a3292"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Simplify: (5x²y³)⁰ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "0",
+        "5",
+        "5x²y³",
+        "x²y³",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "sourceId": "Y8L23-M9",
+      "solutionVideoId": "21874dfd-734d-4e02-b6a8-7a6a745cc4a4"
+    },
+    {
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify: ((2a)³) / (2a) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "2a²",
+        "8a²",
+        "4a³",
+        "4a⁴",
+        "4a²"
+      ],
+      "correctAnswer": "4a²",
+      "sourceId": "Y8L23-M10",
+      "solutionVideoId": "d4fa5a26-9c0a-4808-98d6-673437a708ea"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Simplify: (3x²)³ × 2x⁴ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "18x¹⁰",
+        "54x⁹",
+        "54x²⁴",
+        "27x¹⁰",
+        "54x¹⁰"
+      ],
+      "correctAnswer": "54x¹⁰",
+      "sourceId": "Y8L23-C1",
+      "solutionVideoId": "d6632a9b-bbe0-408b-9ce8-783d32797a3c"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify: (24a⁸b⁵) / (6a³b²) × (ab)² Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "4a⁵b³",
+        "4a¹⁰b⁶",
+        "4a⁷b³",
+        "18a⁷b⁵",
+        "4a⁷b⁵"
+      ],
+      "correctAnswer": "4a⁷b⁵",
+      "sourceId": "Y8L23-C2",
+      "solutionVideoId": "612b3702-a298-4d58-b0ba-ea2ae9c37eb2"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify: ((2m²n³)²) / (4mn²) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "m⁴n⁴",
+        "m³n⁶",
+        "4m³n⁴",
+        "m⁵n⁸",
+        "m³n⁴"
+      ],
+      "correctAnswer": "m³n⁴",
+      "sourceId": "Y8L23-C3",
+      "solutionVideoId": "47fe454b-c6db-498b-aeb8-fe04c81ef0a1"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify: ((3x²y)³) / (9x⁴y²) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "3x⁶y³",
+        "3x²y²",
+        "9x²y",
+        "3x¹⁰y⁵",
+        "3x²y"
+      ],
+      "correctAnswer": "3x²y",
+      "sourceId": "Y8L23-C4",
+      "solutionVideoId": "86f29823-245c-4c39-b2e0-f9e2d8cfb2e5"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify: ((2a³b²) / (ab))² Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "2a⁴b²",
+        "4a⁶b⁴",
+        "4a²b",
+        "4a⁸b⁶",
+        "4a⁴b²"
+      ],
+      "correctAnswer": "4a⁴b²",
+      "sourceId": "Y8L23-C5",
+      "solutionVideoId": "8531650f-72f7-46c1-91a8-0cff5a1df535"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Simplify: (4x⁵y⁰) / (2x²) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "2x³y",
+        "2x⁷",
+        "4x³",
+        "0",
+        "2x³"
+      ],
+      "correctAnswer": "2x³",
+      "sourceId": "Y8L23-C6",
+      "solutionVideoId": "e5da6d0e-8ba8-466a-a0ab-1bdfd88f6a36"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Simplify: (3a²)⁰+(2a)² Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "4a²",
+        "1+2a²",
+        "5a²",
+        "1+4a⁴",
+        "1+4a²"
+      ],
+      "correctAnswer": "1+4a²",
+      "sourceId": "Y8L23-C7",
+      "solutionVideoId": "787b4c0b-5612-48d8-b5d5-0f300c628969"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Simplify: (5m³n²)⁰ × (2m²n)³ Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "0",
+        "8m⁵n³",
+        "2m⁶n³",
+        "40m⁹n⁵",
+        "8m⁶n³"
+      ],
+      "correctAnswer": "8m⁶n³",
+      "sourceId": "Y8L23-C8",
+      "solutionVideoId": "a6b37f5e-494a-489b-abce-95ee063691a8"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Simplify: (18x⁶y⁴) / ((3x²y²)²) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "6x⁴y²",
+        "2x²y²",
+        "2x⁴",
+        "0",
+        "2x²"
+      ],
+      "correctAnswer": "2x²",
+      "sourceId": "Y8L23-C9",
+      "solutionVideoId": "67da8914-e75c-4375-abfa-c7b7f96b656e"
+    },
+    {
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Simplify: ((2a²b)³ × (3ab²)²) / (6a⁴b⁵) Assume all variables are nonzero real numbers.",
+      "diagram": null,
+      "options": [
+        "12a⁸b⁷",
+        "6a⁴b²",
+        "12a²b⁴",
+        "12a⁴b³",
+        "12a⁴b²"
+      ],
+      "correctAnswer": "12a⁴b²",
+      "sourceId": "Y8L23-C10",
+      "solutionVideoId": "d2968e6d-2d2a-478c-aeaa-b8743b38277a"
+    }
+  ]
+}
