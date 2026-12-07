@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 6,
+  "title": "Measurement Precision and Absolute and Percentage Error",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "ad7e8b98-f9af-4914-870f-c2847d373662",
+  "questions": [
+    {
+      "sourceId": "Y9L06-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A scale displays mass to the nearest 0.1 kg. What is the smallest step between adjacent display readings?",
+      "diagram": null,
+      "options": [
+        "1 kg",
+        "0.01 kg",
+        "0.05 kg",
+        "10 kg",
+        "0.1 kg"
+      ],
+      "solutionVideoId": "73b8811e-1c50-4ac0-b330-f6a0f2c212bc",
+      "correctAnswer": "0.1 kg"
+    },
+    {
+      "sourceId": "Y9L06-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A ruler has a mark at every millimetre. What is the spacing between adjacent marks in centimetres?",
+      "diagram": null,
+      "options": [
+        "1 cm",
+        "0.01 cm",
+        "0.5 cm",
+        "10 cm",
+        "0.1 cm"
+      ],
+      "solutionVideoId": "fdca25b7-60d7-42d7-abf7-75ab13ab98ad",
+      "correctAnswer": "0.1 cm"
+    },
+    {
+      "sourceId": "Y9L06-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A length was measured as 46 cm. The reference length is 50 cm. What is the absolute error?",
+      "diagram": null,
+      "options": [
+        "−4 cm",
+        "2 cm",
+        "8 cm",
+        "96 cm",
+        "4 cm"
+      ],
+      "solutionVideoId": "2f56bc2c-4ad4-4e18-b652-a417cfe86635",
+      "correctAnswer": "4 cm"
+    },
+    {
+      "sourceId": "Y9L06-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A thermometer reads 24.7 °C when the reference temperature is 24.0 °C. What is the absolute error?",
+      "diagram": null,
+      "options": [
+        "−0.7 °C",
+        "0.07 °C",
+        "1.7 °C",
+        "48.7 °C",
+        "0.7 °C"
+      ],
+      "solutionVideoId": "4bc40858-07b4-42a3-91db-bcadf5c8af68",
+      "correctAnswer": "0.7 °C"
+    },
+    {
+      "sourceId": "Y9L06-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A scale reads 18.2 kg for a reference mass of 18.2 kg. What is the absolute error?",
+      "diagram": null,
+      "options": [
+        "18.2 kg",
+        "0.1 kg",
+        "0.2 kg",
+        "36.4 kg",
+        "0 kg"
+      ],
+      "solutionVideoId": "b6b5f166-4580-4f8f-a4eb-74d0c37c3cb4",
+      "correctAnswer": "0 kg"
+    },
+    {
+      "sourceId": "Y9L06-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A measured volume is 98 mL and the reference volume is 100 mL. What is the absolute percentage error?",
+      "diagram": null,
+      "options": [
+        "0.02%",
+        "0.2%",
+        "20%",
+        "98%",
+        "2%"
+      ],
+      "solutionVideoId": "979a9b9b-6b15-4ff0-a632-1cadc508bdb8",
+      "correctAnswer": "2%"
+    },
+    {
+      "sourceId": "Y9L06-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A measurement is recorded to the nearest 2 cm. What is half the rounding step?",
+      "diagram": null,
+      "options": [
+        "0.2 cm",
+        "0.5 cm",
+        "2 cm",
+        "4 cm",
+        "1 cm"
+      ],
+      "solutionVideoId": "f6425f44-7524-4033-b148-3ee639b1ea45",
+      "correctAnswer": "1 cm"
+    },
+    {
+      "sourceId": "Y9L06-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A length rounds to 8 cm to the nearest centimetre. What is the smallest possible true length?",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "7.4 cm",
+        "8 cm",
+        "8.5 cm",
+        "7.5 cm"
+      ],
+      "solutionVideoId": "0cadc3b4-0cf4-4562-9639-73c0477dba3e",
+      "correctAnswer": "7.5 cm"
+    },
+    {
+      "sourceId": "Y9L06-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A timer displays seconds to two decimal places. What is the step between adjacent display values?",
+      "diagram": null,
+      "options": [
+        "1 s",
+        "0.1 s",
+        "0.001 s",
+        "0.02 s",
+        "0.01 s"
+      ],
+      "solutionVideoId": "4e38ff38-d6cb-4332-b43d-6157bfcf2095",
+      "correctAnswer": "0.01 s"
+    },
+    {
+      "sourceId": "Y9L06-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A measured length is 21 cm and the reference length is 20 cm. Which number belongs in the denominator of the percentage error calculation?",
+      "diagram": null,
+      "options": [
+        "1",
+        "19",
+        "21",
+        "100",
+        "20"
+      ],
+      "solutionVideoId": "82194cb4-203a-4005-8caa-40df0d955e3e",
+      "correctAnswer": "20"
+    },
+    {
+      "sourceId": "Y9L06-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A time is reported as 12.4 s to the nearest 0.1 s. Which interval contains all possible true times t, in seconds?",
+      "diagram": null,
+      "options": [
+        "12.3 ≤ t < 12.5",
+        "12.4 ≤ t < 12.5",
+        "12.35 < t ≤ 12.45",
+        "12.39 ≤ t < 12.41",
+        "12.35 ≤ t < 12.45"
+      ],
+      "solutionVideoId": "5972650b-2636-41f1-97a6-10aa538abe8d",
+      "correctAnswer": "12.35 ≤ t < 12.45"
+    },
+    {
+      "sourceId": "Y9L06-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A volume is measured as 76 mL. The reference volume is 80 mL. What is the absolute percentage error?",
+      "diagram": null,
+      "options": [
+        "4%",
+        "5.26%",
+        "0.05%",
+        "95%",
+        "5%"
+      ],
+      "solutionVideoId": "a16c87ed-792c-4b28-a64a-53bc0b26eb4d",
+      "correctAnswer": "5%"
+    },
+    {
+      "sourceId": "Y9L06-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A length is measured as 1.47 m. Its reference length is 150 cm. What is the absolute error in centimetres?",
+      "diagram": null,
+      "options": [
+        "0.03 cm",
+        "1.47 cm",
+        "30 cm",
+        "148.53 cm",
+        "3 cm"
+      ],
+      "solutionVideoId": "b1406577-158f-4142-9867-032c74ee12c0",
+      "correctAnswer": "3 cm"
+    },
+    {
+      "sourceId": "Y9L06-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A balance records a mass of 2.36 kg to the nearest 0.01 kg. What upper boundary does this give for the true mass?",
+      "diagram": null,
+      "options": [
+        "2.355 kg",
+        "2.360 kg",
+        "2.370 kg",
+        "2.410 kg",
+        "2.365 kg"
+      ],
+      "solutionVideoId": "9a31916c-05cb-4c77-9f2b-e452f8b0c84c",
+      "correctAnswer": "2.365 kg"
+    },
+    {
+      "sourceId": "Y9L06-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A reference time is 16 s. A trial records 17.2 s. Find the absolute percentage error.",
+      "diagram": null,
+      "options": [
+        "0.075%",
+        "1.2%",
+        "6.98%",
+        "12%",
+        "7.5%"
+      ],
+      "solutionVideoId": "0774544c-c146-42c1-9e4e-7617b6d6cd20",
+      "correctAnswer": "7.5%"
+    },
+    {
+      "sourceId": "Y9L06-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "One instrument has a display step of 0.01 m. Another has a display step of 2 mm. Which statement about their display steps is correct?",
+      "diagram": null,
+      "options": [
+        "The first step is smaller by 1 mm.",
+        "The steps are equal.",
+        "The first step is smaller by 8 mm.",
+        "The second step is smaller by 2 mm.",
+        "The second step is smaller by 8 mm."
+      ],
+      "solutionVideoId": "a8ff97cc-31b1-4768-91af-928bfbd0ba53",
+      "correctAnswer": "The second step is smaller by 8 mm."
+    },
+    {
+      "sourceId": "Y9L06-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A reference length is 250 mm. A measurement is 2% above the reference length. What is the measurement?",
+      "diagram": null,
+      "options": [
+        "245 mm",
+        "252 mm",
+        "255.5 mm",
+        "260 mm",
+        "255 mm"
+      ],
+      "solutionVideoId": "f1f33fe8-5447-46bb-9240-a46aeef33b2a",
+      "correctAnswer": "255 mm"
+    },
+    {
+      "sourceId": "Y9L06-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A length is reported as 340 mm to the nearest 10 mm. Which of these values would round to 340 mm?",
+      "diagram": null,
+      "options": [
+        "330 mm",
+        "334 mm",
+        "345 mm",
+        "349 mm",
+        "344 mm"
+      ],
+      "solutionVideoId": "71893aec-439c-4762-8204-5d95708e628a",
+      "correctAnswer": "344 mm"
+    },
+    {
+      "sourceId": "Y9L06-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A lab records 47.5 g instead of the reference mass 50 g. Which pair gives the absolute error and absolute percentage error?",
+      "diagram": null,
+      "options": [
+        "2.5 g and 2.5%",
+        "5 g and 5%",
+        "2.5 g and 5.26%",
+        "0.05 g and 5%",
+        "2.5 g and 5%"
+      ],
+      "solutionVideoId": "cde3264e-8728-43f6-bb6b-3124706cf20e",
+      "correctAnswer": "2.5 g and 5%"
+    },
+    {
+      "sourceId": "Y9L06-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A reading of 9.2 cm was rounded to the nearest 0.1 cm. What is the greatest possible absolute error caused by this rounding?",
+      "diagram": null,
+      "options": [
+        "0.01 cm",
+        "0.025 cm",
+        "0.1 cm",
+        "0.2 cm",
+        "0.05 cm"
+      ],
+      "solutionVideoId": "170b4058-e3e9-49e3-8875-4761d0f503d6",
+      "correctAnswer": "0.05 cm"
+    },
+    {
+      "sourceId": "Y9L06-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A measured length of 24.0 cm is 4% below its reference length. What is the reference length?",
+      "diagram": null,
+      "options": [
+        "23.04 cm",
+        "24.04 cm",
+        "24.96 cm",
+        "26.00 cm",
+        "25.00 cm"
+      ],
+      "solutionVideoId": "2a74b61a-7110-4828-80b5-242e1eb2fd5b",
+      "correctAnswer": "25.00 cm"
+    },
+    {
+      "sourceId": "Y9L06-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two rods are recorded as 7.2 cm and 4.6 cm, each to the nearest 0.1 cm. What upper boundary does this give for the difference in their lengths?",
+      "diagram": null,
+      "options": [
+        "2.50 cm",
+        "2.55 cm",
+        "2.60 cm",
+        "2.65 cm",
+        "2.70 cm"
+      ],
+      "solutionVideoId": "db41eade-7890-4008-b489-15df31369e96",
+      "correctAnswer": "2.70 cm"
+    },
+    {
+      "sourceId": "Y9L06-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A 2.50 m reference length and a 0.80 m reference length are measured as 2.46 m and 0.76 m respectively. How many percentage points larger is the second absolute percentage error?",
+      "diagram": null,
+      "options": [
+        "0 percentage points",
+        "1.6 percentage points",
+        "2.5 percentage points",
+        "5.0 percentage points",
+        "3.4 percentage points"
+      ],
+      "solutionVideoId": "c35a535b-078e-4e8e-81df-600049a6a795",
+      "correctAnswer": "3.4 percentage points"
+    },
+    {
+      "sourceId": "Y9L06-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A tolerance permits at most 1.5% absolute error from a reference mass of 240 g. What is the smallest acceptable measured mass?",
+      "diagram": null,
+      "options": [
+        "236.0 g",
+        "238.5 g",
+        "240.0 g",
+        "243.6 g",
+        "236.4 g"
+      ],
+      "solutionVideoId": "ea62a0e8-0fa8-477c-9350-547e5066e842",
+      "correctAnswer": "236.4 g"
+    },
+    {
+      "sourceId": "Y9L06-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A 64 cm reading is rounded to the nearest centimetre. Use 64 cm as the reference for reporting uncertainty. What is the half-step as a percentage of this reference, to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "0.08%",
+        "0.50%",
+        "1.28%",
+        "1.56%",
+        "0.78%"
+      ],
+      "solutionVideoId": "88521228-1329-4408-92d3-28c266ff5c4e",
+      "correctAnswer": "0.78%"
+    },
+    {
+      "sourceId": "Y9L06-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A distance is measured as 0.492 km. The reference distance is 500 m. What is the absolute percentage error?",
+      "diagram": null,
+      "options": [
+        "0.016%",
+        "0.16%",
+        "1.63%",
+        "8.0%",
+        "1.6%"
+      ],
+      "solutionVideoId": "566a2660-1aba-497b-9529-ff439f48d8a1",
+      "correctAnswer": "1.6%"
+    },
+    {
+      "sourceId": "Y9L06-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A rectangular tile has sides reported as 6.0 cm and 4.0 cm to the nearest 0.1 cm. What is its minimum possible area?",
+      "diagram": null,
+      "options": [
+        "23.0000 cm²",
+        "23.7000 cm²",
+        "24.0000 cm²",
+        "24.5025 cm²",
+        "23.5025 cm²"
+      ],
+      "solutionVideoId": "f4e6504c-b8be-446b-b451-a4a5a6b8367c",
+      "correctAnswer": "23.5025 cm²"
+    },
+    {
+      "sourceId": "Y9L06-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A digital balance displays 80 g to the nearest gram. Compared with the true mass as the denominator, what is the greatest possible absolute percentage error caused by rounding? Give it to 3 decimal places.",
+      "diagram": null,
+      "options": [
+        "0.500%",
+        "0.621%",
+        "0.625%",
+        "1.258%",
+        "0.629%"
+      ],
+      "solutionVideoId": "b144db0f-2467-4c43-8d41-98b9205cde79",
+      "correctAnswer": "0.629%"
+    },
+    {
+      "sourceId": "Y9L06-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A reference volume is 400 mL. A first reading is 416 mL. A second reading has half the first reading’s absolute percentage error and is below the reference volume. What is the second reading?",
+      "diagram": null,
+      "options": [
+        "384 mL",
+        "390 mL",
+        "396 mL",
+        "408 mL",
+        "392 mL"
+      ],
+      "solutionVideoId": "716eb60c-93e0-4df1-94fe-a18923006e37",
+      "correctAnswer": "392 mL"
+    },
+    {
+      "sourceId": "Y9L06-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "An instrument rounds its measured length to 35 cm, to the nearest centimetre. The reference length is 34.4 cm. What upper boundary does this give for the unrounded measurement’s absolute percentage error? Give it to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "0.29%",
+        "1.74%",
+        "3.10%",
+        "3.49%",
+        "3.20%"
+      ],
+      "solutionVideoId": "9748baed-7303-4085-b8ae-85738c2a29a7",
+      "correctAnswer": "3.20%"
+    }
+  ]
+}
