@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 16,
+  "title": "Gradient–Intercept Form and Equations of Straight Lines",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "fb897cf8-9e67-4121-84fa-340f4f422e7e",
+  "questions": [
+    {
+      "sourceId": "Y9L16-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "What is the gradient of y = 3x + 4?",
+      "diagram": null,
+      "options": [
+        "4",
+        "−3",
+        "−4",
+        "7",
+        "3"
+      ],
+      "solutionVideoId": "f7ea354c-a43c-4ae2-b5c0-8e5f69c5dc9a",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9L16-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Where does y = −2x + 5 cross the y-axis?",
+      "diagram": null,
+      "options": [
+        "(5, 0)",
+        "(0, −2)",
+        "(−2, 0)",
+        "(0, −5)",
+        "(0, 5)"
+      ],
+      "solutionVideoId": "2e000214-a21d-4ec1-8fe7-1a78ddea0e11",
+      "correctAnswer": "(0, 5)"
+    },
+    {
+      "sourceId": "Y9L16-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Which equation has gradient 4 and y-intercept (0, −2)?",
+      "diagram": null,
+      "options": [
+        "y = −2x + 4",
+        "y = 4x + 2",
+        "y = −4x − 2",
+        "y = 4x",
+        "y = 4x − 2"
+      ],
+      "solutionVideoId": "433963e4-50fb-48a6-83c3-c4dcca93c5cd",
+      "correctAnswer": "y = 4x − 2"
+    },
+    {
+      "sourceId": "Y9L16-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "What is the gradient of y = −x + 6?",
+      "diagram": null,
+      "options": [
+        "1",
+        "6",
+        "−6",
+        "0",
+        "−1"
+      ],
+      "solutionVideoId": "3ff5077d-96f4-4e89-a4a7-0f56f30f02d5",
+      "correctAnswer": "−1"
+    },
+    {
+      "sourceId": "Y9L16-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "What is the y-intercept of y = 7x?",
+      "diagram": null,
+      "options": [
+        "(7, 0)",
+        "(0, 7)",
+        "(−7, 0)",
+        "(0, −7)",
+        "(0, 0)"
+      ],
+      "solutionVideoId": "2e9eb2e8-3167-4aa4-810b-c13350cbad35",
+      "correctAnswer": "(0, 0)"
+    },
+    {
+      "sourceId": "Y9L16-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Which equation is a horizontal line through (2, −3)?",
+      "diagram": null,
+      "options": [
+        "x = −3",
+        "x = 2",
+        "y = 2",
+        "y = 3",
+        "y = −3"
+      ],
+      "solutionVideoId": "1151b5f2-10fb-4f83-9d06-d2e44ae157d8",
+      "correctAnswer": "y = −3"
+    },
+    {
+      "sourceId": "Y9L16-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Which equation is the vertical line through (−4, 2)?",
+      "diagram": null,
+      "options": [
+        "y = −4",
+        "y = 2",
+        "x = 2",
+        "x = 4",
+        "x = −4"
+      ],
+      "solutionVideoId": "055d4b7a-3e9b-4008-be5c-dbf9692defce",
+      "correctAnswer": "x = −4"
+    },
+    {
+      "sourceId": "Y9L16-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Which point lies on the line y = 2x − 1?",
+      "diagram": null,
+      "options": [
+        "(3, 7)",
+        "(2, 5)",
+        "(1, 3)",
+        "(0, 1)",
+        "(3, 5)"
+      ],
+      "solutionVideoId": "a1d60c5b-0268-48bf-875d-6474f2ccde9c",
+      "correctAnswer": "(3, 5)"
+    },
+    {
+      "sourceId": "Y9L16-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which line has a positive gradient and a negative y-intercept value?",
+      "diagram": null,
+      "options": [
+        "y = −2x + 3",
+        "y = 2x + 3",
+        "y = −2x − 3",
+        "y = −3",
+        "y = 2x − 3"
+      ],
+      "solutionVideoId": "9e9dc983-b962-4f36-8c80-8be6a5f2282b",
+      "correctAnswer": "y = 2x − 3"
+    },
+    {
+      "sourceId": "Y9L16-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Where does y = x − 4 cross the x-axis?",
+      "diagram": null,
+      "options": [
+        "(0, 4)",
+        "(0, −4)",
+        "(−4, 0)",
+        "(4, 4)",
+        "(4, 0)"
+      ],
+      "solutionVideoId": "b318bd8a-77d2-4896-9321-fd8e4f985649",
+      "correctAnswer": "(4, 0)"
+    },
+    {
+      "sourceId": "Y9L16-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Rearrange 2x + y = 7 into gradient–intercept form.",
+      "diagram": null,
+      "options": [
+        "y = 2x + 7",
+        "y = 2x − 7",
+        "y = −2x − 7",
+        "y = 7x − 2",
+        "y = −2x + 7"
+      ],
+      "solutionVideoId": "434b3ec2-cd8a-46e6-b9db-7fa6dbed6a34",
+      "correctAnswer": "y = −2x + 7"
+    },
+    {
+      "sourceId": "Y9L16-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Write 6x − 3y = 12 in gradient–intercept form.",
+      "diagram": null,
+      "options": [
+        "y = −2x + 4",
+        "y = 2x + 4",
+        "y = 6x − 4",
+        "y = −2x − 4",
+        "y = 2x − 4"
+      ],
+      "solutionVideoId": "22412e12-5a65-4775-9b7f-c400bd40bf84",
+      "correctAnswer": "y = 2x − 4"
+    },
+    {
+      "sourceId": "Y9L16-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A line has gradient −3 and passes through (2, 1). Find its equation.",
+      "diagram": null,
+      "options": [
+        "y = −3x − 5",
+        "y = −3x + 1",
+        "y = 3x − 5",
+        "y = −3x + 2",
+        "y = −3x + 7"
+      ],
+      "solutionVideoId": "64d2203e-7b40-4b2f-a40d-36c6e2672f90",
+      "correctAnswer": "y = −3x + 7"
+    },
+    {
+      "sourceId": "Y9L16-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A line has gradient 1/2 and passes through (4, 5). Find its equation.",
+      "diagram": null,
+      "options": [
+        "y = (1/2)x + 5",
+        "y = (1/2)x − 3",
+        "y = 2x − 3",
+        "y = (1/2)x + 7",
+        "y = (1/2)x + 3"
+      ],
+      "solutionVideoId": "e5148a2b-53e8-4436-a329-b57512bfda97",
+      "correctAnswer": "y = (1/2)x + 3"
+    },
+    {
+      "sourceId": "Y9L16-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Find the equation of the line through (0, −3) and (2, 5).",
+      "diagram": null,
+      "options": [
+        "y = 2x − 3",
+        "y = 4x + 3",
+        "y = 8x − 3",
+        "y = −4x − 3",
+        "y = 4x − 3"
+      ],
+      "solutionVideoId": "13c92f40-b791-476c-b083-aaf09bd81182",
+      "correctAnswer": "y = 4x − 3"
+    },
+    {
+      "sourceId": "Y9L16-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Find the equation of the line through (1, 5) and (3, 9).",
+      "diagram": null,
+      "options": [
+        "y = 2x + 5",
+        "y = 4x + 1",
+        "y = 2x − 3",
+        "y = −2x + 7",
+        "y = 2x + 3"
+      ],
+      "solutionVideoId": "070ae0bf-a42b-4fbc-9ad4-11abea3aa034",
+      "correctAnswer": "y = 2x + 3"
+    },
+    {
+      "sourceId": "Y9L16-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Where does y = −(3/2)x + 6 cross the x-axis?",
+      "diagram": null,
+      "options": [
+        "(0, 6)",
+        "(−4, 0)",
+        "(9, 0)",
+        "(6, 0)",
+        "(4, 0)"
+      ],
+      "solutionVideoId": "45d7642a-a6ed-464e-865a-b8ea3ba1ac4c",
+      "correctAnswer": "(4, 0)"
+    },
+    {
+      "sourceId": "Y9L16-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Which equation is parallel to y = −4x + 1 and passes through (0, 3)?",
+      "diagram": null,
+      "options": [
+        "y = 4x + 3",
+        "y = −4x + 1",
+        "y = −(1/4)x + 3",
+        "y = −4x − 3",
+        "y = −4x + 3"
+      ],
+      "solutionVideoId": "4b9187c9-71a1-4e8a-9f12-b013f73f222c",
+      "correctAnswer": "y = −4x + 3"
+    },
+    {
+      "sourceId": "Y9L16-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A line goes through (−2, 4) and (3, 4). Which equation describes it?",
+      "diagram": null,
+      "options": [
+        "x = 4",
+        "y = −4",
+        "x = −2",
+        "y = 4x",
+        "y = 4"
+      ],
+      "solutionVideoId": "1720b5a6-7f6e-43a8-846f-1d4acbe16c4a",
+      "correctAnswer": "y = 4"
+    },
+    {
+      "sourceId": "Y9L16-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Which statement about the vertical line x = 6 is true?",
+      "diagram": null,
+      "options": [
+        "Its gradient is 0.",
+        "It crosses the y-axis at (0, 6).",
+        "It is the same line as y = 6.",
+        "It has gradient 6.",
+        "Its gradient is undefined."
+      ],
+      "solutionVideoId": "c8b88fb2-326f-4b31-97fd-d60e60a8f37f",
+      "correctAnswer": "Its gradient is undefined."
+    },
+    {
+      "sourceId": "Y9L16-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Find the equation through (−3, 5) and (1, −1).",
+      "diagram": null,
+      "options": [
+        "y = (3/2)x + 1/2",
+        "y = −(3/2)x + 5",
+        "y = −(2/3)x + 1/2",
+        "y = −(3/2)x − 1/2",
+        "y = −(3/2)x + 1/2"
+      ],
+      "solutionVideoId": "a962f69d-8122-4030-b046-3c764536da57",
+      "correctAnswer": "y = −(3/2)x + 1/2"
+    },
+    {
+      "sourceId": "Y9L16-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A line crosses the x-axis at (6, 0) and the y-axis at (0, −3). Find its equation.",
+      "diagram": null,
+      "options": [
+        "y = −(1/2)x − 3",
+        "y = (1/2)x + 3",
+        "y = 2x − 3",
+        "y = (1/2)x − 6",
+        "y = (1/2)x − 3"
+      ],
+      "solutionVideoId": "46edb1da-fbf1-4324-be13-fe937cd0e481",
+      "correctAnswer": "y = (1/2)x − 3"
+    },
+    {
+      "sourceId": "Y9L16-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Find the equation parallel to 3x + 2y = 8 that passes through (4, 1).",
+      "diagram": null,
+      "options": [
+        "y = (3/2)x − 5",
+        "y = −(3/2)x + 4",
+        "y = −(2/3)x + 7",
+        "y = −(3/2)x − 7",
+        "y = −(3/2)x + 7"
+      ],
+      "solutionVideoId": "dd0a7cd6-a7a5-4f18-af83-e0d6eb116d39",
+      "correctAnswer": "y = −(3/2)x + 7"
+    },
+    {
+      "sourceId": "Y9L16-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Find the equation perpendicular to y = 2x + 1 that passes through (6, −1).",
+      "diagram": null,
+      "options": [
+        "y = 2x − 13",
+        "y = (1/2)x − 4",
+        "y = −2x + 11",
+        "y = −(1/2)x − 2",
+        "y = −(1/2)x + 2"
+      ],
+      "solutionVideoId": "4f3623a8-ad03-4b22-9431-9bb07f02a25d",
+      "correctAnswer": "y = −(1/2)x + 2"
+    },
+    {
+      "sourceId": "Y9L16-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A line has gradient 3/2 and x-intercept (4, 0). Find its y-intercept.",
+      "diagram": null,
+      "options": [
+        "(0, 6)",
+        "(0, 4)",
+        "(0, −4)",
+        "(−6, 0)",
+        "(0, −6)"
+      ],
+      "solutionVideoId": "c4a1087b-d6ab-4581-8bed-21a9c7bf04b6",
+      "correctAnswer": "(0, −6)"
+    },
+    {
+      "sourceId": "Y9L16-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Find the line through the intersection of x = −2 and y = 5 that is parallel to y = 3x − 4.",
+      "diagram": null,
+      "options": [
+        "y = 3x − 1",
+        "y = 3x + 5",
+        "y = −3x − 1",
+        "y = 3x − 11",
+        "y = 3x + 11"
+      ],
+      "solutionVideoId": "d6ddfd76-b122-459a-9597-5ea0f96dad18",
+      "correctAnswer": "y = 3x + 11"
+    },
+    {
+      "sourceId": "Y9L16-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A line passes through (2, k) and (5, 8) and has equation y = 2x + c. Find k.",
+      "diagram": null,
+      "options": [
+        "1",
+        "3",
+        "4",
+        "6",
+        "2"
+      ],
+      "solutionVideoId": "7b2292e7-c152-49d9-945d-4a0f2b8a9fe4",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9L16-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A line has equation 4x + 3y = 12. A second line has the same x-intercept and gradient 2. Find the second line's equation.",
+      "diagram": null,
+      "options": [
+        "y = 2x + 6",
+        "y = 2x − 3",
+        "y = −2x + 6",
+        "y = 2x + 4",
+        "y = 2x − 6"
+      ],
+      "solutionVideoId": "c0961235-fdac-4111-a518-4a44ea461965",
+      "correctAnswer": "y = 2x − 6"
+    },
+    {
+      "sourceId": "Y9L16-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A taxi charges a fixed fee plus a constant amount per kilometre. A 4 km trip costs $13 and a 10 km trip costs $25. Which equation gives the cost C in dollars for d kilometres?",
+      "diagram": null,
+      "options": [
+        "C = 2d + 3",
+        "C = 3d + 1",
+        "C = 5d − 7",
+        "C = 2d + 13",
+        "C = 2d + 5"
+      ],
+      "solutionVideoId": "dac301d8-4bb4-40ed-bc97-082e79f96b54",
+      "correctAnswer": "C = 2d + 5"
+    },
+    {
+      "sourceId": "Y9L16-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A line passes through (−2, 7) and (4, −5). At what point does it cross the horizontal line y = −1?",
+      "diagram": null,
+      "options": [
+        "(−2, −1)",
+        "(−1, 2)",
+        "(1, −1)",
+        "(4, −1)",
+        "(2, −1)"
+      ],
+      "solutionVideoId": "2493aae7-07bd-4464-a9c4-f39baba4c001",
+      "correctAnswer": "(2, −1)"
+    }
+  ]
+}
