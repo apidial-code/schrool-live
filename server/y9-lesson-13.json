@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 13,
+  "title": "Gradient of a Line Segment",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "339c61c6-06e0-49c6-8c84-90ea7fbf211c",
+  "questions": [
+    {
+      "sourceId": "Y9L13-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Find the gradient of the segment joining (0, 0) and (2, 4).",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "−2",
+        "4",
+        "1",
+        "2"
+      ],
+      "solutionVideoId": "bd201e70-4d91-40b9-9d55-f8ce8fba53e7",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9L13-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Find the gradient of the segment joining (1, 2) and (5, 6).",
+      "diagram": null,
+      "options": [
+        "−1",
+        "4",
+        "2",
+        "−2",
+        "1"
+      ],
+      "solutionVideoId": "996eb3e4-0391-4b3d-88da-b92c6c849720",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L13-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Find the gradient of the segment joining (0, 1) and (4, 3).",
+      "diagram": null,
+      "options": [
+        "2",
+        "−1/2",
+        "1",
+        "−2",
+        "1/2"
+      ],
+      "solutionVideoId": "47809672-229f-497e-b040-9c6e8705910f",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L13-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Find the gradient of the segment joining (1, 6) and (4, 3).",
+      "diagram": null,
+      "options": [
+        "1",
+        "−3",
+        "2",
+        "−2",
+        "−1"
+      ],
+      "solutionVideoId": "694fd778-e435-4981-940f-078dd2e48d3b",
+      "correctAnswer": "−1"
+    },
+    {
+      "sourceId": "Y9L13-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Find the gradient of the segment joining (2, 1) and (4, 7).",
+      "diagram": null,
+      "options": [
+        "1/3",
+        "−3",
+        "6",
+        "1",
+        "3"
+      ],
+      "solutionVideoId": "fa563f55-519b-40b9-9a9e-9bddb4c5ae27",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9L13-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Find the gradient of the segment joining (0, 5) and (3, 5).",
+      "diagram": null,
+      "options": [
+        "Undefined",
+        "1",
+        "2",
+        "−2",
+        "0"
+      ],
+      "solutionVideoId": "f944cd1c-2716-4946-8e31-48cfab839501",
+      "correctAnswer": "0"
+    },
+    {
+      "sourceId": "Y9L13-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Find the gradient of the segment joining (4, 1) and (4, 8).",
+      "diagram": null,
+      "options": [
+        "0",
+        "7",
+        "1",
+        "2",
+        "Undefined"
+      ],
+      "solutionVideoId": "5aa68400-ceaa-4a01-b30c-081964723b63",
+      "correctAnswer": "Undefined"
+    },
+    {
+      "sourceId": "Y9L13-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Find the gradient of the segment joining (1, 5) and (5, 3).",
+      "diagram": null,
+      "options": [
+        "−2",
+        "1/2",
+        "1",
+        "2",
+        "−1/2"
+      ],
+      "solutionVideoId": "1f6d9e0e-79ee-40a4-ad74-3e496f6cba46",
+      "correctAnswer": "−1/2"
+    },
+    {
+      "sourceId": "Y9L13-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Find the gradient of the segment joining (2, 3) and (5, 9).",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "−2",
+        "6",
+        "1",
+        "2"
+      ],
+      "solutionVideoId": "eddbecbf-9eb4-4a21-ade3-3d90dae585ff",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9L13-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Find the gradient of the segment joining (1, 4) and (5, 1).",
+      "diagram": null,
+      "options": [
+        "−4/3",
+        "3/4",
+        "−3",
+        "1",
+        "−3/4"
+      ],
+      "solutionVideoId": "6600a815-63d5-4a38-9c87-097b56ac9dd6",
+      "correctAnswer": "−3/4"
+    },
+    {
+      "sourceId": "Y9L13-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Find the gradient of the segment joining (−4, 1) and (2, 10).",
+      "diagram": null,
+      "options": [
+        "2/3",
+        "−3/2",
+        "9",
+        "1",
+        "3/2"
+      ],
+      "solutionVideoId": "50c6b40c-1706-4861-8588-d22c082f8989",
+      "correctAnswer": "3/2"
+    },
+    {
+      "sourceId": "Y9L13-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Find the gradient of the segment joining (−3, 4) and (2, −6).",
+      "diagram": null,
+      "options": [
+        "−1/2",
+        "2",
+        "−10",
+        "1",
+        "−2"
+      ],
+      "solutionVideoId": "6c120ff6-1ef1-4dfa-a720-a11c5ca390bf",
+      "correctAnswer": "−2"
+    },
+    {
+      "sourceId": "Y9L13-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Find the gradient of the segment joining (−5, −3) and (−1, −1).",
+      "diagram": null,
+      "options": [
+        "2",
+        "−1/2",
+        "1",
+        "−2",
+        "1/2"
+      ],
+      "solutionVideoId": "3877ea4b-1b8e-46fc-8d87-f2765a765da4",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L13-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Find the gradient of the segment joining (6, −2) and (2, 4).",
+      "diagram": null,
+      "options": [
+        "−2/3",
+        "3/2",
+        "6",
+        "1",
+        "−3/2"
+      ],
+      "solutionVideoId": "a6f07189-c0b4-42ac-9bc7-573061b69b0d",
+      "correctAnswer": "−3/2"
+    },
+    {
+      "sourceId": "Y9L13-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Find the gradient of the segment joining (3, 7) and (−3, −2).",
+      "diagram": null,
+      "options": [
+        "2/3",
+        "−3/2",
+        "−9",
+        "1",
+        "3/2"
+      ],
+      "solutionVideoId": "7e1099fd-bb09-4ea5-a44f-fb39e41e437b",
+      "correctAnswer": "3/2"
+    },
+    {
+      "sourceId": "Y9L13-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Find the gradient of the segment joining (−4, −1) and (−4, 6).",
+      "diagram": null,
+      "options": [
+        "0",
+        "7",
+        "1",
+        "2",
+        "Undefined"
+      ],
+      "solutionVideoId": "d914aef4-bd97-47e1-97bc-1a95e7d1928b",
+      "correctAnswer": "Undefined"
+    },
+    {
+      "sourceId": "Y9L13-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Find the gradient of the segment joining (1/2, 1) and (5/2, 4).",
+      "diagram": null,
+      "options": [
+        "2/3",
+        "−3/2",
+        "3",
+        "1",
+        "3/2"
+      ],
+      "solutionVideoId": "8657ebaa-2065-434c-8196-b6184f335f4f",
+      "correctAnswer": "3/2"
+    },
+    {
+      "sourceId": "Y9L13-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Find the gradient of the segment joining (−3/2, 5/2) and (1/2, −1/2).",
+      "diagram": null,
+      "options": [
+        "−2/3",
+        "3/2",
+        "−3",
+        "1",
+        "−3/2"
+      ],
+      "solutionVideoId": "6e0dfdca-21bc-46b5-a6c9-d5b5d9ac2575",
+      "correctAnswer": "−3/2"
+    },
+    {
+      "sourceId": "Y9L13-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "From the first endpoint to the second, a line segment moves 6 units left and 9 units up. What is its gradient?",
+      "diagram": null,
+      "options": [
+        "3/2",
+        "−2/3",
+        "2/3",
+        "−9",
+        "−3/2"
+      ],
+      "solutionVideoId": "1f49ee0f-6bf2-4394-8e16-63b7cb9621d8",
+      "correctAnswer": "−3/2"
+    },
+    {
+      "sourceId": "Y9L13-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Two endpoints of a ramp on a coordinate grid are (2, 1.2) and (7, 3.2). Find its gradient.",
+      "diagram": null,
+      "options": [
+        "5/2",
+        "−2/5",
+        "1/5",
+        "2",
+        "2/5"
+      ],
+      "solutionVideoId": "44c32fe1-4334-4cfe-9691-7e62b35a2b15",
+      "correctAnswer": "2/5"
+    },
+    {
+      "sourceId": "Y9L13-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "The segment from (−2, 1) to (4, k) has gradient 3/2. Find k.",
+      "diagram": null,
+      "options": [
+        "11",
+        "9",
+        "12",
+        "8",
+        "10"
+      ],
+      "solutionVideoId": "95b87daa-0e0f-4e7f-ae20-ba03a2479da3",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y9L13-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "The segment from (1, 5) to (7, k) has gradient −2/3. Find k.",
+      "diagram": null,
+      "options": [
+        "2",
+        "0",
+        "3",
+        "−1",
+        "1"
+      ],
+      "solutionVideoId": "8d18eb31-3ae0-4a58-884d-739185af2966",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L13-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "The segment from (−3, 2) to (k, 10) has gradient 2. Find k.",
+      "diagram": null,
+      "options": [
+        "2",
+        "0",
+        "3",
+        "−1",
+        "1"
+      ],
+      "solutionVideoId": "975d2476-f6db-4e2b-86fb-22da0d3577ca",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L13-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "The segment from (2, 8) to (k, 2) has gradient −3/2. Find k.",
+      "diagram": null,
+      "options": [
+        "7",
+        "5",
+        "8",
+        "4",
+        "6"
+      ],
+      "solutionVideoId": "18edb653-7827-4a9b-9d3e-95468433717e",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9L13-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A segment joins (−2, 1) and (2, 3). A second segment runs from (1, −4) to (7, k) and has the same gradient. Find k.",
+      "diagram": null,
+      "options": [
+        "−2",
+        "0",
+        "2",
+        "3",
+        "−1"
+      ],
+      "solutionVideoId": "f803b79a-3534-4fe8-9d79-5ec67cc124c7",
+      "correctAnswer": "−1"
+    },
+    {
+      "sourceId": "Y9L13-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Which point lies on the segment from (−2, −1) to (4, 8)?",
+      "diagram": null,
+      "options": [
+        "(0, 1)",
+        "(2, 4)",
+        "(4, 7)",
+        "(−4, −4)",
+        "(2, 5)"
+      ],
+      "solutionVideoId": "48be1b6e-e875-4d28-aed1-deb19fef6995",
+      "correctAnswer": "(2, 5)"
+    },
+    {
+      "sourceId": "Y9L13-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Segment P joins (−2, 4) and (4, 1). Segment Q joins (1, −2) and (5, −5). Which statement is true?",
+      "diagram": null,
+      "options": [
+        "P and Q have equal gradients.",
+        "P has a positive gradient.",
+        "Q has a positive gradient.",
+        "P has the larger absolute gradient.",
+        "Q has the larger absolute gradient."
+      ],
+      "solutionVideoId": "fa1ec59d-9acf-49b0-9f20-22fe67c1fcb5",
+      "correctAnswer": "Q has the larger absolute gradient."
+    },
+    {
+      "sourceId": "Y9L13-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A segment has endpoints (k, 2) and (8, 10). Its gradient is 4/3. What is the midpoint of this segment?",
+      "diagram": null,
+      "options": [
+        "(3, 6)",
+        "(6, 5)",
+        "(5, 4)",
+        "(7, 6)",
+        "(5, 6)"
+      ],
+      "solutionVideoId": "7de170c1-da10-4afb-a493-943c923c86e3",
+      "correctAnswer": "(5, 6)"
+    },
+    {
+      "sourceId": "Y9L13-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Points (−3, 6), (1, k) and (7, −9) lie on the same straight line. Find k.",
+      "diagram": null,
+      "options": [
+        "−1",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "solutionVideoId": "5ee551a2-080d-4b42-ae16-b86f9e1aa53a",
+      "correctAnswer": "0"
+    },
+    {
+      "sourceId": "Y9L13-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A line segment joins (a, 7) and (9, b). Its gradient is −2, and the midpoint has x-coordinate 6. Find (a, b).",
+      "diagram": null,
+      "options": [
+        "(3, 5)",
+        "(6, −5)",
+        "(−3, 5)",
+        "(−5, 3)",
+        "(3, −5)"
+      ],
+      "solutionVideoId": "84cc7242-e3a6-4e33-b9fb-b27307fa9373",
+      "correctAnswer": "(3, −5)"
+    }
+  ]
+}
