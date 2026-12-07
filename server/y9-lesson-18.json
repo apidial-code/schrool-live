@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 18,
+  "title": "Linear Models and Constant Rates of Change",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "209e6f6e-b48d-46be-9c1a-1cc0f5477c10",
+  "questions": [
+    {
+      "sourceId": "Y9L18-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A bike hire costs C = 8 + 3h dollars for h hours. What is the starting fee?",
+      "diagram": null,
+      "options": [
+        "$3",
+        "$5",
+        "$11",
+        "$24",
+        "$8"
+      ],
+      "solutionVideoId": "69607b9f-5361-4377-a375-b69c919262ce",
+      "correctAnswer": "$8"
+    },
+    {
+      "sourceId": "Y9L18-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A tank contains V = 12 + 4t litres after t minutes. How much water is added each minute?",
+      "diagram": null,
+      "options": [
+        "3 L/min",
+        "8 L/min",
+        "12 L/min",
+        "16 L/min",
+        "4 L/min"
+      ],
+      "solutionVideoId": "cf9a804c-bd27-4323-ac5a-b4b26a73af31",
+      "correctAnswer": "4 L/min"
+    },
+    {
+      "sourceId": "Y9L18-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Over the first four hours, a plant’s height is modelled by H = 20 + 0.5t centimetres, where t is time in hours. What does the model give at t = 4?",
+      "diagram": null,
+      "options": [
+        "20 cm",
+        "20.5 cm",
+        "21 cm",
+        "24 cm",
+        "22 cm"
+      ],
+      "solutionVideoId": "1557d033-300c-4103-af41-27138906c91e",
+      "correctAnswer": "22 cm"
+    },
+    {
+      "sourceId": "Y9L18-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A container holds 10 litres before filling begins. It then gains 5 litres each minute. Which model gives its volume V after t minutes?",
+      "diagram": null,
+      "options": [
+        "V = 5 + 10t",
+        "V = 10 − 5t",
+        "V = 5t",
+        "V = 15 + 5t",
+        "V = 10 + 5t"
+      ],
+      "solutionVideoId": "bab41e2f-27e5-4ab6-ace0-a8d98064ea2c",
+      "correctAnswer": "V = 10 + 5t"
+    },
+    {
+      "sourceId": "Y9L18-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A toy car travels at a constant speed. At times 0, 1, 2 and 3 seconds, its distances from a marker are 0, 2, 4 and 6 metres respectively. What is the speed?",
+      "diagram": null,
+      "options": [
+        "0.5 m/s",
+        "1 m/s",
+        "3 m/s",
+        "6 m/s",
+        "2 m/s"
+      ],
+      "solutionVideoId": "b394d7ce-7799-47b4-8a40-cd977f430178",
+      "correctAnswer": "2 m/s"
+    },
+    {
+      "sourceId": "Y9L18-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A tank drains according to V = 30 − 6t, where V is in litres and t is in minutes. What is its volume after 3 minutes?",
+      "diagram": null,
+      "options": [
+        "6 L",
+        "18 L",
+        "24 L",
+        "27 L",
+        "12 L"
+      ],
+      "solutionVideoId": "6746896d-43a4-4ab8-b20e-30950b1afa48",
+      "correctAnswer": "12 L"
+    },
+    {
+      "sourceId": "Y9L18-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A savings balance increases by the same amount each week. Which list could show the balances at the ends of four consecutive weeks?",
+      "diagram": null,
+      "options": [
+        "$10, $15, $25, $40",
+        "$10, $14, $19, $25",
+        "$20, $18, $16, $14",
+        "$5, $10, $20, $40",
+        "$12, $19, $26, $33"
+      ],
+      "solutionVideoId": "399a3bc6-fb1a-4add-8ea7-290dd610e7b8",
+      "correctAnswer": "$12, $19, $26, $33"
+    },
+    {
+      "sourceId": "Y9L18-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A straight line through (0, 7) and (1, 11) represents the height of water in a container, in centimetres, over time in minutes. What is the starting height?",
+      "diagram": null,
+      "options": [
+        "0 cm",
+        "1 cm",
+        "4 cm",
+        "11 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "8be422e2-5c61-455e-9a6e-6b209521a161",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9L18-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A parking fee is C = 4 + 2h dollars, where h is the number of hours parked. By how much does the fee increase from 2 hours to 5 hours?",
+      "diagram": null,
+      "options": [
+        "$2",
+        "$3",
+        "$10",
+        "$14",
+        "$6"
+      ],
+      "solutionVideoId": "dbab0eb2-9c61-4db6-b436-8c0b29184e9c",
+      "correctAnswer": "$6"
+    },
+    {
+      "sourceId": "Y9L18-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A lift is 18 metres above ground when it begins moving down at 2 metres per second. Which model gives its height H after t seconds, until it reaches the ground?",
+      "diagram": null,
+      "options": [
+        "H = 18 + 2t",
+        "H = 2 − 18t",
+        "H = 18 − t",
+        "H = 20 − 2t",
+        "H = 18 − 2t"
+      ],
+      "solutionVideoId": "d512dd77-829d-4798-816a-d969ddd9e02a",
+      "correctAnswer": "H = 18 − 2t"
+    },
+    {
+      "sourceId": "Y9L18-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A tank contains 34 litres after 2 minutes and 58 litres after 6 minutes. The volume increases at a constant rate. What is the rate?",
+      "diagram": null,
+      "options": [
+        "4 L/min",
+        "8 L/min",
+        "12 L/min",
+        "24 L/min",
+        "6 L/min"
+      ],
+      "solutionVideoId": "18fe182a-f601-4453-8445-74322e8dc696",
+      "correctAnswer": "6 L/min"
+    },
+    {
+      "sourceId": "Y9L18-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A scooter hire costs $17 after 3 hours and $25 after 5 hours. The cost is linear. What is the starting fee?",
+      "diagram": null,
+      "options": [
+        "$4",
+        "$8",
+        "$12",
+        "$17",
+        "$5"
+      ],
+      "solutionVideoId": "a7de9440-e59e-4797-a3b6-69a7c8796cd9",
+      "correctAnswer": "$5"
+    },
+    {
+      "sourceId": "Y9L18-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A cyclist is 14 kilometres from a trailhead after 1 hour and 38 kilometres from it after 3 hours. The cyclist continues away at a constant rate. Which model gives the distance d from the trailhead after t hours?",
+      "diagram": null,
+      "options": [
+        "d = 14 + 12t",
+        "d = 2 + 24t",
+        "d = 12 + 2t",
+        "d = 2 − 12t",
+        "d = 2 + 12t"
+      ],
+      "solutionVideoId": "ee67cbfc-c00c-4605-aacd-70b470ef4cc0",
+      "correctAnswer": "d = 2 + 12t"
+    },
+    {
+      "sourceId": "Y9L18-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A rideshare fare is C = 6 + 2.50d dollars for a trip of d kilometres. How far did the passenger travel if the fare was $21?",
+      "diagram": null,
+      "options": [
+        "4 km",
+        "5 km",
+        "8.4 km",
+        "15 km",
+        "6 km"
+      ],
+      "solutionVideoId": "3ec5c35f-6544-43b8-867a-c68675e4d425",
+      "correctAnswer": "6 km"
+    },
+    {
+      "sourceId": "Y9L18-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A tank drains at a constant rate from 72 litres at t = 0 to 54 litres at t = 3 minutes. When will it be empty?",
+      "diagram": null,
+      "options": [
+        "6 min",
+        "9 min",
+        "15 min",
+        "18 min",
+        "12 min"
+      ],
+      "solutionVideoId": "63db8916-7c01-4bc1-a489-ff365f1481d3",
+      "correctAnswer": "12 min"
+    },
+    {
+      "sourceId": "Y9L18-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "The volume in a container follows a linear model. It holds 16 litres at 2 minutes and 28 litres at 5 minutes. What is the volume at 9 minutes?",
+      "diagram": null,
+      "options": [
+        "32 L",
+        "36 L",
+        "40 L",
+        "48 L",
+        "44 L"
+      ],
+      "solutionVideoId": "b9e6eefa-0dcf-4997-911a-258dd03c637f",
+      "correctAnswer": "44 L"
+    },
+    {
+      "sourceId": "Y9L18-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "The depth of water in a tank drops from 26.5 centimetres at 4 minutes to 19 centimetres at 9 minutes. What is the constant rate of change in depth?",
+      "diagram": null,
+      "options": [
+        "−7.5 cm/min",
+        "−2.5 cm/min",
+        "0.67 cm/min",
+        "1.5 cm/min",
+        "−1.5 cm/min"
+      ],
+      "solutionVideoId": "dacaaf18-94d3-4d8f-a782-e364140a595f",
+      "correctAnswer": "−1.5 cm/min"
+    },
+    {
+      "sourceId": "Y9L18-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Plan A costs $12 plus $3 per gigabyte. Plan B costs $4 plus $5 per gigabyte. How many gigabytes make the total costs equal?",
+      "diagram": null,
+      "options": [
+        "2 GB",
+        "3 GB",
+        "5 GB",
+        "8 GB",
+        "4 GB"
+      ],
+      "solutionVideoId": "7f5826bf-cfe5-49fe-bb1e-bcb8fced960b",
+      "correctAnswer": "4 GB"
+    },
+    {
+      "sourceId": "Y9L18-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A worker packs boxes at 15 boxes per hour. There are already 8 packed boxes when timing starts. How many packed boxes will there be after 20 minutes?",
+      "diagram": null,
+      "options": [
+        "5",
+        "11",
+        "15",
+        "23",
+        "13"
+      ],
+      "solutionVideoId": "5d6600c6-95f7-4b3a-ac19-03fd9edfc416",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y9L18-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A tank initially holds 48 litres and loses 8 litres per minute until it is empty. Over which interval does V = 48 − 8t describe the draining process, from the start through the moment it first becomes empty?",
+      "diagram": null,
+      "options": [
+        "0 ≤ t ≤ 8",
+        "0 ≤ t ≤ 48",
+        "0 < t < 6",
+        "6 ≤ t ≤ 12",
+        "0 ≤ t ≤ 6"
+      ],
+      "solutionVideoId": "f015e74c-6c8b-4e16-9db3-24443ad5cc8d",
+      "correctAnswer": "0 ≤ t ≤ 6"
+    },
+    {
+      "sourceId": "Y9L18-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A tank’s volume decreases linearly. It contains 41 litres at 3 minutes and 28.5 litres at 8 minutes. How many litres did it hold at the start?",
+      "diagram": null,
+      "options": [
+        "33.5 L",
+        "43.5 L",
+        "46 L",
+        "53.5 L",
+        "48.5 L"
+      ],
+      "solutionVideoId": "a8d56124-3bf3-4c41-8720-90a43edab504",
+      "correctAnswer": "48.5 L"
+    },
+    {
+      "sourceId": "Y9L18-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Plan A costs Cₐ = 14 + 2.40h dollars and Plan B costs Cᵦ = 5 + 3.60h dollars for h hours. At what duration do the costs first match?",
+      "diagram": null,
+      "options": [
+        "2.5 h",
+        "5 h",
+        "7 h",
+        "9 h",
+        "7.5 h"
+      ],
+      "solutionVideoId": "ade35855-bf0f-4163-a436-80e9bcda1165",
+      "correctAnswer": "7.5 h"
+    },
+    {
+      "sourceId": "Y9L18-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A slow conveyor moves an object at 0.45 metres per second. At time zero, the object is 1.8 metres past a marker and continues moving away from it. Which model gives its distance d from the marker in metres after t minutes?",
+      "diagram": null,
+      "options": [
+        "d = 1.8 + 0.45t",
+        "d = 1.8 + 4.5t",
+        "d = 27 + 1.8t",
+        "d = 1.8 + 0.0075t",
+        "d = 1.8 + 27t"
+      ],
+      "solutionVideoId": "5ff61e54-29d2-4f44-aac0-6ae44d301f34",
+      "correctAnswer": "d = 1.8 + 27t"
+    },
+    {
+      "sourceId": "Y9L18-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A tank’s volume is modelled by V = 18 + 3.5t while a pump runs, with t in minutes. The pump stops at t = 6, and the volume then stays constant. What is the volume at t = 10?",
+      "diagram": null,
+      "options": [
+        "21 L",
+        "32 L",
+        "35 L",
+        "53 L",
+        "39 L"
+      ],
+      "solutionVideoId": "23d79c9a-a3d9-430b-8a8b-431b3ac9f17c",
+      "correctAnswer": "39 L"
+    },
+    {
+      "sourceId": "Y9L18-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A lift’s height decreases at a constant rate. At 1.5 seconds it is 22.2 metres above ground. At 4.5 seconds it is 12.6 metres above ground. When does it reach a platform 3 metres above ground?",
+      "diagram": null,
+      "options": [
+        "3 s",
+        "6 s",
+        "6.75 s",
+        "9 s",
+        "7.5 s"
+      ],
+      "solutionVideoId": "87855712-b27d-41df-bc7d-e663b2def91f",
+      "correctAnswer": "7.5 s"
+    },
+    {
+      "sourceId": "Y9L18-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A tank starts with 96 litres and drains at 5 litres per minute. A second tank starts with 24 litres and fills at 4 litres per minute. What volume does each tank hold when their volumes match?",
+      "diagram": null,
+      "options": [
+        "32 L",
+        "40 L",
+        "48 L",
+        "64 L",
+        "56 L"
+      ],
+      "solutionVideoId": "16a894de-0a10-403b-a015-60de7f9abd9a",
+      "correctAnswer": "56 L"
+    },
+    {
+      "sourceId": "Y9L18-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "The table is intended to show a linear model. Exactly one volume entry is incorrect. Which correction makes the rate of change constant? Time (min): 0, 2, 5, 9. Volume (L): 14, 22, 36, 50.",
+      "diagram": null,
+      "options": [
+        "At 0 min, replace 14 L with 12 L.",
+        "At 2 min, replace 22 L with 24 L.",
+        "At 5 min, replace 36 L with 32 L.",
+        "At 9 min, replace 50 L with 52 L.",
+        "At 5 min, replace 36 L with 34 L."
+      ],
+      "solutionVideoId": "5fa2fe49-e6dd-4e87-ab1d-3b5b3c04440c",
+      "correctAnswer": "At 5 min, replace 36 L with 34 L."
+    },
+    {
+      "sourceId": "Y9L18-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Model P gives 18 units at t = 2 and 33 units at t = 7. Model Q gives 23 units at t = 2 and 33 units at t = 7. Both models are linear and apply for t ≥ 0. When is the output of Model P greater than that of Model Q?",
+      "diagram": null,
+      "options": [
+        "0 ≤ t < 7",
+        "t = 7",
+        "t ≥ 7",
+        "t > 2",
+        "t > 7"
+      ],
+      "solutionVideoId": "7428ab13-ba22-420d-9976-17870abf3c0c",
+      "correctAnswer": "t > 7"
+    },
+    {
+      "sourceId": "Y9L18-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A delivery costs $23.40 for 6 kilometres and $37.80 for 14 kilometres. The cost follows a linear model. What is the longest trip, in whole kilometres, that fits a $45 budget?",
+      "diagram": null,
+      "options": [
+        "15 km",
+        "16 km",
+        "17 km",
+        "19 km",
+        "18 km"
+      ],
+      "solutionVideoId": "d0cb3233-cc36-489a-8bd6-6019b2d39f67",
+      "correctAnswer": "18 km"
+    },
+    {
+      "sourceId": "Y9L18-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A tank’s volume follows a linear model. It holds 84 litres at 4 minutes and 60 litres at 10 minutes. During which interval is its volume between 20 and 44 litres, including both amounts?",
+      "diagram": null,
+      "options": [
+        "10 ≤ t ≤ 16",
+        "12 ≤ t ≤ 18",
+        "13 ≤ t ≤ 19",
+        "16 ≤ t ≤ 22",
+        "14 ≤ t ≤ 20"
+      ],
+      "solutionVideoId": "cc675e2f-5ef3-416e-849a-a4eab0ac10c0",
+      "correctAnswer": "14 ≤ t ≤ 20"
+    }
+  ]
+}
