@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 8,
+  "title": "Expanding and Simplifying Binomial Products",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "25c49340-c6ff-47a8-a3a9-7e75bfada95c",
+  "questions": [
+    {
+      "sourceId": "Y9L08-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Expand and simplify: (x + 1)(x + 2)",
+      "diagram": null,
+      "options": [
+        "x² + 2",
+        "x² + x + 2",
+        "x² + 3x − 2",
+        "x² + 4x + 2",
+        "x² + 3x + 2"
+      ],
+      "solutionVideoId": "9a4b1c38-9655-458c-a80c-6edcc5c6ae96",
+      "correctAnswer": "x² + 3x + 2"
+    },
+    {
+      "sourceId": "Y9L08-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Expand and simplify: (x + 2)(x + 3)",
+      "diagram": null,
+      "options": [
+        "x² + 6",
+        "x² + x + 6",
+        "x² + 5x − 6",
+        "x² + 6x + 6",
+        "x² + 5x + 6"
+      ],
+      "solutionVideoId": "bda814a7-6f50-4b67-89f0-8b188c5ca3e2",
+      "correctAnswer": "x² + 5x + 6"
+    },
+    {
+      "sourceId": "Y9L08-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Expand and simplify: (x + 3)(x + 4)",
+      "diagram": null,
+      "options": [
+        "x² + 12",
+        "x² + x + 12",
+        "x² + 7x − 12",
+        "x² + 8x + 12",
+        "x² + 7x + 12"
+      ],
+      "solutionVideoId": "8e53a7ab-a940-449a-b41a-714a24b455cd",
+      "correctAnswer": "x² + 7x + 12"
+    },
+    {
+      "sourceId": "Y9L08-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Expand and simplify: (x + 1)(x + 5)",
+      "diagram": null,
+      "options": [
+        "x² + 5",
+        "x² + 4x + 5",
+        "x² + 6x − 5",
+        "x² + 7x + 5",
+        "x² + 6x + 5"
+      ],
+      "solutionVideoId": "ec434d9d-3acf-4708-a2cc-045d88259140",
+      "correctAnswer": "x² + 6x + 5"
+    },
+    {
+      "sourceId": "Y9L08-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Expand and simplify: (x + 2)(x − 1)",
+      "diagram": null,
+      "options": [
+        "x² − 2",
+        "x² − 3x − 2",
+        "x² + x + 2",
+        "x² + 2x − 2",
+        "x² + x − 2"
+      ],
+      "solutionVideoId": "96d50781-cb92-4ee5-953f-7a4b35625f21",
+      "correctAnswer": "x² + x − 2"
+    },
+    {
+      "sourceId": "Y9L08-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Expand and simplify: (x + 4)(x − 2)",
+      "diagram": null,
+      "options": [
+        "x² − 8",
+        "x² − 6x − 8",
+        "x² + 2x + 8",
+        "x² + 3x − 8",
+        "x² + 2x − 8"
+      ],
+      "solutionVideoId": "f3f14506-1edf-4cc9-8452-2e94a4c8e166",
+      "correctAnswer": "x² + 2x − 8"
+    },
+    {
+      "sourceId": "Y9L08-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Expand and simplify: (x − 1)(x − 3)",
+      "diagram": null,
+      "options": [
+        "x² + 3",
+        "x² − 2x + 3",
+        "x² − 4x − 3",
+        "x² − 3x + 3",
+        "x² − 4x + 3"
+      ],
+      "solutionVideoId": "b3bf0456-ced4-4a69-9126-67749e5cfa9f",
+      "correctAnswer": "x² − 4x + 3"
+    },
+    {
+      "sourceId": "Y9L08-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Expand and simplify: (x − 2)(x − 4)",
+      "diagram": null,
+      "options": [
+        "x² + 8",
+        "x² − 2x + 8",
+        "x² − 6x − 8",
+        "x² − 5x + 8",
+        "x² − 6x + 8"
+      ],
+      "solutionVideoId": "d1d06c5e-0a0d-4434-8445-57b7d617655b",
+      "correctAnswer": "x² − 6x + 8"
+    },
+    {
+      "sourceId": "Y9L08-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Expand and simplify: (x + 3)(x + 3)",
+      "diagram": null,
+      "options": [
+        "x² + 9",
+        "x² + 6x − 9",
+        "x² + 7x + 9",
+        "x² + 5x + 9",
+        "x² + 6x + 9"
+      ],
+      "solutionVideoId": "078cdc23-e7eb-430d-a5c3-becd3fd49477",
+      "correctAnswer": "x² + 6x + 9"
+    },
+    {
+      "sourceId": "Y9L08-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Expand and simplify: (x + 5)(x − 5)",
+      "diagram": null,
+      "options": [
+        "x² − 10x − 25",
+        "x² + 25",
+        "x² + x − 25",
+        "x² − x − 25",
+        "x² − 25"
+      ],
+      "solutionVideoId": "88d85c3f-0ff7-4a96-8d68-d4c38cc09b56",
+      "correctAnswer": "x² − 25"
+    },
+    {
+      "sourceId": "Y9L08-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Expand and simplify: (2x + 1)(x + 3)",
+      "diagram": null,
+      "options": [
+        "2x² + 3",
+        "2x² + 5x + 3",
+        "2x² + 7x − 3",
+        "2x² + 8x + 3",
+        "2x² + 7x + 3"
+      ],
+      "solutionVideoId": "00596e3f-8b71-469e-8fc8-64c15925725c",
+      "correctAnswer": "2x² + 7x + 3"
+    },
+    {
+      "sourceId": "Y9L08-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Expand and simplify: (3x + 2)(x + 4)",
+      "diagram": null,
+      "options": [
+        "3x² + 8",
+        "3x² + 10x + 8",
+        "3x² + 14x − 8",
+        "3x² + 15x + 8",
+        "3x² + 14x + 8"
+      ],
+      "solutionVideoId": "88cbcb9b-a23f-402a-938c-98433f5b298b",
+      "correctAnswer": "3x² + 14x + 8"
+    },
+    {
+      "sourceId": "Y9L08-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Expand and simplify: (2x − 3)(x + 5)",
+      "diagram": null,
+      "options": [
+        "2x² − 15",
+        "2x² + 13x − 15",
+        "2x² + 7x + 15",
+        "2x² + 8x − 15",
+        "2x² + 7x − 15"
+      ],
+      "solutionVideoId": "a19ad517-a76d-4e1c-87f2-3e8fe4c3051e",
+      "correctAnswer": "2x² + 7x − 15"
+    },
+    {
+      "sourceId": "Y9L08-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Expand and simplify: (3x + 4)(x − 2)",
+      "diagram": null,
+      "options": [
+        "3x² − 8",
+        "3x² − 10x − 8",
+        "3x² − 2x + 8",
+        "3x² − x − 8",
+        "3x² − 2x − 8"
+      ],
+      "solutionVideoId": "fcc7573f-2d52-4d42-9786-b474f710e722",
+      "correctAnswer": "3x² − 2x − 8"
+    },
+    {
+      "sourceId": "Y9L08-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Expand and simplify: (2x − 1)(3x + 2)",
+      "diagram": null,
+      "options": [
+        "6x² − 2",
+        "6x² + 7x − 2",
+        "6x² + x + 2",
+        "6x² + 2x − 2",
+        "6x² + x − 2"
+      ],
+      "solutionVideoId": "bce67f99-4c2d-4630-98b2-4cefa8d7942d",
+      "correctAnswer": "6x² + x − 2"
+    },
+    {
+      "sourceId": "Y9L08-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Expand and simplify: (4x + 1)(3x − 2)",
+      "diagram": null,
+      "options": [
+        "12x² − 2",
+        "12x² − 11x − 2",
+        "12x² − 5x + 2",
+        "12x² − 4x − 2",
+        "12x² − 5x − 2"
+      ],
+      "solutionVideoId": "e19e4992-5257-4a9a-8562-3876ab74a216",
+      "correctAnswer": "12x² − 5x − 2"
+    },
+    {
+      "sourceId": "Y9L08-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Expand and simplify: (2x − 3)(5x − 1)",
+      "diagram": null,
+      "options": [
+        "10x² + 3",
+        "10x² + 13x + 3",
+        "10x² − 17x − 3",
+        "10x² − 16x + 3",
+        "10x² − 17x + 3"
+      ],
+      "solutionVideoId": "0a68f3b1-f893-4b22-9020-5522bf9affd0",
+      "correctAnswer": "10x² − 17x + 3"
+    },
+    {
+      "sourceId": "Y9L08-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Expand and simplify: (3x − 2)(4x − 3)",
+      "diagram": null,
+      "options": [
+        "12x² + 6",
+        "12x² − x + 6",
+        "12x² − 17x − 6",
+        "12x² − 16x + 6",
+        "12x² − 17x + 6"
+      ],
+      "solutionVideoId": "26552e45-0164-47c2-b2a0-74694929b212",
+      "correctAnswer": "12x² − 17x + 6"
+    },
+    {
+      "sourceId": "Y9L08-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Expand and simplify: (2x + 3)²",
+      "diagram": null,
+      "options": [
+        "4x² + 9",
+        "4x² + 12x − 9",
+        "4x² + 13x + 9",
+        "4x² + 11x + 9",
+        "4x² + 12x + 9"
+      ],
+      "solutionVideoId": "1a5bc399-c309-4255-bbd4-b3deb50b139c",
+      "correctAnswer": "4x² + 12x + 9"
+    },
+    {
+      "sourceId": "Y9L08-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Expand and simplify: (3x − 4)²",
+      "diagram": null,
+      "options": [
+        "9x² + 16",
+        "9x² − 24x − 16",
+        "9x² − 23x + 16",
+        "9x² − 25x + 16",
+        "9x² − 24x + 16"
+      ],
+      "solutionVideoId": "043e74ce-3783-493d-bb7a-2f473aad8d7d",
+      "correctAnswer": "9x² − 24x + 16"
+    },
+    {
+      "sourceId": "Y9L08-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Expand and simplify: (2a + 3b)(a − 2b)",
+      "diagram": null,
+      "options": [
+        "2a² − 6b²",
+        "2a² − 7ab − 6b²",
+        "2a² − ab + 6b²",
+        "2a² − 2ab − 6b²",
+        "2a² − ab − 6b²"
+      ],
+      "solutionVideoId": "ff9339fe-057b-48e4-a6e2-03a06bc4d8b3",
+      "correctAnswer": "2a² − ab − 6b²"
+    },
+    {
+      "sourceId": "Y9L08-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Expand and simplify: (3m − 2n)(2m + 5n)",
+      "diagram": null,
+      "options": [
+        "6m² − 10n²",
+        "6m² + 19mn − 10n²",
+        "6m² + 11mn + 10n²",
+        "6m² + 12mn − 10n²",
+        "6m² + 11mn − 10n²"
+      ],
+      "solutionVideoId": "38abd352-d269-4c81-beb7-0ec594730e83",
+      "correctAnswer": "6m² + 11mn − 10n²"
+    },
+    {
+      "sourceId": "Y9L08-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Expand and simplify: (4p + 3q)(4p − 3q)",
+      "diagram": null,
+      "options": [
+        "16p² − 24pq − 9q²",
+        "16p² + 9q²",
+        "16p² + pq − 9q²",
+        "16p² − pq − 9q²",
+        "16p² − 9q²"
+      ],
+      "solutionVideoId": "6c1c977b-b771-4923-8739-fb9fb6ca9a38",
+      "correctAnswer": "16p² − 9q²"
+    },
+    {
+      "sourceId": "Y9L08-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Expand and simplify: (x² + 3)(x² − 2)",
+      "diagram": null,
+      "options": [
+        "x⁴ − 6",
+        "x⁴ − 5x² − 6",
+        "x⁴ + x² + 6",
+        "x⁴ + 2x² − 6",
+        "x⁴ + x² − 6"
+      ],
+      "solutionVideoId": "2bda4a8b-ac64-4916-9cbc-bf991799400f",
+      "correctAnswer": "x⁴ + x² − 6"
+    },
+    {
+      "sourceId": "Y9L08-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Expand and simplify: (2x² − 1)(x² + 4)",
+      "diagram": null,
+      "options": [
+        "2x⁴ − 4",
+        "2x⁴ + 9x² − 4",
+        "2x⁴ + 7x² + 4",
+        "2x⁴ + 8x² − 4",
+        "2x⁴ + 7x² − 4"
+      ],
+      "solutionVideoId": "9030734a-9162-4e3c-834a-dc37044467a5",
+      "correctAnswer": "2x⁴ + 7x² − 4"
+    },
+    {
+      "sourceId": "Y9L08-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Expand and simplify: (x+2)(x+3) + (x−1)(x+4)",
+      "diagram": null,
+      "options": [
+        "2x² + 2x + 10",
+        "2x² + 8x + 10",
+        "x² + 8x + 2",
+        "2x² + 8x − 2",
+        "2x² + 8x + 2"
+      ],
+      "solutionVideoId": "7bd07002-1f98-4aba-b7b6-b875861b9232",
+      "correctAnswer": "2x² + 8x + 2"
+    },
+    {
+      "sourceId": "Y9L08-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Expand and simplify: (2x+1)(x−3) − (x−2)(x+4)",
+      "diagram": null,
+      "options": [
+        "x² − 3x − 11",
+        "3x² − 3x − 11",
+        "x² − 7x − 11",
+        "x² − 3x + 5",
+        "x² − 7x + 5"
+      ],
+      "solutionVideoId": "cb35be12-9aba-44f4-9562-ced2e52f49a5",
+      "correctAnswer": "x² − 7x + 5"
+    },
+    {
+      "sourceId": "Y9L08-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Expand and simplify: (2x−3)² − (x+1)(x−1)",
+      "diagram": null,
+      "options": [
+        "3x² − 12x + 8",
+        "3x² + 10",
+        "5x² − 12x + 8",
+        "3x² − 6x + 10",
+        "3x² − 12x + 10"
+      ],
+      "solutionVideoId": "e8b0bec9-0d69-408f-ad6b-97152ff97842",
+      "correctAnswer": "3x² − 12x + 10"
+    },
+    {
+      "sourceId": "Y9L08-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Expand and simplify: (x+2y)² − (x−y)(x+y)",
+      "diagram": null,
+      "options": [
+        "4xy + 3y²",
+        "5y²",
+        "2x² + 4xy + 3y²",
+        "4xy + 4y²",
+        "4xy + 5y²"
+      ],
+      "solutionVideoId": "7f37323b-9996-4dc2-866c-9f385ce1c3e1",
+      "correctAnswer": "4xy + 5y²"
+    },
+    {
+      "sourceId": "Y9L08-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A rectangle has length (2x + 3) cm and width (x + 4) cm. A square of side (x + 1) cm is removed from a corner. For x > 0, find and simplify an expression for the remaining area.",
+      "diagram": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABEwAAAGuCAIAAAAF1wTDAAAxp0lEQVR4nO3de5xWVb0/8PU8MNxhRpCbg8gP8I4IhgblBUtDKDNBDCgOqShgEp6QvJRpIl5TT6B4FJSfEnGLnxdIDxWJYCoSpaKACoKCcofhNswMwzy/P3bNmZhhHJF5xtm83y/+2Ky99t7fPa9eOJ/W2mslUqlUAAAAiItkVRcAAABwOAk5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5wGfbsmVLVlZWRkbGqlWrqrqWL6+hQ4cmEolRo0ZVdSEAcKRLpFKpqq4B+LL78Y9/PH78+MGDB0+YMKFk+4YNG+bPnz9//vx//OMf69ev37hxY506ddq0afONb3xj2LBhJ5xwQlUV/AXt379/8eLFf/7znxcsWPDRRx+tX7++oKDg6KOP7tSpU58+fX74wx9mZGSUvmrt2rXHH398KpVavnx527Zt0182ABARcoDPsHz58o4dOyaTyffff/+4444reapVq1affPJJmVdlZGTcc889P/3pT9NS42E2bdq0/v37H+zsKaecMnv27DJjzHXXXffII4/06dPn97//fWUWCACUx3Q14DOMGTOmsLDw0ksvPSDhFDv33HOfeOKJVatW5eXlbd68ecqUKccee+y+fftGjhz55JNPprnawyIjI+Mb3/jGvffe+9JLL61atWrv3r0bN25csGBBv379QgjLli276KKL8vLySl94/fXXhxBmzZr1zjvvpLlmAKCYkRygPJs3b27VqlVBQcGcOXO+/e1vH3D28ssvHzly5Fe/+tUD2j/55JPOnTtv3ry5SZMm69evL3NyVzV1ww03PPDAAyGEqVOnRpnnAN26dXv99devvfbaRx55JO3VAQAhGMkByvfkk08WFBQ0bdq0R48epc/OmDGjdMIJIWRnZ1977bUhhK1bt77++uuVXmUJXbp0SSQSDz/8cCXd/8orr4wOli5dWmaHgQMHhhAmT568e/fuSqoBACifkAOUZ/r06SGEHj161KxZ83NdePLJJ0cHJT/aeeqppxKJRCKRGD16dOlLxo8fH5198MEHv0DJlat4VKpx48ZldujVq1cIYdeuXS+88MLnunNRUdGMGTMuu+yy1q1b161bt3Hjxp06dbrmmmsWLlxYcsj9hhtuSCQSrVq1CiFs3br1pptuOuGEE+rVq9e2bdsRI0Zs3bq1uOe8efN69erVokWLevXqde7c+bHHHjN0D8CRIgVwEDk5OclkMoQwbty4z3vtQw89FP0jM2fOnJLt0UBHjRo1ot/di7399tt16tQJIfTs2bOoqOiQa/7KV75yaAVX0K9+9asQQjKZfOuttw7Wp0WLFiGEYcOGVfy2a9euPfPMMw/2D/XSpUuLe44cOTKEkJ2dvWbNmnbt2h3Q85RTTtm2bVsqlbr77rtL3+cnP/nJF3l3AKgujOQAB7Vw4cKioqIQQteuXT/vtTNmzAghJJPJs846q2T7+PHjjz/++P379w8YMGDbtm1RY25ubr9+/fLy8lq2bBmN9hyO8g+n7du3/+1vfxs6dOjtt98eQvjlL3/ZsWPHg3Xu1q1bCGH+/PkVv3n37t0XL16cTCaHDRu2ePHi3bt35+TkvPXWWxMmTDjnnHOiqFlSUVHRwIEDGzRoMHfu3N27d2/btm3s2LE1a9ZctmzZrbfe+vzzz99yyy0jR4784IMP8vPz33333fPPPz+EMHbs2DTPHgSAqlHVKQv48ioeDYgGBypu2rRp0YWXX3556bNLliypVatWCOGSSy6JWgYPHhxCSCaTf/rTn75gzYd3JCcaNinpW9/61gFjU6VF+4EmEol9+/ZV5ClDhgyJbj5lypSKl3TiiSfu2LGj9HPr1auXnZ197733ljyVk5OTlZUVQhg8eHBFSgKAas1IDnBQmzdvDiHUqFEj+v24gj744IOhQ4eGEDIzM++7777SHc4444yo/bnnnhs3btyMGTMmTpwYQrjxxhsvuOCCw1J55fnggw/efvvt/fv3l9Mn+lwnlUqV/ELmYHJyciZNmhRC6NOnz4ABAypeyejRoxs1alSyJdrbJzc3N5lMHhDPMjMzo4+FXn311Yo/AgCqKSEHOKgo5GRlZVV8/ti2bdu++93v5uTkJBKJJ5544mBb64wYMeLiiy8OIYwaNerqq68OIXTt2vWOO+44TIUfNr/+9a+j/0No586dr7zyyg9/+MPVq1ffcsstF198cUFBwcGuatKkSXSwadOmz3zEggULolsNGjSo4oUlk8mePXse0HjSSSdFBxdddFGNGjXKPPvxxx9X/CkAUE0JOcBBRdkmVeEluXbv3t2rV68VK1aEEB588ME+ffqU03nSpEnZ2dn5+fk7d+7MzMycOnXq51rAbeXKlYmyLFmyJIQwfPjw0qfOPvvsit//AA0bNvz6178+efLke++9N4Tw4osvlrMEXPFPrCLhcNWqVdFBp06dKl5P48aNGzRocEBj3bp1o693ysyWUf89e/ZU/CkAUE0JOcBBNW3aNISQk5NTkZyTl5d3ySWXLFq0KIRw++23X3/99eX3b9y48fHHHx8dn3vuuW3atPmC1abHDTfc0Lp16xDCU089dbA+xQsqRD/A8u3cuTM6aNiwYcXLqF27dpntUawq8+znjawAUH0JOcBBNWvWLIRQVFSUk5NTfs99+/Zddtllf/nLX0IIo0aNuu222z7z5vfee2/x+mOzZ8+eMmXK56qtffv2ZX5oWM7CA6+88srnekSZkslkly5dQggrV648WJ/oU5xEIlE8b60cxd/V7Nq164uXBwAEIQcoR4cOHaKDcn6hDyFE60H/4Q9/CCFcd911ZS42cIBFixbdeuutIYTvf//70SyyYcOGFU/c+pIrLCwMBx9LCf/6cZ188skVmYBXPJz15ptvHp76AOCIJ+QAB3X22WdH369Hk9DKlEqlrrzyyt///vchhMGDB48dO/Yzb7tjx47+/fsXFha2bdv28ccfnzJlylFHHbVr167+/fvv27fvMNZfGfbt2xdtNXPiiScerE/U4bzzzqvIDc8555woL02ePPkw1QgARzohBzioRo0anXHGGaHckHPttdc+/fTTIYSBAwc+9thjFfnUfsiQIatXr87IyJg6dWqjRo1at24dLSG9ePHiW2655fCVXyluvfXWaM20aL3m0tasWbNhw4YQQvfu3Styw8zMzKuuuiqEMHPmzOnTpx+2QgHgCCbkAOW5/PLLQwh//OMfozlaB/jZz3723//931G3SZMmRUt7lW/ixInRr/J33nnnWWedFTX27t072lrngQcemDt37mGs/9B06dJl5MiRf/rTn957772cnJzCwsKNGzfOnj27Z8+e0epqp59++vDhw8u89sUXXwwhNGzYMNqXpiLuuuuuaNLagAEDrrvuuiVLluTm5u7cuXPp0qUTJ07s3r37smXLDtObAcCRoVK2GAXiYsuWLXXq1AkhzJkz54BTFZxadvfddxdfsmzZsnr16oUQLrzwwqKiopJ327t3b/QJUPPmzTds2HDIBZez8EDFZWZmlvNGF1100ebNmw92bbdu3UII11577ed64rp166L1DMq0dOnS4p7RLp/Z2dll3ieaXnj//feXPvXQQw/5Zx+AI4SRHKA8TZo06du3bwghmpP2ReTl5fXr1y83N7dZs2aTJ08+YGJbnTp1pk2bVrdu3Y0bNw4aNChVpSsdv/XWW4899lifPn06dOjQpEmTmjVrZmVlnX766ddcc81LL7304osvHn300WVeuGrVqtdeey2EEA1MVVx2dvaiRYumTJly8cUXt2zZslatWk2aNDn99NOHDBmyYMGCU0899TC8FQAcMRJV+5sE8OW3YsWK0047LZlMvv/++2XuMkmx4cOHP/zww7179541a1ZV1wIARy4jOcBnOOmkk4YMGVJQUDB69OiqruVLbd26dRMmTKhVq1ZFFtEGACqPkAN8tttvvz0rK+upp56qLlvZVIkxY8bk5+cPHz68Xbt2VV0LABzRTFcDAABixUgOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQK0IOAAAQKzWrugBIn2ZXPFfVJQBU1KZJl1R1CQDVVSKVSlV1DVDpxBugmhJ1AA6B6WoAAECsCDkAAECs+CaHI465H8CXnBm2AF+QkRwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWhBwAACBWalZ1AQBHkDl9Ewc79Z2ZKf31jzwZwpUNnj3YrQD4TEZyANKknN+AAYDDSMgBAABiJZFKlTGADjHT7Irnio83TbqkCivhSFY8klPmzCUo5p8sgC/ISA4AABArQg4AABArQg4AABArQg4AABArQg4AABArQg4AABArNau6AIAjhZWjASA9jOQAAACxIuQAAACxIuQAAACxIuQAAACxIuQAAACxIuQAAACxYglpgDSZ0zcRHVhLGgAqlZEcAAAgVoQcAAAgVoQcAAAgVoQcAAAgVoQcAAAgVoQcAAAgVoQcAAAgVoQcAAAgVqplyNmyZUtWVlZGRsaqVauqupZ0GDp0aCKRGDVqVFUXAnwh35mZiv5UdSEAEHPVMuTcdtttO3bs+NGPftSuXbuqruUwKCws7Ny5cyKRSCQS7du3L93h5z//ee3atceOHfvhhx+mvzwAAKheql/IWb58+eOPP16rVq1f/OIXVV3L4XH33Xe/+eab5XQ49thjBw8eXFBQ8LOf/SxdRQEAQHVV/ULOmDFjCgsLL7300uOOO66qazkM3n333TvvvLNOnTotW7Ysp9v1118fQpg1a9Y777yTpsoAAKB6qmYhZ/PmzTNnzgwhDBw4sKprOQz2799/xRVXFBQU/PKXvzzmmGPK6dm+ffuuXbuGEB599NF0VQcAANVSNQs5Tz75ZEFBQdOmTXv06JH+p3fp0iWRSDz88MOH64a//vWvFy9efNppp91www2f2TnKdZMnT969e/fhKgAAAOKnmoWc6dOnhxB69OhRs2bNA0499dRT0bf7o0ePLn3h+PHjo7MPPvhgOgqtgPfee+/2229PJpOPP/54RkbGZ/bv1atXCGHXrl0vvPDC531WUVHRjBkzLrvsstatW9etW7dx48adOnW65pprFi5cmEr9c6GnG264IZFItGrVKoSwdevWm2666YQTTqhXr17btm1HjBixdevW4rvNmzevV69eLVq0qFevXufOnR977LHimwAAQJU7MCp8me3YseOtt94KIXz1q18tfXbQoEHz5s2bPHnyr371q/PPP//ss88uPrV06dKRI0eGEHr27Pmf//mfaSu4HEVFRVdeeWVeXt6Pf/zjaB7aZ2rTpk2LFi02bNgwf/78yy+/vOLPWrduXe/evRcvXlzckpeXt3379rfeemvChAlLly7t0KFDyf4fffTRN7/5zeLluVevXj127Ng///nPr7zyylFHHXXPPffcfPPNxZ3ffPPNoUOHLlu27De/+U3FS4Ij05y+iejAKtIAUKmq00jOwoULi4qKQggHSwXjx48//vjj9+/fP2DAgG3btkWNubm5/fr1y8vLa9myZTTak76KD27s2LGvvvrqMcccc9ddd1X8qm7duoUQ5s+fX/FLtm/f3r1798WLFyeTyWHDhi1evHj37t05OTlRwjnnnHOSyX/730BRUdHAgQMbNGgwd+7c3bt3b9u2bezYsTVr1ly2bNmtt976/PPP33LLLSNHjvzggw/y8/Pffffd888/P3qd119/veJVAQBA5alOIznFC4sdbHucBg0aTJs2rVu3bmvXrr3yyiufffbZEMKIESOWLVuWTCaffvrppk2bpq3acqxaternP/95CGHcuHGNGjWq+IXRLjorVqwoLCwsPWGvTDfffHM0JjN58uQBAwYUt3fs2LFjx46DBw8+oP/69esbNWr0xhtvRIXVr19/+PDha9euvf/++ydNmvTss8/ec889xStZn3LKKc8880ybNm1ycnKeeOKJCg5JAQBApapOIzmbN28OIdSoUSMrK+tgfc4444z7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kAMAAMSKkAMAAMSKkAMAAMSKzUAB0sQeoACQHkZyAACAWBFyAACAWBFyAACAWBFyAACAWBFyAACAWBFyAACAWLGENECazOmbiA6sJQ0AlcpIDgAAECtCDgAAECtCDgAAECtCDgAAECtCDgAAECtCDgAAECtCDgAAECtCDgAAECs2AwVIE3uAAkB6GMkBAABiRcgBAABiRcgBAABiRcgBAABiRcgBAABiRcgBAABixRLSAGkyp28iOrCWNABUKiM5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArNgMFCBN7AEKAOlhJAcAAIgVIQcAAIgVIQcAAIgVIQcAAIgVIQcAAIgVIQcAAIgVS0gDpMmcvonowFrSAFCpjOQAAACxIuQAAACxIuQAAACxIuQAAACxIuQAAACxIuQAAACxIuQAAACxIuQAAACxYjNQgDSxBygApIeRHAAAIFaEHAAAIFaEHAAAIFaEHAAAIFaEHAAAIFaEHAAAIFYsIQ2QJnP6JqIDa0kDQKUykgMAAMSKkAMAAMSKkAMAAMSKkAMAAMSKkAMAAMSKkAMAAMSKJaQ54jS74rmqLoEj1JP/OvA/QgCoVEZyAACAWDGSA5AmVzZ4tqpLAIAjQiKVsvE2RwpzhIBqZNOkS6q6BIDqSsgBAABixTc5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AABArAg5AFVmy5YtWVlZGRkZq1atqupa0mHo0KGJRGLUqFFVXQgAMSfkAFSZ2267bceOHT/60Y/atWtX1bUcinXr1s2aNevGG288//zzGzZsmEgkEonEtGnTDtb/5z//ee3atceOHfvhhx+ms04AjjSJVCpV1TUAHImWL1/esWPHZDL5/vvvH3fccVVdzueWl5dXt27d0u1Tp07t16/fwa667rrrHnnkkT59+vz+97+vzOoAOKIZyQGoGmPGjCksLLz00kurY8IJISQSiezs7EsvvfTuu++eN2/e7373u4pcdf3114cQZs2a9c4771RufQAcwWpWdQEAR6LNmzfPnDkzhDBw4MCqruUQ1a5de926dcV/nTNnTkWuat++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",
+      "options": [
+        "(x² + 13x + 13) cm²",
+        "(3x² + 13x + 13) cm²",
+        "(x² + 9x + 13) cm²",
+        "(x² + 11x + 11) cm²",
+        "(x² + 9x + 11) cm²"
+      ],
+      "solutionVideoId": "d863ad8c-c800-4506-a977-30b97640a332",
+      "correctAnswer": "(x² + 9x + 11) cm²"
+    }
+  ]
+}
