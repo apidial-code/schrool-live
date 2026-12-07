@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 7,
+  "title": "Operations with Algebraic Fractions with Numerical Denominators",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "1a2b8edf-bc1e-4bc5-9b84-843cc4f14e71",
+  "questions": [
+    {
+      "sourceId": "Y9L07-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Simplify \\frac{x}{7}+\\frac{3x}{7}.",
+      "diagram": null,
+      "options": [
+        "\\frac{3x}{7}",
+        "\\frac{4x}{14}",
+        "\\frac{3x²}{7}",
+        "\\frac{4x}{49}",
+        "\\frac{4x}{7}"
+      ],
+      "solutionVideoId": "f97362b7-a665-4d13-894b-e4cef3516326",
+      "correctAnswer": "\\frac{4x}{7}"
+    },
+    {
+      "sourceId": "Y9L07-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Simplify \\frac{8a}{11}−\\frac{3a}{11}.",
+      "diagram": null,
+      "options": [
+        "\\frac{5a}{22}",
+        "\\frac{11a}{11}",
+        "\\frac{24a²}{11}",
+        "\\frac{5a}{121}",
+        "\\frac{5a}{11}"
+      ],
+      "solutionVideoId": "66aba213-0048-4f0a-9252-17c37c231a1a",
+      "correctAnswer": "\\frac{5a}{11}"
+    },
+    {
+      "sourceId": "Y9L07-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify \\frac{3y}{8}+\\frac{y}{8}.",
+      "diagram": null,
+      "options": [
+        "\\frac{3y}{8}",
+        "\\frac{5y}{16}",
+        "\\frac{y}{4}",
+        "\\frac{4y²}{8}",
+        "\\frac{y}{2}"
+      ],
+      "solutionVideoId": "dd05d8e3-b238-409a-9758-950baba9bfb8",
+      "correctAnswer": "\\frac{y}{2}"
+    },
+    {
+      "sourceId": "Y9L07-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify \\frac{x}{5}+\\frac{2}{5}.",
+      "diagram": null,
+      "options": [
+        "\\frac{2x}{5}",
+        "\\frac{x+2}{10}",
+        "\\frac{x+2}{25}",
+        "\\frac{3x}{5}",
+        "\\frac{x+2}{5}"
+      ],
+      "solutionVideoId": "28b49de6-0637-4bb7-9c89-a419d3499529",
+      "correctAnswer": "\\frac{x+2}{5}"
+    },
+    {
+      "sourceId": "Y9L07-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify \\frac{3m+5}{9}−\\frac{2}{9}.",
+      "diagram": null,
+      "options": [
+        "\\frac{3m+7}{9}",
+        "\\frac{3m+3}{18}",
+        "\\frac{m+5}{9}",
+        "\\frac{m+1}{9}",
+        "\\frac{m+1}{3}"
+      ],
+      "solutionVideoId": "865b8dbd-6e05-40e5-b03f-909094d8c277",
+      "correctAnswer": "\\frac{m+1}{3}"
+    },
+    {
+      "sourceId": "Y9L07-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Simplify 3×(\\frac{a}{8}).",
+      "diagram": null,
+      "options": [
+        "\\frac{a}{24}",
+        "\\frac{4a}{8}",
+        "\\frac{3a}{11}",
+        "\\frac{a}{8}",
+        "\\frac{3a}{8}"
+      ],
+      "solutionVideoId": "15b4eb60-f238-483f-a8c5-e15b52ccc0ca",
+      "correctAnswer": "\\frac{3a}{8}"
+    },
+    {
+      "sourceId": "Y9L07-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Simplify (\\frac{5x}{6})×(\\frac{2}{5}).",
+      "diagram": null,
+      "options": [
+        "\\frac{5x}{12}",
+        "\\frac{x}{6}",
+        "\\frac{7x}{30}",
+        "\\frac{x}{5}",
+        "\\frac{x}{3}"
+      ],
+      "solutionVideoId": "7fe2bd86-958d-48c4-93aa-877ab1cf6e95",
+      "correctAnswer": "\\frac{x}{3}"
+    },
+    {
+      "sourceId": "Y9L07-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Simplify (\\frac{y}{4})÷3.",
+      "diagram": null,
+      "options": [
+        "\\frac{3y}{4}",
+        "\\frac{y}{7}",
+        "\\frac{y}{3}",
+        "\\frac{4y}{3}",
+        "\\frac{y}{12}"
+      ],
+      "solutionVideoId": "7a6d31a6-9a55-4e21-a3a8-5a53f5a89673",
+      "correctAnswer": "\\frac{y}{12}"
+    },
+    {
+      "sourceId": "Y9L07-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify (\\frac{2p}{9})×(\\frac{3}{4}).",
+      "diagram": null,
+      "options": [
+        "\\frac{5p}{13}",
+        "\\frac{p}{3}",
+        "\\frac{2p}{3}",
+        "\\frac{p}{12}",
+        "\\frac{p}{6}"
+      ],
+      "solutionVideoId": "b2e586e8-695f-46f2-a659-ddca5d38fd2f",
+      "correctAnswer": "\\frac{p}{6}"
+    },
+    {
+      "sourceId": "Y9L07-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Simplify (\\frac{x}{10})÷(\\frac{1}{2}).",
+      "diagram": null,
+      "options": [
+        "\\frac{x}{20}",
+        "\\frac{2x}{5}",
+        "\\frac{x}{4}",
+        "\\frac{x}{12}",
+        "\\frac{x}{5}"
+      ],
+      "solutionVideoId": "a487fe25-fff6-4938-b788-a4bfc7f32c1a",
+      "correctAnswer": "\\frac{x}{5}"
+    },
+    {
+      "sourceId": "Y9L07-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify \\frac{x}{3}+\\frac{x}{4}.",
+      "diagram": null,
+      "options": [
+        "\\frac{2x}{7}",
+        "\\frac{2x}{12}",
+        "\\frac{5x}{12}",
+        "\\frac{x}{12}",
+        "\\frac{7x}{12}"
+      ],
+      "solutionVideoId": "f30eee0d-6157-4179-924c-65670157ce56",
+      "correctAnswer": "\\frac{7x}{12}"
+    },
+    {
+      "sourceId": "Y9L07-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Simplify \\frac{5a}{6}−\\frac{a}{4}.",
+      "diagram": null,
+      "options": [
+        "\\frac{4a}{2}",
+        "\\frac{4a}{12}",
+        "\\frac{9a}{12}",
+        "\\frac{19a}{24}",
+        "\\frac{7a}{12}"
+      ],
+      "solutionVideoId": "4b125955-ad42-4acf-8344-ff2fe8d246f7",
+      "correctAnswer": "\\frac{7a}{12}"
+    },
+    {
+      "sourceId": "Y9L07-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify \\frac{x+1}{3}+\\frac{x−2}{6}.",
+      "diagram": null,
+      "options": [
+        "\\frac{2x−1}{6}",
+        "\\frac{3x−1}{6}",
+        "\\frac{2x−1}{9}",
+        "\\frac{x}{6}",
+        "\\frac{x}{2}"
+      ],
+      "solutionVideoId": "0636ac13-21d4-4351-905d-ab5cf9166d33",
+      "correctAnswer": "\\frac{x}{2}"
+    },
+    {
+      "sourceId": "Y9L07-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify \\frac{3y+1}{8}−\\frac{y+3}{4}.",
+      "diagram": null,
+      "options": [
+        "\\frac{y+5}{8}",
+        "\\frac{2y−2}{8}",
+        "\\frac{y−3}{8}",
+        "\\frac{y−5}{4}",
+        "\\frac{y−5}{8}"
+      ],
+      "solutionVideoId": "f4ab7349-af50-40fc-a7db-f775b2e36f3b",
+      "correctAnswer": "\\frac{y−5}{8}"
+    },
+    {
+      "sourceId": "Y9L07-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify \\frac{3}{4}−\\frac{x}{6}.",
+      "diagram": null,
+      "options": [
+        "\\frac{3−x}{10}",
+        "\\frac{9−x}{12}",
+        "\\frac{6−2x}{12}",
+        "\\frac{9+2x}{12}",
+        "\\frac{9−2x}{12}"
+      ],
+      "solutionVideoId": "d52a77ae-bd22-42a7-8b15-6a52006078d3",
+      "correctAnswer": "\\frac{9−2x}{12}"
+    },
+    {
+      "sourceId": "Y9L07-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Simplify (\\frac{x}{3})×(\\frac{2x}{5}).",
+      "diagram": null,
+      "options": [
+        "\\frac{3x}{8}",
+        "\\frac{2x}{15}",
+        "\\frac{2x²}{8}",
+        "\\frac{x²}{15}",
+        "\\frac{2x²}{15}"
+      ],
+      "solutionVideoId": "0efbc715-b29b-41d5-a59b-1f0543f16d56",
+      "correctAnswer": "\\frac{2x²}{15}"
+    },
+    {
+      "sourceId": "Y9L07-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Simplify (\\frac{x+4}{9})×(\\frac{3}{2}).",
+      "diagram": null,
+      "options": [
+        "\\frac{x+4}{3}",
+        "\\frac{x+12}{6}",
+        "\\frac{x+4}{18}",
+        "\\frac{3x+4}{18}",
+        "\\frac{x+4}{6}"
+      ],
+      "solutionVideoId": "0bce1be4-4f30-4462-8209-6154fb2208c2",
+      "correctAnswer": "\\frac{x+4}{6}"
+    },
+    {
+      "sourceId": "Y9L07-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Simplify (\\frac{3m}{10})÷(\\frac{9}{5}).",
+      "diagram": null,
+      "options": [
+        "\\frac{27m}{50}",
+        "\\frac{m}{3}",
+        "\\frac{m}{15}",
+        "\\frac{3m}{2}",
+        "\\frac{m}{6}"
+      ],
+      "solutionVideoId": "190f6330-1ba3-45c8-ad77-14dc35945274",
+      "correctAnswer": "\\frac{m}{6}"
+    },
+    {
+      "sourceId": "Y9L07-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Simplify \\frac{2a−5}{12}+\\frac{a+1}{8}.",
+      "diagram": null,
+      "options": [
+        "\\frac{3a−4}{20}",
+        "\\frac{5a−7}{24}",
+        "\\frac{7a−13}{12}",
+        "\\frac{7a−13}{24}",
+        "\\frac{7a−7}{24}"
+      ],
+      "solutionVideoId": "14343480-7608-4577-872f-4bf59ff9c32a",
+      "correctAnswer": "\\frac{7a−7}{24}"
+    },
+    {
+      "sourceId": "Y9L07-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify (\\frac{3x−1}{14})÷(\\frac{3}{7}).",
+      "diagram": null,
+      "options": [
+        "\\frac{3x−1}{2}",
+        "\\frac{3x−1}{42}",
+        "\\frac{9x−1}{6}",
+        "\\frac{3x+1}{6}",
+        "\\frac{3x−1}{6}"
+      ],
+      "solutionVideoId": "a7a3b270-0f5f-467f-a25e-068e490c02ca",
+      "correctAnswer": "\\frac{3x−1}{6}"
+    },
+    {
+      "sourceId": "Y9L07-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Simplify \\frac{x+2}{3}−\\frac{2x−1}{4}+\\frac{x−3}{6}.",
+      "diagram": null,
+      "options": [
+        "\\frac{5−4x}{12}",
+        "\\frac{5+4x}{12}",
+        "\\frac{5}{6}",
+        "\\frac{x}{12}",
+        "\\frac{5}{12}"
+      ],
+      "solutionVideoId": "8b443a74-2e64-4a19-b03f-fd831ca1c539",
+      "correctAnswer": "\\frac{5}{12}"
+    },
+    {
+      "sourceId": "Y9L07-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify (\\frac{x+1}{4})×(\\frac{x−3}{6}).",
+      "diagram": null,
+      "options": [
+        "\\frac{x²−2x−3}{10}",
+        "\\frac{x²−3}{24}",
+        "\\frac{x²+2x−3}{24}",
+        "\\frac{x²−2x+3}{24}",
+        "\\frac{x²−2x−3}{24}"
+      ],
+      "solutionVideoId": "82529d9d-c3b4-49f8-959c-324dc1690a46",
+      "correctAnswer": "\\frac{x²−2x−3}{24}"
+    },
+    {
+      "sourceId": "Y9L07-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify [\\frac{2x−1}{6}−\\frac{x+2}{9}]÷(\\frac{5}{12}).",
+      "diagram": null,
+      "options": [
+        "\\frac{4x−7}{18}",
+        "\\frac{8x−14}{5}",
+        "\\frac{8x+14}{15}",
+        "\\frac{4x−7}{15}",
+        "\\frac{8x−14}{15}"
+      ],
+      "solutionVideoId": "35479624-7c32-4869-9608-de21456dcb3c",
+      "correctAnswer": "\\frac{8x−14}{15}"
+    },
+    {
+      "sourceId": "Y9L07-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify (\\frac{3}{5})×[\\frac{x−4}{6}+\\frac{2x+1}{9}].",
+      "diagram": null,
+      "options": [
+        "\\frac{7x−10}{90}",
+        "\\frac{7x+10}{30}",
+        "\\frac{7x−11}{30}",
+        "\\frac{7x−10}{15}",
+        "\\frac{7x−10}{30}"
+      ],
+      "solutionVideoId": "cf8e3b3e-9a55-4af2-9c72-17add7a81c9a",
+      "correctAnswer": "\\frac{7x−10}{30}"
+    },
+    {
+      "sourceId": "Y9L07-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify [\\frac{x+5}{8}−\\frac{x−1}{12}]×(\\frac{6}{7}).",
+      "diagram": null,
+      "options": [
+        "\\frac{x+13}{28}",
+        "\\frac{x+17}{56}",
+        "\\frac{x−17}{28}",
+        "\\frac{5x+13}{28}",
+        "\\frac{x+17}{28}"
+      ],
+      "solutionVideoId": "4f5b550b-737b-4240-bb26-eb1489cc940e",
+      "correctAnswer": "\\frac{x+17}{28}"
+    },
+    {
+      "sourceId": "Y9L07-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Simplify (\\frac{x−2}{3})².",
+      "diagram": null,
+      "options": [
+        "\\frac{x²−4}{9}",
+        "\\frac{x²−4x+4}{3}",
+        "\\frac{x²+4x+4}{9}",
+        "\\frac{x²+4}{9}",
+        "\\frac{x²−4x+4}{9}"
+      ],
+      "solutionVideoId": "a1688bf6-120f-4800-9db6-f184d71581ab",
+      "correctAnswer": "\\frac{x²−4x+4}{9}"
+    },
+    {
+      "sourceId": "Y9L07-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Simplify (\\frac{x+2}{5})×(\\frac{x−2}{3})+\\frac{4}{15}.",
+      "diagram": null,
+      "options": [
+        "\\frac{x²−8}{15}",
+        "\\frac{x²+8}{15}",
+        "\\frac{x²−4}{15}",
+        "\\frac{x²}{19}",
+        "\\frac{x²}{15}"
+      ],
+      "solutionVideoId": "8e290b22-924f-4b67-aaf5-33be8857278d",
+      "correctAnswer": "\\frac{x²}{15}"
+    },
+    {
+      "sourceId": "Y9L07-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Simplify \\frac{2x+1}{6}−[\\frac{x}{4}−\\frac{x−2}{3}].",
+      "diagram": null,
+      "options": [
+        "\\frac{9x−6}{12}",
+        "\\frac{9x+6}{12}",
+        "\\frac{9x−2}{12}",
+        "\\frac{3x−6}{12}",
+        "\\frac{5x−6}{12}"
+      ],
+      "solutionVideoId": "045d07fb-c85f-4931-8a0e-a267412a198a",
+      "correctAnswer": "\\frac{5x−6}{12}"
+    },
+    {
+      "sourceId": "Y9L07-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Simplify [\\frac{3x+1}{10}+\\frac{x−2}{15}]÷(\\frac{7}{6}).",
+      "diagram": null,
+      "options": [
+        "\\frac{11x−1}{70}",
+        "\\frac{11x+1}{35}",
+        "\\frac{9x−1}{35}",
+        "\\frac{11x−1}{30}",
+        "\\frac{11x−1}{35}"
+      ],
+      "solutionVideoId": "ba15b577-a236-4a14-9b00-4b643a300bcd",
+      "correctAnswer": "\\frac{11x−1}{35}"
+    },
+    {
+      "sourceId": "Y9L07-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Simplify (\\frac{1}{2})×[\\frac{x+1}{3}−\\frac{x−1}{5}]+\\frac{x}{10}.",
+      "diagram": null,
+      "options": [
+        "\\frac{2x+8}{30}",
+        "\\frac{5x−8}{30}",
+        "\\frac{5x+8}{15}",
+        "\\frac{3x+8}{30}",
+        "\\frac{5x+8}{30}"
+      ],
+      "solutionVideoId": "c5926f35-316b-44e7-9575-d9671b6ec47d",
+      "correctAnswer": "\\frac{5x+8}{30}"
+    }
+  ]
+}
