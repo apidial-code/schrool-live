@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 11,
+  "title": "Equation Applications and Solving After Substitution into Formulas",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "e04e6f01-ca42-4b95-8bd0-079a8206c593",
+  "questions": [
+    {
+      "sourceId": "Y9L11-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A ribbon is cut into 4 equal pieces with no waste. The total length is 28 cm. Use L = 4x, where x is the length of one piece, to find x.",
+      "diagram": null,
+      "options": [
+        "6 cm",
+        "24 cm",
+        "8 cm",
+        "112 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "a4f3bb59-8339-4ecd-92b1-fcfa96f858a5",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9L11-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A bag weighs 12 kg when it contains a 9 kg load. Its total mass is M = b + 9, where b is the empty bag's mass in kilograms. Find b.",
+      "diagram": null,
+      "options": [
+        "21 kg",
+        "2 kg",
+        "9 kg",
+        "4 kg",
+        "3 kg"
+      ],
+      "solutionVideoId": "969fdefb-fe03-4122-b876-0761503064be",
+      "correctAnswer": "3 kg"
+    },
+    {
+      "sourceId": "Y9L11-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A cyclist travels 36 km in 3 hours at a steady speed. Use d = vt, where v is speed and t is time, to find v.",
+      "diagram": null,
+      "options": [
+        "9 km/h",
+        "18 km/h",
+        "33 km/h",
+        "108 km/h",
+        "12 km/h"
+      ],
+      "solutionVideoId": "e17398ef-cbe4-45c0-a534-3d2701e78a51",
+      "correctAnswer": "12 km/h"
+    },
+    {
+      "sourceId": "Y9L11-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A rectangle has area 56 cm² and width 7 cm. Use A = lw, where l is length and w is width, to find the length.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "9 cm",
+        "49 cm",
+        "63 cm",
+        "8 cm"
+      ],
+      "solutionVideoId": "f50de79c-3cd8-4d3a-ba67-7341d2f308fd",
+      "correctAnswer": "8 cm"
+    },
+    {
+      "sourceId": "Y9L11-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A square has perimeter 36 m. Use P = 4s, where s is its side length, to find s.",
+      "diagram": null,
+      "options": [
+        "8 m",
+        "12 m",
+        "18 m",
+        "32 m",
+        "9 m"
+      ],
+      "solutionVideoId": "c2722619-dcce-4d94-a4c0-eb9369458fb9",
+      "correctAnswer": "9 m"
+    },
+    {
+      "sourceId": "Y9L11-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A container holds 45 L after 12 L is added. The final volume is V = v + 12, where v is the starting volume. Find v.",
+      "diagram": null,
+      "options": [
+        "57 L",
+        "32 L",
+        "34 L",
+        "37 L",
+        "33 L"
+      ],
+      "solutionVideoId": "95c7a7ea-22a9-4783-997d-9097788f1af6",
+      "correctAnswer": "33 L"
+    },
+    {
+      "sourceId": "Y9L11-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Seven identical notebooks cost $42 altogether. Use C = np, where n is the number and p is the price per notebook. Find p.",
+      "diagram": null,
+      "options": [
+        "$5",
+        "$7",
+        "$35",
+        "$49",
+        "$6"
+      ],
+      "solutionVideoId": "55885d97-a6f0-494c-a5df-770d69af8bfd",
+      "correctAnswer": "$6"
+    },
+    {
+      "sourceId": "Y9L11-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A hiker walks 18 km at a steady 6 km/h. Use d = vt, where d is distance and v is speed, to find the time t.",
+      "diagram": null,
+      "options": [
+        "2 h",
+        "4 h",
+        "12 h",
+        "24 h",
+        "3 h"
+      ],
+      "solutionVideoId": "a2edf34a-71c0-4c86-8674-7a48ea7eef9e",
+      "correctAnswer": "3 h"
+    },
+    {
+      "sourceId": "Y9L11-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A rectangle has length 11 cm and width 4 cm. Use P = 2l + 2w to find its perimeter.",
+      "diagram": null,
+      "options": [
+        "15 cm",
+        "22 cm",
+        "26 cm",
+        "44 cm",
+        "30 cm"
+      ],
+      "solutionVideoId": "8aba9eeb-766e-406a-88b9-5e3664dfac03",
+      "correctAnswer": "30 cm"
+    },
+    {
+      "sourceId": "Y9L11-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A theatre row has 18 seats. Five seats are empty. Use S = o + e, where o and e are the numbers of occupied and empty seats, to find o.",
+      "diagram": null,
+      "options": [
+        "12 seats",
+        "14 seats",
+        "23 seats",
+        "90 seats",
+        "13 seats"
+      ],
+      "solutionVideoId": "3bcfad32-e55f-4d22-8ae6-418e1ab8962b",
+      "correctAnswer": "13 seats"
+    },
+    {
+      "sourceId": "Y9L11-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A bike hire costs $8 plus $5 per hour. The total cost is $33. Use C = 8 + 5h to find the number of hours h.",
+      "diagram": null,
+      "options": [
+        "4 h",
+        "6 h",
+        "8.2 h",
+        "25 h",
+        "5 h"
+      ],
+      "solutionVideoId": "7a119ddd-03a9-4d92-8608-8b9c93b19071",
+      "correctAnswer": "5 h"
+    },
+    {
+      "sourceId": "Y9L11-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A rectangle has perimeter 54 cm and width 8 cm. Use P = 2(l + w) to find its length l.",
+      "diagram": null,
+      "options": [
+        "11 cm",
+        "15 cm",
+        "23 cm",
+        "46 cm",
+        "19 cm"
+      ],
+      "solutionVideoId": "7788ee90-5a7a-4e56-b613-227519e698f9",
+      "correctAnswer": "19 cm"
+    },
+    {
+      "sourceId": "Y9L11-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A triangle has area 42 cm² and base 12 cm. Use A = bh ÷ 2 to find the perpendicular height h.",
+      "diagram": null,
+      "options": [
+        "3.5 cm",
+        "6 cm",
+        "14 cm",
+        "30 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "ead310b9-48d2-43d2-a866-15818f94e9b2",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9L11-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A savings balance is B = 25 + 12w dollars after w weeks. When will it reach $109?",
+      "diagram": null,
+      "options": [
+        "6 weeks",
+        "8 weeks",
+        "11 weeks",
+        "84 weeks",
+        "7 weeks"
+      ],
+      "solutionVideoId": "73d0d079-0a76-4cc2-b336-8840ef69246e",
+      "correctAnswer": "7 weeks"
+    },
+    {
+      "sourceId": "Y9L11-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A rectangle is 3 cm longer than it is wide. Its area is 70 cm² and its length is 10 cm. Use A = lw to find the width.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "6 cm",
+        "10 cm",
+        "13 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "69111df7-055a-4e0b-baab-558124947191",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9L11-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A taxi fare is F = 4.50 + 2.20d dollars for d kilometres. The fare is $22.10. Find the distance.",
+      "diagram": null,
+      "options": [
+        "6 km",
+        "7 km",
+        "9 km",
+        "10 km",
+        "8 km"
+      ],
+      "solutionVideoId": "9dcb4a77-bc6b-47df-a333-bee07b2ed457",
+      "correctAnswer": "8 km"
+    },
+    {
+      "sourceId": "Y9L11-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A leaking tank follows V = 90 − 4t, where V is litres left after t minutes. How long does it take for the volume to fall to 62 L?",
+      "diagram": null,
+      "options": [
+        "6 min",
+        "8 min",
+        "15.5 min",
+        "28 min",
+        "7 min"
+      ],
+      "solutionVideoId": "35ef8e6d-b4f7-4bc1-a3a5-5fa59720462f",
+      "correctAnswer": "7 min"
+    },
+    {
+      "sourceId": "Y9L11-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A student needs an average of 80 marks across three tests. The first two scores are 74 and 82. Use M = (74 + 82 + x) ÷ 3 to find the required third score x.",
+      "diagram": null,
+      "options": [
+        "76 marks",
+        "80 marks",
+        "82 marks",
+        "88 marks",
+        "84 marks"
+      ],
+      "solutionVideoId": "bf61e5c2-671d-4f68-b7e7-abfdcfb6ebd5",
+      "correctAnswer": "84 marks"
+    },
+    {
+      "sourceId": "Y9L11-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "The total mass of 6 identical jars and a 0.8 kg tray is 5.3 kg. Use M = 6j + 0.8 to find the mass j of one jar.",
+      "diagram": null,
+      "options": [
+        "0.65 kg",
+        "0.80 kg",
+        "0.85 kg",
+        "1.02 kg",
+        "0.75 kg"
+      ],
+      "solutionVideoId": "ea6c5b94-6070-4d9b-9682-8221a3124d22",
+      "correctAnswer": "0.75 kg"
+    },
+    {
+      "sourceId": "Y9L11-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A photocopy service charges $2 plus a fixed price per page. The total for 40 pages is $12. Use C = 2 + np to find the price p per page.",
+      "diagram": null,
+      "options": [
+        "$0.20",
+        "$0.30",
+        "$0.35",
+        "$0.40",
+        "$0.25"
+      ],
+      "solutionVideoId": "c884cc27-eba1-4f65-b6e0-d1ef8550cfbc",
+      "correctAnswer": "$0.25"
+    },
+    {
+      "sourceId": "Y9L11-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A trapezium has area 72 cm² and perpendicular height 8 cm. One parallel side is 7 cm long. Use A = (a + b)h ÷ 2 to find the other parallel side.",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "10 cm",
+        "12 cm",
+        "18 cm",
+        "11 cm"
+      ],
+      "solutionVideoId": "6d4a81de-4966-492c-956b-d3db355e25b7",
+      "correctAnswer": "11 cm"
+    },
+    {
+      "sourceId": "Y9L11-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A school hires a hall. Plan A charges $40 plus $12 per hour. Plan B charges $70 plus $7 per hour. For how many hours do the plans cost the same?",
+      "diagram": null,
+      "options": [
+        "4 h",
+        "5 h",
+        "7 h",
+        "10 h",
+        "6 h"
+      ],
+      "solutionVideoId": "d6b36eb4-8ffd-43e9-9535-ca19636d24e2",
+      "correctAnswer": "6 h"
+    },
+    {
+      "sourceId": "Y9L11-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A converter uses F = (9/5)C + 32 for Fahrenheit and Celsius. A reading is 77 °F. What is the Celsius temperature?",
+      "diagram": null,
+      "options": [
+        "20 °C",
+        "24 °C",
+        "27 °C",
+        "45 °C",
+        "25 °C"
+      ],
+      "solutionVideoId": "d25aa807-9965-4471-839d-bf0cd5691a11",
+      "correctAnswer": "25 °C"
+    },
+    {
+      "sourceId": "Y9L11-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A rectangle is 3 m longer than it is wide. Its perimeter is 46 m. Use l = w + 3 and P = 2(l + w) to find the width w.",
+      "diagram": null,
+      "options": [
+        "8 m",
+        "9 m",
+        "11 m",
+        "13 m",
+        "10 m"
+      ],
+      "solutionVideoId": "d3aca197-cd9a-4fa0-b062-222b524b49e1",
+      "correctAnswer": "10 m"
+    },
+    {
+      "sourceId": "Y9L11-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Four adult tickets and three child tickets cost $69. Each adult ticket costs $5 more than a child ticket. What is the child ticket price?",
+      "diagram": null,
+      "options": [
+        "$6",
+        "$7.50",
+        "$8.50",
+        "$10",
+        "$7"
+      ],
+      "solutionVideoId": "f746e17b-f6b2-433b-9589-c93e898534a8",
+      "correctAnswer": "$7"
+    },
+    {
+      "sourceId": "Y9L11-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A runner covers 2.4 km at a steady 3 m/s. Use d = vt and give the time in minutes and seconds.",
+      "diagram": null,
+      "options": [
+        "8 min",
+        "10 min 40 s",
+        "12 min 30 s",
+        "14 min",
+        "13 min 20 s"
+      ],
+      "solutionVideoId": "814f7198-d5cf-4636-9ef8-7e57516d59fd",
+      "correctAnswer": "13 min 20 s"
+    },
+    {
+      "sourceId": "Y9L11-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A bottle contains 1.5 L. After 3 identical cups are filled, 0.66 L remains. Use V = 1.5 − 3c, where c is a cup's volume in litres. What is each cup's volume in millilitres?",
+      "diagram": null,
+      "options": [
+        "220 mL",
+        "250 mL",
+        "300 mL",
+        "840 mL",
+        "280 mL"
+      ],
+      "solutionVideoId": "6c84d095-35ca-4a05-8117-e1baaf9a0193",
+      "correctAnswer": "280 mL"
+    },
+    {
+      "sourceId": "Y9L11-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A rectangular box has volume 1 800 cm³ and base dimensions 15 cm by 8 cm. A lid adds 2 cm to the box height. Use V = lwh to find the total height including the lid.",
+      "diagram": null,
+      "options": [
+        "13 cm",
+        "15 cm",
+        "16 cm",
+        "18 cm",
+        "17 cm"
+      ],
+      "solutionVideoId": "ca2c3955-7e36-4d66-8abd-9bddc1c063d8",
+      "correctAnswer": "17 cm"
+    },
+    {
+      "sourceId": "Y9L11-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A hire shop charges $15 plus $4 per hour. It gives a $3 discount on the entire bill. Using C = 15 + 4h − 3, find how long an item was hired if $38 was paid.",
+      "diagram": null,
+      "options": [
+        "5.75 h",
+        "6 h",
+        "7 h",
+        "9.5 h",
+        "6.5 h"
+      ],
+      "solutionVideoId": "9b49d842-d41f-4c1f-9bfe-306fb667b82d",
+      "correctAnswer": "6.5 h"
+    },
+    {
+      "sourceId": "Y9L11-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A rectangular garden is twice as long as it is wide. A fence covers its full perimeter except for a 2 m gate. The fence is 34 m long. Use l = 2w and P = 2(l + w) to find the width.",
+      "diagram": null,
+      "options": [
+        "5 m",
+        "7 m",
+        "8 m",
+        "12 m",
+        "6 m"
+      ],
+      "solutionVideoId": "2b9a5521-45b1-41a7-89a8-8463235dd557",
+      "correctAnswer": "6 m"
+    }
+  ]
+}
