@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 2,
+  "title": "Negative Indices with Numerical Bases",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "2a837bd4-770f-4224-8f79-c0ccb0bc9b3d",
+  "questions": [
+    {
+      "sourceId": "Y9L02-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Evaluate 2⁻¹.",
+      "diagram": null,
+      "options": [
+        "2",
+        "−2",
+        "−1/2",
+        "1/3",
+        "1/2"
+      ],
+      "solutionVideoId": "67144e40-c6fb-41f5-a441-e67cdb04d4b4",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L02-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Evaluate 3⁻².",
+      "diagram": null,
+      "options": [
+        "9",
+        "−9",
+        "−1/9",
+        "1/10",
+        "1/9"
+      ],
+      "solutionVideoId": "a12cc8e0-2961-4cf2-9a34-88c336e70d3a",
+      "correctAnswer": "1/9"
+    },
+    {
+      "sourceId": "Y9L02-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Evaluate 2⁻³.",
+      "diagram": null,
+      "options": [
+        "8",
+        "−8",
+        "−1/8",
+        "1/9",
+        "1/8"
+      ],
+      "solutionVideoId": "5efd61c1-c5f3-44d4-ba7f-4d7e354e394b",
+      "correctAnswer": "1/8"
+    },
+    {
+      "sourceId": "Y9L02-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Evaluate 5⁻¹.",
+      "diagram": null,
+      "options": [
+        "5",
+        "−5",
+        "−1/5",
+        "1/6",
+        "1/5"
+      ],
+      "solutionVideoId": "adc12e58-401e-4bc4-8d17-a5d57ac7e54d",
+      "correctAnswer": "1/5"
+    },
+    {
+      "sourceId": "Y9L02-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Evaluate 4⁻².",
+      "diagram": null,
+      "options": [
+        "16",
+        "−16",
+        "−1/16",
+        "1/17",
+        "1/16"
+      ],
+      "solutionVideoId": "dd6920f4-b633-45b8-83dd-3702dc87ba88",
+      "correctAnswer": "1/16"
+    },
+    {
+      "sourceId": "Y9L02-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Evaluate 10⁻³.",
+      "diagram": null,
+      "options": [
+        "1000",
+        "−1000",
+        "−1/1000",
+        "1/1001",
+        "1/1000"
+      ],
+      "solutionVideoId": "b9fa606d-84ea-429a-9228-f80771317622",
+      "correctAnswer": "1/1000"
+    },
+    {
+      "sourceId": "Y9L02-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Evaluate (−2)⁻².",
+      "diagram": null,
+      "options": [
+        "4",
+        "−4",
+        "−1/4",
+        "1/2",
+        "1/4"
+      ],
+      "solutionVideoId": "66c3f368-f6d3-4519-ae98-399ed7ae62d9",
+      "correctAnswer": "1/4"
+    },
+    {
+      "sourceId": "Y9L02-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Evaluate (−3)⁻³.",
+      "diagram": null,
+      "options": [
+        "27",
+        "−27",
+        "1/27",
+        "−1/9",
+        "−1/27"
+      ],
+      "solutionVideoId": "c8c54ef6-5ac8-4e65-a97a-79b83d6c0a4d",
+      "correctAnswer": "−1/27"
+    },
+    {
+      "sourceId": "Y9L02-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Evaluate (1/4)⁻¹.",
+      "diagram": null,
+      "options": [
+        "−4",
+        "1/4",
+        "−1/4",
+        "16",
+        "4"
+      ],
+      "solutionVideoId": "e3472969-7436-4b5b-8920-7a38ee328412",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L02-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Evaluate 2⁰ + 2⁻².",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "1/2",
+        "1",
+        "3/2",
+        "5/4"
+      ],
+      "solutionVideoId": "3d0f74d1-4952-4b73-b82d-685f883d7e7e",
+      "correctAnswer": "5/4"
+    },
+    {
+      "sourceId": "Y9L02-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Evaluate (2/3)⁻².",
+      "diagram": null,
+      "options": [
+        "4/9",
+        "−9/4",
+        "3/2",
+        "4/3",
+        "9/4"
+      ],
+      "solutionVideoId": "6d80cd84-06fb-4fad-b376-71ac913014f6",
+      "correctAnswer": "9/4"
+    },
+    {
+      "sourceId": "Y9L02-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Evaluate (−3/5)⁻³.",
+      "diagram": null,
+      "options": [
+        "125/27",
+        "−27/125",
+        "−25/9",
+        "27/125",
+        "−125/27"
+      ],
+      "solutionVideoId": "5447f89c-608d-4f17-9036-cff8e4709051",
+      "correctAnswer": "−125/27"
+    },
+    {
+      "sourceId": "Y9L02-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Evaluate 5⁻² × 5³.",
+      "diagram": null,
+      "options": [
+        "−5",
+        "1/5",
+        "25",
+        "125",
+        "5"
+      ],
+      "solutionVideoId": "e8e98452-766d-4e28-a953-b18a72b3b646",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L02-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Evaluate 2⁻² ÷ 2³.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "2",
+        "32",
+        "1/8",
+        "1/32"
+      ],
+      "solutionVideoId": "9d8579fe-6096-4bb2-aba6-6d554b9e84e4",
+      "correctAnswer": "1/32"
+    },
+    {
+      "sourceId": "Y9L02-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Evaluate 3⁻² ÷ 3⁻⁴.",
+      "diagram": null,
+      "options": [
+        "1/9",
+        "1/729",
+        "3",
+        "729",
+        "9"
+      ],
+      "solutionVideoId": "317c4a4e-3f7f-469e-b1c4-8262316a7a29",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y9L02-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Evaluate (2⁻²)³.",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "1/32",
+        "64",
+        "2",
+        "1/64"
+      ],
+      "solutionVideoId": "e158f3ff-9317-47e2-8d27-8b8fff999406",
+      "correctAnswer": "1/64"
+    },
+    {
+      "sourceId": "Y9L02-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Evaluate 0.2⁻².",
+      "diagram": null,
+      "options": [
+        "4",
+        "5",
+        "1/25",
+        "−25",
+        "25"
+      ],
+      "solutionVideoId": "ebeb3dad-c204-46bd-9424-4f2ea8a62322",
+      "correctAnswer": "25"
+    },
+    {
+      "sourceId": "Y9L02-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Evaluate 2⁻² + 2⁻³.",
+      "diagram": null,
+      "options": [
+        "1/8",
+        "1/5",
+        "1/32",
+        "1/2",
+        "3/8"
+      ],
+      "solutionVideoId": "64f8479f-589e-4d0f-85cd-4684b95ddc88",
+      "correctAnswer": "3/8"
+    },
+    {
+      "sourceId": "Y9L02-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Which of these numbers is greatest?",
+      "diagram": null,
+      "options": [
+        "4⁻²",
+        "2⁻³",
+        "3⁻²",
+        "5⁻¹",
+        "4⁻¹"
+      ],
+      "solutionVideoId": "89ae31ce-cd4c-4254-a776-2ab51015fa62",
+      "correctAnswer": "4⁻¹"
+    },
+    {
+      "sourceId": "Y9L02-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Which expression is undefined?",
+      "diagram": null,
+      "options": [
+        "2⁻³",
+        "(−2)⁻²",
+        "5⁰",
+        "(1/2)⁻¹",
+        "0⁻²"
+      ],
+      "solutionVideoId": "b4034cd6-f3c2-4fcb-ba49-0bb184d2e5a6",
+      "correctAnswer": "0⁻²"
+    },
+    {
+      "sourceId": "Y9L02-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Evaluate (4⁻² × 2³) ÷ 2⁻³.",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "1/16",
+        "2",
+        "8",
+        "4"
+      ],
+      "solutionVideoId": "ec87e48d-cc8b-4c51-8dd4-a5bf7c6e330c",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L02-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Evaluate (9⁻¹ × 27²) ÷ 3⁵.",
+      "diagram": null,
+      "options": [
+        "3",
+        "1/9",
+        "9",
+        "27",
+        "1/3"
+      ],
+      "solutionVideoId": "90903c5c-54a1-4970-a0b8-84d3d05c3caf",
+      "correctAnswer": "1/3"
+    },
+    {
+      "sourceId": "Y9L02-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Evaluate [(2/5)⁻² ÷ (2/5)⁻¹]².",
+      "diagram": null,
+      "options": [
+        "4/25",
+        "5/2",
+        "625/16",
+        "−25/4",
+        "25/4"
+      ],
+      "solutionVideoId": "da141ee9-95c1-4607-86c8-d89cec845ac4",
+      "correctAnswer": "25/4"
+    },
+    {
+      "sourceId": "Y9L02-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Evaluate (−2)⁻³ − (−2⁻²).",
+      "diagram": null,
+      "options": [
+        "−3/8",
+        "−1/8",
+        "3/8",
+        "1/4",
+        "1/8"
+      ],
+      "solutionVideoId": "2fbadf79-1839-4158-91e2-2e0f9861cadc",
+      "correctAnswer": "1/8"
+    },
+    {
+      "sourceId": "Y9L02-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Evaluate (3⁻¹ + 6⁻¹)⁻².",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "2",
+        "9",
+        "36",
+        "4"
+      ],
+      "solutionVideoId": "6c06b183-920c-402e-a562-15294b2223a3",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L02-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Write (6 × 10⁻³) ÷ (2 × 10²) as a decimal.",
+      "diagram": null,
+      "options": [
+        "0.003",
+        "0.0003",
+        "0.000003",
+        "0.3",
+        "0.00003"
+      ],
+      "solutionVideoId": "b451d73c-0dea-4a8b-a77c-33eb2710fbba",
+      "correctAnswer": "0.00003"
+    },
+    {
+      "sourceId": "Y9L02-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Find the integer n for which 8ⁿ = 2⁻⁹.",
+      "diagram": null,
+      "options": [
+        "−9",
+        "−6",
+        "3",
+        "9",
+        "−3"
+      ],
+      "solutionVideoId": "c8f76ada-d697-4ba7-9073-f97099976064",
+      "correctAnswer": "−3"
+    },
+    {
+      "sourceId": "Y9L02-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Evaluate (0.5⁻³ × 4⁻¹) ÷ 2⁻².",
+      "diagram": null,
+      "options": [
+        "1/8",
+        "1/2",
+        "2",
+        "32",
+        "8"
+      ],
+      "solutionVideoId": "8c4d85a1-1d31-401a-bd2b-6df65215ea2f",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y9L02-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Evaluate (2⁻³ − 4⁻²) ÷ 2⁻⁵.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "1",
+        "4",
+        "32",
+        "2"
+      ],
+      "solutionVideoId": "e101673f-79ac-4ba1-8806-cce5c248c293",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9L02-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Find the integer n for which (1/4)⁻ⁿ × 8⁻² = 2⁻².",
+      "diagram": null,
+      "options": [
+        "−2",
+        "−4",
+        "3",
+        "4",
+        "2"
+      ],
+      "solutionVideoId": "53869cfa-14a2-4bc4-b4c5-6b528da109aa",
+      "correctAnswer": "2"
+    }
+  ]
+}
