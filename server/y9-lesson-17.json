@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 17,
+  "title": "Equations of Parallel and Perpendicular Lines",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "22ded885-15de-44ab-b5cc-6fe17a7d3ad2",
+  "questions": [
+    {
+      "sourceId": "Y9L17-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "What is the gradient of a line parallel to y = 3x + 2?",
+      "diagram": null,
+      "options": [
+        "−3",
+        "1/3",
+        "4",
+        "2",
+        "3"
+      ],
+      "solutionVideoId": "a91eab9c-665d-422a-9678-be3531a1240c",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9L17-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "What is the gradient of a line parallel to y = −4x + 1?",
+      "diagram": null,
+      "options": [
+        "4",
+        "−1/4",
+        "−3",
+        "−5",
+        "−4"
+      ],
+      "solutionVideoId": "b12e38db-48e3-4dbb-a376-1f39ab7674db",
+      "correctAnswer": "−4"
+    },
+    {
+      "sourceId": "Y9L17-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "What is the gradient of a line perpendicular to y = 2x + 5?",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "−2",
+        "2",
+        "3",
+        "−1/2"
+      ],
+      "solutionVideoId": "8691f340-9c57-4cdb-901d-fa175d737150",
+      "correctAnswer": "−1/2"
+    },
+    {
+      "sourceId": "Y9L17-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "What is the gradient of a line perpendicular to y = (−3/4)x + 2?",
+      "diagram": null,
+      "options": [
+        "−4/3",
+        "3/4",
+        "−3/4",
+        "1/4",
+        "4/3"
+      ],
+      "solutionVideoId": "7a000fe6-7457-4981-903e-e70430f018ed",
+      "correctAnswer": "4/3"
+    },
+    {
+      "sourceId": "Y9L17-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "What is the gradient of a line parallel to y = (2/5)x − 3?",
+      "diagram": null,
+      "options": [
+        "−2/5",
+        "5/2",
+        "7/5",
+        "−3/5",
+        "2/5"
+      ],
+      "solutionVideoId": "e9fb8612-1c82-4d34-af10-295bbccf5e9e",
+      "correctAnswer": "2/5"
+    },
+    {
+      "sourceId": "Y9L17-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "What is the gradient of a line perpendicular to y = −5x + 4?",
+      "diagram": null,
+      "options": [
+        "−1/5",
+        "5",
+        "−5",
+        "−4",
+        "1/5"
+      ],
+      "solutionVideoId": "2a2950d4-31c4-4bc0-a470-b74d5e992a1a",
+      "correctAnswer": "1/5"
+    },
+    {
+      "sourceId": "Y9L17-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Find the equation of the line parallel to y = 3x + 4 that passes through (0, −2).",
+      "diagram": null,
+      "options": [
+        "y = 3x + 4",
+        "y = −3x − 2",
+        "y = 3x",
+        "y = (−1/3)x − 2",
+        "y = 3x − 2"
+      ],
+      "solutionVideoId": "881549a2-25cd-4ce7-bdae-b5faf0f7203c",
+      "correctAnswer": "y = 3x − 2"
+    },
+    {
+      "sourceId": "Y9L17-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Find the equation of the line perpendicular to y = 2x + 3 that passes through (0, 4).",
+      "diagram": null,
+      "options": [
+        "y = (−1/2)x + 5",
+        "y = (1/2)x + 4",
+        "y = (−1/2)x + 2",
+        "y = 2x + 7",
+        "y = (−1/2)x + 4"
+      ],
+      "solutionVideoId": "999a762f-4a75-4bbb-afdf-4a1f2a2f5552",
+      "correctAnswer": "y = (−1/2)x + 4"
+    },
+    {
+      "sourceId": "Y9L17-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which line is parallel to x = 3 and passes through (−2, 4)?",
+      "diagram": null,
+      "options": [
+        "y = 4",
+        "x = 3",
+        "x = 4",
+        "y = −2",
+        "x = −2"
+      ],
+      "solutionVideoId": "eb13b999-36d2-4e96-82f2-b7425930d0a6",
+      "correctAnswer": "x = −2"
+    },
+    {
+      "sourceId": "Y9L17-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Which line is perpendicular to y = −4 and passes through (2, 5)?",
+      "diagram": null,
+      "options": [
+        "y = 2",
+        "y = 5",
+        "x = 5",
+        "x = −4",
+        "x = 2"
+      ],
+      "solutionVideoId": "968a48c9-1e71-4387-8513-6596a7038e7d",
+      "correctAnswer": "x = 2"
+    },
+    {
+      "sourceId": "Y9L17-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Find the equation of the line parallel to y = 4x + 1 that passes through (2, 11).",
+      "diagram": null,
+      "options": [
+        "y = 4x + 1",
+        "y = −4x + 19",
+        "y = 4x + 5",
+        "y = (−1/4)x + 23/2",
+        "y = 4x + 3"
+      ],
+      "solutionVideoId": "2e930c69-2fea-481a-ac64-34919acd7fe3",
+      "correctAnswer": "y = 4x + 3"
+    },
+    {
+      "sourceId": "Y9L17-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Find the equation of the line parallel to y = −3x + 2 that passes through (−2, 1).",
+      "diagram": null,
+      "options": [
+        "y = −3x + 2",
+        "y = 3x + 7",
+        "y = −3x − 3",
+        "y = (1/3)x + 5/3",
+        "y = −3x − 5"
+      ],
+      "solutionVideoId": "32bb1fd4-82c6-4456-99e5-a63e61cceee4",
+      "correctAnswer": "y = −3x − 5"
+    },
+    {
+      "sourceId": "Y9L17-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Find the equation of the line parallel to y = (1/2)x − 4 that passes through (6, 5).",
+      "diagram": null,
+      "options": [
+        "y = (1/2)x − 4",
+        "y = (−1/2)x + 8",
+        "y = (1/2)x + 4",
+        "y = −2x + 17",
+        "y = (1/2)x + 2"
+      ],
+      "solutionVideoId": "401bbaf8-5387-4619-95a9-c5cd3149cce6",
+      "correctAnswer": "y = (1/2)x + 2"
+    },
+    {
+      "sourceId": "Y9L17-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Find the equation of the line perpendicular to y = 2x + 1 that passes through (4, 1).",
+      "diagram": null,
+      "options": [
+        "y = (−1/2)x + 4",
+        "y = (1/2)x − 1",
+        "y = (−1/2)x + 1",
+        "y = 2x + 6",
+        "y = (−1/2)x + 3"
+      ],
+      "solutionVideoId": "a0d784a7-e977-4ec7-84af-559f1973135e",
+      "correctAnswer": "y = (−1/2)x + 3"
+    },
+    {
+      "sourceId": "Y9L17-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Find the equation of the line perpendicular to y = −4x + 3 that passes through (8, −1).",
+      "diagram": null,
+      "options": [
+        "y = (1/4)x − 2",
+        "y = (−1/4)x + 1",
+        "y = (1/4)x − 5",
+        "y = −4x",
+        "y = (1/4)x − 3"
+      ],
+      "solutionVideoId": "29384a9f-00f6-491f-9cec-f73d026d61c3",
+      "correctAnswer": "y = (1/4)x − 3"
+    },
+    {
+      "sourceId": "Y9L17-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Find the equation of the line perpendicular to y = (3/2)x + 1 that passes through (3, 5).",
+      "diagram": null,
+      "options": [
+        "y = (−2/3)x + 8",
+        "y = (2/3)x + 3",
+        "y = (−2/3)x + 5",
+        "y = (3/2)x + 10",
+        "y = (−2/3)x + 7"
+      ],
+      "solutionVideoId": "004f9e49-5420-4255-b7a4-6085a8570a68",
+      "correctAnswer": "y = (−2/3)x + 7"
+    },
+    {
+      "sourceId": "Y9L17-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Find the equation of the line perpendicular to y = (−2/3)x + 4 that passes through (−4, 2).",
+      "diagram": null,
+      "options": [
+        "y = (3/2)x + 9",
+        "y = (−3/2)x − 4",
+        "y = (3/2)x + 6",
+        "y = (−2/3)x + 11",
+        "y = (3/2)x + 8"
+      ],
+      "solutionVideoId": "7f5c9f01-aca8-4e3e-964f-f706b6f74158",
+      "correctAnswer": "y = (3/2)x + 8"
+    },
+    {
+      "sourceId": "Y9L17-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Find the equation of the line parallel to y = −2x − 5 that passes through (3, −1).",
+      "diagram": null,
+      "options": [
+        "y = −2x − 5",
+        "y = 2x − 7",
+        "y = −2x + 7",
+        "y = (1/2)x − 5/2",
+        "y = −2x + 5"
+      ],
+      "solutionVideoId": "a740fae6-3a21-4bb6-a6c4-728b86bcd6f3",
+      "correctAnswer": "y = −2x + 5"
+    },
+    {
+      "sourceId": "Y9L17-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Find the line perpendicular to x = −5 through (2, −3).",
+      "diagram": null,
+      "options": [
+        "x = 2",
+        "x = −3",
+        "y = 2",
+        "y = −5",
+        "y = −3"
+      ],
+      "solutionVideoId": "2a2907ef-60a0-4d19-9599-56ef08407859",
+      "correctAnswer": "y = −3"
+    },
+    {
+      "sourceId": "Y9L17-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Find the line parallel to y = 6 through (−4, 1).",
+      "diagram": null,
+      "options": [
+        "x = −4",
+        "x = 1",
+        "y = 6",
+        "y = −4",
+        "y = 1"
+      ],
+      "solutionVideoId": "ece3fcf5-4e53-4bc5-b679-cffb80d90d3a",
+      "correctAnswer": "y = 1"
+    },
+    {
+      "sourceId": "Y9L17-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Find the equation of the line parallel to 3x + 2y = 8 that passes through (4, 3).",
+      "diagram": null,
+      "options": [
+        "y = (−3/2)x + 4",
+        "y = (3/2)x − 3",
+        "y = (−3/2)x + 11",
+        "y = (2/3)x + 1/3",
+        "y = (−3/2)x + 9"
+      ],
+      "solutionVideoId": "310cfe50-5ab7-40ad-b1ca-229f6fa94673",
+      "correctAnswer": "y = (−3/2)x + 9"
+    },
+    {
+      "sourceId": "Y9L17-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Find the equation of the line perpendicular to 3x − 4y = 8 that passes through (3, 1).",
+      "diagram": null,
+      "options": [
+        "y = (−4/3)x + 6",
+        "y = (4/3)x − 3",
+        "y = (−4/3)x + 3",
+        "y = (3/4)x + 8",
+        "y = (−4/3)x + 5"
+      ],
+      "solutionVideoId": "94047fd1-5c49-455b-a379-7496dea9f26d",
+      "correctAnswer": "y = (−4/3)x + 5"
+    },
+    {
+      "sourceId": "Y9L17-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Find the equation of the line perpendicular to 4x + 2y = 10 that passes through (−2, −4).",
+      "diagram": null,
+      "options": [
+        "y = (1/2)x − 2",
+        "y = (−1/2)x − 5",
+        "y = (1/2)x − 5",
+        "y = −2x",
+        "y = (1/2)x − 3"
+      ],
+      "solutionVideoId": "6ffad159-92da-4409-800c-f228a69c2f60",
+      "correctAnswer": "y = (1/2)x − 3"
+    },
+    {
+      "sourceId": "Y9L17-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Find the line through (3, −2) parallel to the line through (−2, 1) and (4, 5).",
+      "diagram": null,
+      "options": [
+        "y = (−2/3)x",
+        "y = (2/3)x − 2",
+        "y = (−3/2)x + 5/2",
+        "y = (2/3)x − 7",
+        "y = (2/3)x − 4"
+      ],
+      "solutionVideoId": "09b58c48-de0d-4317-9be7-16979062c1bf",
+      "correctAnswer": "y = (2/3)x − 4"
+    },
+    {
+      "sourceId": "Y9L17-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Find the line through (6, −1) perpendicular to the line through (−1, 4) and (3, −2).",
+      "diagram": null,
+      "options": [
+        "y = (2/3)x − 4",
+        "y = (−2/3)x + 3",
+        "y = (2/3)x − 7",
+        "y = (−3/2)x − 2",
+        "y = (2/3)x − 5"
+      ],
+      "solutionVideoId": "e14d5b21-d586-4681-a22f-4c3ba6ec9546",
+      "correctAnswer": "y = (2/3)x − 5"
+    },
+    {
+      "sourceId": "Y9L17-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Find the line parallel to y = 3x − 4 that passes through the intersection of x = 2 and y = 5.",
+      "diagram": null,
+      "options": [
+        "y = 3x − 4",
+        "y = −3x + 11",
+        "y = 3x + 1",
+        "y = (−1/3)x + 17/3",
+        "y = 3x − 1"
+      ],
+      "solutionVideoId": "58f68588-15ee-426d-b9e5-725010a3e7b4",
+      "correctAnswer": "y = 3x − 1"
+    },
+    {
+      "sourceId": "Y9L17-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Find the line perpendicular to y = (−1/2)x + 3 whose x-intercept is (−3, 0).",
+      "diagram": null,
+      "options": [
+        "y = 2x + 7",
+        "y = −2x − 6",
+        "y = 2x + 4",
+        "y = (−1/2)x + 9",
+        "y = 2x + 6"
+      ],
+      "solutionVideoId": "3684fbae-a73f-4782-94b9-27df0b48294d",
+      "correctAnswer": "y = 2x + 6"
+    },
+    {
+      "sourceId": "Y9L17-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Find the line perpendicular to y = 2x + 1 that passes through its intersection with y = 7.",
+      "diagram": null,
+      "options": [
+        "y = (−1/2)x + 19/2",
+        "y = (1/2)x + 11/2",
+        "y = (−1/2)x + 13/2",
+        "y = 2x + 23/2",
+        "y = (−1/2)x + 17/2"
+      ],
+      "solutionVideoId": "1c64c097-b56d-4c0e-be68-e8d1e0c22317",
+      "correctAnswer": "y = (−1/2)x + 17/2"
+    },
+    {
+      "sourceId": "Y9L17-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A line crosses the axes at (−6, 0) and (0, 2). Find the line parallel to it with y-intercept (0, −4).",
+      "diagram": null,
+      "options": [
+        "y = (−1/3)x − 4",
+        "y = (1/3)x − 2",
+        "y = −3x − 4",
+        "y = (1/3)x − 7",
+        "y = (1/3)x − 4"
+      ],
+      "solutionVideoId": "16e7b7be-2900-4aa9-8bbd-ad1fef6978f0",
+      "correctAnswer": "y = (1/3)x − 4"
+    },
+    {
+      "sourceId": "Y9L17-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "The midpoint of (−1, 1) and (3, 5) lies on a line perpendicular to the line through (0, 4) and (6, 0). Find its equation.",
+      "diagram": null,
+      "options": [
+        "y = (3/2)x + 5/2",
+        "y = (−3/2)x + 9/2",
+        "y = (3/2)x − 1/2",
+        "y = (−2/3)x + 9/2",
+        "y = (3/2)x + 3/2"
+      ],
+      "solutionVideoId": "93646e73-3e7e-4172-8f32-279058e7f60b",
+      "correctAnswer": "y = (3/2)x + 3/2"
+    }
+  ]
+}
