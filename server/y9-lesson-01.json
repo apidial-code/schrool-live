@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 1,
+  "title": "Index Laws with Algebraic Bases and Positive or Zero Indices",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "d2026b43-854f-4a7b-8339-cde2b8841adb",
+  "questions": [
+    {
+      "sourceId": "Y9L01-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Simplify x² × x³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "x⁶",
+        "x",
+        "x⁹",
+        "2 × x⁵",
+        "x⁵"
+      ],
+      "solutionVideoId": "7ab37b22-1412-49c9-932f-55311bfd0d05",
+      "correctAnswer": "x⁵"
+    },
+    {
+      "sourceId": "Y9L01-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Simplify a⁴ × a. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "a⁴",
+        "a³",
+        "a⁸",
+        "2 × a⁴",
+        "a⁵"
+      ],
+      "solutionVideoId": "3e23a925-4895-41ac-a9b8-7905eaece6c6",
+      "correctAnswer": "a⁵"
+    },
+    {
+      "sourceId": "Y9L01-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify y⁷ ÷ y². Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "y⁹",
+        "y¹⁴",
+        "y³",
+        "y⁷",
+        "y⁵"
+      ],
+      "solutionVideoId": "9a36f9ed-9a55-4613-8509-7a9fc35a0144",
+      "correctAnswer": "y⁵"
+    },
+    {
+      "sourceId": "Y9L01-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify (b²)³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "b⁵",
+        "b⁸",
+        "b⁹",
+        "3 × b²",
+        "b⁶"
+      ],
+      "solutionVideoId": "9d599e8f-ab27-4dc9-ae04-20e1562cdda7",
+      "correctAnswer": "b⁶"
+    },
+    {
+      "sourceId": "Y9L01-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify m⁰. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "0",
+        "m",
+        "m²",
+        "−1",
+        "1"
+      ],
+      "solutionVideoId": "8e8ee12e-013e-4bcd-938f-03da06b9ca84",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L01-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Simplify p⁴ ÷ p⁴. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "0",
+        "p",
+        "p⁴",
+        "p⁸",
+        "1"
+      ],
+      "solutionVideoId": "a9e5803c-383a-4d51-9148-5286951bcfab",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L01-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Simplify (2x)². Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "2x²",
+        "4x",
+        "2x⁴",
+        "4x⁴",
+        "4x²"
+      ],
+      "solutionVideoId": "bc865320-0395-4cce-be3d-13629730e76d",
+      "correctAnswer": "4x²"
+    },
+    {
+      "sourceId": "Y9L01-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Simplify (ab)³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "3ab",
+        "a³ × b",
+        "ab³",
+        "a⁶ × b⁶",
+        "a³ × b³"
+      ],
+      "solutionVideoId": "b46def37-0a2b-429b-b5ac-dfa51cba426c",
+      "correctAnswer": "a³ × b³"
+    },
+    {
+      "sourceId": "Y9L01-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Simplify z⁰ × z⁵. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "0",
+        "z⁰",
+        "z⁶",
+        "5z⁵",
+        "z⁵"
+      ],
+      "solutionVideoId": "31def842-de27-4ecc-a12e-4ccf13af6f6f",
+      "correctAnswer": "z⁵"
+    },
+    {
+      "sourceId": "Y9L01-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Simplify 3t² × 2t³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "5t⁵",
+        "6t⁶",
+        "6t⁹",
+        "5t⁶",
+        "6t⁵"
+      ],
+      "solutionVideoId": "5fe2ebcf-aa79-4593-aa49-3fd0673e3074",
+      "correctAnswer": "6t⁵"
+    },
+    {
+      "sourceId": "Y9L01-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify (3x²)³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "9x⁶",
+        "27x⁵",
+        "3x⁶",
+        "27x⁸",
+        "27x⁶"
+      ],
+      "solutionVideoId": "4fbc05b5-efe3-4f62-a70a-befa96b0d9a4",
+      "correctAnswer": "27x⁶"
+    },
+    {
+      "sourceId": "Y9L01-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Simplify 12a⁷ ÷ (3a²). Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "9a⁵",
+        "4a⁹",
+        "4a¹⁴",
+        "6a⁵",
+        "4a⁵"
+      ],
+      "solutionVideoId": "aa520d53-5ccd-4e60-93fc-ac80886d8a0d",
+      "correctAnswer": "4a⁵"
+    },
+    {
+      "sourceId": "Y9L01-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify x³ × y² × x⁴ × y. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "x¹² × y³",
+        "x⁷ × y²",
+        "x⁷ × y⁴",
+        "x⁸ × y³",
+        "x⁷ × y³"
+      ],
+      "solutionVideoId": "1fb3a720-ffc6-4352-8461-2d4220833d64",
+      "correctAnswer": "x⁷ × y³"
+    },
+    {
+      "sourceId": "Y9L01-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify (2a² × b³)². Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "2a⁴ × b⁶",
+        "4a⁴ × b⁵",
+        "4a² × b⁶",
+        "4a⁵ × b⁶",
+        "4a⁴ × b⁶"
+      ],
+      "solutionVideoId": "075f4622-04eb-4ece-8d07-94789c2c325f",
+      "correctAnswer": "4a⁴ × b⁶"
+    },
+    {
+      "sourceId": "Y9L01-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify 18m⁵ × n⁴ ÷ (6m⁵ × n²). Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "3m × n²",
+        "3m¹⁰ × n²",
+        "3n⁶",
+        "12n²",
+        "3n²"
+      ],
+      "solutionVideoId": "8adad813-6259-4983-9960-eebc4f6377c6",
+      "correctAnswer": "3n²"
+    },
+    {
+      "sourceId": "Y9L01-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Simplify (−2p³)². Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "−4p⁶",
+        "4p⁵",
+        "2p⁶",
+        "−2p⁶",
+        "4p⁶"
+      ],
+      "solutionVideoId": "d6555bfc-3b48-41f4-8a27-7d371eff760d",
+      "correctAnswer": "4p⁶"
+    },
+    {
+      "sourceId": "Y9L01-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Simplify −2q⁰. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "2",
+        "0",
+        "1",
+        "−1",
+        "−2"
+      ],
+      "solutionVideoId": "6075c1ef-feaf-43c9-b000-1d2dc8812dcb",
+      "correctAnswer": "−2"
+    },
+    {
+      "sourceId": "Y9L01-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Simplify (x² × y⁰)³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "0",
+        "x⁵",
+        "x⁶ × y³",
+        "3x⁶",
+        "x⁶"
+      ],
+      "solutionVideoId": "824ae8c1-d3f5-4908-a796-de4bf7e401ab",
+      "correctAnswer": "x⁶"
+    },
+    {
+      "sourceId": "Y9L01-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Simplify (a + 2)³ × (a + 2)². Assume all variables are non-zero. Also assume a ≠ −2.",
+      "diagram": null,
+      "options": [
+        "(a + 2)⁶",
+        "(a + 2)¹",
+        "(a + 2)⁹",
+        "a⁵ + 32",
+        "(a + 2)⁵"
+      ],
+      "solutionVideoId": "26d412bb-4c9c-4bbf-9340-0dd1df547421",
+      "correctAnswer": "(a + 2)⁵"
+    },
+    {
+      "sourceId": "Y9L01-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify (2x³)² ÷ (4x⁶). Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "0",
+        "4",
+        "x²",
+        "4x⁶",
+        "1"
+      ],
+      "solutionVideoId": "1980e276-8fbb-4eb0-9bd2-b548139d4f9f",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L01-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Simplify (2x² × y)³ × (3x × y²)². Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "36x⁸ × y⁷",
+        "72x⁵ × y⁵",
+        "72x⁸ × y⁶",
+        "24x⁸ × y⁷",
+        "72x⁸ × y⁷"
+      ],
+      "solutionVideoId": "ed885bbe-5d6b-4af8-a397-97c2167d900f",
+      "correctAnswer": "72x⁸ × y⁷"
+    },
+    {
+      "sourceId": "Y9L01-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify (6a⁴ × b³)² ÷ (9a⁵ × b⁶). Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "4a³ × b",
+        "4a¹³",
+        "2a³",
+        "4a⁸",
+        "4a³"
+      ],
+      "solutionVideoId": "14acde2b-0abc-46ee-afde-6e64974823f8",
+      "correctAnswer": "4a³"
+    },
+    {
+      "sourceId": "Y9L01-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify ((−2m² × n)³)². Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "−64m¹² × n⁶",
+        "64m¹⁰ × n⁵",
+        "32m¹² × n⁶",
+        "64m⁶ × n⁶",
+        "64m¹² × n⁶"
+      ],
+      "solutionVideoId": "78ff175e-49a8-4099-9809-4f664899df14",
+      "correctAnswer": "64m¹² × n⁶"
+    },
+    {
+      "sourceId": "Y9L01-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify (15p⁸ × q⁴) ÷ (3p² × q⁴) ÷ (5p³). Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "p⁹",
+        "5p³",
+        "p⁶",
+        "p³ × q⁴",
+        "p³"
+      ],
+      "solutionVideoId": "dfa7f266-5c00-4d74-a929-ba5dc70d0c46",
+      "correctAnswer": "p³"
+    },
+    {
+      "sourceId": "Y9L01-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify ((x + 3)²)⁴ ÷ (x + 3)⁵. Assume all variables are non-zero. Also assume x ≠ −3.",
+      "diagram": null,
+      "options": [
+        "(x + 3)⁸",
+        "(x + 3)¹³",
+        "(x + 3)¹",
+        "x³ + 27",
+        "(x + 3)³"
+      ],
+      "solutionVideoId": "7fbde25e-d0e2-4358-96ba-aa6e49faa2b5",
+      "correctAnswer": "(x + 3)³"
+    },
+    {
+      "sourceId": "Y9L01-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Simplify (4x³ × y²)⁰ × (2x × y²)³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "0",
+        "8x³ × y⁵",
+        "32x³ × y⁶",
+        "2x³ × y⁶",
+        "8x³ × y⁶"
+      ],
+      "solutionVideoId": "13b18be8-39d9-43e8-80e3-dc95d3a7c1b6",
+      "correctAnswer": "8x³ × y⁶"
+    },
+    {
+      "sourceId": "Y9L01-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Simplify (8a⁶ × b⁴) ÷ (2a² × b²)². Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "4a²",
+        "2a⁴",
+        "2a² × b²",
+        "4a⁴ × b²",
+        "2a²"
+      ],
+      "solutionVideoId": "e2e680a5-cc32-46ce-a2e2-bcdd5327fa96",
+      "correctAnswer": "2a²"
+    },
+    {
+      "sourceId": "Y9L01-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Simplify ((3u² × v³)² × (2u × v²)) ÷ (6u⁵ × v²). Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "3u × v⁶",
+        "3v⁸",
+        "6v⁶",
+        "3u⁵ × v⁶",
+        "3v⁶"
+      ],
+      "solutionVideoId": "238b8812-b3ee-4d3c-b40d-705c19bb88ae",
+      "correctAnswer": "3v⁶"
+    },
+    {
+      "sourceId": "Y9L01-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Simplify ((2r² × s)² ÷ (4r × s²))³. Assume all variables are non-zero.",
+      "diagram": null,
+      "options": [
+        "r⁶",
+        "r⁵",
+        "r⁹ × s³",
+        "4r⁹",
+        "r⁹"
+      ],
+      "solutionVideoId": "586dfeed-df27-440e-93ac-08150c94668b",
+      "correctAnswer": "r⁹"
+    },
+    {
+      "sourceId": "Y9L01-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Simplify ((x−1)³ × y²)² ÷ ((x−1)⁶ × y⁴). Assume all variables are non-zero. Also assume x ≠ 1.",
+      "diagram": null,
+      "options": [
+        "0",
+        "y²",
+        "(x−1)⁶",
+        "2",
+        "1"
+      ],
+      "solutionVideoId": "ae04d0d7-f098-4d75-b775-5945045d61ea",
+      "correctAnswer": "1"
+    }
+  ]
+}
