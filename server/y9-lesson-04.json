@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 4,
+  "title": "Calculations and Practical Problems Using Scientific Notation",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "e572e90d-0276-4baf-9b3c-3eb76716c6cb",
+  "questions": [
+    {
+      "sourceId": "Y9L04-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Write 420 000 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "4.2 × 10⁴",
+        "4.2 × 10⁶",
+        "4.02 × 10⁵",
+        "4.2 × 10⁻⁵",
+        "4.2 × 10⁵"
+      ],
+      "solutionVideoId": "b4b52413-1a9f-46e8-872b-7a04d353acc7",
+      "correctAnswer": "4.2 × 10⁵"
+    },
+    {
+      "sourceId": "Y9L04-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Write 0.000056 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "5.6 × 10⁻⁴",
+        "5.6 × 10⁻⁶",
+        "5.6 × 10⁵",
+        "5.06 × 10⁻⁵",
+        "5.6 × 10⁻⁵"
+      ],
+      "solutionVideoId": "27f3dbc1-2479-40b1-8fce-28b7ed56c172",
+      "correctAnswer": "5.6 × 10⁻⁵"
+    },
+    {
+      "sourceId": "Y9L04-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Calculate (2 × 10³) × (3 × 10⁴). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "5 × 10⁷",
+        "6 × 10¹²",
+        "6 × 10⁶",
+        "5 × 10¹²",
+        "6 × 10⁷"
+      ],
+      "solutionVideoId": "b20ad890-38bc-4b2f-90eb-d74c05298cee",
+      "correctAnswer": "6 × 10⁷"
+    },
+    {
+      "sourceId": "Y9L04-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Calculate (8 × 10⁶) ÷ (2 × 10²). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "4 × 10⁸",
+        "6 × 10⁴",
+        "4 × 10³",
+        "1.6 × 10⁹",
+        "4 × 10⁴"
+      ],
+      "solutionVideoId": "3384ed6a-a4de-4604-adec-ec726607a241",
+      "correctAnswer": "4 × 10⁴"
+    },
+    {
+      "sourceId": "Y9L04-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Calculate (1.5 × 10⁴) × (4 × 10²). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "5.5 × 10⁶",
+        "6 × 10⁸",
+        "6 × 10⁵",
+        "3.75 × 10⁵",
+        "6 × 10⁶"
+      ],
+      "solutionVideoId": "13745df8-2260-4586-87cd-a4341b95427a",
+      "correctAnswer": "6 × 10⁶"
+    },
+    {
+      "sourceId": "Y9L04-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Calculate (9 × 10⁻³) ÷ (3 × 10⁻⁵). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3 × 10⁻⁸",
+        "3 × 10⁻²",
+        "6 × 10²",
+        "2.7 × 10⁻⁷",
+        "3 × 10²"
+      ],
+      "solutionVideoId": "e3cc6c1c-a057-4627-b00d-580b3698a3a3",
+      "correctAnswer": "3 × 10²"
+    },
+    {
+      "sourceId": "Y9L04-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Calculate (2.4 × 10⁵) + (3.1 × 10⁵). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "5.5 × 10¹⁰",
+        "7.44 × 10¹⁰",
+        "5.5 × 10⁶",
+        "7 × 10⁵",
+        "5.5 × 10⁵"
+      ],
+      "solutionVideoId": "2ce62529-9822-4533-af1c-15a0e2dfd598",
+      "correctAnswer": "5.5 × 10⁵"
+    },
+    {
+      "sourceId": "Y9L04-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Calculate (8.7 × 10⁻⁴) − (2.2 × 10⁻⁴). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6.5 × 10⁰",
+        "1.09 × 10⁻³",
+        "6.5 × 10⁻⁸",
+        "6.5 × 10⁻³",
+        "6.5 × 10⁻⁴"
+      ],
+      "solutionVideoId": "b76ce489-4ec2-468f-9c73-097fa1ea9947",
+      "correctAnswer": "6.5 × 10⁻⁴"
+    },
+    {
+      "sourceId": "Y9L04-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Calculate (6 × 10³) × (5 × 10²). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3 × 10⁵",
+        "1.1 × 10⁶",
+        "3 × 10⁷",
+        "3 × 10⁴",
+        "3 × 10⁶"
+      ],
+      "solutionVideoId": "5434cad0-d862-4f83-a804-e63e79338dd2",
+      "correctAnswer": "3 × 10⁶"
+    },
+    {
+      "sourceId": "Y9L04-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Calculate (1.2 × 10⁶) ÷ (4 × 10²). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3 × 10⁴",
+        "3 × 10⁵",
+        "4.8 × 10⁸",
+        "3 × 10²",
+        "3 × 10³"
+      ],
+      "solutionVideoId": "d3df27a7-c9ef-4572-afc3-bd1c3b86e652",
+      "correctAnswer": "3 × 10³"
+    },
+    {
+      "sourceId": "Y9L04-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Calculate (3.6 × 10⁷) + (8 × 10⁶). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "1.16 × 10⁸",
+        "4.4 × 10¹³",
+        "4.4 × 10⁶",
+        "2.88 × 10¹⁴",
+        "4.4 × 10⁷"
+      ],
+      "solutionVideoId": "d49e56cd-ddc9-43c5-ad44-52fed2740788",
+      "correctAnswer": "4.4 × 10⁷"
+    },
+    {
+      "sourceId": "Y9L04-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Calculate (5 × 10⁻³) − (7 × 10⁻⁴). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "2 × 10⁻³",
+        "4.3 × 10⁻⁷",
+        "5.7 × 10⁻³",
+        "4.3 × 10⁻⁴",
+        "4.3 × 10⁻³"
+      ],
+      "solutionVideoId": "77e75b12-b95f-4069-b396-018782458b3e",
+      "correctAnswer": "4.3 × 10⁻³"
+    },
+    {
+      "sourceId": "Y9L04-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Calculate (7.5 × 10⁻⁶) × (4 × 10⁸). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3 × 10²",
+        "3 × 10⁻¹³",
+        "1.15 × 10³",
+        "3 × 10⁴",
+        "3 × 10³"
+      ],
+      "solutionVideoId": "9ac7223a-35c2-4e57-9cf0-e744e7ec23a5",
+      "correctAnswer": "3 × 10³"
+    },
+    {
+      "sourceId": "Y9L04-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Calculate (2.4 × 10⁻³) ÷ (8 × 10⁴). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3 × 10⁻⁷",
+        "3 × 10¹",
+        "3 × 10⁻⁶",
+        "1.92 × 10²",
+        "3 × 10⁻⁸"
+      ],
+      "solutionVideoId": "77204b10-2c3e-4d8a-8604-2029ceef7e03",
+      "correctAnswer": "3 × 10⁻⁸"
+    },
+    {
+      "sourceId": "Y9L04-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Calculate (3 × 10⁴)². Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10⁸",
+        "9 × 10⁶",
+        "3 × 10⁸",
+        "9 × 10¹⁶",
+        "9 × 10⁸"
+      ],
+      "solutionVideoId": "c2ddc532-1be6-4d2a-92b4-54575bcbbe6c",
+      "correctAnswer": "9 × 10⁸"
+    },
+    {
+      "sourceId": "Y9L04-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "In a model, each grain has a mass of 2.5 × 10⁻⁵ g. Find the total mass of 4 × 10⁶ grains. Give your answer in grams in scientific notation.",
+      "diagram": null,
+      "options": [
+        "1 × 10¹ g",
+        "6.5 × 10¹ g",
+        "1 × 10⁻¹ g",
+        "1 × 10³ g",
+        "1 × 10² g"
+      ],
+      "solutionVideoId": "592bd028-e6a5-4242-9693-eb196f81cf4f",
+      "correctAnswer": "1 × 10² g"
+    },
+    {
+      "sourceId": "Y9L04-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A signal travels 1.8 × 10⁸ m at a constant speed of 3 × 10⁸ m/s. Find the travel time in seconds in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10⁰ s",
+        "6 × 10¹ s",
+        "6 × 10⁻² s",
+        "5.4 × 10¹⁶ s",
+        "6 × 10⁻¹ s"
+      ],
+      "solutionVideoId": "97d00b5c-f396-4e82-bf89-e0a5cbdd0685",
+      "correctAnswer": "6 × 10⁻¹ s"
+    },
+    {
+      "sourceId": "Y9L04-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Each sheet is 3.2 × 10⁻⁴ m thick. A stack contains 2.5 × 10³ sheets, with no gaps. Find its height in metres in scientific notation.",
+      "diagram": null,
+      "options": [
+        "5.7 × 10⁻¹ m",
+        "8 × 10⁻⁷ m",
+        "8 × 10⁰ m",
+        "8 × 10⁻² m",
+        "8 × 10⁻¹ m"
+      ],
+      "solutionVideoId": "178d9f67-7742-4301-be99-ef4918091a72",
+      "correctAnswer": "8 × 10⁻¹ m"
+    },
+    {
+      "sourceId": "Y9L04-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A rectangle is 6 × 10⁻³ m long and 4 × 10⁻² m wide. Find its area in square metres in scientific notation.",
+      "diagram": null,
+      "options": [
+        "2.4 × 10⁻⁵ m²",
+        "2.4 × 10⁻⁶ m²",
+        "1 × 10⁻⁴ m²",
+        "2.4 × 10⁴ m²",
+        "2.4 × 10⁻⁴ m²"
+      ],
+      "solutionVideoId": "de774f58-6e1f-4034-baad-93e1bcee6722",
+      "correctAnswer": "2.4 × 10⁻⁴ m²"
+    },
+    {
+      "sourceId": "Y9L04-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A file contains 7.2 × 10⁹ bytes. It transfers at a constant 6 × 10⁶ bytes/s, with no overhead. Find the transfer time in seconds in scientific notation.",
+      "diagram": null,
+      "options": [
+        "1.2 × 10¹⁵ s",
+        "1.2 × 10² s",
+        "4.32 × 10¹⁶ s",
+        "1.2 × 10⁴ s",
+        "1.2 × 10³ s"
+      ],
+      "solutionVideoId": "0165b5d0-2259-4003-a972-7b6d5cd16dbb",
+      "correctAnswer": "1.2 × 10³ s"
+    },
+    {
+      "sourceId": "Y9L04-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Calculate ((3.6 × 10⁷) + (8.4 × 10⁶)) ÷ (6 × 10²). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "7.4 × 10⁵",
+        "2 × 10⁵",
+        "7.4 × 10⁹",
+        "7.4 × 10³",
+        "7.4 × 10⁴"
+      ],
+      "solutionVideoId": "2cadf1f5-46ab-4cfc-b2c0-26908d55a227",
+      "correctAnswer": "7.4 × 10⁴"
+    },
+    {
+      "sourceId": "Y9L04-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Calculate ((8 × 10⁻⁴) × (3 × 10⁶)) ÷ (6 × 10²). Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "4 × 10⁴",
+        "4 × 10¹",
+        "4 × 10⁻¹",
+        "1.44 × 10⁴",
+        "4 × 10⁰"
+      ],
+      "solutionVideoId": "6353a26a-16a6-4e05-aa22-5518617c71cd",
+      "correctAnswer": "4 × 10⁰"
+    },
+    {
+      "sourceId": "Y9L04-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Calculate (4 × 10⁻³)³. Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6.4 × 10⁻⁹",
+        "1.2 × 10⁻⁹",
+        "6.4 × 10⁻⁷",
+        "6.4 × 10⁸",
+        "6.4 × 10⁻⁸"
+      ],
+      "solutionVideoId": "2866ffbb-5d2b-4500-9e81-25196335c9b6",
+      "correctAnswer": "6.4 × 10⁻⁸"
+    },
+    {
+      "sourceId": "Y9L04-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Calculate (3.784 × 10⁷) + (6.29 × 10⁶). Give your answer in scientific notation to 3 significant figures. Keep the full value until the final step.",
+      "diagram": null,
+      "options": [
+        "4.42 × 10⁷",
+        "1.01 × 10⁸",
+        "4.41 × 10⁶",
+        "4.4 × 10⁷",
+        "4.41 × 10⁷"
+      ],
+      "solutionVideoId": "f02b1962-63d4-41a1-b770-a8df04056c28",
+      "correctAnswer": "4.41 × 10⁷"
+    },
+    {
+      "sourceId": "Y9L04-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A model culture contains 3 × 10⁸ cells per litre. A 2.4 × 10⁻³ L sample is treated, and 25% of its cells survive. How many cells survive? Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "7.2 × 10⁵ cells",
+        "5.4 × 10⁵ cells",
+        "1.8 × 10⁶ cells",
+        "1.8 × 10⁴ cells",
+        "1.8 × 10⁵ cells"
+      ],
+      "solutionVideoId": "927fad05-e500-4adc-9b5e-4a45ed716a4a",
+      "correctAnswer": "1.8 × 10⁵ cells"
+    },
+    {
+      "sourceId": "Y9L04-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "There are 1.2 × 10² files, each containing 2.5 × 10⁸ bytes. They transfer at a constant 5 × 10⁷ bytes/s, with no overhead. Find the total time in seconds in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10³ s",
+        "5 × 10⁰ s",
+        "3 × 10¹⁰ s",
+        "6 × 10¹ s",
+        "6 × 10² s"
+      ],
+      "solutionVideoId": "11968077-e1b8-4bc1-bb41-f22bde561a42",
+      "correctAnswer": "6 × 10² s"
+    },
+    {
+      "sourceId": "Y9L04-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A solid rectangular block measures 9 × 10⁻¹ m by 5 × 10⁻¹ m by 4 × 10⁻¹ m. Its mass is 4.86 × 10² kg. Find its density in kg/m³ in scientific notation.",
+      "diagram": null,
+      "options": [
+        "2.7 × 10² kg/m³",
+        "8.748 × 10¹ kg/m³",
+        "2.7 × 10⁴ kg/m³",
+        "9.72 × 10² kg/m³",
+        "2.7 × 10³ kg/m³"
+      ],
+      "solutionVideoId": "4d156978-a04e-4a98-81f7-00a058b4cb29",
+      "correctAnswer": "2.7 × 10³ kg/m³"
+    },
+    {
+      "sourceId": "Y9L04-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "An 8 × 10⁹ byte file transfers at 5 × 10⁶ bytes/s on one connection and 2 × 10⁷ bytes/s on another. Assume constant rates and no overhead. How many seconds are saved by using the faster connection? Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "2 × 10³ s",
+        "1.2 × 10² s",
+        "4 × 10² s",
+        "1.6 × 10³ s",
+        "1.2 × 10³ s"
+      ],
+      "solutionVideoId": "3d2fd8f9-d56b-4bc4-823c-e178c36faf8e",
+      "correctAnswer": "1.2 × 10³ s"
+    },
+    {
+      "sourceId": "Y9L04-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A spacecraft travels 7.2 × 10⁵ km at a constant speed of 1.5 × 10⁴ m/s. Find the travel time in seconds in scientific notation.",
+      "diagram": null,
+      "options": [
+        "4.8 × 10¹ s",
+        "4.8 × 10⁷ s",
+        "1.08 × 10¹³ s",
+        "4.8 × 10³ s",
+        "4.8 × 10⁴ s"
+      ],
+      "solutionVideoId": "6217c6f1-99f5-436a-9ed2-6c8012f1a5e2",
+      "correctAnswer": "4.8 × 10⁴ s"
+    },
+    {
+      "sourceId": "Y9L04-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A model filtration system treats 3.6 × 10⁵ L of water containing 2.5 × 10⁶ particles per litre. It removes 99.9% of the particles. How many particles remain? Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "9 × 10¹¹ particles",
+        "8.991 × 10¹¹ particles",
+        "9 × 10⁹ particles",
+        "9 × 10⁷ particles",
+        "9 × 10⁸ particles"
+      ],
+      "solutionVideoId": "6b30b116-b471-4f08-9299-b837581f4ec4",
+      "correctAnswer": "9 × 10⁸ particles"
+    }
+  ]
+}
