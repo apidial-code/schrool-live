@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 10,
+  "title": "Linear Equations Involving One Algebraic Fraction",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "9171cda7-675d-44f0-ba0d-842b4246e956",
+  "questions": [
+    {
+      "sourceId": "Y9L10-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Solve for x. \\frac{x}{3} = 5",
+      "diagram": null,
+      "options": [
+        "5",
+        "5/3",
+        "16",
+        "14",
+        "15"
+      ],
+      "solutionVideoId": "34f85e84-cbca-48f8-9d73-87e1440403dd",
+      "correctAnswer": "15"
+    },
+    {
+      "sourceId": "Y9L10-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Solve for x. \\frac{x + 2}{4} = 3",
+      "diagram": null,
+      "options": [
+        "1",
+        "14",
+        "12",
+        "3/4",
+        "10"
+      ],
+      "solutionVideoId": "c8115f53-1d99-4af3-bb82-59d3d2406134",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y9L10-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Solve for x. \\frac{x − 3}{5} = 2",
+      "diagram": null,
+      "options": [
+        "5",
+        "7",
+        "10",
+        "2/5",
+        "13"
+      ],
+      "solutionVideoId": "5a1498ec-1e2a-4295-b827-2f2c7603cd4f",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y9L10-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Solve for x. \\frac{2x}{3} = 8",
+      "diagram": null,
+      "options": [
+        "4",
+        "24",
+        "8/3",
+        "13",
+        "12"
+      ],
+      "solutionVideoId": "0930c832-920d-46ae-a50d-208ffe4642b5",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y9L10-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Solve for x. \\frac{x + 6}{2} = 7",
+      "diagram": null,
+      "options": [
+        "1",
+        "20",
+        "14",
+        "7/2",
+        "8"
+      ],
+      "solutionVideoId": "6dec71e3-30ac-4919-8e87-93aed16f3638",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y9L10-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Solve for x. \\frac{3x}{4} = 6",
+      "diagram": null,
+      "options": [
+        "2",
+        "24",
+        "3/2",
+        "9",
+        "8"
+      ],
+      "solutionVideoId": "318abc62-2d65-4431-aa7d-31dbc6758897",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y9L10-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Solve for x. \\frac{x − 4}{6} = −2",
+      "diagram": null,
+      "options": [
+        "2",
+        "−16",
+        "−12",
+        "−1/3",
+        "−8"
+      ],
+      "solutionVideoId": "0668be02-ebd2-44e8-ac3e-41869431239f",
+      "correctAnswer": "−8"
+    },
+    {
+      "sourceId": "Y9L10-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Solve for x. \\frac{x + 5}{3} = −2",
+      "diagram": null,
+      "options": [
+        "−7",
+        "−1",
+        "−6",
+        "−2/3",
+        "−11"
+      ],
+      "solutionVideoId": "d97e447f-aa0f-4eb1-ac6f-ed6772a9ccda",
+      "correctAnswer": "−11"
+    },
+    {
+      "sourceId": "Y9L10-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Solve for x. \\frac{2x + 3}{5} = 3",
+      "diagram": null,
+      "options": [
+        "0",
+        "9",
+        "15",
+        "3/5",
+        "6"
+      ],
+      "solutionVideoId": "a7d279d6-f4d8-41aa-9abc-aa67c8756e55",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9L10-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Solve for x. \\frac{3x − 4}{2} = 7",
+      "diagram": null,
+      "options": [
+        "11/3",
+        "10/3",
+        "14",
+        "7/2",
+        "6"
+      ],
+      "solutionVideoId": "62230c64-f981-44a5-8209-92f7a5ffebe0",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9L10-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Solve for x. \\frac{2x + 5}{3} + 2 = 7",
+      "diagram": null,
+      "options": [
+        "8",
+        "11",
+        "10",
+        "6",
+        "5"
+      ],
+      "solutionVideoId": "fda06ff6-5f60-4f4d-a7d7-09f11d63040f",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L10-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Solve for x. \\frac{3x − 2}{4} − 3 = 2",
+      "diagram": null,
+      "options": [
+        "10/3",
+        "−2/3",
+        "6",
+        "22",
+        "22/3"
+      ],
+      "solutionVideoId": "5f4499dc-f78d-4848-b033-475639cb4861",
+      "correctAnswer": "22/3"
+    },
+    {
+      "sourceId": "Y9L10-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Solve for x. \\frac{4x + 1}{5} + 3 = 8",
+      "diagram": null,
+      "options": [
+        "39/4",
+        "27/2",
+        "13/2",
+        "24",
+        "6"
+      ],
+      "solutionVideoId": "9a04cdaf-6845-48f4-8b57-dba4a97ff0b3",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9L10-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Solve for x. \\frac{2x − 6}{3} + 4 = 2",
+      "diagram": null,
+      "options": [
+        "6",
+        "12",
+        "−6",
+        "1",
+        "0"
+      ],
+      "solutionVideoId": "16368aba-3264-424d-aeb0-eaa55fe7b45f",
+      "correctAnswer": "0"
+    },
+    {
+      "sourceId": "Y9L10-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Solve for x. \\frac{5x + 4}{6} + 2 = 6",
+      "diagram": null,
+      "options": [
+        "32/5",
+        "44/5",
+        "28/5",
+        "20",
+        "4"
+      ],
+      "solutionVideoId": "a679cf1b-9d98-472c-9877-85f7f0a505f1",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L10-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Solve for x. \\frac{2x + 7}{5} + 1 = −2",
+      "diagram": null,
+      "options": [
+        "−17/2",
+        "−6",
+        "−4",
+        "−22",
+        "−11"
+      ],
+      "solutionVideoId": "aca1abe1-dfed-44e2-8f23-b0a6f5b98ef9",
+      "correctAnswer": "−11"
+    },
+    {
+      "sourceId": "Y9L10-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Solve for x. 8 − \\frac{3x + 4}{5} = 3",
+      "diagram": null,
+      "options": [
+        "−19/3",
+        "−59/3",
+        "29/3",
+        "21",
+        "7"
+      ],
+      "solutionVideoId": "0f0d008d-d846-4d9e-a00d-40b1cacbbbee",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y9L10-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Solve for x. 7 − \\frac{4x − 5}{3} = 2",
+      "diagram": null,
+      "options": [
+        "−1/4",
+        "−11/2",
+        "5/2",
+        "20",
+        "5"
+      ],
+      "solutionVideoId": "f084d6fe-7090-4d5a-b9a1-adcbee203f12",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L10-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Solve for x. 8 = \\frac{2x + 1}{4} + 3",
+      "diagram": null,
+      "options": [
+        "31/2",
+        "43/2",
+        "21/2",
+        "19",
+        "19/2"
+      ],
+      "solutionVideoId": "d7f2b7dc-616b-401c-940c-10afbc010972",
+      "correctAnswer": "19/2"
+    },
+    {
+      "sourceId": "Y9L10-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Solve for x. 1 = \\frac{3x − 7}{2} + 4",
+      "diagram": null,
+      "options": [
+        "3",
+        "17/3",
+        "−13/3",
+        "1",
+        "1/3"
+      ],
+      "solutionVideoId": "998b46f9-bc39-4b45-bde9-98ccba9b3f0d",
+      "correctAnswer": "1/3"
+    },
+    {
+      "sourceId": "Y9L10-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Solve for x. \\frac{2x + 7}{3} = x + 1",
+      "diagram": null,
+      "options": [
+        "−4/5",
+        "−10",
+        "−4",
+        "5",
+        "4"
+      ],
+      "solutionVideoId": "e39ce602-a6da-4029-8c34-9a2b7e338356",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L10-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Solve for x. \\frac{5x − 4}{2} = x + 7",
+      "diagram": null,
+      "options": [
+        "18/7",
+        "10/3",
+        "−6",
+        "7",
+        "6"
+      ],
+      "solutionVideoId": "27227493-8aec-4be2-a3e9-f4f8425d0c89",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9L10-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Solve for x. 2 + \\frac{3x + 5}{4} = 2x − 1",
+      "diagram": null,
+      "options": [
+        "−17/11",
+        "9/5",
+        "7/5",
+        "−17/5",
+        "17/5"
+      ],
+      "solutionVideoId": "af252a2b-6ba3-46c6-9dee-7c1e3452163a",
+      "correctAnswer": "17/5"
+    },
+    {
+      "sourceId": "Y9L10-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Solve for x. −2 + \\frac{6x − 9}{5} = x + 3",
+      "diagram": null,
+      "options": [
+        "34/11",
+        "24",
+        "16",
+        "−34",
+        "34"
+      ],
+      "solutionVideoId": "18385849-384f-476e-85b1-7317440a9763",
+      "correctAnswer": "34"
+    },
+    {
+      "sourceId": "Y9L10-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Solve for x. 6 − \\frac{2x + 1}{3} = x + 2",
+      "diagram": null,
+      "options": [
+        "−11",
+        "−7/5",
+        "13/5",
+        "−11/5",
+        "11/5"
+      ],
+      "solutionVideoId": "0b50e3f5-9b78-47c3-9085-52df6d874db8",
+      "correctAnswer": "11/5"
+    },
+    {
+      "sourceId": "Y9L10-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Solve for x. 1 + \\frac{4x − 3}{5} = −2x + 2",
+      "diagram": null,
+      "options": [
+        "−4/3",
+        "13/14",
+        "1/7",
+        "−4/7",
+        "4/7"
+      ],
+      "solutionVideoId": "c811d608-f97e-47c7-96c1-dc6eaf41f146",
+      "correctAnswer": "4/7"
+    },
+    {
+      "sourceId": "Y9L10-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Solve for x. −4 + \\frac{5x + 8}{3} = −x + 2",
+      "diagram": null,
+      "options": [
+        "5",
+        "−1/4",
+        "13/4",
+        "−5/4",
+        "5/4"
+      ],
+      "solutionVideoId": "d5b3b841-fe4f-4464-900f-43971aadcffd",
+      "correctAnswer": "5/4"
+    },
+    {
+      "sourceId": "Y9L10-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Solve for x. 2 − \\frac{3x − 5}{4} = −x − 3",
+      "diagram": null,
+      "options": [
+        "25/7",
+        "−17",
+        "−15",
+        "25",
+        "−25"
+      ],
+      "solutionVideoId": "e143151e-d93c-4e98-8ed5-2e8d2be576d0",
+      "correctAnswer": "−25"
+    },
+    {
+      "sourceId": "Y9L10-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Solve for x. 2 + \\frac{−4x + 11}{3} = x − 2",
+      "diagram": null,
+      "options": [
+        "23",
+        "17/7",
+        "1/7",
+        "−23/7",
+        "23/7"
+      ],
+      "solutionVideoId": "2a276591-b401-4d56-97db-cd4e58889c86",
+      "correctAnswer": "23/7"
+    },
+    {
+      "sourceId": "Y9L10-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Solve for x. 5 − \\frac{7x − 6}{4} = 3x − 2",
+      "diagram": null,
+      "options": [
+        "−34/5",
+        "14/19",
+        "22/19",
+        "−34/19",
+        "34/19"
+      ],
+      "solutionVideoId": "a5434bbf-0776-4654-a2a3-8607f88c687d",
+      "correctAnswer": "34/19"
+    }
+  ]
+}
