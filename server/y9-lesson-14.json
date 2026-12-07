@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 14,
+  "title": "Distance Between Two Points Using Pythagoras",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "4a1fb02b-70a4-47ef-b27a-b4aa12cdee9c",
+  "questions": [
+    {
+      "sourceId": "Y9L14-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Find the distance from (0, 0) to (3, 4). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "7",
+        "25",
+        "4",
+        "2√6",
+        "5"
+      ],
+      "solutionVideoId": "32f8cdcf-e5d9-4724-983b-06d4fef9125c",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L14-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Find the distance from (1, 2) to (7, 10). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "14",
+        "100",
+        "8",
+        "3√11",
+        "10"
+      ],
+      "solutionVideoId": "b5428c8b-c9a9-42b8-93a6-476eb1f9f284",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y9L14-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Find the distance from (1, 1) to (6, 13). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "17",
+        "169",
+        "12",
+        "2√42",
+        "13"
+      ],
+      "solutionVideoId": "b9ca0cae-f42e-49a9-8368-5af0b65e2ef4",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y9L14-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Find the distance from (2, 3) to (10, 18). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "23",
+        "289",
+        "15",
+        "12√2",
+        "17"
+      ],
+      "solutionVideoId": "4b625ff3-88f4-4f78-869e-5147212be783",
+      "correctAnswer": "17"
+    },
+    {
+      "sourceId": "Y9L14-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Find the distance from (0, 2) to (0, 9). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "49",
+        "4√3",
+        "8",
+        "6",
+        "7"
+      ],
+      "solutionVideoId": "9403bcd0-7177-4fb4-b721-c14cd615f914",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y9L14-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Find the distance from (1, 4) to (10, 4). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "81",
+        "4√5",
+        "10",
+        "8",
+        "9"
+      ],
+      "solutionVideoId": "b785aa05-b2e5-4819-a9f4-df5a7f2f26c9",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y9L14-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Find the distance from (4, 1) to (11, 25). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "31",
+        "625",
+        "24",
+        "4√39",
+        "25"
+      ],
+      "solutionVideoId": "a0549340-cdcc-4dfa-91a9-c39077ec6339",
+      "correctAnswer": "25"
+    },
+    {
+      "sourceId": "Y9L14-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Find the distance from (2, 1) to (6, 4). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "7",
+        "25",
+        "4",
+        "2√6",
+        "5"
+      ],
+      "solutionVideoId": "4cee4d79-bbd3-481a-baa4-91e4d904f4a8",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L14-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Find the distance from (3, 2) to (15, 7). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "17",
+        "169",
+        "12",
+        "2√42",
+        "13"
+      ],
+      "solutionVideoId": "d30c6be8-91b0-4749-88a3-9d0d5629cf36",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y9L14-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Find the distance from (2, 2) to (4, 4). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "4",
+        "8",
+        "2",
+        "√7",
+        "2√2"
+      ],
+      "solutionVideoId": "3bdf1c99-e7f4-4849-9d84-7f33f037abb0",
+      "correctAnswer": "2√2"
+    },
+    {
+      "sourceId": "Y9L14-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Find the distance from (−3, −1) to (3, 7). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "14",
+        "100",
+        "8",
+        "3√11",
+        "10"
+      ],
+      "solutionVideoId": "8781ea3b-944e-404e-9023-6efea2d33288",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y9L14-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Find the distance from (−7, 4) to (5, −1). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "17",
+        "169",
+        "12",
+        "2√42",
+        "13"
+      ],
+      "solutionVideoId": "1aecd1c3-9950-45e1-bb7f-4acdf16bf667",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y9L14-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Find the distance from (−6, −5) to (−2, −2). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "7",
+        "25",
+        "4",
+        "2√6",
+        "5"
+      ],
+      "solutionVideoId": "15899947-7e59-4bb4-990d-615d730d9373",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L14-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Find the distance from (2, −7) to (−5, 0). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "14",
+        "98",
+        "7",
+        "√97",
+        "7√2"
+      ],
+      "solutionVideoId": "9df2a660-dad4-41ff-a5a6-d7e997b33444",
+      "correctAnswer": "7√2"
+    },
+    {
+      "sourceId": "Y9L14-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Find the distance from (−2, 3) to (3, −1). Give the answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "9.00",
+        "6.32",
+        "6.48",
+        "5.00",
+        "6.40"
+      ],
+      "solutionVideoId": "043a4f68-0644-4ede-bb72-95ada604835f",
+      "correctAnswer": "6.40"
+    },
+    {
+      "sourceId": "Y9L14-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Find the distance from (−5, 2) to (3, 5). Give the answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "11.00",
+        "8.49",
+        "8.60",
+        "8.00",
+        "8.54"
+      ],
+      "solutionVideoId": "7fed12ad-00f0-4877-aecc-1c4fda9b9b71",
+      "correctAnswer": "8.54"
+    },
+    {
+      "sourceId": "Y9L14-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Find the distance from (3, 7) to (−3, −2). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "15",
+        "117",
+        "9",
+        "2√29",
+        "3√13"
+      ],
+      "solutionVideoId": "daac7ddc-113b-4acb-9bd5-25f30c0620d7",
+      "correctAnswer": "3√13"
+    },
+    {
+      "sourceId": "Y9L14-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Find the distance from (−8, 4) to (−1, 0). Give the exact distance.",
+      "diagram": null,
+      "options": [
+        "11",
+        "65",
+        "7",
+        "8",
+        "√65"
+      ],
+      "solutionVideoId": "bdc62052-7290-456c-9455-e52ecab3f927",
+      "correctAnswer": "√65"
+    },
+    {
+      "sourceId": "Y9L14-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Find the distance from (0.5, 1) to (3.5, 5).",
+      "diagram": null,
+      "options": [
+        "4",
+        "7",
+        "12",
+        "25",
+        "5"
+      ],
+      "solutionVideoId": "64d4d7db-c86c-4a26-8b93-8bd07f31d216",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L14-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "On a map grid, (−2, 1) and (4, 9) mark two camps. Each grid unit represents 200 m. Find the straight-line distance.",
+      "diagram": null,
+      "options": [
+        "1 200 m",
+        "1 600 m",
+        "2 800 m",
+        "20 000 m",
+        "2 000 m"
+      ],
+      "solutionVideoId": "0aa37594-598d-41d3-8af7-c34e4a14c6d8",
+      "correctAnswer": "2 000 m"
+    },
+    {
+      "sourceId": "Y9L14-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "The distance from (−2, 1) to (k, 5) is 5 units. If k > −2, find k.",
+      "diagram": null,
+      "options": [
+        "−5",
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "solutionVideoId": "5728111b-1003-4876-a024-248a6ef7a9e2",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L14-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "The distance from (5, −3) to (k, 3) is 10 units. If k < 5, find k.",
+      "diagram": null,
+      "options": [
+        "13",
+        "−2",
+        "−4",
+        "−1",
+        "−3"
+      ],
+      "solutionVideoId": "3cb6e4ca-4eeb-405f-bdcd-10cb92eee559",
+      "correctAnswer": "−3"
+    },
+    {
+      "sourceId": "Y9L14-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "The distance from (1, 2) to (9, k) is 17 units. If k < 2, find k.",
+      "diagram": null,
+      "options": [
+        "17",
+        "−12",
+        "−14",
+        "−11",
+        "−13"
+      ],
+      "solutionVideoId": "dba069ab-ade8-46f0-90e0-60cf6958c50e",
+      "correctAnswer": "−13"
+    },
+    {
+      "sourceId": "Y9L14-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "The distance from (−3, −5) to (2, k) is 13 units. If k > −5, find k.",
+      "diagram": null,
+      "options": [
+        "−17",
+        "8",
+        "6",
+        "9",
+        "7"
+      ],
+      "solutionVideoId": "23405f03-b4a4-4c97-8aac-8ebce9b55046",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y9L14-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A is (−3, 2). Which point is exactly 5 units from A?",
+      "diagram": null,
+      "options": [
+        "(−1, 6)",
+        "(0, 5)",
+        "(1, 6)",
+        "(−3, 6)",
+        "(0, 6)"
+      ],
+      "solutionVideoId": "888089e6-0e73-4549-98f8-901247faa531",
+      "correctAnswer": "(0, 6)"
+    },
+    {
+      "sourceId": "Y9L14-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "The distance from (2, −1) to (k, 2) is 5 units. Which pair gives both possible values of k?",
+      "diagram": null,
+      "options": [
+        "−4 and 4",
+        "−1 and 5",
+        "−2 and 4",
+        "0 and 6",
+        "−2 and 6"
+      ],
+      "solutionVideoId": "2aec7431-2764-49fb-bb31-4018292a706c",
+      "correctAnswer": "−2 and 6"
+    },
+    {
+      "sourceId": "Y9L14-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "From P = (−3, 2), Q = (1, 8) and R = (−8, 6) are visible. Which point is closer to P, and what is its exact distance from P?",
+      "diagram": null,
+      "options": [
+        "Q, √52",
+        "R, √52",
+        "Q, √41",
+        "R, 9",
+        "R, √41"
+      ],
+      "solutionVideoId": "bc068679-c8ee-4e79-a674-90a7c6645537",
+      "correctAnswer": "R, √41"
+    },
+    {
+      "sourceId": "Y9L14-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A = (−4, 1), B = (2, 9) and C = (8, 1). Find the perimeter of triangle ABC.",
+      "diagram": null,
+      "options": [
+        "20 units",
+        "24 units",
+        "28 units",
+        "36 units",
+        "32 units"
+      ],
+      "solutionVideoId": "3ecce698-f66f-42b6-95aa-6ca25252951c",
+      "correctAnswer": "32 units"
+    },
+    {
+      "sourceId": "Y9L14-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "On a grid, one horizontal unit represents 3 km and one vertical unit represents 2 km. How far apart are (1, 1) and (5, 6), to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "6.40 km",
+        "12.81 km",
+        "14.00 km",
+        "22.00 km",
+        "15.62 km"
+      ],
+      "solutionVideoId": "520e23d7-4014-4f58-9d99-cf76c42a958e",
+      "correctAnswer": "15.62 km"
+    },
+    {
+      "sourceId": "Y9L14-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Segment AB has midpoint (1, 2). Endpoint A is (−2, −2). Find the distance from A to B.",
+      "diagram": null,
+      "options": [
+        "5 units",
+        "6 units",
+        "8 units",
+        "14 units",
+        "10 units"
+      ],
+      "solutionVideoId": "6c1c5b2d-86c6-4ba9-bcb4-8a25c80be1b8",
+      "correctAnswer": "10 units"
+    }
+  ]
+}
