@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 5,
+  "title": "Significant Figures and Accuracy in Calculations",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "35a7b745-0837-47ac-a9de-2ebe6822c2fb",
+  "questions": [
+    {
+      "sourceId": "Y9L05-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Round 784 to 1 significant figure.",
+      "diagram": null,
+      "options": [
+        "7",
+        "70",
+        "780",
+        "790",
+        "800"
+      ],
+      "solutionVideoId": "1eb94b74-f743-4768-a67e-5f2498271cfa",
+      "correctAnswer": "800"
+    },
+    {
+      "sourceId": "Y9L05-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Round 46.38 to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "46.4",
+        "47",
+        "46.3",
+        "45",
+        "46"
+      ],
+      "solutionVideoId": "00dbc719-aae7-41b9-a4a1-b6daffa5aa2b",
+      "correctAnswer": "46"
+    },
+    {
+      "sourceId": "Y9L05-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Round 0.006478 to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.0064",
+        "0.00648",
+        "0.064",
+        "0.007",
+        "0.0065"
+      ],
+      "solutionVideoId": "b36c65ce-e220-4c59-bb65-14d02a3cf8bc",
+      "correctAnswer": "0.0065"
+    },
+    {
+      "sourceId": "Y9L05-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "How many significant figures are shown in 0.003040?",
+      "diagram": null,
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "solutionVideoId": "7cb817fc-3853-403f-8343-2a499bafc3a5",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L05-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Round 4.995 to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "4.99",
+        "5.01",
+        "4.90",
+        "4.95",
+        "5.00"
+      ],
+      "solutionVideoId": "39cd9bf3-4f49-4c57-bfe1-f35cdbb2b315",
+      "correctAnswer": "5.00"
+    },
+    {
+      "sourceId": "Y9L05-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "How many significant figures are shown in 12.00?",
+      "diagram": null,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "solutionVideoId": "bf77debb-c924-47a2-afc8-c96c3d4c6f16",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L05-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Round 0.09486 to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.0948",
+        "0.0950",
+        "0.09486",
+        "0.0984",
+        "0.0949"
+      ],
+      "solutionVideoId": "afa89ce4-0d3e-4c8e-8956-c334f190078d",
+      "correctAnswer": "0.0949"
+    },
+    {
+      "sourceId": "Y9L05-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Round 15.073 to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "15.0",
+        "15.01",
+        "15.07",
+        "15.7",
+        "15.1"
+      ],
+      "solutionVideoId": "a3452d51-0be4-4190-9c86-1903580019f1",
+      "correctAnswer": "15.1"
+    },
+    {
+      "sourceId": "Y9L05-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which number shows exactly 3 significant figures?",
+      "diagram": null,
+      "options": [
+        "0.005",
+        "5.002",
+        "0.050",
+        "5.000",
+        "0.0500"
+      ],
+      "solutionVideoId": "87738e41-98e7-4069-ae81-b126cc3d82e5",
+      "correctAnswer": "0.0500"
+    },
+    {
+      "sourceId": "Y9L05-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Round 0.001265 to 1 significant figure.",
+      "diagram": null,
+      "options": [
+        "0.0013",
+        "0.002",
+        "0.01",
+        "0.0001",
+        "0.001"
+      ],
+      "solutionVideoId": "035a4383-3e19-4347-b944-f841f0967607",
+      "correctAnswer": "0.001"
+    },
+    {
+      "sourceId": "Y9L05-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Calculate 7.38 × 2.41. Give your answer to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "17.7",
+        "17.78",
+        "18.0",
+        "17.79",
+        "17.8"
+      ],
+      "solutionVideoId": "4cba9139-184c-4f91-954b-e99630396cf0",
+      "correctAnswer": "17.8"
+    },
+    {
+      "sourceId": "Y9L05-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Calculate 87.6 ÷ 4.12. Give your answer to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "21.2",
+        "21.26",
+        "21.4",
+        "21.5",
+        "21.3"
+      ],
+      "solutionVideoId": "58ad9272-44e1-460d-8d92-c5139479309a",
+      "correctAnswer": "21.3"
+    },
+    {
+      "sourceId": "Y9L05-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Calculate 0.00812 × 3.75. Give your answer to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.031",
+        "0.0304",
+        "0.0305",
+        "0.31",
+        "0.030"
+      ],
+      "solutionVideoId": "2eda3650-76cc-4ed2-9091-c7088e34e28b",
+      "correctAnswer": "0.030"
+    },
+    {
+      "sourceId": "Y9L05-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A parcel has mass 0.7846 kg. Round its mass to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "0.79 kg",
+        "0.784 kg",
+        "0.785 kg",
+        "0.80 kg",
+        "0.78 kg"
+      ],
+      "solutionVideoId": "89f67251-b205-477d-b472-c9ec35cec074",
+      "correctAnswer": "0.78 kg"
+    },
+    {
+      "sourceId": "Y9L05-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A length is reported as 8.6 cm to the nearest 0.1 cm. What is the smallest possible true length?",
+      "diagram": null,
+      "options": [
+        "8.50 cm",
+        "8.59 cm",
+        "8.60 cm",
+        "8.65 cm",
+        "8.55 cm"
+      ],
+      "solutionVideoId": "fccb2cb3-28a2-4cde-9518-c78316285247",
+      "correctAnswer": "8.55 cm"
+    },
+    {
+      "sourceId": "Y9L05-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A time is reported as 34 s to the nearest second. Which interval contains every possible true time t?",
+      "diagram": null,
+      "options": [
+        "33 ≤ t < 34",
+        "34 ≤ t < 35",
+        "33.5 < t ≤ 34.5",
+        "33 ≤ t < 35",
+        "33.5 ≤ t < 34.5"
+      ],
+      "solutionVideoId": "b20c4eed-7f66-4257-99c8-84103bda2703",
+      "correctAnswer": "33.5 ≤ t < 34.5"
+    },
+    {
+      "sourceId": "Y9L05-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Two measured lengths are 12.4 cm and 3.27 cm. Add them and report the result to the least precise decimal place of the measurements.",
+      "diagram": null,
+      "options": [
+        "15.6 cm",
+        "15.67 cm",
+        "15.70 cm",
+        "16 cm",
+        "15.7 cm"
+      ],
+      "solutionVideoId": "a87c2d2f-bd28-4010-bb03-1fb5f3ea00f0",
+      "correctAnswer": "15.7 cm"
+    },
+    {
+      "sourceId": "Y9L05-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A rectangle measures 6.2 m by 3.45 m. Calculate its area and give it to the same number of significant figures as the less precise measurement.",
+      "diagram": null,
+      "options": [
+        "21.4 m²",
+        "21.39 m²",
+        "22 m²",
+        "20 m²",
+        "21 m²"
+      ],
+      "solutionVideoId": "ed8b2b3b-a0c5-40a7-9c7b-718a3cca24c5",
+      "correctAnswer": "21 m²"
+    },
+    {
+      "sourceId": "Y9L05-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A distance is estimated as 93 m. The reference value is 100 m. Find the absolute percentage error, using the reference value as the denominator.",
+      "diagram": null,
+      "options": [
+        "0.07%",
+        "6%",
+        "7.53%",
+        "93%",
+        "7%"
+      ],
+      "solutionVideoId": "ccf9a6b4-8e91-470a-861b-bf99e9d964e1",
+      "correctAnswer": "7%"
+    },
+    {
+      "sourceId": "Y9L05-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Which reported value states 8 000 to exactly 3 significant figures?",
+      "diagram": null,
+      "options": [
+        "8 × 10³",
+        "8.0 × 10³",
+        "8.000 × 10³",
+        "8.00 × 10²",
+        "8.00 × 10³"
+      ],
+      "solutionVideoId": "8cca49d3-87cb-4162-b637-fc2b3f662bc6",
+      "correctAnswer": "8.00 × 10³"
+    },
+    {
+      "sourceId": "Y9L05-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Calculate (8.46 ÷ 3.17) × 4.83. Round only the final answer to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "12.8",
+        "13.0",
+        "12.89",
+        "12.79",
+        "12.9"
+      ],
+      "solutionVideoId": "7eefdc37-60f9-4fb0-9f4e-9a848ecb9b9e",
+      "correctAnswer": "12.9"
+    },
+    {
+      "sourceId": "Y9L05-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A rectangle has sides recorded as 5.2 m and 3.8 m, both to the nearest 0.1 m. What is the minimum possible area?",
+      "diagram": null,
+      "options": [
+        "19.25 m²",
+        "19.76 m²",
+        "20.21 m²",
+        "19.57 m²",
+        "19.3125 m²"
+      ],
+      "solutionVideoId": "64ddc63c-8d6a-4182-9623-20b60562d3e5",
+      "correctAnswer": "19.3125 m²"
+    },
+    {
+      "sourceId": "Y9L05-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A journey distance is 120 km to the nearest 10 km. The time is 2.0 h to the nearest 0.1 h. What upper boundary does this give for average speed? Give it to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "61.0 km/h",
+        "60.0 km/h",
+        "62.5 km/h",
+        "56.1 km/h",
+        "64.1 km/h"
+      ],
+      "solutionVideoId": "4bae12c3-b02d-4d3c-ae84-82642cd93dd0",
+      "correctAnswer": "64.1 km/h"
+    },
+    {
+      "sourceId": "Y9L05-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A measurement is 0.0486 m, and the reference value is 0.0500 m. Give the absolute percentage error to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.28%",
+        "0.028%",
+        "2.9%",
+        "28%",
+        "2.8%"
+      ],
+      "solutionVideoId": "d8e03f6c-2257-47b7-832a-71c6c7fe4c2d",
+      "correctAnswer": "2.8%"
+    },
+    {
+      "sourceId": "Y9L05-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A calculator gives 9.9947. Round it directly to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "9.98",
+        "9.995",
+        "10.0",
+        "9.90",
+        "9.99"
+      ],
+      "solutionVideoId": "28b73396-8a45-4991-bab9-c37f84a3bb8c",
+      "correctAnswer": "9.99"
+    },
+    {
+      "sourceId": "Y9L05-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A mass is measured as 0.004780 kg. Convert it to grams and report it with the same number of significant figures.",
+      "diagram": null,
+      "options": [
+        "4.78 g",
+        "0.004780 g",
+        "47.80 g",
+        "4.8 g",
+        "4.780 g"
+      ],
+      "solutionVideoId": "45e73d54-0f05-4ccd-b856-75f4491bcdc0",
+      "correctAnswer": "4.780 g"
+    },
+    {
+      "sourceId": "Y9L05-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A container held 8.4 L before use and 5.7 L afterwards. Both readings were rounded to the nearest 0.1 L. What upper boundary does this give for the amount used?",
+      "diagram": null,
+      "options": [
+        "2.60 L",
+        "2.65 L",
+        "2.70 L",
+        "2.75 L",
+        "2.80 L"
+      ],
+      "solutionVideoId": "0c38bac4-5e4e-4bfe-82d7-c80d8f306a3b",
+      "correctAnswer": "2.80 L"
+    },
+    {
+      "sourceId": "Y9L05-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "An exact count of 24 bottles each holds a measured 0.735 L. Give the calculated total to the same number of significant figures as the measurement.",
+      "diagram": null,
+      "options": [
+        "18 L",
+        "17.64 L",
+        "17.7 L",
+        "17.0 L",
+        "17.6 L"
+      ],
+      "solutionVideoId": "da90af48-64d9-4458-abd1-77164a57fa43",
+      "correctAnswer": "17.6 L"
+    },
+    {
+      "sourceId": "Y9L05-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A square has a side length recorded as 4.0 cm to the nearest 0.1 cm. What upper boundary does this give for its area?",
+      "diagram": null,
+      "options": [
+        "15.6025 cm²",
+        "16.0000 cm²",
+        "16.2000 cm²",
+        "16.8100 cm²",
+        "16.4025 cm²"
+      ],
+      "solutionVideoId": "5671dfac-a800-47ea-875b-a4862091d832",
+      "correctAnswer": "16.4025 cm²"
+    },
+    {
+      "sourceId": "Y9L05-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Calculate 3.456 × 2.764. If each factor is first rounded to 2 significant figures, what is the absolute difference between the two products? Give the difference to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.0200",
+        "0.224",
+        "0.244",
+        "0.340",
+        "0.248"
+      ],
+      "solutionVideoId": "3bb979ba-ae6b-4bf6-98ca-24f0df20d176",
+      "correctAnswer": "0.248"
+    }
+  ]
+}
