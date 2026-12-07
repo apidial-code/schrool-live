@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 15,
+  "title": "Straight Line Intercepts and Horizontal and Vertical Lines",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "d1ee214e-8e76-4fec-8690-435d56df9fe3",
+  "questions": [
+    {
+      "sourceId": "Y9L15-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Find the y-intercept of y = 2x + 3. Give the point as an ordered pair.",
+      "diagram": null,
+      "options": [
+        "(3, 0)",
+        "(0, 2)",
+        "(2, 3)",
+        "(0, −3)",
+        "(0, 3)"
+      ],
+      "solutionVideoId": "83e65bbe-3f5a-4d6c-a27a-4dbd1ff3b093",
+      "correctAnswer": "(0, 3)"
+    },
+    {
+      "sourceId": "Y9L15-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Find the x-intercept of y = x − 5. Give the point as an ordered pair.",
+      "diagram": null,
+      "options": [
+        "(0, −5)",
+        "(−5, 0)",
+        "(0, 5)",
+        "(5, 5)",
+        "(5, 0)"
+      ],
+      "solutionVideoId": "a60aaf31-2582-4d3a-badc-7aa49067d4b9",
+      "correctAnswer": "(5, 0)"
+    },
+    {
+      "sourceId": "Y9L15-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Find the y-intercept of y = −3x − 4. Give the point as an ordered pair.",
+      "diagram": null,
+      "options": [
+        "(0, 4)",
+        "(−4, 0)",
+        "(0, −3)",
+        "(−3, −4)",
+        "(0, −4)"
+      ],
+      "solutionVideoId": "18e2ffba-a0c9-4649-8fbc-4ea978aebb45",
+      "correctAnswer": "(0, −4)"
+    },
+    {
+      "sourceId": "Y9L15-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Find the x-intercept of y = −2x + 8. Give the point as an ordered pair.",
+      "diagram": null,
+      "options": [
+        "(0, 8)",
+        "(−4, 0)",
+        "(8, 0)",
+        "(0, 4)",
+        "(4, 0)"
+      ],
+      "solutionVideoId": "8f4cb61d-e318-487f-9498-74e451b52019",
+      "correctAnswer": "(4, 0)"
+    },
+    {
+      "sourceId": "Y9L15-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Write the equation of the horizontal line through (−2, 5).",
+      "diagram": null,
+      "options": [
+        "x = −2",
+        "x = 5",
+        "y = −2",
+        "y = −5",
+        "y = 5"
+      ],
+      "solutionVideoId": "294794ab-b6b2-454a-8c14-b1c8d8e63b5c",
+      "correctAnswer": "y = 5"
+    },
+    {
+      "sourceId": "Y9L15-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Write the equation of the vertical line through (4, −3).",
+      "diagram": null,
+      "options": [
+        "y = 4",
+        "y = −3",
+        "x = −3",
+        "x = −4",
+        "x = 4"
+      ],
+      "solutionVideoId": "581981ff-1a31-46f5-923a-383500c72615",
+      "correctAnswer": "x = 4"
+    },
+    {
+      "sourceId": "Y9L15-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Which description matches y = −6?",
+      "diagram": null,
+      "options": [
+        "Horizontal, 6 units above the x-axis",
+        "Vertical, 6 units left of the y-axis",
+        "Vertical, 6 units right of the y-axis",
+        "Sloping through the origin",
+        "Horizontal, 6 units below the x-axis"
+      ],
+      "solutionVideoId": "491866a9-0984-4de6-a960-30a57ecb1761",
+      "correctAnswer": "Horizontal, 6 units below the x-axis"
+    },
+    {
+      "sourceId": "Y9L15-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Which description matches x = −2?",
+      "diagram": null,
+      "options": [
+        "Horizontal, 2 units below the x-axis",
+        "Horizontal, 2 units above the x-axis",
+        "Vertical, 2 units right of the y-axis",
+        "Sloping through the origin",
+        "Vertical, 2 units left of the y-axis"
+      ],
+      "solutionVideoId": "9f207e63-fc71-4fcb-92c8-f6b27039b1b3",
+      "correctAnswer": "Vertical, 2 units left of the y-axis"
+    },
+    {
+      "sourceId": "Y9L15-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which equation represents the x-axis?",
+      "diagram": null,
+      "options": [
+        "x = 0",
+        "x = 1",
+        "y = 1",
+        "x = y",
+        "y = 0"
+      ],
+      "solutionVideoId": "22df5d15-e25d-40ee-a786-3c84083909f6",
+      "correctAnswer": "y = 0"
+    },
+    {
+      "sourceId": "Y9L15-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Which equation represents the y-axis?",
+      "diagram": null,
+      "options": [
+        "y = 0",
+        "y = 1",
+        "x = 1",
+        "x + y = 0",
+        "x = 0"
+      ],
+      "solutionVideoId": "60b433d8-0754-4308-bf13-dccaef164d25",
+      "correctAnswer": "x = 0"
+    },
+    {
+      "sourceId": "Y9L15-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Find both intercepts of 2x + 3y = 12.",
+      "diagram": null,
+      "options": [
+        "x-intercept (4, 0); y-intercept (0, 6)",
+        "x-intercept (−6, 0); y-intercept (0, 4)",
+        "x-intercept (6, 0); y-intercept (0, −4)",
+        "x-intercept (12, 0); y-intercept (0, 12)",
+        "x-intercept (6, 0); y-intercept (0, 4)"
+      ],
+      "solutionVideoId": "74f8bc8f-de4b-4e75-bf32-a9f0cf4305a5",
+      "correctAnswer": "x-intercept (6, 0); y-intercept (0, 4)"
+    },
+    {
+      "sourceId": "Y9L15-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Find both intercepts of 3x − 2y = 12.",
+      "diagram": null,
+      "options": [
+        "x-intercept (−4, 0); y-intercept (0, −6)",
+        "x-intercept (4, 0); y-intercept (0, 6)",
+        "x-intercept (6, 0); y-intercept (0, −4)",
+        "x-intercept (12, 0); y-intercept (0, −2)",
+        "x-intercept (4, 0); y-intercept (0, −6)"
+      ],
+      "solutionVideoId": "8eb69c70-4099-45c6-a324-9764c4083cdb",
+      "correctAnswer": "x-intercept (4, 0); y-intercept (0, −6)"
+    },
+    {
+      "sourceId": "Y9L15-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Find both intercepts of y = 0.5x − 3.",
+      "diagram": null,
+      "options": [
+        "x-intercept (−6, 0); y-intercept (0, −3)",
+        "x-intercept (3, 0); y-intercept (0, −3)",
+        "x-intercept (6, 0); y-intercept (0, 3)",
+        "x-intercept (0, 6); y-intercept (−3, 0)",
+        "x-intercept (6, 0); y-intercept (0, −3)"
+      ],
+      "solutionVideoId": "9aacaa75-026a-4082-8037-886030981577",
+      "correctAnswer": "x-intercept (6, 0); y-intercept (0, −3)"
+    },
+    {
+      "sourceId": "Y9L15-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Find both intercepts of 4x + 5y = 10.",
+      "diagram": null,
+      "options": [
+        "x-intercept (2, 0); y-intercept (0, 2.5)",
+        "x-intercept (4, 0); y-intercept (0, 5)",
+        "x-intercept (−2.5, 0); y-intercept (0, 2)",
+        "x-intercept (2.5, 0); y-intercept (0, −2)",
+        "x-intercept (2.5, 0); y-intercept (0, 2)"
+      ],
+      "solutionVideoId": "522ddac9-51f2-41c2-90f3-6e6c561f82dc",
+      "correctAnswer": "x-intercept (2.5, 0); y-intercept (0, 2)"
+    },
+    {
+      "sourceId": "Y9L15-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "At which point does y = 3x meet both coordinate axes?",
+      "diagram": null,
+      "options": [
+        "(3, 0)",
+        "(0, 3)",
+        "(1, 3)",
+        "(−3, 0)",
+        "(0, 0)"
+      ],
+      "solutionVideoId": "d8b0e963-41bc-4197-9e6f-a3ac7447f304",
+      "correctAnswer": "(0, 0)"
+    },
+    {
+      "sourceId": "Y9L15-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "What is the y-intercept of the vertical line x = −3?",
+      "diagram": null,
+      "options": [
+        "(0, −3)",
+        "(−3, 0)",
+        "(0, 3)",
+        "(0, 0)",
+        "There is no y-intercept"
+      ],
+      "solutionVideoId": "d589ff55-4bcb-4b0e-b3f4-043726334c7e",
+      "correctAnswer": "There is no y-intercept"
+    },
+    {
+      "sourceId": "Y9L15-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "What is the x-intercept of the horizontal line y = 4?",
+      "diagram": null,
+      "options": [
+        "(4, 0)",
+        "(0, 4)",
+        "(−4, 0)",
+        "(0, 0)",
+        "There is no x-intercept"
+      ],
+      "solutionVideoId": "0129fafb-313a-448f-8f0f-edec1b980b6a",
+      "correctAnswer": "There is no x-intercept"
+    },
+    {
+      "sourceId": "Y9L15-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A horizontal line passes through (3, −2). Which point also lies on this line?",
+      "diagram": null,
+      "options": [
+        "(−2, −5)",
+        "(−5, 2)",
+        "(0, −5)",
+        "(−2, 0)",
+        "(−5, −2)"
+      ],
+      "solutionVideoId": "5ed376a4-ec28-48b8-b41a-967cf4566564",
+      "correctAnswer": "(−5, −2)"
+    },
+    {
+      "sourceId": "Y9L15-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Simplify 3x = 12 and identify its graph.",
+      "diagram": null,
+      "options": [
+        "x = −4, vertical",
+        "y = 4, horizontal",
+        "x = 12, vertical",
+        "y = 12, horizontal",
+        "x = 4, vertical"
+      ],
+      "solutionVideoId": "2213ca9b-c504-43a1-a4af-d698be2077a6",
+      "correctAnswer": "x = 4, vertical"
+    },
+    {
+      "sourceId": "Y9L15-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Simplify 2y + 6 = 0 and identify its graph.",
+      "diagram": null,
+      "options": [
+        "x = −3, vertical",
+        "y = 3, horizontal",
+        "y = −6, horizontal",
+        "x = 3, vertical",
+        "y = −3, horizontal"
+      ],
+      "solutionVideoId": "3b5707fe-b5e8-4023-b37a-3eac6a7e5690",
+      "correctAnswer": "y = −3, horizontal"
+    },
+    {
+      "sourceId": "Y9L15-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Which equation has x-intercept (−4, 0) and y-intercept (0, 6)?",
+      "diagram": null,
+      "options": [
+        "3x + 2y = 12",
+        "3x − 2y = 12",
+        "2x − 3y = −12",
+        "3x + 2y = −12",
+        "3x − 2y = −12"
+      ],
+      "solutionVideoId": "6ac697a7-2580-4a69-8887-5be4b96e4114",
+      "correctAnswer": "3x − 2y = −12"
+    },
+    {
+      "sourceId": "Y9L15-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Which equation has x-intercept (−6, 0) and y-intercept (0, −4)?",
+      "diagram": null,
+      "options": [
+        "2x + 3y = 12",
+        "2x − 3y = −12",
+        "3x + 2y = −12",
+        "2x + 3y = −6",
+        "2x + 3y = −12"
+      ],
+      "solutionVideoId": "464e35b8-c132-49fc-9ab9-11d1bc24d4d6",
+      "correctAnswer": "2x + 3y = −12"
+    },
+    {
+      "sourceId": "Y9L15-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "The line kx + 2y = 12 has x-intercept (3, 0). Find k.",
+      "diagram": null,
+      "options": [
+        "3",
+        "6",
+        "−4",
+        "2",
+        "4"
+      ],
+      "solutionVideoId": "9978d372-12d7-4650-89ba-8ea870811b49",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L15-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "The line 3x + ky = 18 has y-intercept (0, −6). Find k.",
+      "diagram": null,
+      "options": [
+        "3",
+        "6",
+        "−6",
+        "−2",
+        "−3"
+      ],
+      "solutionVideoId": "94788e4e-6672-4ed5-b33d-edfaf6d0b2b5",
+      "correctAnswer": "−3"
+    },
+    {
+      "sourceId": "Y9L15-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A horizontal line passes through (−3, 7). A vertical line passes through (5, −4). Find their intersection.",
+      "diagram": null,
+      "options": [
+        "(7, 5)",
+        "(−3, −4)",
+        "(5, −4)",
+        "(−3, 7)",
+        "(5, 7)"
+      ],
+      "solutionVideoId": "68bc325a-3690-4f01-900d-f8feacf05ad9",
+      "correctAnswer": "(5, 7)"
+    },
+    {
+      "sourceId": "Y9L15-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "The lines x = −4, x = 6, y = −2 and y = 3 enclose a rectangle. Find its area in square units.",
+      "diagram": null,
+      "options": [
+        "10",
+        "25",
+        "30",
+        "60",
+        "50"
+      ],
+      "solutionVideoId": "e0fe9308-c0a3-4104-a0fc-c5eccf7b24ca",
+      "correctAnswer": "50"
+    },
+    {
+      "sourceId": "Y9L15-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Find the intersection of y = −2x + 8 and the horizontal line y = 2.",
+      "diagram": null,
+      "options": [
+        "(2, 3)",
+        "(4, 2)",
+        "(3, 0)",
+        "(−3, 2)",
+        "(3, 2)"
+      ],
+      "solutionVideoId": "df895f3c-407d-4728-ac5a-b9ed0424030c",
+      "correctAnswer": "(3, 2)"
+    },
+    {
+      "sourceId": "Y9L15-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Find the intersection of the vertical line x = −3 and the line 2x + y = 5.",
+      "diagram": null,
+      "options": [
+        "(3, 11)",
+        "(−3, −1)",
+        "(11, −3)",
+        "(−3, 5)",
+        "(−3, 11)"
+      ],
+      "solutionVideoId": "92cad0b7-26f4-4466-8489-dd361fbf6bcc",
+      "correctAnswer": "(−3, 11)"
+    },
+    {
+      "sourceId": "Y9L15-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "The line 3x + 2y = 12 and the coordinate axes enclose a triangle. Find its area in square units.",
+      "diagram": null,
+      "options": [
+        "24",
+        "10",
+        "6",
+        "18",
+        "12"
+      ],
+      "solutionVideoId": "c2835128-cbee-49b3-8327-9f31dd071ae9",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y9L15-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "The line ax + by = 24 has x-intercept (6, 0) and y-intercept (0, −8). Find a and b.",
+      "diagram": null,
+      "options": [
+        "a = 4, b = 3",
+        "a = −4, b = −3",
+        "a = 6, b = −8",
+        "a = 3, b = −4",
+        "a = 4, b = −3"
+      ],
+      "solutionVideoId": "977e9ea4-2935-49b8-bef2-9fbd6bdfeeee",
+      "correctAnswer": "a = 4, b = −3"
+    }
+  ]
+}
