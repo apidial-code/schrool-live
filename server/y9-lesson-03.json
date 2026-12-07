@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 3,
+  "title": "Scientific Notation for Very Large and Very Small Numbers",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "ea721e2b-a1fe-485e-a222-3f9c2738d8c7",
+  "questions": [
+    {
+      "sourceId": "Y9L03-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Write 6,000,000 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10⁵",
+        "6 × 10⁷",
+        "6 × 10⁻⁶",
+        "6 × 10⁴",
+        "6 × 10⁶"
+      ],
+      "solutionVideoId": "f70c4fc1-973b-4951-a64b-e3cd0c97e770",
+      "correctAnswer": "6 × 10⁶"
+    },
+    {
+      "sourceId": "Y9L03-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Write 48,000 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "4.8 × 10³",
+        "4.8 × 10⁵",
+        "4.8 × 10⁻⁴",
+        "4.8 × 10²",
+        "4.8 × 10⁴"
+      ],
+      "solutionVideoId": "72353efb-203c-4c52-9e86-c27c10af7ae9",
+      "correctAnswer": "4.8 × 10⁴"
+    },
+    {
+      "sourceId": "Y9L03-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Write 0.0007 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "7 × 10⁻³",
+        "7 × 10⁻⁵",
+        "7 × 10⁴",
+        "7 × 10⁻²",
+        "7 × 10⁻⁴"
+      ],
+      "solutionVideoId": "218b47e7-4323-48e1-9e2e-9b7cffa2bfb0",
+      "correctAnswer": "7 × 10⁻⁴"
+    },
+    {
+      "sourceId": "Y9L03-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Write 0.032 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3.2 × 10²",
+        "3.2 × 10⁻¹",
+        "3.2 × 10⁻³",
+        "3.2 × 10⁻⁴",
+        "3.2 × 10⁻²"
+      ],
+      "solutionVideoId": "746c7029-bc5e-48ce-a73c-8d53fe27dfb7",
+      "correctAnswer": "3.2 × 10⁻²"
+    },
+    {
+      "sourceId": "Y9L03-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Write 2.5 × 10⁵ in ordinary decimal form.",
+      "diagram": null,
+      "options": [
+        "25,000",
+        "2,500",
+        "2,500,000",
+        "0.000025",
+        "250,000"
+      ],
+      "solutionVideoId": "057e1227-9d79-4def-9542-1782cc677191",
+      "correctAnswer": "250,000"
+    },
+    {
+      "sourceId": "Y9L03-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Write 4.6 × 10⁻³ in ordinary decimal form.",
+      "diagram": null,
+      "options": [
+        "0.046",
+        "0.00046",
+        "0.46",
+        "4,600",
+        "0.0046"
+      ],
+      "solutionVideoId": "bde052b2-6ab4-4f4a-8f47-752f89f46ec9",
+      "correctAnswer": "0.0046"
+    },
+    {
+      "sourceId": "Y9L03-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "What exponent makes 9.1 × 10ⁿ equal to 910,000?",
+      "diagram": null,
+      "options": [
+        "3",
+        "4",
+        "6",
+        "−5",
+        "5"
+      ],
+      "solutionVideoId": "445d9c0a-34d0-4a5d-ae9b-054f72d30d95",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L03-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "What exponent makes 5.2 × 10ⁿ equal to 0.000052?",
+      "diagram": null,
+      "options": [
+        "−4",
+        "−6",
+        "5",
+        "−3",
+        "−5"
+      ],
+      "solutionVideoId": "4258c4b4-af37-4fec-afc3-4debd4058683",
+      "correctAnswer": "−5"
+    },
+    {
+      "sourceId": "Y9L03-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Write 801,000 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "8.01 × 10⁴",
+        "8.1 × 10⁵",
+        "8.01 × 10⁶",
+        "8.01 × 10⁻⁵",
+        "8.01 × 10⁵"
+      ],
+      "solutionVideoId": "91cfa33d-2d92-4d2b-be67-52e2c1aff58b",
+      "correctAnswer": "8.01 × 10⁵"
+    },
+    {
+      "sourceId": "Y9L03-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Write 0.00000904 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "9.04 × 10⁻⁵",
+        "9.4 × 10⁻⁶",
+        "9.04 × 10⁶",
+        "9.04 × 10⁻⁷",
+        "9.04 × 10⁻⁶"
+      ],
+      "solutionVideoId": "1598c451-650e-4734-902b-115ef0b43a13",
+      "correctAnswer": "9.04 × 10⁻⁶"
+    },
+    {
+      "sourceId": "Y9L03-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Rewrite 72 × 10⁵ in standard scientific notation.",
+      "diagram": null,
+      "options": [
+        "7.2 × 10⁴",
+        "7.2 × 10⁵",
+        "7.2 × 10⁷",
+        "7.2 × 10⁻⁶",
+        "7.2 × 10⁶"
+      ],
+      "solutionVideoId": "742fbb94-aa58-4069-9b4c-6c406a18227b",
+      "correctAnswer": "7.2 × 10⁶"
+    },
+    {
+      "sourceId": "Y9L03-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Rewrite 0.038 × 10⁻⁴ in standard scientific notation.",
+      "diagram": null,
+      "options": [
+        "3.8 × 10⁻²",
+        "3.8 × 10⁻⁴",
+        "3.8 × 10⁻⁵",
+        "3.8 × 10⁻⁷",
+        "3.8 × 10⁻⁶"
+      ],
+      "solutionVideoId": "fd62bce6-0bbc-4ca5-9f6c-d4a86933d54c",
+      "correctAnswer": "3.8 × 10⁻⁶"
+    },
+    {
+      "sourceId": "Y9L03-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Which of these numbers is greatest?",
+      "diagram": null,
+      "options": [
+        "9.9 × 10⁻⁵",
+        "8.8 × 10⁻⁴",
+        "2 × 10⁻⁴",
+        "1 × 10⁻⁵",
+        "1.1 × 10⁻³"
+      ],
+      "solutionVideoId": "6532c88c-3929-48c9-bce8-4bd869ba0535",
+      "correctAnswer": "1.1 × 10⁻³"
+    },
+    {
+      "sourceId": "Y9L03-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Which of these numbers is smallest?",
+      "diagram": null,
+      "options": [
+        "2 × 10⁵",
+        "9.9 × 10⁴",
+        "3.1 × 10⁴",
+        "8.4 × 10³",
+        "7.2 × 10³"
+      ],
+      "solutionVideoId": "cc75b159-dab3-4160-bdd8-8aead48e9963",
+      "correctAnswer": "7.2 × 10³"
+    },
+    {
+      "sourceId": "Y9L03-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Calculate (2 × 10⁶) × (3 × 10⁴). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10²⁴",
+        "5 × 10¹⁰",
+        "6 × 10²",
+        "6 × 10⁹",
+        "6 × 10¹⁰"
+      ],
+      "solutionVideoId": "33110665-0626-4b58-b518-0cf64b7e5a65",
+      "correctAnswer": "6 × 10¹⁰"
+    },
+    {
+      "sourceId": "Y9L03-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Calculate (8 × 10⁻⁶) ÷ (2 × 10⁻²). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "4 × 10⁻⁸",
+        "4 × 10⁴",
+        "4 × 10⁻³",
+        "1.6 × 10⁻⁴",
+        "4 × 10⁻⁴"
+      ],
+      "solutionVideoId": "0609de35-ab84-42ba-b4a0-1197fb4a53d5",
+      "correctAnswer": "4 × 10⁻⁴"
+    },
+    {
+      "sourceId": "Y9L03-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Calculate (4.2 × 10⁷) + (1.3 × 10⁷). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "5.5 × 10¹⁴",
+        "2.9 × 10⁷",
+        "5.5 × 10⁶",
+        "5.5 × 10⁸",
+        "5.5 × 10⁷"
+      ],
+      "solutionVideoId": "a28bf7a3-fb17-418b-a137-5e5f80e19bf4",
+      "correctAnswer": "5.5 × 10⁷"
+    },
+    {
+      "sourceId": "Y9L03-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Calculate (9.6 × 10⁻⁵) − (2.1 × 10⁻⁵). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "7.5 × 10⁻¹⁰",
+        "1.17 × 10⁻⁴",
+        "7.5 × 10⁻⁴",
+        "7.5 × 10⁻⁶",
+        "7.5 × 10⁻⁵"
+      ],
+      "solutionVideoId": "e7dd64c7-92dd-44c6-a395-5fa4919063ef",
+      "correctAnswer": "7.5 × 10⁻⁵"
+    },
+    {
+      "sourceId": "Y9L03-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A grain has a mass of 0.000045 kg. Which expression gives that mass in scientific notation?",
+      "diagram": null,
+      "options": [
+        "4.5 × 10⁻⁴",
+        "4.5 × 10⁻⁶",
+        "4.5 × 10⁵",
+        "4.05 × 10⁻⁵",
+        "4.5 × 10⁻⁵"
+      ],
+      "solutionVideoId": "9f0e30b2-3ecb-4ed6-9e6f-9ca5f813fd2a",
+      "correctAnswer": "4.5 × 10⁻⁵"
+    },
+    {
+      "sourceId": "Y9L03-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "An image file contains 3.04 × 10⁸ bytes. How many bytes are there in ordinary decimal form?",
+      "diagram": null,
+      "options": [
+        "30,400,000",
+        "340,000,000",
+        "3,040,000,000",
+        "304,000",
+        "304,000,000"
+      ],
+      "solutionVideoId": "4566fd83-9fed-4054-aa8c-d75e1a46b584",
+      "correctAnswer": "304,000,000"
+    },
+    {
+      "sourceId": "Y9L03-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Calculate (4.8 × 10⁻⁵) × (7.5 × 10⁸). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3.6 × 10³",
+        "3.6 × 10⁵",
+        "3.6 × 10⁻⁴",
+        "3.6 × 10¹⁴",
+        "3.6 × 10⁴"
+      ],
+      "solutionVideoId": "60bf6d4d-f336-46f5-9354-a0355511ae0b",
+      "correctAnswer": "3.6 × 10⁴"
+    },
+    {
+      "sourceId": "Y9L03-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Calculate (1.8 × 10⁻⁷) ÷ (6 × 10⁴). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3 × 10⁻¹⁰",
+        "3 × 10⁻¹¹",
+        "3 × 10⁻⁴",
+        "3 × 10¹²",
+        "3 × 10⁻¹²"
+      ],
+      "solutionVideoId": "1c540346-9f18-40ac-bc7e-87e9e531cda3",
+      "correctAnswer": "3 × 10⁻¹²"
+    },
+    {
+      "sourceId": "Y9L03-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Calculate (6.3 × 10⁸) + (8.5 × 10⁷). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "1.48 × 10⁹",
+        "6.385 × 10⁸",
+        "7.15 × 10⁷",
+        "7.15 × 10⁹",
+        "7.15 × 10⁸"
+      ],
+      "solutionVideoId": "b57bfa69-ab6d-460b-b94a-b272545d15f9",
+      "correctAnswer": "7.15 × 10⁸"
+    },
+    {
+      "sourceId": "Y9L03-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Calculate (2.04 × 10⁻⁶) − (7.8 × 10⁻⁷). Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "1.962 × 10⁻⁶",
+        "1.26 × 10⁻⁷",
+        "1.26 × 10⁻⁵",
+        "2.82 × 10⁻⁶",
+        "1.26 × 10⁻⁶"
+      ],
+      "solutionVideoId": "d8ae698f-284d-4d80-9ea3-c8f0bdf1d982",
+      "correctAnswer": "1.26 × 10⁻⁶"
+    },
+    {
+      "sourceId": "Y9L03-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Calculate (3 × 10⁻⁴)². Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10⁻⁸",
+        "9 × 10⁻⁴",
+        "9 × 10⁻¹⁶",
+        "9 × 10⁸",
+        "9 × 10⁻⁸"
+      ],
+      "solutionVideoId": "3e4269cf-75cd-4c62-9b49-19ddcf8f6cd4",
+      "correctAnswer": "9 × 10⁻⁸"
+    },
+    {
+      "sourceId": "Y9L03-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A sensor samples 2.4 × 10⁵ times per second for 3.5 × 10³ seconds. How many samples does it collect, in scientific notation?",
+      "diagram": null,
+      "options": [
+        "8.4 × 10¹⁵",
+        "8.4 × 10²",
+        "5.9 × 10⁸",
+        "8.4 × 10⁹",
+        "8.4 × 10⁸"
+      ],
+      "solutionVideoId": "6afe4e09-a8f6-40c5-989d-7988764cb73e",
+      "correctAnswer": "8.4 × 10⁸"
+    },
+    {
+      "sourceId": "Y9L03-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "One particle has a mass of 2.5 × 10⁻¹⁷ g. How many such particles have a total mass of 1.5 × 10⁻⁹ g? Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10⁸",
+        "6 × 10⁹",
+        "6 × 10⁻⁸",
+        "6 × 10⁻²⁷",
+        "6 × 10⁷"
+      ],
+      "solutionVideoId": "1370ead7-d2c7-482e-b51d-1781831327ce",
+      "correctAnswer": "6 × 10⁷"
+    },
+    {
+      "sourceId": "Y9L03-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Convert 3.2 × 10⁻⁵ metres to micrometres (μm), given that 1 μm = 10⁻⁶ metres. Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3.2 × 10⁻¹",
+        "3.2 × 10⁻¹¹",
+        "3.2 × 10⁰",
+        "3.2 × 10²",
+        "3.2 × 10¹"
+      ],
+      "solutionVideoId": "484cd210-e329-4bec-9dfc-40475e03be80",
+      "correctAnswer": "3.2 × 10¹"
+    },
+    {
+      "sourceId": "Y9L03-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A number is 9.96 × 10⁷. What is this number rounded to two significant figures, in scientific notation?",
+      "diagram": null,
+      "options": [
+        "9.9 × 10⁷",
+        "9.96 × 10⁷",
+        "1.0 × 10⁷",
+        "9.0 × 10⁸",
+        "1.0 × 10⁸"
+      ],
+      "solutionVideoId": "4c83f1de-c04f-4cf4-9b50-08a215fb8f8a",
+      "correctAnswer": "1.0 × 10⁸"
+    },
+    {
+      "sourceId": "Y9L03-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A single sheet has thickness 8 × 10⁻⁵ m. A stack is 1.2 × 10⁻² m thick. If there are no gaps, how many sheets are in the stack? Give the answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "1.5 × 10¹",
+        "1.5 × 10³",
+        "1.5 × 10⁻²",
+        "9.6 × 10⁻⁷",
+        "1.5 × 10²"
+      ],
+      "solutionVideoId": "2605b4ea-2090-45cf-bbb9-186b044437d4",
+      "correctAnswer": "1.5 × 10²"
+    }
+  ]
+}
