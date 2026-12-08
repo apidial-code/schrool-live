@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 35,
+  "title": "Standard Deviation as a Measure of Spread Using Digital Tools",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "8172d035-468c-4b10-905e-eba41e43dfc3",
+  "questions": [
+    {
+      "sourceId": "Y9L35-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "What does a larger standard deviation usually indicate when two data sets have the same units?",
+      "diagram": null,
+      "options": [
+        "A larger minimum.",
+        "A larger mean.",
+        "More observations.",
+        "A smaller range every time.",
+        "More spread around the mean."
+      ],
+      "solutionVideoId": "1f2e541d-5ce6-42a0-87a8-626fabc882d0",
+      "correctAnswer": "More spread around the mean."
+    },
+    {
+      "sourceId": "Y9L35-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A spreadsheet list is 7, 7, 7, 7. What is its population standard deviation?",
+      "diagram": null,
+      "options": [
+        "1",
+        "4",
+        "7",
+        "28",
+        "0"
+      ],
+      "solutionVideoId": "5ab03883-407b-4798-81a1-87deb00bed38",
+      "correctAnswer": "0"
+    },
+    {
+      "sourceId": "Y9L35-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A class records the height of every plant in its tray. The heights occupy B2:B11. Which Excel formula gives the population standard deviation of the tray?",
+      "diagram": null,
+      "options": [
+        "=AVERAGE(B2:B11)",
+        "=STDEV.S(B2:B11)",
+        "=COUNT(B2:B11)",
+        "=MAX(B2:B11)",
+        "=STDEV.P(B2:B11)"
+      ],
+      "solutionVideoId": "5ada5879-0e8e-4cc6-91cf-e4940f4cf1bf",
+      "correctAnswer": "=STDEV.P(B2:B11)"
+    },
+    {
+      "sourceId": "Y9L35-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "You measured a sample of 12 trees in a forest. The measurements fill C2:C13. Which Excel formula gives their sample standard deviation?",
+      "diagram": null,
+      "options": [
+        "=STDEV.P(C2:C13)",
+        "=AVERAGE(C2:C13)",
+        "=STDEV.S(C2:C12)",
+        "=MAX(C2:C13)",
+        "=STDEV.S(C2:C13)"
+      ],
+      "solutionVideoId": "d503a4ce-3b75-4940-8ebd-4a6a75cc6c6f",
+      "correctAnswer": "=STDEV.S(C2:C13)"
+    },
+    {
+      "sourceId": "Y9L35-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A set of times is measured in seconds. What unit does its standard deviation have?",
+      "diagram": null,
+      "options": [
+        "Seconds squared",
+        "No unit",
+        "Minutes squared",
+        "Per second",
+        "Seconds"
+      ],
+      "solutionVideoId": "ce204c34-b348-44d3-8897-1ff445bcb657",
+      "correctAnswer": "Seconds"
+    },
+    {
+      "sourceId": "Y9L35-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Group A has mean 30 and standard deviation 2. Group B has mean 30 and standard deviation 7. Both use the same units. Which group has values more tightly clustered around its mean?",
+      "diagram": null,
+      "options": [
+        "Group B",
+        "Both groups equally",
+        "Neither group",
+        "There is no way to compare.",
+        "Group A"
+      ],
+      "solutionVideoId": "a5551f2d-8c0a-4204-b62b-1deddc5a5ad8",
+      "correctAnswer": "Group A"
+    },
+    {
+      "sourceId": "Y9L35-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "The values 2, 4 are in cells A2:A3. Treat them as the complete population. What standard deviation does =STDEV.P(A2:A3) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "1.41",
+        "2.00",
+        "3.00",
+        "4.00",
+        "1.00"
+      ],
+      "solutionVideoId": "04ccf27c-f322-4248-a07b-a8f0897c779a",
+      "correctAnswer": "1.00"
+    },
+    {
+      "sourceId": "Y9L35-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "The values 5, 5, 9, 9 are in cells A2:A5. Treat them as the complete population. What standard deviation does =STDEV.P(A2:A5) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "2.31",
+        "4.00",
+        "7.00",
+        "3.00",
+        "2.00"
+      ],
+      "solutionVideoId": "83b3162d-1a22-4bf0-ab32-f3fe3d8518ea",
+      "correctAnswer": "2.00"
+    },
+    {
+      "sourceId": "Y9L35-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "The values 1, 3, 5 are in cells A2:A4. Treat them as the complete population. What standard deviation does =STDEV.P(A2:A4) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "2.00",
+        "2.67",
+        "4.00",
+        "3.00",
+        "1.63"
+      ],
+      "solutionVideoId": "6daecd6a-4a8c-4628-944c-dec3044f036a",
+      "correctAnswer": "1.63"
+    },
+    {
+      "sourceId": "Y9L35-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Cells A2:A6 hold the five measurements for a population. The formula is =STDEV.P(A2:A5). Which measurement has been left out?",
+      "diagram": null,
+      "options": [
+        "The value in A2",
+        "The value in A3",
+        "The value in A4",
+        "The value in A5",
+        "The value in A6"
+      ],
+      "solutionVideoId": "4f1dc5c2-15f9-4d52-a733-87d83858f782",
+      "correctAnswer": "The value in A6"
+    },
+    {
+      "sourceId": "Y9L35-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "The values 4, 6, 6, 8, 11 are in cells A2:A6. Treat them as the complete population. What standard deviation does =STDEV.P(A2:A6) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "2.65",
+        "5.60",
+        "7.00",
+        "3.37",
+        "2.37"
+      ],
+      "solutionVideoId": "c94dfb57-e9be-45f8-92f5-0eb9e0107023",
+      "correctAnswer": "2.37"
+    },
+    {
+      "sourceId": "Y9L35-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "The values 8, 10, 12, 14 are in cells A2:A5. Treat them as the sample. What standard deviation does =STDEV.S(A2:A5) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "2.24",
+        "6.67",
+        "6.00",
+        "11.00",
+        "2.58"
+      ],
+      "solutionVideoId": "6f61138a-63dc-4fbe-b6b7-c3de70ef9afa",
+      "correctAnswer": "2.58"
+    },
+    {
+      "sourceId": "Y9L35-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "The values 12, 15, 17, 20, 26 are in cells A2:A6. Treat them as the complete population. What standard deviation does =STDEV.P(A2:A6) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "5.34",
+        "22.80",
+        "14.00",
+        "18.00",
+        "4.77"
+      ],
+      "solutionVideoId": "89fbc4b4-79a1-4a42-b0ae-26ac3db11cee",
+      "correctAnswer": "4.77"
+    },
+    {
+      "sourceId": "Y9L35-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "The values 3, 5, 7, 9, 11 are in cells A2:A6. Treat them as the sample. What standard deviation does =STDEV.S(A2:A6) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "2.83",
+        "10.00",
+        "8.00",
+        "7.00",
+        "3.16"
+      ],
+      "solutionVideoId": "4c2afca9-dbba-4061-a788-8666c3c0a8e1",
+      "correctAnswer": "3.16"
+    },
+    {
+      "sourceId": "Y9L35-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "The values 10, 10, 10, 16, 16, 16 are in cells A2:A7. Treat them as the complete population. What standard deviation does =STDEV.P(A2:A7) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "3.29",
+        "9.00",
+        "6.00",
+        "13.00",
+        "3.00"
+      ],
+      "solutionVideoId": "487a2b96-eed2-44e8-958a-76f3791da074",
+      "correctAnswer": "3.00"
+    },
+    {
+      "sourceId": "Y9L35-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "The values 2.5, 3.5, 5, 6 are in cells A2:A5. Treat them as the sample. What standard deviation does =STDEV.S(A2:A5) give to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "1.35",
+        "2.42",
+        "3.50",
+        "4.25",
+        "1.55"
+      ],
+      "solutionVideoId": "12abbde8-d0ae-4a8b-90bc-76effb7a6e80",
+      "correctAnswer": "1.55"
+    },
+    {
+      "sourceId": "Y9L35-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A complete set of measurements has population standard deviation 4 cm. If 10 cm is added to every observation, what is the new population standard deviation?",
+      "diagram": null,
+      "options": [
+        "0 cm",
+        "10 cm",
+        "14 cm",
+        "40 cm",
+        "4 cm"
+      ],
+      "solutionVideoId": "b560960f-fb06-4177-bc2b-2eb007f5f006",
+      "correctAnswer": "4 cm"
+    },
+    {
+      "sourceId": "Y9L35-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "The population standard deviation of a set of lengths is 2.4 m. Each length is converted to centimetres. What is the population standard deviation in centimetres?",
+      "diagram": null,
+      "options": [
+        "0.024 cm",
+        "2.4 cm",
+        "24 cm",
+        "24,000 cm",
+        "240 cm"
+      ],
+      "solutionVideoId": "2c5fec99-4be6-4176-b29f-a0e2c6b0bd15",
+      "correctAnswer": "240 cm"
+    },
+    {
+      "sourceId": "Y9L35-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "The population data are 4, 4, 6, 6. Compare their spread with 0, 0, 10, 10. Which statement is true?",
+      "diagram": null,
+      "options": [
+        "The first list has a higher mean.",
+        "The first list has a higher population SD.",
+        "Both lists have population SD 1.",
+        "Both lists have population SD 5.",
+        "They have equal means and the second has larger population SD."
+      ],
+      "solutionVideoId": "fb70941b-d2a6-4231-8848-a12dbb849267",
+      "correctAnswer": "They have equal means and the second has larger population SD."
+    },
+    {
+      "sourceId": "Y9L35-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A spreadsheet returns a population standard deviation of 3 for these data: 2, 2, 8, 8. What does 3 describe?",
+      "diagram": null,
+      "options": [
+        "The mean value.",
+        "The number of measurements below the mean.",
+        "The range of the data.",
+        "The maximum value.",
+        "The spread around the mean in the data’s units."
+      ],
+      "solutionVideoId": "ee85381f-7ab4-4b08-8a01-bedde7efbe4c",
+      "correctAnswer": "The spread around the mean in the data’s units."
+    },
+    {
+      "sourceId": "Y9L35-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Two athletes have equal average lap times. A has population SD 0.8 s and B has population SD 1.3 s for the laps recorded. Which interpretation is supported?",
+      "diagram": null,
+      "options": [
+        "B has a faster average.",
+        "A has a faster average.",
+        "B has the more consistent times.",
+        "They have the same spread.",
+        "A has the more consistent lap times."
+      ],
+      "solutionVideoId": "e3477f18-2586-4ba7-9032-fee62b10397c",
+      "correctAnswer": "A has the more consistent lap times."
+    },
+    {
+      "sourceId": "Y9L35-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "The population measurements 8, 9, 10, 11, 12 have a standard deviation of about 1.41. If 12 is replaced by 20, what is the new population standard deviation to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "1.41",
+        "2.83",
+        "4.19",
+        "4.83",
+        "4.32"
+      ],
+      "solutionVideoId": "ef2bbd0f-1ca6-41eb-98fb-eb8ee241191a",
+      "correctAnswer": "4.32"
+    },
+    {
+      "sourceId": "Y9L35-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Cells D2:D6 hold the sample 10, 12, 14, 16, 18. A student uses =STDEV.P(D2:D6). What should the sample standard deviation be, to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "2.83",
+        "3.00",
+        "4.00",
+        "8.00",
+        "3.16"
+      ],
+      "solutionVideoId": "ad837913-8137-44e6-9e26-3b90fffa92d2",
+      "correctAnswer": "3.16"
+    },
+    {
+      "sourceId": "Y9L35-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "The values 2, 4, 8 occur 2, 1 and 3 times respectively in a population. Enter every observation into a spreadsheet. What is the population standard deviation to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "2.49",
+        "2.66",
+        "2.94",
+        "3.02",
+        "2.75"
+      ],
+      "solutionVideoId": "aa5d8629-5cfb-48da-963d-98f3cdff309f",
+      "correctAnswer": "2.75"
+    },
+    {
+      "sourceId": "Y9L35-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A spreadsheet shows population SD 1.6 for a complete data set. Every value is multiplied by 2.5 and then reduced by 7. What is the new population SD?",
+      "diagram": null,
+      "options": [
+        "1.6",
+        "3",
+        "5.6",
+        "11",
+        "4"
+      ],
+      "solutionVideoId": "d98540ae-4a6f-411c-93d3-4d4e30b5d8f1",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L35-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A population list is 3, 5, 7, 9. Make a new list by entering each observation twice. What is the new population standard deviation to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "1.58",
+        "2.00",
+        "3.16",
+        "4.47",
+        "2.24"
+      ],
+      "solutionVideoId": "22a990c9-0b8e-4d46-91fa-ba30d8bebe37",
+      "correctAnswer": "2.24"
+    },
+    {
+      "sourceId": "Y9L35-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Group A has times 4, 6, 8 seconds. Group B has times 3, 6, 9 seconds. Pool all six observations into one complete data set. What is its population SD to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "1.63",
+        "2.04",
+        "2.45",
+        "4.08",
+        "2.08"
+      ],
+      "solutionVideoId": "d06e0d17-4934-4f2d-9269-52e135a5ed33",
+      "correctAnswer": "2.08"
+    },
+    {
+      "sourceId": "Y9L35-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A population data set has standard deviation 2.5 and mean 12. The value 12 is added as an extra observation. What happens to population standard deviation?",
+      "diagram": null,
+      "options": [
+        "It increases.",
+        "It stays at 2.5.",
+        "It becomes zero.",
+        "The direction depends on the maximum.",
+        "It decreases."
+      ],
+      "solutionVideoId": "98d2dd1d-84bd-4b2e-a34e-418b6e155916",
+      "correctAnswer": "It decreases."
+    },
+    {
+      "sourceId": "Y9L35-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "For the population 1, 2, 3, 4, 5, Excel returns a standard deviation near 1.41. A different list has values 11, 12, 13, 14, 15. What is its population standard deviation to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "0.14",
+        "2.00",
+        "11.41",
+        "14.14",
+        "1.41"
+      ],
+      "solutionVideoId": "af0ff843-b0a5-4f62-98d6-8730c8f17fa1",
+      "correctAnswer": "1.41"
+    },
+    {
+      "sourceId": "Y9L35-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A set of scores is entered in B2:B7. Population SD is shown as 3.2. Cell B7 contains the group total, while B2:B6 contain the five individual scores. Which formula corrects the population calculation?",
+      "diagram": null,
+      "options": [
+        "=STDEV.S(B2:B6)",
+        "=STDEV.P(B2:B7)",
+        "=STDEV.P(B3:B7)",
+        "=AVERAGE(B2:B6)",
+        "=STDEV.P(B2:B6)"
+      ],
+      "solutionVideoId": "5ec44ae6-e4d8-4c5a-91af-83dd8e9f8604",
+      "correctAnswer": "=STDEV.P(B2:B6)"
+    }
+  ]
+}
