@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 38,
+  "title": "Probabilities With and Without Replacement",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "a333b9d4-55d3-4053-b390-dc8c86cd6cdf",
+  "questions": [
+    {
+      "sourceId": "Y9L38-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A bag has 3 red and 2 blue counters. A red counter is drawn and replaced. What is the probability that the next random draw is red?",
+      "diagram": null,
+      "options": [
+        "2/5",
+        "1/2",
+        "4/5",
+        "1/10",
+        "3/5"
+      ],
+      "solutionVideoId": "8b1361ba-6e48-4109-822c-a6881e10ffc0",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L38-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A bag has 4 red and 2 blue counters. A red counter is drawn and kept out. What is the probability that the next random draw is red?",
+      "diagram": null,
+      "options": [
+        "2/3",
+        "2/5",
+        "4/7",
+        "5/6",
+        "3/5"
+      ],
+      "solutionVideoId": "70bbf0b7-4979-4131-a439-02b1f41be8ec",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L38-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A bag has 3 red and 4 blue counters. A blue counter is drawn and kept out. What is the probability that the next random draw is red?",
+      "diagram": null,
+      "options": [
+        "3/7",
+        "3/8",
+        "4/7",
+        "1/10",
+        "1/2"
+      ],
+      "solutionVideoId": "128c7125-b8d2-4448-bb0e-26109f4162d5",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L38-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A bag has 2 red and 5 blue counters. A blue counter is drawn and replaced. What is the probability that the next random draw is blue?",
+      "diagram": null,
+      "options": [
+        "2/7",
+        "5/8",
+        "6/7",
+        "1/10",
+        "5/7"
+      ],
+      "solutionVideoId": "b084411d-8004-401f-b886-94a2c3d2764e",
+      "correctAnswer": "5/7"
+    },
+    {
+      "sourceId": "Y9L38-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A bag has 4 red and 2 blue counters. Draw 2 counters at random, one at a time, replacing the counter after each draw. Find the probability of two reds.",
+      "diagram": null,
+      "options": [
+        "5/9",
+        "2/9",
+        "8/9",
+        "1/10",
+        "4/9"
+      ],
+      "solutionVideoId": "954f701c-92d0-41a5-9cfa-4d3ae2c4acdc",
+      "correctAnswer": "4/9"
+    },
+    {
+      "sourceId": "Y9L38-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A bag has 3 red and 2 blue counters. Draw 2 counters at random, one at a time, without replacement. Find the probability of two reds.",
+      "diagram": null,
+      "options": [
+        "7/10",
+        "3/20",
+        "3/5",
+        "1/10",
+        "3/10"
+      ],
+      "solutionVideoId": "9127f152-a0a9-4703-bf84-41a522935d53",
+      "correctAnswer": "3/10"
+    },
+    {
+      "sourceId": "Y9L38-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A bag has 2 red and 3 blue counters. Draw 2 counters at random, one at a time, replacing the counter after each draw. Find the probability of two blues.",
+      "diagram": null,
+      "options": [
+        "16/25",
+        "9/50",
+        "18/25",
+        "1/10",
+        "9/25"
+      ],
+      "solutionVideoId": "7030fc71-fabe-4640-a8f0-9344f2ae5677",
+      "correctAnswer": "9/25"
+    },
+    {
+      "sourceId": "Y9L38-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A bag has 4 red and 3 blue counters. Draw 2 counters at random, one at a time, without replacement. Find the probability of blue followed by red.",
+      "diagram": null,
+      "options": [
+        "5/7",
+        "1/7",
+        "4/7",
+        "1/10",
+        "2/7"
+      ],
+      "solutionVideoId": "94b28989-f04d-45bf-b0df-3ec560c5f67f",
+      "correctAnswer": "2/7"
+    },
+    {
+      "sourceId": "Y9L38-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A bag has 5 red and 4 blue counters. A red counter is drawn and kept out. What is the probability that the next random draw is blue?",
+      "diagram": null,
+      "options": [
+        "4/9",
+        "2/5",
+        "5/9",
+        "1/10",
+        "1/2"
+      ],
+      "solutionVideoId": "23954052-ed1e-437b-b1a8-9fed60f886f0",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L38-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A bag has 1 red and 3 blue counters. Draw 2 counters at random, one at a time, replacing the counter after each draw. Find the probability of red followed by blue.",
+      "diagram": null,
+      "options": [
+        "13/16",
+        "3/32",
+        "3/8",
+        "1/10",
+        "3/16"
+      ],
+      "solutionVideoId": "e8cb312c-e7c4-4b96-be3e-0f9a3edaff72",
+      "correctAnswer": "3/16"
+    },
+    {
+      "sourceId": "Y9L38-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A bag has 5 red and 3 blue counters. Draw 2 counters at random, one at a time, replacing the counter after each draw. Find the probability of one of each colour.",
+      "diagram": null,
+      "options": [
+        "15/64",
+        "17/32",
+        "15/16",
+        "1/10",
+        "15/32"
+      ],
+      "solutionVideoId": "91d879a5-9f5c-4976-b093-8730f636ddf1",
+      "correctAnswer": "15/32"
+    },
+    {
+      "sourceId": "Y9L38-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A bag has 4 red and 3 blue counters. Draw 2 counters at random, one at a time, without replacement. Find the probability of one of each colour.",
+      "diagram": null,
+      "options": [
+        "2/7",
+        "3/7",
+        "1/10",
+        "1/6",
+        "4/7"
+      ],
+      "solutionVideoId": "e28761b2-0549-4b2e-8c17-6574cf7bdb12",
+      "correctAnswer": "4/7"
+    },
+    {
+      "sourceId": "Y9L38-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A bag has 3 red and 4 blue counters. Draw 2 counters at random, one at a time, without replacement. Find the probability that the colours match.",
+      "diagram": null,
+      "options": [
+        "1/7",
+        "2/7",
+        "4/7",
+        "3/14",
+        "3/7"
+      ],
+      "solutionVideoId": "70808e7d-a203-4e24-abc5-4094108ab984",
+      "correctAnswer": "3/7"
+    },
+    {
+      "sourceId": "Y9L38-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A bag has 6 red and 2 blue counters. Draw 2 counters at random, one at a time, replacing the counter after each draw. Find the probability of at least one blue.",
+      "diagram": null,
+      "options": [
+        "3/16",
+        "1/16",
+        "9/16",
+        "7/32",
+        "7/16"
+      ],
+      "solutionVideoId": "8df2a5fb-62e5-45d2-bcb5-97ec80053654",
+      "correctAnswer": "7/16"
+    },
+    {
+      "sourceId": "Y9L38-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A bag has 5 red and 2 blue counters. Draw 2 counters at random, one at a time, without replacement. Find the probability of at least one blue.",
+      "diagram": null,
+      "options": [
+        "5/21",
+        "1/21",
+        "10/21",
+        "11/42",
+        "11/21"
+      ],
+      "solutionVideoId": "d0f1cbfe-53fd-4a1c-bea7-a4f108c5566a",
+      "correctAnswer": "11/21"
+    },
+    {
+      "sourceId": "Y9L38-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A bag has 2 red and 5 blue counters. Draw 3 counters at random, one at a time, replacing the counter after each draw. Find the probability of red, red, then blue in that exact order.",
+      "diagram": null,
+      "options": [
+        "323/343",
+        "10/343",
+        "40/343",
+        "1/10",
+        "20/343"
+      ],
+      "solutionVideoId": "f15d1e93-257c-48a0-a2cf-462a5fbb7a7f",
+      "correctAnswer": "20/343"
+    },
+    {
+      "sourceId": "Y9L38-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A bag has 4 red and 3 blue counters. Draw 3 counters at random, one at a time, without replacement. Find the probability of red, blue, then blue in that exact order.",
+      "diagram": null,
+      "options": [
+        "31/35",
+        "2/35",
+        "8/35",
+        "1/10",
+        "4/35"
+      ],
+      "solutionVideoId": "5f2ded2e-e533-432e-b63c-c1d5aaea781b",
+      "correctAnswer": "4/35"
+    },
+    {
+      "sourceId": "Y9L38-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A bag has 5 red and 4 blue counters. Draw 2 counters at random, one at a time, without replacement. Find the probability of two blues.",
+      "diagram": null,
+      "options": [
+        "5/6",
+        "1/12",
+        "1/3",
+        "1/10",
+        "1/6"
+      ],
+      "solutionVideoId": "329eb2b8-e49c-46b4-bd5c-287a754d38b8",
+      "correctAnswer": "1/6"
+    },
+    {
+      "sourceId": "Y9L38-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A bag has 3 red and 3 blue counters. What is the difference between the probabilities of two reds with replacement and without replacement?",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "1/5",
+        "1/10",
+        "9/20",
+        "1/20"
+      ],
+      "solutionVideoId": "dfb900e6-0bf7-475b-9f01-c1015f045214",
+      "correctAnswer": "1/20"
+    },
+    {
+      "sourceId": "Y9L38-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A bag has 5 red and 2 blue counters. A red is drawn first and kept out. By how much does the probability of blue on the next draw exceed the original chance of blue?",
+      "diagram": null,
+      "options": [
+        "1/3",
+        "2/7",
+        "1/7",
+        "2/13",
+        "1/21"
+      ],
+      "solutionVideoId": "6de7d460-ec0d-4fcc-8572-5f783289a3f4",
+      "correctAnswer": "1/21"
+    },
+    {
+      "sourceId": "Y9L38-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A bag has 4 red and 5 blue counters. Draw 3 counters at random, one at a time, without replacement. Find the probability of exactly two reds.",
+      "diagram": null,
+      "options": [
+        "5/42",
+        "9/14",
+        "5/28",
+        "5/7",
+        "5/14"
+      ],
+      "solutionVideoId": "3cd8b549-848d-420a-9315-3e49b615dc3c",
+      "correctAnswer": "5/14"
+    },
+    {
+      "sourceId": "Y9L38-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A bag has 3 red and 2 blue counters. Draw 3 counters at random, one at a time, replacing the counter after each draw. Find the probability of exactly two reds.",
+      "diagram": null,
+      "options": [
+        "18/125",
+        "71/125",
+        "27/125",
+        "108/125",
+        "54/125"
+      ],
+      "solutionVideoId": "2fe1419d-13ae-4ec3-b022-7db86d1a9ac0",
+      "correctAnswer": "54/125"
+    },
+    {
+      "sourceId": "Y9L38-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A bag has 5 red and 4 blue counters. Draw 3 counters at random, one at a time, without replacement. Find the probability that the first and third counters are both red, regardless of the second colour.",
+      "diagram": null,
+      "options": [
+        "5/42",
+        "10/63",
+        "13/18",
+        "5/36",
+        "5/18"
+      ],
+      "solutionVideoId": "89020b86-1e7a-427d-ad63-5ba6ba274dd0",
+      "correctAnswer": "5/18"
+    },
+    {
+      "sourceId": "Y9L38-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A bag has 4 red and 3 blue counters. Draw 3 counters at random, one at a time, without replacement. Find the probability that all three counters have the same colour.",
+      "diagram": null,
+      "options": [
+        "4/35",
+        "1/35",
+        "6/7",
+        "1/14",
+        "1/7"
+      ],
+      "solutionVideoId": "a4032a7a-8072-4f00-ab41-0485fa9d08ae",
+      "correctAnswer": "1/7"
+    },
+    {
+      "sourceId": "Y9L38-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A bag has 3 red and 5 blue counters. Draw 3 counters at random, one at a time, replacing the counter after each draw. Find the probability of at least one blue.",
+      "diagram": null,
+      "options": [
+        "45/512",
+        "75/512",
+        "125/512",
+        "27/512",
+        "485/512"
+      ],
+      "solutionVideoId": "ab23c307-52c1-44b6-956e-89061d795760",
+      "correctAnswer": "485/512"
+    },
+    {
+      "sourceId": "Y9L38-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A bag has 3 red and 4 blue counters. Draw 2 counters at random, one at a time, without replacement. Given that both counters have the same colour, find the probability that both are blue.",
+      "diagram": null,
+      "options": [
+        "2/7",
+        "1/3",
+        "1/10",
+        "1/6",
+        "2/3"
+      ],
+      "solutionVideoId": "52f95a34-63f3-4c13-95b6-457e96f72aac",
+      "correctAnswer": "2/3"
+    },
+    {
+      "sourceId": "Y9L38-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A bag has 4 red and 3 blue counters. Draw 2 counters at random, one at a time, replacing the counter after each draw. Given that the two colours differ, find the probability that the first is red.",
+      "diagram": null,
+      "options": [
+        "12/49",
+        "1/4",
+        "1",
+        "1/10",
+        "1/2"
+      ],
+      "solutionVideoId": "6a911270-c38c-429d-a5f9-0bdf049dea76",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L38-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A bag has 4 red and 2 blue counters. Compare two draws under each rule. By how much is the chance of one of each colour greater without replacement?",
+      "diagram": null,
+      "options": [
+        "4/9",
+        "8/15",
+        "2/45",
+        "1/9",
+        "4/45"
+      ],
+      "solutionVideoId": "932cd64c-673b-4034-ad12-5e3188715474",
+      "correctAnswer": "4/45"
+    },
+    {
+      "sourceId": "Y9L38-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A bag has red and blue counters. There are 8 counters altogether. Without replacement, the chance of two reds is 3/14. What is the chance of a red on the first draw?",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "3/8",
+        "5/8",
+        "3/7",
+        "1/2"
+      ],
+      "solutionVideoId": "d847f9c4-c6e7-490b-8668-e4510bebd99f",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L38-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A bag contains 5 red and 3 blue counters. Draw two at random. By how much is the probability of two reds greater with replacement than without replacement?",
+      "diagram": null,
+      "options": [
+        "25/64",
+        "5/14",
+        "5/64",
+        "5/112",
+        "15/448"
+      ],
+      "solutionVideoId": "4eccb538-ceaa-43c5-a5c3-18f8c2408446",
+      "correctAnswer": "15/448"
+    }
+  ]
+}
