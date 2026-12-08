@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 29,
+  "title": "Wages, Salaries and Overtime",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "bb1162f5-dbdd-47f5-b5cc-95c4898c6cb9",
+  "questions": [
+    {
+      "sourceId": "Y9L29-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A worker is paid $22.00 per hour and works 7 paid hours at the ordinary rate. Find the gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$176.00",
+        "$132.00",
+        "$198.00",
+        "$29.00",
+        "$154.00"
+      ],
+      "solutionVideoId": "ad1f8ae6-0b34-477b-b737-c458d170c584",
+      "correctAnswer": "$154.00"
+    },
+    {
+      "sourceId": "Y9L29-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A worker is paid $27.50 per hour and works 6 paid hours at the ordinary rate. Find the gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$192.50",
+        "$137.50",
+        "$220.00",
+        "$33.50",
+        "$165.00"
+      ],
+      "solutionVideoId": "262acb4d-4a61-433d-8a2b-0393325f44f6",
+      "correctAnswer": "$165.00"
+    },
+    {
+      "sourceId": "Y9L29-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "What is the hourly rate at time and a half if the ordinary hourly rate is $24.00? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$12.00",
+        "$24.00",
+        "$30.00",
+        "$48.00",
+        "$36.00"
+      ],
+      "solutionVideoId": "f303ffd7-5d4a-450b-8b51-c26719a0e6a7",
+      "correctAnswer": "$36.00"
+    },
+    {
+      "sourceId": "Y9L29-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "What is the hourly rate at double time if the ordinary hourly rate is $31.50? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$15.75",
+        "$31.50",
+        "$47.25",
+        "$94.50",
+        "$63.00"
+      ],
+      "solutionVideoId": "083ae7ea-890d-42b0-9b51-ae2596102880",
+      "correctAnswer": "$63.00"
+    },
+    {
+      "sourceId": "Y9L29-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "An annual salary of $52,000.00 is paid in 52 equal weekly instalments. What is the gross pay per instalment? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$2,000.00",
+        "$4,333.33",
+        "$1,040.00",
+        "$1,083.33",
+        "$1,000.00"
+      ],
+      "solutionVideoId": "8c4081e1-d238-4ff4-9c57-55d143bcd835",
+      "correctAnswer": "$1,000.00"
+    },
+    {
+      "sourceId": "Y9L29-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "An annual salary of $67,600.00 is paid in 26 equal fortnightly instalments. What is the gross pay per instalment? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,300.00",
+        "$5,633.33",
+        "$2,816.67",
+        "$2,704.00",
+        "$2,600.00"
+      ],
+      "solutionVideoId": "ac16b089-b66a-45c0-bc29-d7fe7b9ca496",
+      "correctAnswer": "$2,600.00"
+    },
+    {
+      "sourceId": "Y9L29-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "An annual salary of $74,400.00 is paid in 12 equal monthly instalments. What is the gross pay per instalment? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$2,861.54",
+        "$1,430.77",
+        "$7,440.00",
+        "$3,100.00",
+        "$6,200.00"
+      ],
+      "solutionVideoId": "4d548179-3f4c-4aa4-ad8e-c0794fba4a22",
+      "correctAnswer": "$6,200.00"
+    },
+    {
+      "sourceId": "Y9L29-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A worker clocks in at 9:00 am and out at 3:30 pm. A 30-minute lunch break is unpaid. At $26.00 an hour, what is the gross pay for the shift? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$169.00",
+        "$143.00",
+        "$182.00",
+        "$130.00",
+        "$156.00"
+      ],
+      "solutionVideoId": "f4b468ac-d648-45ca-bb77-b29277d103c9",
+      "correctAnswer": "$156.00"
+    },
+    {
+      "sourceId": "Y9L29-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A worker earns $28.00 an hour and works 7 hours 30 minutes at that rate. Find the gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$196.00",
+        "$204.40",
+        "$224.00",
+        "$217.00",
+        "$210.00"
+      ],
+      "solutionVideoId": "79d75d83-8b78-4076-a057-18a403c45b03",
+      "correctAnswer": "$210.00"
+    },
+    {
+      "sourceId": "Y9L29-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A worker earns $30.00 per hour. They work 8 ordinary hours plus 2 overtime hours at time and a half. Find the total gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$240.00",
+        "$300.00",
+        "$90.00",
+        "$690.00",
+        "$330.00"
+      ],
+      "solutionVideoId": "853025ec-b8c0-41bc-aaaa-03b2e9d2c057",
+      "correctAnswer": "$330.00"
+    },
+    {
+      "sourceId": "Y9L29-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A worker earns $28.00 per hour. They work 38 ordinary hours plus 5 overtime hours at time and a half. Find the total gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,064.00",
+        "$1,204.00",
+        "$210.00",
+        "$2,870.00",
+        "$1,274.00"
+      ],
+      "solutionVideoId": "763d80b7-8a3c-4b91-bf4f-6025839be38a",
+      "correctAnswer": "$1,274.00"
+    },
+    {
+      "sourceId": "Y9L29-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A worker earns $32.00 per hour. They work 36 ordinary hours plus 4 overtime hours at double time. Find the total gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,152.00",
+        "$1,280.00",
+        "$256.00",
+        "$3,712.00",
+        "$1,408.00"
+      ],
+      "solutionVideoId": "0b979448-c824-4ab9-b133-a8c200dfd668",
+      "correctAnswer": "$1,408.00"
+    },
+    {
+      "sourceId": "Y9L29-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "At $25.20 an hour, a worker has 6 ordinary paid hours plus 1 hour 15 minutes of overtime at time and a half. Find the gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$194.67",
+        "$182.70",
+        "$188.99",
+        "$151.20",
+        "$198.45"
+      ],
+      "solutionVideoId": "e5a0fa1d-b2fe-41e9-b38a-4b2e6e7e1c3a",
+      "correctAnswer": "$198.45"
+    },
+    {
+      "sourceId": "Y9L29-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A worker stays from 8:15 am to 5:00 pm and takes a 45-minute unpaid break. The first 7 paid hours are ordinary at $28.00 an hour. The rest are paid at time and a half. Find the gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$224.00",
+        "$269.50",
+        "$245.00",
+        "$336.00",
+        "$238.00"
+      ],
+      "solutionVideoId": "637f32d1-86d5-429b-b41c-a5dca45b9697",
+      "correctAnswer": "$238.00"
+    },
+    {
+      "sourceId": "Y9L29-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "An employee receives $2,710.00 gross each fortnight for 26 equal fortnightly pays a year. What is the annual salary? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$65,040.00",
+        "$67,750.00",
+        "$135,500.00",
+        "$32,520.00",
+        "$70,460.00"
+      ],
+      "solutionVideoId": "3e5cfe2d-a8dd-4bf8-9600-a2406eca2552",
+      "correctAnswer": "$70,460.00"
+    },
+    {
+      "sourceId": "Y9L29-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "An annual salary of $78,000.00 is paid in 52 equal weekly instalments. A wage worker earns $35.00 per hour for 40 hours each week. How much more gross pay per week does the salaried worker receive? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,500.00",
+        "$1,400.00",
+        "$200.00",
+        "$250.00",
+        "$100.00"
+      ],
+      "solutionVideoId": "861591d8-fcf7-4fe4-b3a2-6f12a6a4e90a",
+      "correctAnswer": "$100.00"
+    },
+    {
+      "sourceId": "Y9L29-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A worker’s hourly rate is $29.60. Their pay includes 35 ordinary hours, 3 overtime hours at time and a half, and 2 overtime hours at double time. Find the total gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,184.00",
+        "$1,258.00",
+        "$1,332.00",
+        "$1,036.00",
+        "$1,287.60"
+      ],
+      "solutionVideoId": "04354f1e-d021-4600-97af-f1ddb55b0dfa",
+      "correctAnswer": "$1,287.60"
+    },
+    {
+      "sourceId": "Y9L29-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A worker at $33.00 an hour earns $396.00 for an overtime-only shift paid entirely at double time. What would the same hours earn at the ordinary rate? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$132.00",
+        "$264.00",
+        "$330.00",
+        "$792.00",
+        "$198.00"
+      ],
+      "solutionVideoId": "73542525-7f29-4bde-90f2-601c27a6d9dc",
+      "correctAnswer": "$198.00"
+    },
+    {
+      "sourceId": "Y9L29-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A worker’s ordinary pay for 30 hours is $840.00. They then work 4 overtime hours at time and a half. Find the combined gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$952.00",
+        "$966.00",
+        "$1,050.00",
+        "$168.00",
+        "$1,008.00"
+      ],
+      "solutionVideoId": "201da512-e82d-4095-be36-6bbc7595bac8",
+      "correctAnswer": "$1,008.00"
+    },
+    {
+      "sourceId": "Y9L29-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A worker earns $32.00 an hour. On Monday they work 7 hours 45 minutes and on Tuesday 8 hours 30 minutes. All the time listed is paid at the ordinary rate. Find their total gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$512.00",
+        "$528.00",
+        "$496.00",
+        "$544.00",
+        "$520.00"
+      ],
+      "solutionVideoId": "652a086d-e210-42ab-ba10-ee448b3ce798",
+      "correctAnswer": "$520.00"
+    },
+    {
+      "sourceId": "Y9L29-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "At $31.20 an hour, a worker has 38 ordinary hours and 7 overtime hours. The first 2 overtime hours are paid at time and a half and the other 5 at double time. Find gross pay. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,513.20",
+        "$1,622.40",
+        "$1,404.00",
+        "$1,559.40",
+        "$1,591.20"
+      ],
+      "solutionVideoId": "1f1cbf5f-6c1e-4edd-b171-cb733ac92c03",
+      "correctAnswer": "$1,591.20"
+    },
+    {
+      "sourceId": "Y9L29-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A worker’s gross pay is $1,265.00 for 38 ordinary hours and 4 overtime hours at time and a half. If the same rates apply next week, how much will 38 ordinary hours and 2 overtime hours at double time pay? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,265.00",
+        "$1,177.20",
+        "$1,094.23",
+        "$1,151.82",
+        "$1,207.50"
+      ],
+      "solutionVideoId": "840fc0a2-6551-43d5-bc00-25e0f3744200",
+      "correctAnswer": "$1,207.50"
+    },
+    {
+      "sourceId": "Y9L29-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A salary rises from $68,640.00 by 3.5%. It is then paid in 26 equal fortnightly instalments. What is the new gross fortnightly pay? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$2,640.00",
+        "$2,685.00",
+        "$2,824.80",
+        "$5,919.20",
+        "$2,732.40"
+      ],
+      "solutionVideoId": "e94dd4a6-99c8-4672-9bb2-0d91e6ce91dc",
+      "correctAnswer": "$2,732.40"
+    },
+    {
+      "sourceId": "Y9L29-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A worker earns $29.50 an hour. Monday to Friday, they work 8.5 paid hours each day. The first 7.5 hours each day are ordinary and the rest are paid at time and a half. They also work 3 paid hours on Saturday at double time. Find gross pay for the week. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,416.00",
+        "$1,430.75",
+        "$1,534.00",
+        "$1,253.75",
+        "$1,504.50"
+      ],
+      "solutionVideoId": "b20745a5-607b-486e-b00a-9f25c1b610f4",
+      "correctAnswer": "$1,504.50"
+    },
+    {
+      "sourceId": "Y9L29-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A worker earns $36.80 an hour and works from 7:40 am to 5:10 pm. A 35-minute break is unpaid. The first 7 hours 30 minutes of paid time are ordinary. The rest is paid at time and a half. Find gross pay for the shift. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$346.53",
+        "$386.40",
+        "$328.13",
+        "$358.80",
+        "$354.20"
+      ],
+      "solutionVideoId": "bc5cc4be-cce9-48b3-a6d8-be83152d4c77",
+      "correctAnswer": "$354.20"
+    },
+    {
+      "sourceId": "Y9L29-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Job A pays $76,960.00 a year in 52 equal weekly payments. Job B pays $35.00 an hour for 38 ordinary hours plus 4 overtime hours at time and a half each week. Which amount is Job B’s weekly gross pay minus Job A’s weekly gross pay? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$150.00",
+        "$210.00",
+        "$30.00",
+        "$270.00",
+        "$60.00"
+      ],
+      "solutionVideoId": "97c6120a-7a3e-4eee-9c56-1dcf553f2d50",
+      "correctAnswer": "$60.00"
+    },
+    {
+      "sourceId": "Y9L29-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A casual worker is paid $30.00 an hour. In a particular week they work 34 ordinary hours, 2 hours at time and a half and 4 hours at double time. They also receive a fixed $45.00 allowance added to gross pay. Find their gross pay for the week. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,350.00",
+        "$1,335.00",
+        "$1,245.00",
+        "$1,440.00",
+        "$1,395.00"
+      ],
+      "solutionVideoId": "aa988907-2039-4f93-b952-6fec1ec8c797",
+      "correctAnswer": "$1,395.00"
+    },
+    {
+      "sourceId": "Y9L29-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A worker earns $33.00 per hour for 38 ordinary hours. The first 2 overtime hours are paid at time and a half, and any further overtime is paid at double time. The worker earns $1,551.00 this week. What would the gross pay be next week if the worker does the same ordinary hours but one fewer overtime hour? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,452.00",
+        "$1,501.50",
+        "$1,518.00",
+        "$1,419.00",
+        "$1,485.00"
+      ],
+      "solutionVideoId": "ad04989c-942f-4d84-8524-6395785e2fbd",
+      "correctAnswer": "$1,485.00"
+    },
+    {
+      "sourceId": "Y9L29-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A salary is $72,800.00 for the first 13 fortnightly pays and $78,000.00 for the next 13 fortnightly pays, expressed as annual rates. Each annual rate is divided by 26 to find the relevant fortnightly pay. Find the total gross pay across those 26 pays. All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$72,800.00",
+        "$78,000.00",
+        "$7,280.00",
+        "$150,800.00",
+        "$75,400.00"
+      ],
+      "solutionVideoId": "9b87e52a-7af9-4f69-9649-11d8260a4383",
+      "correctAnswer": "$75,400.00"
+    },
+    {
+      "sourceId": "Y9L29-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A worker earns $28.00 an hour. The ordinary weekly limit is 38 paid hours. Of the hours above 38, the first 3 are at time and a half and any later hours are at double time. This week’s gross pay is $1,330.00. At the same rates, what would their gross pay be if they worked 2 additional paid hours? All amounts are in Australian dollars. Use the pay rules given in each question. Keep intermediate values unrounded and round final amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,414.00",
+        "$1,386.00",
+        "$1,470.00",
+        "$1,358.00",
+        "$1,442.00"
+      ],
+      "solutionVideoId": "8e656397-6be6-437a-806a-4bea9b38baea",
+      "correctAnswer": "$1,442.00"
+    }
+  ]
+}
