@@ -1,3 +1,4 @@
+import { revisionRouter } from "./revision.js";
 import { eliteSchedulingRouter } from "./eliteScheduling.js";
 import { fiveQuestionsRouter } from "./fiveQuestions.js";
 import { router } from "../_core/trpc.js";
@@ -28,6 +29,7 @@ export const appRouter = router({
   lessons: lessonsRouter,
   eliteScheduling: eliteSchedulingRouter,
   fiveQuestions: fiveQuestionsRouter,
+  revision: revisionRouter,
 });
 
 export type AppRouter = typeof appRouter;

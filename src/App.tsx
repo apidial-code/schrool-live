@@ -1,3 +1,4 @@
+import { ParentRevision, showRevisionPilot, StudentRevision, TutorRevision } from "./pages/BodmasRevision.tsx";
 import AdminEliteTutors from "./pages/AdminEliteTutors.tsx";
 import EliteFamilySchedule from "./pages/EliteFamilySchedule.tsx";
 import TeacherElitePortal from "./pages/TeacherElitePortal.tsx";
@@ -81,6 +82,13 @@ function DashboardGate({ role, children }: {
   return <>{children}</>;
 }
 
+function TutorDashboard() {
+  return <>
+    {showRevisionPilot && <a className="m-4 inline-block underline" href="/teacher/revision">One-off revision</a>}
+    <TeacherElitePortal />
+  </>;
+}
+
 export default function App() {
   return (
     <Switch>
@@ -98,6 +106,15 @@ export default function App() {
   component={EnrollmentPaymentReturn}
 />
 <Route path="/student/lesson" component={ProtectedLesson} />
+      {showRevisionPilot && <Route path="/student/revision">
+        <DashboardGate role="student"><StudentRevision /></DashboardGate>
+      </Route>}
+      {showRevisionPilot && <Route path="/parent/revision">
+        <DashboardGate role="parent"><ParentRevision /></DashboardGate>
+      </Route>}
+      {showRevisionPilot && <Route path="/teacher/revision">
+        <DashboardGate role="teacher"><TutorRevision /></DashboardGate>
+      </Route>}
       <Route path="/student">
         <DashboardGate role="student">
           <StudentDashboard />
@@ -106,16 +123,17 @@ export default function App() {
 
       <Route path="/parent">
         <DashboardGate role="parent">
+          {showRevisionPilot && <a className="m-4 inline-block underline" href="/parent/revision">One-off revision</a>}
           <ParentDashboard />
         </DashboardGate>
       </Route>
 
       <Route path="/elite/schedule" component={EliteFamilySchedule} />
-      <Route path="/teacher/elite"><DashboardGate role="teacher"><TeacherElitePortal /></DashboardGate></Route>
+      <Route path="/teacher/elite"><DashboardGate role="teacher"><TutorDashboard /></DashboardGate></Route>
       <Route path="/admin/tutors"><DashboardGate role="admin"><AdminEliteTutors /></DashboardGate></Route>
       <Route path="/teacher">
         <DashboardGate role="teacher">
-          <TeacherElitePortal />
+          <TutorDashboard />
         </DashboardGate>
       </Route>
 

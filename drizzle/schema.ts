@@ -363,3 +363,10 @@ export const eliteSessionCovers = mysqlTable("elite_session_covers", {
   lateReviewApprovedAt: timestamp("late_review_approved_at"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
 }, t => [index("elite_cover_session").on(t.sessionId,t.id),index("elite_cover_regular_tutor").on(t.regularTeacherId,t.id)]);
+
+export const revisionAssignments = mysqlTable("revision_assignments", {
+  id: serial("id").primaryKey(),
+  enrollmentId: int("enrollment_id").notNull().unique(),
+  reason: varchar("reason", { length: 255 }).notNull(),
+  completedAt: timestamp("completed_at"),
+});

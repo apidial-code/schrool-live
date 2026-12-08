@@ -17,7 +17,7 @@ function readId(search: string, name: string) {
 }
 // Lesson 1 uses simple TeX fractions. Render them as React elements, keeping
 // question text escaped and avoiding HTML injection or an external renderer.
-function MathText({ text }: { text: string }) {
+export function MathText({ text }: { text: string }) {
   const parts: React.ReactNode[] = [];
   const pattern = /\\{1,2}frac\{([^{}]+)\}\{([^{}]+)\}/g;
   let last = 0, match: RegExpExecArray | null;
