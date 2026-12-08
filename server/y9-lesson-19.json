@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 19,
+  "title": "Similar Figures and Scale Factors",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "d0c3bf42-4d38-4349-a3d5-2b1829452a76",
+  "questions": [
+    {
+      "sourceId": "Y9L19-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A 4 cm side of a triangle corresponds to an 8 cm side of an enlarged copy. What is the scale factor from the first triangle to the copy?",
+      "diagram": null,
+      "options": [
+        "½",
+        "4",
+        "8",
+        "12",
+        "2"
+      ],
+      "solutionVideoId": "bbecad75-69bb-4e5c-b33a-fb38b2f74b58",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9L19-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A 5 cm side is enlarged by a scale factor of 3. How long is the new side?",
+      "diagram": null,
+      "options": [
+        "8 cm",
+        "10 cm",
+        "12 cm",
+        "18 cm",
+        "15 cm"
+      ],
+      "solutionVideoId": "49e60ba5-43fa-49cc-96e7-cf8172d4d512",
+      "correctAnswer": "15 cm"
+    },
+    {
+      "sourceId": "Y9L19-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A 12 cm side is reduced by a scale factor of ½. What is its new length?",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "4 cm",
+        "8 cm",
+        "24 cm",
+        "6 cm"
+      ],
+      "solutionVideoId": "5cdc04a0-edeb-4707-aa0b-5d098c5560e0",
+      "correctAnswer": "6 cm"
+    },
+    {
+      "sourceId": "Y9L19-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A rectangle is 3 cm wide and 7 cm long. It is enlarged by a scale factor of 2. What are the new dimensions, width × length?",
+      "diagram": null,
+      "options": [
+        "3 cm × 14 cm",
+        "5 cm × 9 cm",
+        "6 cm × 7 cm",
+        "9 cm × 21 cm",
+        "6 cm × 14 cm"
+      ],
+      "solutionVideoId": "8fb94503-7d4d-408a-bc82-f66d66ba17ab",
+      "correctAnswer": "6 cm × 14 cm"
+    },
+    {
+      "sourceId": "Y9L19-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Which rectangle is similar to a rectangle measuring 2 cm × 5 cm?",
+      "diagram": null,
+      "options": [
+        "3 cm × 6 cm",
+        "4 cm × 9 cm",
+        "5 cm × 12 cm",
+        "6 cm × 10 cm",
+        "6 cm × 15 cm"
+      ],
+      "solutionVideoId": "2ae6508b-400d-4366-acba-3cb136c80c6d",
+      "correctAnswer": "6 cm × 15 cm"
+    },
+    {
+      "sourceId": "Y9L19-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "An angle in a triangle is 38°. The triangle is enlarged by a scale factor of 4. What is the size of the corresponding angle?",
+      "diagram": null,
+      "options": [
+        "9.5°",
+        "42°",
+        "76°",
+        "152°",
+        "38°"
+      ],
+      "solutionVideoId": "66fccde3-857b-49bf-93ed-d02afa7181d1",
+      "correctAnswer": "38°"
+    },
+    {
+      "sourceId": "Y9L19-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A model has a 9 cm side. The corresponding side in a smaller copy is 3 cm. What is the scale factor from the model to the copy?",
+      "diagram": null,
+      "options": [
+        "3",
+        "⅔",
+        "6",
+        "⅑",
+        "⅓"
+      ],
+      "solutionVideoId": "dd7083c0-9cc2-4b3b-9506-6f8dfc14f930",
+      "correctAnswer": "⅓"
+    },
+    {
+      "sourceId": "Y9L19-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Two similar triangles have corresponding sides 6 cm and 9 cm. What is the scale factor from the smaller triangle to the larger one?",
+      "diagram": null,
+      "options": [
+        "⅔",
+        "3",
+        "2",
+        "4.5",
+        "1.5"
+      ],
+      "solutionVideoId": "7fdef690-2c46-4183-8c90-f735a9c9aaf0",
+      "correctAnswer": "1.5"
+    },
+    {
+      "sourceId": "Y9L19-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which scale factor produces a figure the same size as the original?",
+      "diagram": null,
+      "options": [
+        "0",
+        "¼",
+        "½",
+        "2",
+        "1"
+      ],
+      "solutionVideoId": "1064f6ed-2acf-4591-8639-d8a18a4efd05",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9L19-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A shape has a perimeter of 18 cm. It is enlarged by a scale factor of 2. What is the new perimeter?",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "20 cm",
+        "27 cm",
+        "72 cm",
+        "36 cm"
+      ],
+      "solutionVideoId": "b4317df1-8175-42f1-8cf3-764bdf3fc633",
+      "correctAnswer": "36 cm"
+    },
+    {
+      "sourceId": "Y9L19-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Triangles ABC and DEF are similar, with A matching D, B matching E, and C matching F. AB = 6 cm, DE = 15 cm and BC = 8 cm. Find EF.",
+      "diagram": null,
+      "options": [
+        "3.2 cm",
+        "12 cm",
+        "17 cm",
+        "18 cm",
+        "20 cm"
+      ],
+      "solutionVideoId": "8f259c48-c098-4ca1-b3c1-d4b33aee145e",
+      "correctAnswer": "20 cm"
+    },
+    {
+      "sourceId": "Y9L19-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A copy has a 21 cm side after an enlargement by a scale factor of 1.75. How long was the original side?",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "10.5 cm",
+        "19.25 cm",
+        "36.75 cm",
+        "12 cm"
+      ],
+      "solutionVideoId": "37f4ca4f-1502-44c4-8229-73b373a94b04",
+      "correctAnswer": "12 cm"
+    },
+    {
+      "sourceId": "Y9L19-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A map uses a scale of 1 : 25,000. Two points are 6 cm apart on the map. How far apart are they in real life?",
+      "diagram": null,
+      "options": [
+        "0.15 km",
+        "0.25 km",
+        "0.6 km",
+        "15 km",
+        "1.5 km"
+      ],
+      "solutionVideoId": "428b608d-ccd5-4246-8d4e-a403ceb4c25e",
+      "correctAnswer": "1.5 km"
+    },
+    {
+      "sourceId": "Y9L19-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A similar copy is made at 65% of the original size in each length. An original side is 40 cm. How long is the corresponding side in the copy?",
+      "diagram": null,
+      "options": [
+        "14 cm",
+        "24 cm",
+        "28 cm",
+        "35 cm",
+        "26 cm"
+      ],
+      "solutionVideoId": "4bf1352b-aeb6-4a95-9244-f64f4f2c34ea",
+      "correctAnswer": "26 cm"
+    },
+    {
+      "sourceId": "Y9L19-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A triangle has sides 4 cm, 7 cm and 9 cm. Which set of lengths makes a similar triangle?",
+      "diagram": null,
+      "options": [
+        "6 cm, 10.5 cm, 12 cm",
+        "8 cm, 12 cm, 18 cm",
+        "2 cm, 3.5 cm, 5 cm",
+        "12 cm, 21 cm, 24 cm",
+        "8 cm, 14 cm, 18 cm"
+      ],
+      "solutionVideoId": "b4fd8158-277c-478d-82c8-a29e1a215365",
+      "correctAnswer": "8 cm, 14 cm, 18 cm"
+    },
+    {
+      "sourceId": "Y9L19-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A diagram is enlarged by a scale factor of 3. The original diagram has an area of 14 cm². What is the new area?",
+      "diagram": null,
+      "options": [
+        "17 cm²",
+        "42 cm²",
+        "84 cm²",
+        "112 cm²",
+        "126 cm²"
+      ],
+      "solutionVideoId": "b1934c87-224f-4226-bc2d-edb2685501ad",
+      "correctAnswer": "126 cm²"
+    },
+    {
+      "sourceId": "Y9L19-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A similar copy has one-quarter of the original area. The original has a 16 cm side. How long is the corresponding side of the copy?",
+      "diagram": null,
+      "options": [
+        "4 cm",
+        "6 cm",
+        "12 cm",
+        "64 cm",
+        "8 cm"
+      ],
+      "solutionVideoId": "e332fb2d-08a5-40fc-b984-582e016e54e1",
+      "correctAnswer": "8 cm"
+    },
+    {
+      "sourceId": "Y9L19-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "The perimeters of two similar pentagons are 30 cm and 42 cm. The smaller pentagon has a 5 cm side. What is the corresponding length in the larger pentagon?",
+      "diagram": null,
+      "options": [
+        "3.5 cm",
+        "6 cm",
+        "8.4 cm",
+        "12 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "a815a416-f7fb-4603-b077-124c56c125f9",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9L19-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A 2.4 m sign is drawn as a 12 cm line. What is the scale of the drawing to the real sign?",
+      "diagram": null,
+      "options": [
+        "1 : 2",
+        "1 : 5",
+        "1 : 12",
+        "1 : 24",
+        "1 : 20"
+      ],
+      "solutionVideoId": "2bf1634a-eb71-48e3-a5f8-eb708c9d772b",
+      "correctAnswer": "1 : 20"
+    },
+    {
+      "sourceId": "Y9L19-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A triangle has angles of 52°, 68° and 60°. Another triangle has angles of 68° and 52°, with the third angle unmarked. Are the triangles similar?",
+      "diagram": null,
+      "options": [
+        "No, the angles are listed in a different order.",
+        "No, because the third angle must be 78°.",
+        "Only if their perimeters are equal.",
+        "There is too little information.",
+        "Yes, the three angles match."
+      ],
+      "solutionVideoId": "9c45640e-60e7-4594-a28f-e614b6f55b4a",
+      "correctAnswer": "Yes, the three angles match."
+    },
+    {
+      "sourceId": "Y9L19-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A 24 cm × 16 cm print is enlarged by a scale factor of 1.5. The enlargement is then reduced by a factor of ⅔. What is the final area?",
+      "diagram": null,
+      "options": [
+        "256 cm²",
+        "320 cm²",
+        "576 cm²",
+        "864 cm²",
+        "384 cm²"
+      ],
+      "solutionVideoId": "c5e8c833-ce2e-4626-96ea-41794095e350",
+      "correctAnswer": "384 cm²"
+    },
+    {
+      "sourceId": "Y9L19-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two similar playground diagrams have areas of 36 cm² and 81 cm². On the larger diagram, a path is 10.5 cm long. How long is it on the smaller diagram?",
+      "diagram": null,
+      "options": [
+        "4⅔ cm",
+        "6 cm",
+        "7.5 cm",
+        "15.75 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "854496ec-6350-4367-9619-7e8779dd5069",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9L19-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A 1.6 m person casts a 2.4 m shadow. At the same time on level ground, a pole casts a 9 m shadow. What is the pole’s height?",
+      "diagram": null,
+      "options": [
+        "3.75 m",
+        "5.4 m",
+        "7.2 m",
+        "13.5 m",
+        "6 m"
+      ],
+      "solutionVideoId": "834b79b0-ebfa-469f-8385-66b5dcc205bc",
+      "correctAnswer": "6 m"
+    },
+    {
+      "sourceId": "Y9L19-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Corresponding sides of two similar triangles measure (x + 2) cm and (2x − 1) cm, from smaller to larger. A different pair of corresponding sides measures 8 cm and 12 cm in the same order. Find x.",
+      "diagram": null,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "10",
+        "8"
+      ],
+      "solutionVideoId": "dd724560-67ba-44b7-b4f2-f84dcdf2d7b3",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y9L19-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A 1 : 50 plan shows a rectangular garden as 9 cm by 6 cm. What is the garden’s actual area?",
+      "diagram": null,
+      "options": [
+        "2.7 m²",
+        "10.8 m²",
+        "27 m²",
+        "135 m²",
+        "13.5 m²"
+      ],
+      "solutionVideoId": "f65ce979-9700-4531-9e2b-8cc86c3b088f",
+      "correctAnswer": "13.5 m²"
+    },
+    {
+      "sourceId": "Y9L19-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A photo is 18 cm wide and 12 cm high. It is enlarged proportionally to 30 cm wide. A frame opening is 30 cm wide and 19 cm high. What happens if the enlarged photo is centred behind the opening?",
+      "diagram": null,
+      "options": [
+        "There is a 1 cm gap in total vertically.",
+        "It fits exactly with no crop.",
+        "There is a 2 cm vertical crop in total.",
+        "There is a 1 cm horizontal crop in total.",
+        "There is a 1 cm vertical crop in total."
+      ],
+      "solutionVideoId": "17428cbd-2dad-4422-a2d5-21364c395ca1",
+      "correctAnswer": "There is a 1 cm vertical crop in total."
+    },
+    {
+      "sourceId": "Y9L19-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A rectangle is 8 cm wide and 14 cm long. A similar copy has an area of 252 cm². What is the perimeter of the copy?",
+      "diagram": null,
+      "options": [
+        "44 cm",
+        "54 cm",
+        "56 cm",
+        "99 cm",
+        "66 cm"
+      ],
+      "solutionVideoId": "677953aa-de9a-4b6d-b3e2-c0a6b65845b5",
+      "correctAnswer": "66 cm"
+    },
+    {
+      "sourceId": "Y9L19-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "In triangle ABC, D lies on AB and E lies on AC. DE is parallel to BC. AD = 6 cm, DB = 4 cm and AE = 7.5 cm. Find EC.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "4 cm",
+        "7.5 cm",
+        "12.5 cm",
+        "5 cm"
+      ],
+      "solutionVideoId": "8bba8eeb-9830-42a0-a8c5-01e95796d1cc",
+      "correctAnswer": "5 cm"
+    },
+    {
+      "sourceId": "Y9L19-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A model uses a scale of 1 : 80. A second model of the same object is 160% as large as the first model in each length. What is the scale of the second model to the real object?",
+      "diagram": null,
+      "options": [
+        "1 : 32",
+        "1 : 64",
+        "1 : 128",
+        "1 : 160",
+        "1 : 50"
+      ],
+      "solutionVideoId": "8c83ed41-336f-42b9-b83e-d0adcd40d151",
+      "correctAnswer": "1 : 50"
+    },
+    {
+      "sourceId": "Y9L19-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "One triangle has sides 6 cm, 8 cm and 10 cm. A second triangle has sides 9 cm, 12 cm and 15 cm. Their combined area is 78 cm². What is the area of the larger triangle?",
+      "diagram": null,
+      "options": [
+        "30 cm²",
+        "36 cm²",
+        "48 cm²",
+        "58.5 cm²",
+        "54 cm²"
+      ],
+      "solutionVideoId": "0d15f312-e53d-4563-b086-0ab7e2acf8ce",
+      "correctAnswer": "54 cm²"
+    }
+  ]
+}
