@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 24,
+  "title": "Practical Problems Using Right-Angled Trigonometry",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "9c97e336-1498-4c41-a918-d3ec194d676b",
+  "questions": [
+    {
+      "sourceId": "Y9L24-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A 7 m ladder makes a 65° angle with level ground. How high does it reach on a vertical wall? Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "5.08 m",
+        "7.30 m",
+        "7.93 m",
+        "5.71 m",
+        "6.34 m"
+      ],
+      "solutionVideoId": "274a4055-fdfd-4003-a295-3b28ecfd3df1",
+      "correctAnswer": "6.34 m"
+    },
+    {
+      "sourceId": "Y9L24-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A straight ramp is 8 m long and makes a 15° angle with level ground. Find its horizontal run. Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "6.18 m",
+        "8.89 m",
+        "9.66 m",
+        "6.95 m",
+        "7.73 m"
+      ],
+      "solutionVideoId": "552aede8-4286-4b8e-a839-077c36f8ecdc",
+      "correctAnswer": "7.73 m"
+    },
+    {
+      "sourceId": "Y9L24-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A tree casts a 12 m shadow on level ground when the Sun is 35° above the horizon. Find the height of the vertical tree. Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "6.72 m",
+        "9.66 m",
+        "10.50 m",
+        "7.56 m",
+        "8.40 m"
+      ],
+      "solutionVideoId": "a5839911-563e-4c44-9984-58ede89c07eb",
+      "correctAnswer": "8.40 m"
+    },
+    {
+      "sourceId": "Y9L24-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A roof edge rises at 32° to the horizontal and spans 5 m horizontally. Find the vertical rise. Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "2.50 m",
+        "3.59 m",
+        "3.91 m",
+        "2.81 m",
+        "3.12 m"
+      ],
+      "solutionVideoId": "d1e67214-4ae5-461d-aed9-73151dcc8903",
+      "correctAnswer": "3.12 m"
+    },
+    {
+      "sourceId": "Y9L24-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A cable rises at 48° to level ground and reaches the top of a 9 m vertical pole. Find the length of the taut cable. Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "9.69 m",
+        "13.93 m",
+        "15.14 m",
+        "10.90 m",
+        "12.11 m"
+      ],
+      "solutionVideoId": "67bc7d2d-9072-4c2b-8558-4cace5a55abe",
+      "correctAnswer": "12.11 m"
+    },
+    {
+      "sourceId": "Y9L24-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A sloping path makes a 19° angle with level ground. Its horizontal run is 14 m. How long is the path? Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "11.85 m",
+        "17.03 m",
+        "18.51 m",
+        "13.33 m",
+        "14.81 m"
+      ],
+      "solutionVideoId": "5473c547-af84-4eaa-934c-4e0aa07a1f49",
+      "correctAnswer": "14.81 m"
+    },
+    {
+      "sourceId": "Y9L24-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "From a point on level ground, the angle of elevation to the top of a 16 m tower is 42°. How far is the point from the base? Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "14.22 m",
+        "20.44 m",
+        "22.21 m",
+        "15.99 m",
+        "17.77 m"
+      ],
+      "solutionVideoId": "83eb49e0-19c4-43a7-a576-7eb73829083b",
+      "correctAnswer": "17.77 m"
+    },
+    {
+      "sourceId": "Y9L24-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A taut kite string is 24 m long and makes a 50° angle with the horizontal. How far horizontally is the kite from the hand holding the string? Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "12.34 m",
+        "17.74 m",
+        "19.28 m",
+        "13.88 m",
+        "15.43 m"
+      ],
+      "solutionVideoId": "fd3b7f20-5f70-4d6a-b20b-3f7963663177",
+      "correctAnswer": "15.43 m"
+    },
+    {
+      "sourceId": "Y9L24-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A 4 m conveyor rises at 28° to the horizontal. Find the vertical difference between its ends. Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "1.50 m",
+        "2.16 m",
+        "2.35 m",
+        "1.69 m",
+        "1.88 m"
+      ],
+      "solutionVideoId": "88039181-36c2-4ac1-8d57-e56509e8ecf3",
+      "correctAnswer": "1.88 m"
+    },
+    {
+      "sourceId": "Y9L24-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A straight brace is anchored on level ground and reaches 3 m up a vertical post. The brace makes a 56° angle with the ground. Find the distance from its anchor to the post. Give your answer to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "1.62 m",
+        "2.33 m",
+        "2.53 m",
+        "1.82 m",
+        "2.02 m"
+      ],
+      "solutionVideoId": "5a313fb7-bf43-4941-9a72-34975310f3ee",
+      "correctAnswer": "2.02 m"
+    },
+    {
+      "sourceId": "Y9L24-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A ramp rises 0.75 m over a horizontal run of 6 m. Find its angle to the ground to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "5.7°",
+        "8.2°",
+        "8.9°",
+        "6.4°",
+        "7.1°"
+      ],
+      "solutionVideoId": "a22acb0b-edc4-4e46-8d30-30d2dee2c44e",
+      "correctAnswer": "7.1°"
+    },
+    {
+      "sourceId": "Y9L24-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A roof rises 2.4 m above its eaves. The horizontal half-span is 3.6 m. Find the angle of the roof to the horizontal to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "27.0°",
+        "38.7°",
+        "42.1°",
+        "30.3°",
+        "33.7°"
+      ],
+      "solutionVideoId": "657ec0f1-d649-401b-a174-1f4363a580fd",
+      "correctAnswer": "33.7°"
+    },
+    {
+      "sourceId": "Y9L24-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A lookout is 18 m above a beach. A marker is 46 m horizontally from the point below the lookout. Find the angle of depression to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "17.1°",
+        "24.6°",
+        "26.7°",
+        "19.2°",
+        "21.4°"
+      ],
+      "solutionVideoId": "e9a1dd43-b9ca-42a0-9719-d01f4f88a23c",
+      "correctAnswer": "21.4°"
+    },
+    {
+      "sourceId": "Y9L24-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A 9 m vertical flagpole casts a shadow 720 cm long on level ground. Find the Sun’s angle of elevation to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "41.1°",
+        "59.0°",
+        "64.2°",
+        "46.2°",
+        "51.3°"
+      ],
+      "solutionVideoId": "1351bf62-eb47-4ed2-b799-2de101fefa6c",
+      "correctAnswer": "51.3°"
+    },
+    {
+      "sourceId": "Y9L24-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "From eye level 1.65 m above level ground, a surveyor sees the top of a tree at 38° above horizontal. The surveyor is 15 m from the trunk. Find the tree’s height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "10.70 m",
+        "15.37 m",
+        "16.71 m",
+        "12.03 m",
+        "13.37 m"
+      ],
+      "solutionVideoId": "01b4cbdc-326f-4273-aa67-f25559f78a31",
+      "correctAnswer": "13.37 m"
+    },
+    {
+      "sourceId": "Y9L24-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A straight 18 m cable slopes down at 27° from a platform to ground level. Find the platform’s height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "6.54 m",
+        "9.40 m",
+        "10.21 m",
+        "7.35 m",
+        "8.17 m"
+      ],
+      "solutionVideoId": "077fd7a9-c906-4210-949c-6f0f27dc29b3",
+      "correctAnswer": "8.17 m"
+    },
+    {
+      "sourceId": "Y9L24-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A bridge approach rises 2.1 m at 11° to the horizontal. Find the length along the approach to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "8.80 m",
+        "12.66 m",
+        "13.76 m",
+        "9.91 m",
+        "11.01 m"
+      ],
+      "solutionVideoId": "c4beee82-d06e-4d58-ad4b-0cf9693649cb",
+      "correctAnswer": "11.01 m"
+    },
+    {
+      "sourceId": "Y9L24-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "On level ground a worker sees the top of an 8.4 m tower at 36° above horizontal. The worker’s eyes are 1.4 m high. Find the horizontal distance to the tower to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "7.71 m",
+        "11.08 m",
+        "12.04 m",
+        "8.67 m",
+        "9.63 m"
+      ],
+      "solutionVideoId": "ded7ec5d-9555-4a6d-b156-510ed25b8893",
+      "correctAnswer": "9.63 m"
+    },
+    {
+      "sourceId": "Y9L24-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A 5.5 m ladder reaches 4.6 m up a vertical wall. Find the angle it makes with level ground to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "45.4°",
+        "65.3°",
+        "70.9°",
+        "51.1°",
+        "56.8°"
+      ],
+      "solutionVideoId": "321aad77-a257-4af9-a6e2-17e05d0f5851",
+      "correctAnswer": "56.8°"
+    },
+    {
+      "sourceId": "Y9L24-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A tent guy rope is 3.2 m long. Its anchor is 2.6 m horizontally from the base of the upright pole. The rope runs to the top of the pole. Find its angle to level ground to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "28.5°",
+        "41.0°",
+        "44.6°",
+        "32.1°",
+        "35.7°"
+      ],
+      "solutionVideoId": "5fedb633-b86c-4c9d-a36d-70458dbc3481",
+      "correctAnswer": "35.7°"
+    },
+    {
+      "sourceId": "Y9L24-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "From the top of a 22 m cliff, the angles of depression to two boats on the same straight line out from its base are 39° and 24°. Find the distance between the boats to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "17.80 m",
+        "25.58 m",
+        "27.81 m",
+        "20.02 m",
+        "22.25 m"
+      ],
+      "solutionVideoId": "a4474267-4e7d-4fa3-9609-efa8f17f8794",
+      "correctAnswer": "22.25 m"
+    },
+    {
+      "sourceId": "Y9L24-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two points on level ground lie on the same side of a tower, in line with its base. The farther point is 20 m beyond the nearer point. Angles of elevation from ground level are 31° farther away and 47° nearer. Find the tower height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "21.86 m",
+        "31.43 m",
+        "34.16 m",
+        "24.60 m",
+        "27.33 m"
+      ],
+      "solutionVideoId": "abe67085-8a9f-4543-97c1-c4092d84d910",
+      "correctAnswer": "27.33 m"
+    },
+    {
+      "sourceId": "Y9L24-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A vertical mast stands on a roof. From a point 30 m horizontally from the building, the angle of elevation to the base of the mast is 29° and to its top is 41°. Find the mast height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "7.56 m",
+        "10.87 m",
+        "11.81 m",
+        "8.50 m",
+        "9.45 m"
+      ],
+      "solutionVideoId": "48330996-8681-43a4-924d-c02fc7242578",
+      "correctAnswer": "9.45 m"
+    },
+    {
+      "sourceId": "Y9L24-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A straight path climbs for 18 m at 12° to the horizontal, then climbs for another 24 m at 19°. What is the total vertical rise to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "9.24 m",
+        "13.29 m",
+        "14.45 m",
+        "10.40 m",
+        "11.56 m"
+      ],
+      "solutionVideoId": "a3c57335-8383-421b-b13e-8b06b406e80e",
+      "correctAnswer": "11.56 m"
+    },
+    {
+      "sourceId": "Y9L24-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Two flights of a ramp climb in the same direction with a level 2 m landing between them. The inclined lengths are 5 m at 16° and 7 m at 12°. Find the total horizontal run, including the landing, to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "10.92 m",
+        "15.70 m",
+        "17.07 m",
+        "12.29 m",
+        "13.65 m"
+      ],
+      "solutionVideoId": "aa9e2ed6-5e87-48ed-8bbe-ba1fefb71f68",
+      "correctAnswer": "13.65 m"
+    },
+    {
+      "sourceId": "Y9L24-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Two observers stand on opposite sides of a vertical pole, in line with its base, on level ground. They are 32 m apart. Their ground-level angles of elevation are 38° and 54°. Find the pole height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "12.76 m",
+        "18.34 m",
+        "19.94 m",
+        "14.35 m",
+        "15.95 m"
+      ],
+      "solutionVideoId": "914c5f8f-9841-4c32-904b-32ee516a6779",
+      "correctAnswer": "15.95 m"
+    },
+    {
+      "sourceId": "Y9L24-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A person on a 16 m viewing platform sees a boat at 18° below horizontal. The person’s eyes are 1.7 m above the platform, and the platform height is measured from water level. Find the straight-line sight distance to the boat to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "45.82 m",
+        "65.87 m",
+        "71.60 m",
+        "51.55 m",
+        "57.28 m"
+      ],
+      "solutionVideoId": "3938e1d3-c0cf-4741-8536-8a469246e6b7",
+      "correctAnswer": "57.28 m"
+    },
+    {
+      "sourceId": "Y9L24-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A vertical radio mast is braced by two taut cables attached 14 m above level ground. The cables are anchored on opposite sides, in line with the base, and make angles of 52° and 64° with the ground. Find the distance between the anchors to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "14.21 m",
+        "20.43 m",
+        "22.21 m",
+        "15.99 m",
+        "17.77 m"
+      ],
+      "solutionVideoId": "fc12161a-27bb-4d62-ab43-04dea799a567",
+      "correctAnswer": "17.77 m"
+    },
+    {
+      "sourceId": "Y9L24-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 13 m ladder makes a 68° angle with level ground. It is lowered until it makes a 57° angle, with the top still against the same vertical wall. How much does the top descend to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "0.92 m",
+        "1.32 m",
+        "1.44 m",
+        "1.04 m",
+        "1.15 m"
+      ],
+      "solutionVideoId": "43497e5e-abf0-495e-a893-46582561685e",
+      "correctAnswer": "1.15 m"
+    },
+    {
+      "sourceId": "Y9L24-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A vertical building and a vertical tree stand on level ground. From the top of the 18 m building, the tree’s base is 34° below horizontal and the tree’s top is 12° above horizontal. Find the tree height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "18.94 m",
+        "27.22 m",
+        "29.59 m",
+        "21.31 m",
+        "23.67 m"
+      ],
+      "solutionVideoId": "2c008bd2-666e-4cb2-9f77-5227dc6d484d",
+      "correctAnswer": "23.67 m"
+    }
+  ]
+}
