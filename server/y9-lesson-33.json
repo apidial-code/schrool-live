@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 33,
+  "title": "Quartiles, Five-Number Summaries and Interquartile Range",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "5a7f5c0d-4ea6-489b-84a8-df0d1e56ce08",
+  "questions": [
+    {
+      "sourceId": "Y9L33-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "For the data 3, 5, 7, 9, 12, find the median. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "3",
+        "12",
+        "10.5",
+        "4",
+        "7"
+      ],
+      "solutionVideoId": "229c2acb-56e6-45a8-80a7-4f919366a4d4",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y9L33-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "For the data 2, 4, 6, 8, 10, 12, find Q1. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2",
+        "12",
+        "7",
+        "10",
+        "4"
+      ],
+      "solutionVideoId": "cd38e679-80c2-4d27-ae54-9cdad14f2d9a",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L33-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "For the data 1, 3, 5, 7, 9, 11, 13, find Q3. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "1",
+        "13",
+        "7",
+        "3",
+        "11"
+      ],
+      "solutionVideoId": "e1a2dec6-18f2-456a-be2c-dc6459fc5108",
+      "correctAnswer": "11"
+    },
+    {
+      "sourceId": "Y9L33-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A data set has Q1 = 8 and Q3 = 19. What is its interquartile range? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "8",
+        "19",
+        "27",
+        "9",
+        "11"
+      ],
+      "solutionVideoId": "8fd3c1e9-54a0-4366-bb86-bd8b4aa48c02",
+      "correctAnswer": "11"
+    },
+    {
+      "sourceId": "Y9L33-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "For the data 4, 9, 6, 2, 11, find the minimum. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "11",
+        "6",
+        "10",
+        "3",
+        "2"
+      ],
+      "solutionVideoId": "ada8301d-35e2-4316-a45d-d88d08ac97d9",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9L33-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "For the data 8, 5, 12, 3, 9, 6, find the maximum. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "3",
+        "7",
+        "9",
+        "5",
+        "12"
+      ],
+      "solutionVideoId": "f69c6b90-7e25-4d54-877b-fcf9c1c58ad0",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y9L33-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A five-number summary is 2, 6, 9, 15, 22. Which value is the median? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2",
+        "6",
+        "15",
+        "22",
+        "9"
+      ],
+      "solutionVideoId": "ec39445d-7442-4d00-bf66-cecf9449789d",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y9L33-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "For the data 2, 4, 6, 8, 10, 12, 14, 16, find the IQR. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2",
+        "16",
+        "9",
+        "13",
+        "8"
+      ],
+      "solutionVideoId": "f46bc673-da89-4677-a281-aa2c24b179c7",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y9L33-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A five-number summary is 4, 7, 11, 13, 18. What is the upper quartile? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "4",
+        "7",
+        "11",
+        "18",
+        "13"
+      ],
+      "solutionVideoId": "731566e7-71b6-40e6-98cd-22e0b364f478",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y9L33-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "For the data 12, 5, 7, 8, 11, 3, find the median. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "3",
+        "12",
+        "11",
+        "5",
+        "7.5"
+      ],
+      "solutionVideoId": "e7b3a361-e925-40f7-a52c-73a94e4b3e30",
+      "correctAnswer": "7.5"
+    },
+    {
+      "sourceId": "Y9L33-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "For the data 16, 3, 11, 5, 9, 7, 13, 20, find Q1. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "3",
+        "20",
+        "10",
+        "14.5",
+        "6"
+      ],
+      "solutionVideoId": "eeafc53a-3f8a-4d6f-aac4-16ab0e33e73b",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9L33-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "For the data 12, 5, 5, 8, 14, 4, 10, 17, 22, find Q3. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "4",
+        "22",
+        "10",
+        "5",
+        "15.5"
+      ],
+      "solutionVideoId": "32d1471c-22ba-4f7f-8754-97f3d8d157d5",
+      "correctAnswer": "15.5"
+    },
+    {
+      "sourceId": "Y9L33-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "For the data 3, 3, 7, 11, 14, 15, 18, 24, find the five-number summary. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "3, 3, 12.5, 16.5, 24",
+        "3, 4, 12.5, 16.5, 24",
+        "3, 6, 12.5, 16.5, 24",
+        "3, 7, 12.5, 16.5, 24",
+        "3, 5, 12.5, 16.5, 24"
+      ],
+      "solutionVideoId": "665d0fd4-b999-40e2-b664-d21d6063614b",
+      "correctAnswer": "3, 5, 12.5, 16.5, 24"
+    },
+    {
+      "sourceId": "Y9L33-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "For the data 9, 2, 11, 13, 4, 17, 1, 20, 5, find the IQR. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "1",
+        "20",
+        "9",
+        "15",
+        "12"
+      ],
+      "solutionVideoId": "f64cd9d9-d254-4460-932e-6b481e460b0e",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y9L33-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "For the data −9, −6, −4, 0, 2, 7, 8, 13, find the IQR. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "13",
+        "1",
+        "7.5",
+        "22",
+        "12.5"
+      ],
+      "solutionVideoId": "3724d7fc-58a0-4014-9d06-cf8c3e2aa662",
+      "correctAnswer": "12.5"
+    },
+    {
+      "sourceId": "Y9L33-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "For the data 6, 2, 16, 9, 10, 14, 5, find the five-number summary. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2, 3, 9, 14, 16",
+        "2, 4, 9, 14, 16",
+        "2, 6, 9, 14, 16",
+        "2, 7, 9, 14, 16",
+        "2, 5, 9, 14, 16"
+      ],
+      "solutionVideoId": "7ae255b1-c1a0-4c7b-9d5e-ccbfb4643848",
+      "correctAnswer": "2, 5, 9, 14, 16"
+    },
+    {
+      "sourceId": "Y9L33-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "For the data 2, 2, 2, 3, 6, 6, 9, 12, 14, 14, find Q3. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2",
+        "14",
+        "6",
+        "13",
+        "12"
+      ],
+      "solutionVideoId": "12641f57-277f-45f6-808b-9b7e3855c6b0",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y9L33-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "The lower quartile is 5.5 and the IQR is 12. What is the upper quartile? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "6.5",
+        "12",
+        "16.5",
+        "18.5",
+        "17.5"
+      ],
+      "solutionVideoId": "a8042130-f7de-4872-9d01-1634450c817f",
+      "correctAnswer": "17.5"
+    },
+    {
+      "sourceId": "Y9L33-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "For the data 3.2, 7.6, 4.4, 6, 8.8, 5.2, find Q1. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "3.2",
+        "8.8",
+        "5.6",
+        "7.6",
+        "4.4"
+      ],
+      "solutionVideoId": "7f437312-b09d-4865-8f30-14eea1c64148",
+      "correctAnswer": "4.4"
+    },
+    {
+      "sourceId": "Y9L33-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "The five-number summary is 3, 6, 10, 14, 27. How much larger is the range than the IQR? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "8",
+        "10",
+        "18",
+        "24",
+        "16"
+      ],
+      "solutionVideoId": "30dc8214-d6db-4157-9aa0-4f03e2b0530e",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y9L33-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "For A the five-number summary is 3, 8, 12, 19, 25. For B it is 1, 6, 10, 14, 35. How much larger is A’s IQR than B’s? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2",
+        "5",
+        "8",
+        "12",
+        "3"
+      ],
+      "solutionVideoId": "4c6a1fcd-0636-4968-b34a-95dc241ad83f",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9L33-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "The ordered data are 2, 4, 6, 7, 9, x, 15, 20. If Q3 = 13, find x. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "9",
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "solutionVideoId": "f60b7b1e-c1b5-4523-a67d-aa302b7e49cf",
+      "correctAnswer": "11"
+    },
+    {
+      "sourceId": "Y9L33-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A data set has Q1 = 7 and Q3 = 14. Every value is multiplied by 3 and then increased by 5. What is the new IQR? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "7",
+        "16",
+        "26",
+        "42",
+        "21"
+      ],
+      "solutionVideoId": "80252679-d384-4495-acf0-2800d254c6a9",
+      "correctAnswer": "21"
+    },
+    {
+      "sourceId": "Y9L33-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "The data are 2, 4, 6, 8, 10, 12, 14. Replace 14 with 30. What is the new IQR? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "6",
+        "10",
+        "12",
+        "26",
+        "8"
+      ],
+      "solutionVideoId": "efb3fe3d-08e9-4559-952b-6204f3aa5ea6",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y9L33-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "For the ordered data 1, 4, 6, 9, 13, 16, 20, 22, remove both the smallest and largest values. What is the IQR of the remaining data? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "7",
+        "8",
+        "12",
+        "14",
+        "10"
+      ],
+      "solutionVideoId": "d7e4c038-bba0-437e-9254-9510cb49272d",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y9L33-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "The ordered data are 1, 3, 7, 10, 12, 14, 18, 25. A new value of 11 is added. What is the new IQR? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "8",
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "solutionVideoId": "9f1ca489-f24b-4de1-8ae0-b61ed507b210",
+      "correctAnswer": "11"
+    },
+    {
+      "sourceId": "Y9L33-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "The values 1, 3, 5, 7, 9 occur 2, 1, 3, 2, 2 times respectively. What is the IQR? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "solutionVideoId": "44c3fb84-2e42-4dec-a899-e4c34652e08b",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9L33-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A data set has five-number summary 6, 9, 14, 20, 25. Every value is subtracted from 30. What is the new five-number summary? For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "6, 9, 14, 20, 25",
+        "5, 9, 16, 20, 24",
+        "5, 10, 14, 21, 24",
+        "6, 10, 16, 21, 25",
+        "5, 10, 16, 21, 24"
+      ],
+      "solutionVideoId": "7c375582-4c5d-4961-ad1f-44f0340c8d3e",
+      "correctAnswer": "5, 10, 16, 21, 24"
+    },
+    {
+      "sourceId": "Y9L33-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "The ordered data are 2, p, 7, 9, 12, 15, 17, 22. The IQR is 11. Find p. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "solutionVideoId": "4f75ad03-c536-4d63-864e-9e438398a9ae",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9L33-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "The five-number summary of a plant height data set is 12, 18, 24, 30, 38 cm. A second data set is obtained by dividing every height by 2 and then adding 4 cm. Find the difference between the original and new IQRs. For quartiles, order the data and take the median of each half. For an odd number of values, leave the overall median out of both halves.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "8 cm",
+        "10 cm",
+        "12 cm",
+        "6 cm"
+      ],
+      "solutionVideoId": "2541c5db-cb01-48c8-860f-7ff933d3a0a0",
+      "correctAnswer": "6 cm"
+    }
+  ]
+}
