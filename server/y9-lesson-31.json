@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 31,
+  "title": "Simple Interest and Related Problems",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "0259f354-8338-4b33-a3a1-94e4c6986570",
+  "questions": [
+    {
+      "sourceId": "Y9L31-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A deposit of $500.00 earns 4% simple interest per year for 1 year. Find the interest. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$520.00",
+        "$40.00",
+        "$10.00",
+        "$480.00",
+        "$20.00"
+      ],
+      "solutionVideoId": "cfcfdae6-fa2d-4104-bcb0-7a6d2812be92",
+      "correctAnswer": "$20.00"
+    },
+    {
+      "sourceId": "Y9L31-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A deposit of $900.00 earns 3% simple interest per year for 2 years. Find the interest. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$954.00",
+        "$108.00",
+        "$27.00",
+        "$846.00",
+        "$54.00"
+      ],
+      "solutionVideoId": "116481bc-7e1a-44e2-860d-c67a0b99cab8",
+      "correctAnswer": "$54.00"
+    },
+    {
+      "sourceId": "Y9L31-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A deposit of $1,200.00 earns 5% simple interest per year for 3 years. Find the interest. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,380.00",
+        "$360.00",
+        "$90.00",
+        "$1,020.00",
+        "$180.00"
+      ],
+      "solutionVideoId": "80a176ad-a261-40b4-948a-ecd56d7dcccc",
+      "correctAnswer": "$180.00"
+    },
+    {
+      "sourceId": "Y9L31-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A deposit of $750.00 earns 6% simple interest per year for 4 years. Find the interest. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$930.00",
+        "$360.00",
+        "$90.00",
+        "$570.00",
+        "$180.00"
+      ],
+      "solutionVideoId": "da3b43cb-7aef-4740-9952-28ee3b046872",
+      "correctAnswer": "$180.00"
+    },
+    {
+      "sourceId": "Y9L31-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A deposit of $600.00 earns 5% simple interest per year for 2 years. Find the final balance. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$600.00",
+        "$60.00",
+        "$630.00",
+        "$720.00",
+        "$660.00"
+      ],
+      "solutionVideoId": "63106452-84e7-4009-b4e9-c9114b3cdac1",
+      "correctAnswer": "$660.00"
+    },
+    {
+      "sourceId": "Y9L31-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A deposit of $1,800.00 earns 4% simple interest per year for 3 years. Find the final balance. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,800.00",
+        "$216.00",
+        "$1,872.00",
+        "$2,232.00",
+        "$2,016.00"
+      ],
+      "solutionVideoId": "c826e2fa-a1ea-44fc-b36a-f7782670cb65",
+      "correctAnswer": "$2,016.00"
+    },
+    {
+      "sourceId": "Y9L31-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A deposit of $1,000.00 earns 8% simple interest per year for 6 months. Find the interest. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,040.00",
+        "$80.00",
+        "$20.00",
+        "$960.00",
+        "$40.00"
+      ],
+      "solutionVideoId": "cae75de3-ea9e-42a3-81a3-8040009d4c69",
+      "correctAnswer": "$40.00"
+    },
+    {
+      "sourceId": "Y9L31-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A deposit of $2,400.00 earns 5% simple interest per year for 9 months. Find the interest. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$2,490.00",
+        "$180.00",
+        "$45.00",
+        "$2,310.00",
+        "$90.00"
+      ],
+      "solutionVideoId": "624dd855-4841-42cc-8789-01eff504487a",
+      "correctAnswer": "$90.00"
+    },
+    {
+      "sourceId": "Y9L31-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A deposit of $1,600.00 earns 7.5% simple interest per year for 2 years. Find the interest. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,840.00",
+        "$480.00",
+        "$120.00",
+        "$1,360.00",
+        "$240.00"
+      ],
+      "solutionVideoId": "c91d1e9c-3a77-4220-948b-c5c64d268b2e",
+      "correctAnswer": "$240.00"
+    },
+    {
+      "sourceId": "Y9L31-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A loan of $2,000.00 charges 6% simple interest per year for 2 years. Find the total repayment (principal plus interest). All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$2,000.00",
+        "$240.00",
+        "$2,120.00",
+        "$2,480.00",
+        "$2,240.00"
+      ],
+      "solutionVideoId": "af26ee6b-9a47-4cd9-9695-7240576b6bd9",
+      "correctAnswer": "$2,240.00"
+    },
+    {
+      "sourceId": "Y9L31-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A deposit of $1,800.00 earns 4.5% simple interest per year for 15 months. Find the final balance. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,800.00",
+        "$101.25",
+        "$1,881.00",
+        "$2,002.50",
+        "$1,901.25"
+      ],
+      "solutionVideoId": "dce2a8b5-0411-4bb5-87fe-ed974aa8092e",
+      "correctAnswer": "$1,901.25"
+    },
+    {
+      "sourceId": "Y9L31-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A loan of $3,600.00 charges 5.25% simple interest per year for 8 months. Find the total repayment (principal plus interest). All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$3,600.00",
+        "$126.00",
+        "$3,789.00",
+        "$3,852.00",
+        "$3,726.00"
+      ],
+      "solutionVideoId": "c3733a1f-0ec5-4cdf-aaaa-4ed86de7e247",
+      "correctAnswer": "$3,726.00"
+    },
+    {
+      "sourceId": "Y9L31-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "An investment earns $144.00 in 2 years at 6% simple interest per year. Find the original principal. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$864.00",
+        "$2,400.00",
+        "$1,440.00",
+        "$1,128.00",
+        "$1,200.00"
+      ],
+      "solutionVideoId": "e7dec344-4d0c-4149-b0bf-8428827d445c",
+      "correctAnswer": "$1,200.00"
+    },
+    {
+      "sourceId": "Y9L31-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A deposit of $2,400.00 earns $216.00 in 18 months at simple interest. Find the annual interest rate. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "3%",
+        "4%",
+        "9%",
+        "12%",
+        "6%"
+      ],
+      "solutionVideoId": "5fe3fba6-a336-4557-8721-464088c57b69",
+      "correctAnswer": "6%"
+    },
+    {
+      "sourceId": "Y9L31-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "How many months will a principal of $1,500.00 take to earn $90.00 at 8% simple interest per year? All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "6 months",
+        "8 months",
+        "12 months",
+        "15 months",
+        "9 months"
+      ],
+      "solutionVideoId": "87053f46-727b-43cf-a379-88876ed0c1f5",
+      "correctAnswer": "9 months"
+    },
+    {
+      "sourceId": "Y9L31-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A deposit of $3,000.00 grows to $3,360.00 after 3 years at simple interest. Find the annual interest rate. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "3%",
+        "8%",
+        "12%",
+        "37.33%",
+        "4%"
+      ],
+      "solutionVideoId": "2d3c5d83-23ce-4a8a-b777-df27d217da0b",
+      "correctAnswer": "4%"
+    },
+    {
+      "sourceId": "Y9L31-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "An account reaches $2,200.00 after 2 years at 5% simple interest per year. No deposits or withdrawals occur during the term. Find the starting principal. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$1,980.00",
+        "$2,090.00",
+        "$2,100.00",
+        "$2,310.00",
+        "$2,000.00"
+      ],
+      "solutionVideoId": "a9eb3b8d-600d-4ee7-9879-ab8f12ec0338",
+      "correctAnswer": "$2,000.00"
+    },
+    {
+      "sourceId": "Y9L31-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A $2,500.00 deposit can earn 4.8% simple interest per year for 10 months, or 4% per year for the same time. By how much does the higher-rate option earn more? All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$20.00",
+        "$10.00",
+        "$100.00",
+        "$83.33",
+        "$16.67"
+      ],
+      "solutionVideoId": "14e0eccb-601a-4af6-a822-26bdbaf4b852",
+      "correctAnswer": "$16.67"
+    },
+    {
+      "sourceId": "Y9L31-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A $4,000.00 loan charges 6.5% simple interest per year for 2 years. A one-off $75.00 fee is paid at the end and does not earn interest. Find the total amount paid, including principal, interest and fee. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$4,520.00",
+        "$4,335.00",
+        "$4,670.00",
+        "$4,050.00",
+        "$4,595.00"
+      ],
+      "solutionVideoId": "bdf196eb-e247-47a9-8f52-2a3f2c2d6daa",
+      "correctAnswer": "$4,595.00"
+    },
+    {
+      "sourceId": "Y9L31-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A $1,600.00 account earns 4.5% simple interest per year. After how many months will it reach $1,708.00, with no deposits or withdrawals? All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "9 months",
+        "12 months",
+        "15 months",
+        "24 months",
+        "18 months"
+      ],
+      "solutionVideoId": "20644b59-31c2-4ac3-b2f3-4f6d62515a52",
+      "correctAnswer": "18 months"
+    },
+    {
+      "sourceId": "Y9L31-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A saver deposits $3,500.00 at 4.2% simple interest per year for 8 months and $2,400.00 at 5.5% simple interest per year for 15 months. Find the total interest earned across the two deposits. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$279.00",
+        "$147.00",
+        "$165.00",
+        "$312.00",
+        "$263.00"
+      ],
+      "solutionVideoId": "c50bf2a4-3a7d-41d2-99ee-94cbbb7ed8d9",
+      "correctAnswer": "$263.00"
+    },
+    {
+      "sourceId": "Y9L31-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A $5,000.00 loan charges 5% simple interest per year for 8 months and then 6.5% simple interest per year for 10 months. Both rates apply to the original $5,000.00. Find the total repayment. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$5,325.00",
+        "$5,375.00",
+        "$5,487.50",
+        "$5,575.00",
+        "$5,437.50"
+      ],
+      "solutionVideoId": "9b5d887b-867f-46e6-bc9a-ce77051087aa",
+      "correctAnswer": "$5,437.50"
+    },
+    {
+      "sourceId": "Y9L31-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Option A deposits $4,800.00 at 4.5% simple interest per year for 15 months and charges a $25.00 fee at the end. Option B deposits the same amount at 5% simple interest per year for 12 months with no fee. By how much does A’s final amount after fees exceed B’s? All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$25.00",
+        "$30.00",
+        "$55.00",
+        "$240.00",
+        "$5.00"
+      ],
+      "solutionVideoId": "3c0c4d4f-6b43-44ec-adf0-e30456704eba",
+      "correctAnswer": "$5.00"
+    },
+    {
+      "sourceId": "Y9L31-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A total of $6,000.00 is split between deposits paying 4% and 6% simple interest per year. After 2 years the deposits have earned $640.00 in total. How much was put into the deposit paying 6%? All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$2,000.00",
+        "$2,400.00",
+        "$3,000.00",
+        "$4,800.00",
+        "$4,000.00"
+      ],
+      "solutionVideoId": "c720bab9-9dc1-4147-8119-35e2c69bb9a0",
+      "correctAnswer": "$4,000.00"
+    },
+    {
+      "sourceId": "Y9L31-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A $6,000.00 loan charges 7.2% simple interest per year. After 5 months the borrower repays $2,000.00 of principal. For the next 7 months, interest is charged on the remaining $4,000.00 only. No interest is added to principal. Find the total interest for the 12 months. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$288.00",
+        "$432.00",
+        "$420.00",
+        "$180.00",
+        "$348.00"
+      ],
+      "solutionVideoId": "600176cf-24f7-477f-89df-33736df4b8cb",
+      "correctAnswer": "$348.00"
+    },
+    {
+      "sourceId": "Y9L31-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A deposit grows to $4,550.00 after 30 months at 5.5% simple interest per year. There are no fees, extra deposits or withdrawals. Find the original principal. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$3,924.14",
+        "$4,049.50",
+        "$4,299.75",
+        "$5,175.63",
+        "$4,000.00"
+      ],
+      "solutionVideoId": "cc7240d4-9b57-4755-88ad-67feed9b51c8",
+      "correctAnswer": "$4,000.00"
+    },
+    {
+      "sourceId": "Y9L31-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A $7,500.00 deposit earns 4.5% simple interest per year. A $60.00 charge at the end reduces the final balance. To finish with at least $7,890.00 after the charge, what is the minimum term in whole months? All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "13 months",
+        "14 months",
+        "15 months",
+        "18 months",
+        "16 months"
+      ],
+      "solutionVideoId": "325da1a6-1eff-427d-ad02-9d46f73fa2fe",
+      "correctAnswer": "16 months"
+    },
+    {
+      "sourceId": "Y9L31-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A $3,200.00 deposit earns 6% simple interest per year for 18 months using a fixed original principal. The saver then moves the full balance into a new deposit earning 4% simple interest per year for 9 months. Find the final balance after both deposits. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "$3,584.00",
+        "$3,488.00",
+        "$3,627.52",
+        "$3,697.28",
+        "$3,592.64"
+      ],
+      "solutionVideoId": "0f0a3b7f-0cfa-4119-a01e-0a7ce562348d",
+      "correctAnswer": "$3,592.64"
+    },
+    {
+      "sourceId": "Y9L31-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Two investments start on the same day with no later deposits or withdrawals. A starts with $4,000.00 at 5% simple interest per year. B starts with $4,200.00 at 3% simple interest per year. After how many months will their balances be equal? Give the answer to two decimal places. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "24 months",
+        "36 months",
+        "40 months",
+        "48 months",
+        "32.43 months"
+      ],
+      "solutionVideoId": "3b624042-d750-48b6-abd4-97ba28042276",
+      "correctAnswer": "32.43 months"
+    },
+    {
+      "sourceId": "Y9L31-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A $10,000.00 deposit earns 3.6% simple interest per year for the first 10 months. It then earns a different annual simple interest rate for the next 14 months. Both rates apply to the original principal. Total interest is $930.00. Find the second annual interest rate. All amounts are in Australian dollars. Use simple interest and 12 months per year. Annual rates are per year. Keep intermediate values unrounded and round final money amounts to the nearest cent.",
+      "diagram": null,
+      "options": [
+        "4.5%",
+        "6.3%",
+        "7.56%",
+        "9.3%",
+        "5.4%"
+      ],
+      "solutionVideoId": "496fbb5d-9089-474a-b52e-42766ae78a50",
+      "correctAnswer": "5.4%"
+    }
+  ]
+}
