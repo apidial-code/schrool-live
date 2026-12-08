@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 28,
+  "title": "Volume of Composite Solids Made from Prisms and Cylinders",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "a238fdc7-3b01-4602-8f64-e9d0724503fb",
+  "questions": [
+    {
+      "sourceId": "Y9L28-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A rectangular prism measures 9 cm × 6 cm × 3 cm. A solid cylinder of radius 2 cm and height 4 cm is attached on top. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "162.00 cm³",
+        "50.27 cm³",
+        "187.13 cm³",
+        "178.00 cm³",
+        "212.27 cm³"
+      ],
+      "solutionVideoId": "204dc7d6-8662-4d04-ab49-2ce616a3b141",
+      "correctAnswer": "212.27 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A rectangular prism measures 10 cm × 8 cm × 5 cm. A cylindrical hole of radius 2 cm runs from top to bottom through its 5 cm height. Find the volume of material left. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "462.83 cm³",
+        "400.00 cm³",
+        "368.58 cm³",
+        "380.00 cm³",
+        "337.17 cm³"
+      ],
+      "solutionVideoId": "38e63791-fa5b-4e69-9345-bb57ad0b0fbd",
+      "correctAnswer": "337.17 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Two solid cylinders are joined end to end. One has radius 3 cm and height 4 cm. The other has radius 2 cm and height 5 cm. Find their total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "113.10 cm³",
+        "62.83 cm³",
+        "254.47 cm³",
+        "56.00 cm³",
+        "175.93 cm³"
+      ],
+      "solutionVideoId": "8beb7d9b-03aa-48fd-8996-457084f94ffb",
+      "correctAnswer": "175.93 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Two solid rectangular prisms are joined face to face without overlap. Their dimensions are 6 cm × 4 cm × 2 cm and 3 cm × 4 cm × 2 cm. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "24.00 cm³",
+        "48.00 cm³",
+        "96.00 cm³",
+        "108.00 cm³",
+        "72.00 cm³"
+      ],
+      "solutionVideoId": "9b4d262d-8bce-4881-8d9f-96a266695a66",
+      "correctAnswer": "72.00 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A rectangular prism measures 12 cm × 8 cm × 2 cm. A solid cylinder of radius 3 cm and height 3 cm is attached on top. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "192.00 cm³",
+        "84.82 cm³",
+        "220.27 cm³",
+        "219.00 cm³",
+        "276.82 cm³"
+      ],
+      "solutionVideoId": "8c9e5ec0-0214-4ba6-bb38-e0e4f8eecf01",
+      "correctAnswer": "276.82 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A rectangular prism has volume 150 cm³. A solid cylinder of radius 2 cm and height 6 cm is attached to it. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "150.00 cm³",
+        "75.40 cm³",
+        "187.70 cm³",
+        "174.00 cm³",
+        "225.40 cm³"
+      ],
+      "solutionVideoId": "dfc7bc9c-b0d1-4994-b8c4-03b084dbd454",
+      "correctAnswer": "225.40 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A rectangular prism measures 12 cm × 10 cm × 4 cm. A cylindrical hole of radius 3 cm runs from top to bottom through its 4 cm height. Find the volume of material left. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "593.10 cm³",
+        "480.00 cm³",
+        "442.30 cm³",
+        "444.00 cm³",
+        "366.90 cm³"
+      ],
+      "solutionVideoId": "21047daf-dc2b-4e0d-a865-6e28bd10fbc8",
+      "correctAnswer": "366.90 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A solid cylinder of radius 4 cm and height 6 cm has a coaxial cylindrical hole of radius 2 cm through its full height. Find the material volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "301.59 cm³",
+        "376.99 cm³",
+        "75.40 cm³",
+        "37.70 cm³",
+        "226.19 cm³"
+      ],
+      "solutionVideoId": "71db3f80-7106-4e02-8f80-cb1cd053b70c",
+      "correctAnswer": "226.19 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A triangular prism has an end-face area of 18 cm² and a length of 5 cm. A solid cylinder of radius 1 cm and height 4 cm is attached to it. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "90.00 cm³",
+        "12.57 cm³",
+        "115.13 cm³",
+        "30.57 cm³",
+        "102.57 cm³"
+      ],
+      "solutionVideoId": "630a7c5e-b619-4b6c-b70e-5fd426116ec7",
+      "correctAnswer": "102.57 cm³"
+    },
+    {
+      "sourceId": "Y9L28-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A rectangular prism measures 10 cm × 10 cm × 3 cm. A solid cylinder of radius 4 cm and height 2 cm is attached on top. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "300.00 cm³",
+        "100.53 cm³",
+        "325.13 cm³",
+        "332.00 cm³",
+        "400.53 cm³"
+      ],
+      "solutionVideoId": "de10a144-69d6-45ed-86a0-bf1a949684cd",
+      "correctAnswer": "400.53 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A rectangular plinth measures 18 cm × 12 cm × 4 cm. A cylinder with diameter 8 cm and height 6 cm sits on it. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "2070.37 cm³",
+        "939.40 cm³",
+        "864.00 cm³",
+        "301.59 cm³",
+        "1165.59 cm³"
+      ],
+      "solutionVideoId": "301de4c4-4379-4712-b792-dc9ce9849c94",
+      "correctAnswer": "1165.59 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A 16 cm × 10 cm × 8 cm rectangular block has a cylindrical recess of diameter 6 cm and depth 3 cm. The recess stops inside the block. Find the volume of material left. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "1053.81 cm³",
+        "940.71 cm³",
+        "1364.82 cm³",
+        "1253.00 cm³",
+        "1195.18 cm³"
+      ],
+      "solutionVideoId": "377202d9-fc56-474c-89ac-0becc9381d19",
+      "correctAnswer": "1195.18 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "The triangular end of a right prism has a base of 8 cm and perpendicular height of 6 cm. The prism is 11 cm long. A solid cylinder of radius 2 cm and height 7 cm is attached. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "615.96 cm³",
+        "307.98 cm³",
+        "264.00 cm³",
+        "87.96 cm³",
+        "351.96 cm³"
+      ],
+      "solutionVideoId": "db16a4ee-decd-4a8f-bf65-faa8e3743d69",
+      "correctAnswer": "351.96 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A block measures 15 cm × 12 cm × 5 cm. Two separate cylindrical holes, each of diameter 4 cm, are drilled through its 5 cm height. Find the volume of material left. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "837.17 cm³",
+        "397.35 cm³",
+        "1025.66 cm³",
+        "860.00 cm³",
+        "774.34 cm³"
+      ],
+      "solutionVideoId": "858dee0e-9cc2-4bb6-bc6a-9e96cd27ef29",
+      "correctAnswer": "774.34 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A solid cylinder of diameter 14 cm and height 9 cm has a central cylindrical hole of diameter 8 cm through its full height. What is the material volume? Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "1385.44 cm³",
+        "1837.83 cm³",
+        "254.47 cm³",
+        "3732.21 cm³",
+        "933.05 cm³"
+      ],
+      "solutionVideoId": "7a15ec60-552a-40ef-a9ff-c17c2d47c9a5",
+      "correctAnswer": "933.05 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A right prism has a trapezium-shaped end with parallel sides 7 cm and 13 cm, 4 cm apart. Its length is 9 cm. A solid cylinder of radius 2 cm and height 5 cm is attached. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "782.83 cm³",
+        "391.42 cm³",
+        "360.00 cm³",
+        "62.83 cm³",
+        "422.83 cm³"
+      ],
+      "solutionVideoId": "47def89b-8305-444a-ad73-835d737bbfdd",
+      "correctAnswer": "422.83 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A 20 cm × 16 cm × 3 cm block supports two separate solid cylinders. Each cylinder is 7 cm high and has diameter 6 cm. Find the combined volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "1157.92 cm³",
+        "2543.36 cm³",
+        "1091.95 cm³",
+        "395.84 cm³",
+        "1355.84 cm³"
+      ],
+      "solutionVideoId": "ce2f4d70-6f4e-418b-a13a-1ebb4db50b25",
+      "correctAnswer": "1355.84 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Two cylinders are stacked on a rectangular base measuring 12 cm × 10 cm × 2 cm. The lower cylinder has diameter 8 cm and height 4 cm. The upper cylinder has diameter 4 cm and height 5 cm. Find the total volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "441.06 cm³",
+        "302.83 cm³",
+        "1295.58 cm³",
+        "263.89 cm³",
+        "503.89 cm³"
+      ],
+      "solutionVideoId": "62ce2162-1481-4f33-9dd0-7c0f8788119b",
+      "correctAnswer": "503.89 cm³"
+    },
+    {
+      "sourceId": "Y9L28-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A 0.60 m × 0.40 m × 0.10 m rectangular base has a solid cylinder of radius 10 cm and height 25 cm attached. Find the total volume in cubic metres. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "0.02 m³",
+        "0.01 m³",
+        "0.06 m³",
+        "0.10 m³",
+        "0.03 m³"
+      ],
+      "solutionVideoId": "a6d122b1-ad20-4ec2-962b-04c83153dbd5",
+      "correctAnswer": "0.03 m³"
+    },
+    {
+      "sourceId": "Y9L28-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A circular hole of radius 3 cm passes through the full 10 cm length of a right prism. The original end-face area of the prism is 70 cm². Find the volume of material left. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "982.74 cm³",
+        "605.75 cm³",
+        "700.00 cm³",
+        "610.00 cm³",
+        "417.26 cm³"
+      ],
+      "solutionVideoId": "e230a1bf-a780-486f-b61c-f6ae14004904",
+      "correctAnswer": "417.26 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "An 18 cm × 14 cm × 12 cm block has a stepped cylindrical hole. The top 4 cm of the hole has diameter 8 cm. Below that, a coaxial hole of diameter 4 cm continues through the remaining 8 cm. Find the material volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "2822.94 cm³",
+        "2420.81 cm³",
+        "2672.14 cm³",
+        "3325.59 cm³",
+        "2722.41 cm³"
+      ],
+      "solutionVideoId": "4d6e4dfc-d463-4cad-866d-25c648ef2aa5",
+      "correctAnswer": "2722.41 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A right prism has an L-shaped end formed by cutting a 4 cm × 3 cm corner from a 12 cm × 10 cm rectangle. The prism is 8 cm long. A solid cylinder of diameter 6 cm and height 5 cm is attached to an end. Find the composite volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "1101.37 cm³",
+        "1429.49 cm³",
+        "722.63 cm³",
+        "818.63 cm³",
+        "1005.37 cm³"
+      ],
+      "solutionVideoId": "7b0ab595-fd88-4ae2-92c0-f03935c9fda7",
+      "correctAnswer": "1005.37 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A stepped solid is made from a lower cylinder of radius 6 cm and height 4 cm and an upper cylinder of radius 4 cm and height 7 cm. A central hole of radius 2 cm is drilled through the full height of both cylinders. Find the material volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "804.25 cm³",
+        "753.98 cm³",
+        "716.28 cm³",
+        "942.48 cm³",
+        "666.02 cm³"
+      ],
+      "solutionVideoId": "b7541c85-b856-4da0-9e2e-d1356c837b54",
+      "correctAnswer": "666.02 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A tank’s internal space has a lower rectangular section 60 cm × 40 cm × 25 cm and an upper cylindrical section of internal diameter 30 cm and height 20 cm. Find the full capacity in litres. Use 1 L = 1,000 cm³. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "116.55 L",
+        "60.00 L",
+        "14.14 L",
+        "62.36 L",
+        "74.14 L"
+      ],
+      "solutionVideoId": "0bd0a6d2-6073-40e2-8685-44214c4f20d2",
+      "correctAnswer": "74.14 L"
+    },
+    {
+      "sourceId": "Y9L28-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A 20 cm × 15 cm × 10 cm rectangular block has two separate cylindrical recesses drilled from its top. One is 50 mm in diameter and 60 mm deep. The other has radius 3 cm and is 4 cm deep. Find the material volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "2415.66 cm³",
+        "2882.19 cm³",
+        "2886.90 cm³",
+        "3230.91 cm³",
+        "2769.09 cm³"
+      ],
+      "solutionVideoId": "9c6c0dae-7cf6-4199-a0aa-840e7018487c",
+      "correctAnswer": "2769.09 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A right triangular prism has an end with perpendicular sides of 12 cm and 9 cm. Its length is 20 cm. A cylindrical hole of diameter 4 cm runs through the full prism length, perpendicular to both triangular ends. Find the material volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "1908.67 cm³",
+        "74.69 cm³",
+        "1067.43 cm³",
+        "1331.33 cm³",
+        "828.67 cm³"
+      ],
+      "solutionVideoId": "e6984338-ece4-4061-8e25-96dd55dd8fcb",
+      "correctAnswer": "828.67 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A solid cylinder of radius 3 cm and height 8 cm is attached to a rectangular prism 14 cm long, 10 cm wide and 4 cm high. Then a central cylindrical hole of radius 1 cm is drilled from the cylinder top through the full combined height. Find the remaining volume. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "786.19 cm³",
+        "761.06 cm³",
+        "773.63 cm³",
+        "823.89 cm³",
+        "748.50 cm³"
+      ],
+      "solutionVideoId": "b4285b93-97f3-4fd8-9fdf-a103f851514b",
+      "correctAnswer": "748.50 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Two solids have the same 20 cm × 14 cm × 5 cm rectangular base. Solid A has two cylinders, each radius 3 cm and height 4 cm, attached on top. Solid B has one cylinder of radius 4 cm and height 5 cm attached on top. By how much does B exceed A in volume? Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "251.33 cm³",
+        "226.19 cm³",
+        "138.23 cm³",
+        "477.52 cm³",
+        "25.13 cm³"
+      ],
+      "solutionVideoId": "c7849277-5265-4601-9806-3c6934705627",
+      "correctAnswer": "25.13 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A rectangular block measures 18 cm × 12 cm × 9 cm. A 6 cm × 4 cm × 3 cm rectangular pocket is cut from the top. A separate cylindrical recess of radius 2 cm and depth 5 cm is cut nearby, without overlap. Find the volume of material left. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "1881.17 cm³",
+        "1934.83 cm³",
+        "1758.90 cm³",
+        "1872.00 cm³",
+        "1809.17 cm³"
+      ],
+      "solutionVideoId": "7f115712-a818-48d6-8e72-a28125d48d6e",
+      "correctAnswer": "1809.17 cm³"
+    },
+    {
+      "sourceId": "Y9L28-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A solid is formed by joining a rectangular base 20 cm × 15 cm × 4 cm and a cylinder of diameter 10 cm and height 12 cm. A second solid is built to the same shape with every length 1.5 times as large. Find the volume of the larger solid. Round every answer to two decimal places. Use the π key and keep intermediate values unrounded. Parts joined at a flat face have no overlapping volume.",
+      "diagram": null,
+      "options": [
+        "3213.72 cm³",
+        "4820.58 cm³",
+        "2142.48 cm³",
+        "4992.48 cm³",
+        "7230.86 cm³"
+      ],
+      "solutionVideoId": "ab2d7a01-0b6a-4c76-82a3-cb41b492acde",
+      "correctAnswer": "7230.86 cm³"
+    }
+  ]
+}
