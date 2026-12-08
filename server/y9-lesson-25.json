@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 25,
+  "title": "Surface Area of Right Prisms Using Faces and Nets",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "8d77d759-ac69-46d2-a87c-3ae62f41510c",
+  "questions": [
+    {
+      "sourceId": "Y9L25-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A closed rectangular prism has dimensions 3 cm, 4 cm and 5 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "47 cm²",
+        "60 cm²",
+        "54 cm²",
+        "134 cm²",
+        "94 cm²"
+      ],
+      "solutionVideoId": "9f7fe5de-8df1-4bec-818c-4cc3d3c30425",
+      "correctAnswer": "94 cm²"
+    },
+    {
+      "sourceId": "Y9L25-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A closed cube has edge length 4 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "16 cm²",
+        "24 cm²",
+        "64 cm²",
+        "80 cm²",
+        "96 cm²"
+      ],
+      "solutionVideoId": "a7bdc9d1-55b1-4e52-9382-c3faad50b451",
+      "correctAnswer": "96 cm²"
+    },
+    {
+      "sourceId": "Y9L25-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A closed rectangular prism has dimensions 2 cm, 5 cm and 8 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "66 cm²",
+        "80 cm²",
+        "52 cm²",
+        "212 cm²",
+        "132 cm²"
+      ],
+      "solutionVideoId": "a0d752d9-94ed-4c0b-a3cf-28f346720505",
+      "correctAnswer": "132 cm²"
+    },
+    {
+      "sourceId": "Y9L25-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A closed right prism is 6 cm long. Each end is a right triangle with perpendicular sides 3 and 4 cm and hypotenuse 5 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "72 cm²",
+        "78 cm²",
+        "114 cm²",
+        "96 cm²",
+        "84 cm²"
+      ],
+      "solutionVideoId": "ad92d1c7-02c6-4365-a1d5-bc86c0412266",
+      "correctAnswer": "84 cm²"
+    },
+    {
+      "sourceId": "Y9L25-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A closed rectangular prism has dimensions 4 cm, 6 cm and 9 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "114 cm²",
+        "216 cm²",
+        "120 cm²",
+        "336 cm²",
+        "228 cm²"
+      ],
+      "solutionVideoId": "1e20920c-0e81-49e4-8139-5960d4f445e7",
+      "correctAnswer": "228 cm²"
+    },
+    {
+      "sourceId": "Y9L25-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "The net shown has two 3 cm by 7 cm end faces and four side faces. The prism is 5 cm long. Find its surface area.",
+      "diagram": "data:image/png;base64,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",
+      "options": [
+        "71 cm²",
+        "105 cm²",
+        "72 cm²",
+        "212 cm²",
+        "142 cm²"
+      ],
+      "solutionVideoId": "946f93fb-e7e8-47cc-a993-a2b98239630e",
+      "correctAnswer": "142 cm²"
+    },
+    {
+      "sourceId": "Y9L25-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A closed right prism is 4 cm long. Each end is a right triangle with perpendicular sides 5 and 12 cm and hypotenuse 13 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "120 cm²",
+        "150 cm²",
+        "232 cm²",
+        "240 cm²",
+        "180 cm²"
+      ],
+      "solutionVideoId": "3fbb887c-cea4-4010-a46c-b843a40fb823",
+      "correctAnswer": "180 cm²"
+    },
+    {
+      "sourceId": "Y9L25-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A closed rectangular prism has dimensions 2 m, 3 m and 7 m. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "41 m²",
+        "42 m²",
+        "40 m²",
+        "124 m²",
+        "82 m²"
+      ],
+      "solutionVideoId": "ee61a17f-18cd-4b5f-81f1-f5283fbd32c9",
+      "correctAnswer": "82 m²"
+    },
+    {
+      "sourceId": "Y9L25-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A closed right pentagonal prism has 5 edges around each end. How many rectangular side faces does its net contain?",
+      "diagram": null,
+      "options": [
+        "2 faces",
+        "4 faces",
+        "6 faces",
+        "7 faces",
+        "5 faces"
+      ],
+      "solutionVideoId": "562dcb90-9118-4784-b71b-3a677e817d2e",
+      "correctAnswer": "5 faces"
+    },
+    {
+      "sourceId": "Y9L25-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A closed right prism is 5 cm long. Each end is a right triangle with perpendicular sides 6 and 8 cm and hypotenuse 10 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "120 cm²",
+        "144 cm²",
+        "218 cm²",
+        "216 cm²",
+        "168 cm²"
+      ],
+      "solutionVideoId": "073d152d-eb7a-4690-932b-d908f70f6515",
+      "correctAnswer": "168 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A closed right pentagonal prism is 11 cm long. Each end has area 30 cm² and perimeter 28 cm. Find the total surface area.",
+      "diagram": null,
+      "options": [
+        "308 cm²",
+        "338 cm²",
+        "71 cm²",
+        "676 cm²",
+        "368 cm²"
+      ],
+      "solutionVideoId": "63777b2d-6900-4a0c-907d-6b382332bff3",
+      "correctAnswer": "368 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A closed triangular prism is 9 cm long. Its right-triangular ends have perpendicular sides 9 cm and 12 cm. Find its surface area.",
+      "diagram": null,
+      "options": [
+        "324 cm²",
+        "378 cm²",
+        "351 cm²",
+        "459 cm²",
+        "432 cm²"
+      ],
+      "solutionVideoId": "615cfe66-d61a-41a4-9065-b84416a4183f",
+      "correctAnswer": "432 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A closed rectangular prism has dimensions 2.5 cm, 4 cm and 7 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "55 cm²",
+        "70 cm²",
+        "167 cm²",
+        "124 cm²",
+        "111 cm²"
+      ],
+      "solutionVideoId": "b38f8743-20c4-4dfb-8395-18693b931034",
+      "correctAnswer": "111 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A closed right prism is 6 cm long. Each end is a trapezium with parallel sides 10 cm and 4 cm, perpendicular height 4 cm and the other two sides both 5 cm. Find its surface area.",
+      "diagram": null,
+      "options": [
+        "144 cm²",
+        "172 cm²",
+        "168 cm²",
+        "228 cm²",
+        "200 cm²"
+      ],
+      "solutionVideoId": "983589e2-cbc3-46cb-82a7-b459ae7b9d8f",
+      "correctAnswer": "200 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A closed right hexagonal prism is 7 cm long. Each end has area 46 cm² and perimeter 32 cm. Find the total surface area.",
+      "diagram": null,
+      "options": [
+        "224 cm²",
+        "270 cm²",
+        "99 cm²",
+        "540 cm²",
+        "316 cm²"
+      ],
+      "solutionVideoId": "4e080d1f-7a31-4003-86d9-46aed3f06195",
+      "correctAnswer": "316 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "The net shows a closed triangular prism. Each end is a right triangle with sides 8, 15 and 17 cm. The prism is 9 cm long. Find its surface area.",
+      "diagram": "data:image/png;base64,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",
+      "options": [
+        "360 cm²",
+        "420 cm²",
+        "633 cm²",
+        "600 cm²",
+        "480 cm²"
+      ],
+      "solutionVideoId": "7a201b45-dcd1-4d83-90da-01dae2a461a8",
+      "correctAnswer": "480 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A tray is 12 cm long, 7 cm wide and 3 cm high. It has a rectangular base and four side faces, with no top. Find the total area of its five faces.",
+      "diagram": null,
+      "options": [
+        "114 cm²",
+        "168 cm²",
+        "219 cm²",
+        "282 cm²",
+        "198 cm²"
+      ],
+      "solutionVideoId": "76f64405-1564-4e89-b4b8-48c3191d2fce",
+      "correctAnswer": "198 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A closed right prism has two identical ends of area 24 cm² each. Its net has a rectangular strip 28 cm wide and 9 cm long. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "252 cm²",
+        "276 cm²",
+        "324 cm²",
+        "552 cm²",
+        "300 cm²"
+      ],
+      "solutionVideoId": "95238056-4be4-4e34-ac10-2e593a553744",
+      "correctAnswer": "300 cm²"
+    },
+    {
+      "sourceId": "Y9L25-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A closed cube has surface area 216 cm². What is its edge length?",
+      "diagram": null,
+      "options": [
+        "4 cm",
+        "9 cm",
+        "18 cm",
+        "36 cm",
+        "6 cm"
+      ],
+      "solutionVideoId": "6aa1ecf2-9b73-4357-b9a2-11c6b992c864",
+      "correctAnswer": "6 cm"
+    },
+    {
+      "sourceId": "Y9L25-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A closed rectangular prism is 12 cm long, 7 cm wide and 50 mm high. Find its total surface area in square centimetres.",
+      "diagram": null,
+      "options": [
+        "179 cm²",
+        "238 cm²",
+        "252 cm²",
+        "732 cm²",
+        "358 cm²"
+      ],
+      "solutionVideoId": "163853a9-9152-4ce5-97b4-5b6c23b71274",
+      "correctAnswer": "358 cm²"
+    },
+    {
+      "sourceId": "Y9L25-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A closed right prism is 7 cm long. Each end is made from an 8 cm by 6 cm rectangle with a 3 cm by 2 cm rectangle removed from one corner. Find the total surface area.",
+      "diagram": null,
+      "options": [
+        "266 cm²",
+        "294 cm²",
+        "238 cm²",
+        "308 cm²",
+        "280 cm²"
+      ],
+      "solutionVideoId": "dcf06bd1-2170-4f43-8b7a-f25f986d00f1",
+      "correctAnswer": "280 cm²"
+    },
+    {
+      "sourceId": "Y9L25-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A closed right trapezoidal prism has two end faces. Each end has parallel sides of 17 cm and 7 cm, perpendicular height 12 cm and equal nonparallel sides of 13 cm. Its total surface area is 688 cm². Find the prism length.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "6 cm",
+        "10 cm",
+        "12 cm",
+        "8 cm"
+      ],
+      "solutionVideoId": "6404326c-76ab-40f8-8e7d-47ba4feae620",
+      "correctAnswer": "8 cm"
+    },
+    {
+      "sourceId": "Y9L25-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A right triangular prism is 10 m long. Each triangular end has perpendicular sides 6 m and 8 m and hypotenuse 10 m. The rectangular face along the 6 m side lies on the ground. Find the area of all exposed faces, including both ends.",
+      "diagram": null,
+      "options": [
+        "180 m²",
+        "204 m²",
+        "240 m²",
+        "288 m²",
+        "228 m²"
+      ],
+      "solutionVideoId": "2990954c-92b2-4540-8c50-da178b6e4c47",
+      "correctAnswer": "228 m²"
+    },
+    {
+      "sourceId": "Y9L25-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Two identical closed rectangular prisms, each 8 cm by 5 cm by 3 cm, are joined along matching 8 cm by 5 cm faces. Find the external surface area of the result.",
+      "diagram": null,
+      "options": [
+        "158 cm²",
+        "196 cm²",
+        "276 cm²",
+        "316 cm²",
+        "236 cm²"
+      ],
+      "solutionVideoId": "ac404a23-84ba-47e1-85ca-7016f3eceaa6",
+      "correctAnswer": "236 cm²"
+    },
+    {
+      "sourceId": "Y9L25-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A closed rectangular prism has length 12 cm, width 5 cm and surface area 358 cm². Find its height.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "11 cm",
+        "14 cm",
+        "19 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "ab8d70f2-ce5f-4e66-9b60-82ff7f28f495",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9L25-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A closed right prism is 15 cm long. Each end is a trapezium with parallel sides of 16 cm and 10 cm, perpendicular height 8 cm, one vertical side of 8 cm and one sloping side of 10 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "660 cm²",
+        "764 cm²",
+        "838 cm²",
+        "972 cm²",
+        "868 cm²"
+      ],
+      "solutionVideoId": "fb9abada-5dfc-4e81-b761-184cdf30ef93",
+      "correctAnswer": "868 cm²"
+    },
+    {
+      "sourceId": "Y9L25-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A display stand is a closed right prism 0.45 m long. Its identical triangular ends have perpendicular sides 30 cm and 40 cm and hypotenuse 50 cm. Find the total surface area in square metres.",
+      "diagram": null,
+      "options": [
+        "0.54 m²",
+        "0.6 m²",
+        "0.72 m²",
+        "6.6 m²",
+        "0.66 m²"
+      ],
+      "solutionVideoId": "4022d294-ec35-42d9-a6e4-69f53fc4129f",
+      "correctAnswer": "0.66 m²"
+    },
+    {
+      "sourceId": "Y9L25-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A closed right prism is 9 cm long. One end is a 10 cm by 8 cm rectangle with a 4 cm wide, 3 cm deep rectangular notch cut into the middle of a 10 cm side. Find the total surface area.",
+      "diagram": null,
+      "options": [
+        "460 cm²",
+        "478 cm²",
+        "490 cm²",
+        "538 cm²",
+        "514 cm²"
+      ],
+      "solutionVideoId": "5b0f2020-377a-4a41-8455-62304345c278",
+      "correctAnswer": "514 cm²"
+    },
+    {
+      "sourceId": "Y9L25-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A closed right triangular prism has right-triangular ends with side lengths 5 cm, 12 cm and 13 cm. A 2 cm by 3 cm label covers part of one rectangular face. The prism is 9 cm long. What surface area remains uncovered?",
+      "diagram": null,
+      "options": [
+        "270 cm²",
+        "294 cm²",
+        "330 cm²",
+        "336 cm²",
+        "324 cm²"
+      ],
+      "solutionVideoId": "3885b969-1876-49cd-97a6-c476cecb0897",
+      "correctAnswer": "324 cm²"
+    },
+    {
+      "sourceId": "Y9L25-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A closed right prism has square end faces of side 6 cm. The four rectangular side faces use 240 cm² of material in total. If the prism length is then doubled, what is the new total surface area?",
+      "diagram": null,
+      "options": [
+        "312 cm²",
+        "480 cm²",
+        "624 cm²",
+        "720 cm²",
+        "552 cm²"
+      ],
+      "solutionVideoId": "3a2232b0-4c6e-4add-8be1-bb5123ee05eb",
+      "correctAnswer": "552 cm²"
+    }
+  ]
+}
