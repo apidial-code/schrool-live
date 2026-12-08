@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 23,
+  "title": "Trigonometry: Finding an Unknown Angle",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "97d6ec0c-72b9-4d06-8c92-8db75c2d51a6",
+  "questions": [
+    {
+      "sourceId": "Y9L23-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "In a right-angled triangle, the opposite side relative to θ is 3 cm and the hypotenuse is 5 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "53.1°",
+        "44.9°",
+        "28.9°",
+        "6.0°",
+        "36.9°"
+      ],
+      "solutionVideoId": "9a98c2b7-2c17-42cd-a847-9a36d859556b",
+      "correctAnswer": "36.9°"
+    },
+    {
+      "sourceId": "Y9L23-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "In a right-angled triangle, the adjacent side relative to θ is 12 cm and the hypotenuse is 13 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "67.4°",
+        "30.6°",
+        "14.6°",
+        "9.2°",
+        "22.6°"
+      ],
+      "solutionVideoId": "7cb642e2-38d9-4a66-bdf8-ca8813e53007",
+      "correctAnswer": "22.6°"
+    },
+    {
+      "sourceId": "Y9L23-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "In a right-angled triangle, the opposite side relative to θ is 8 cm and the adjacent is 15 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "61.9°",
+        "36.1°",
+        "20.1°",
+        "5.3°",
+        "28.1°"
+      ],
+      "solutionVideoId": "82562c2f-2ba6-42de-bf86-5ff53e77fc62",
+      "correctAnswer": "28.1°"
+    },
+    {
+      "sourceId": "Y9L23-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "In a right-angled triangle, the opposite side relative to θ is 12 cm and the hypotenuse is 13 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "22.6°",
+        "75.4°",
+        "59.4°",
+        "9.2°",
+        "67.4°"
+      ],
+      "solutionVideoId": "ff3d75af-a5ae-4c3c-82b1-6d1dd869e31e",
+      "correctAnswer": "67.4°"
+    },
+    {
+      "sourceId": "Y9L23-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "In a right-angled triangle, the adjacent side relative to θ is 3 cm and the hypotenuse is 5 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "36.9°",
+        "61.1°",
+        "45.1°",
+        "6.0°",
+        "53.1°"
+      ],
+      "solutionVideoId": "ad4313ac-44fd-484b-b2bc-c4a5a27a4eec",
+      "correctAnswer": "53.1°"
+    },
+    {
+      "sourceId": "Y9L23-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "In a right-angled triangle, the opposite side relative to θ is 7 cm and the adjacent is 24 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "73.7°",
+        "24.3°",
+        "8.3°",
+        "2.9°",
+        "16.3°"
+      ],
+      "solutionVideoId": "c5ea711e-5567-43b9-9575-854d96e6fc41",
+      "correctAnswer": "16.3°"
+    },
+    {
+      "sourceId": "Y9L23-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "In a right-angled triangle, the opposite side relative to θ is 15 cm and the hypotenuse is 17 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "28.1°",
+        "69.9°",
+        "53.9°",
+        "8.8°",
+        "61.9°"
+      ],
+      "solutionVideoId": "bb0df8fb-73db-4d05-ace6-dfe6c0ca8216",
+      "correctAnswer": "61.9°"
+    },
+    {
+      "sourceId": "Y9L23-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "In a right-angled triangle, the adjacent side relative to θ is 21 cm and the hypotenuse is 29 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "46.4°",
+        "51.6°",
+        "35.6°",
+        "7.2°",
+        "43.6°"
+      ],
+      "solutionVideoId": "449b3e25-5091-4a9c-8020-4767ef7d346c",
+      "correctAnswer": "43.6°"
+    },
+    {
+      "sourceId": "Y9L23-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "In a right-angled triangle, the opposite side relative to θ is 12 cm and the adjacent is 9 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "36.9°",
+        "61.1°",
+        "45.1°",
+        "13.3°",
+        "53.1°"
+      ],
+      "solutionVideoId": "f9e8f39e-0b31-4061-945d-a8358e7311b4",
+      "correctAnswer": "53.1°"
+    },
+    {
+      "sourceId": "Y9L23-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "In a right-angled triangle, the adjacent side relative to θ is 8 cm and the hypotenuse is 10 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "53.1°",
+        "44.9°",
+        "28.9°",
+        "8.0°",
+        "36.9°"
+      ],
+      "solutionVideoId": "982bdfef-46e0-4c19-b991-9b52fa2944d7",
+      "correctAnswer": "36.9°"
+    },
+    {
+      "sourceId": "Y9L23-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Triangle ABC is right-angled at C. BC = 9 cm, AC = 40 cm, AB = 41 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "77.3°",
+        "20.7°",
+        "4.7°",
+        "2.2°",
+        "12.7°"
+      ],
+      "solutionVideoId": "f8e74f03-913b-4da5-9699-4604e7e29510",
+      "correctAnswer": "12.7°"
+    },
+    {
+      "sourceId": "Y9L23-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Triangle ABC is right-angled at C. BC = 28 cm, AC = 45 cm, AB = 53 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "58.1°",
+        "39.9°",
+        "23.9°",
+        "8.5°",
+        "31.9°"
+      ],
+      "solutionVideoId": "72485f0a-8306-4633-82fd-106abcad2019",
+      "correctAnswer": "31.9°"
+    },
+    {
+      "sourceId": "Y9L23-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Triangle ABC is right-angled at C. BC = 16 cm, AC = 63 cm, AB = 65 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "75.7°",
+        "22.3°",
+        "6.3°",
+        "2.5°",
+        "14.3°"
+      ],
+      "solutionVideoId": "3005cecc-fd9a-43be-9ba6-bcaab37da918",
+      "correctAnswer": "14.3°"
+    },
+    {
+      "sourceId": "Y9L23-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Triangle ABC is right-angled at C. BC = 2.4 cm, AC = 3.2 cm, AB = 4 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "53.1°",
+        "44.9°",
+        "28.9°",
+        "7.5°",
+        "36.9°"
+      ],
+      "solutionVideoId": "a5bcb12a-657f-4d65-8d67-4ed856c164f3",
+      "correctAnswer": "36.9°"
+    },
+    {
+      "sourceId": "Y9L23-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Triangle ABC is right-angled at C. BC = 7.5 cm, AC = 10 cm, AB = 12.5 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "53.1°",
+        "44.9°",
+        "28.9°",
+        "8.0°",
+        "36.9°"
+      ],
+      "solutionVideoId": "c07c1cc2-4be6-4aed-940e-1566df9c28cf",
+      "correctAnswer": "36.9°"
+    },
+    {
+      "sourceId": "Y9L23-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Triangle ABC is right-angled at C. BC = 21 cm, AC = 20 cm, AB = 29 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "43.6°",
+        "54.4°",
+        "38.4°",
+        "7.2°",
+        "46.4°"
+      ],
+      "solutionVideoId": "879116f9-c367-400f-b52a-e24f83ac3fb5",
+      "correctAnswer": "46.4°"
+    },
+    {
+      "sourceId": "Y9L23-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Triangle ABC is right-angled at C. BC = 20 cm, AB = 25 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "36.9°",
+        "61.1°",
+        "45.1°",
+        "6.0°",
+        "53.1°"
+      ],
+      "solutionVideoId": "a2e5d578-4502-4533-ae1e-1a7bf86a349c",
+      "correctAnswer": "53.1°"
+    },
+    {
+      "sourceId": "Y9L23-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Triangle ABC is right-angled at C. AC = 16 cm, AB = 20 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "53.1°",
+        "44.9°",
+        "28.9°",
+        "7.5°",
+        "36.9°"
+      ],
+      "solutionVideoId": "cde68526-5c33-4fe8-a7d7-8959d48939c8",
+      "correctAnswer": "36.9°"
+    },
+    {
+      "sourceId": "Y9L23-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Triangle ABC is right-angled at C. BC = 14 cm, AC = 48 cm. Find angle A to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "73.7°",
+        "24.3°",
+        "8.3°",
+        "2.8°",
+        "16.3°"
+      ],
+      "solutionVideoId": "0ccf5a1d-97c7-46cb-b9bf-1af44214c9cf",
+      "correctAnswer": "16.3°"
+    },
+    {
+      "sourceId": "Y9L23-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Triangle ABC is right-angled at C. AC = 8 cm and BC = 15 cm. Find angle B to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "61.9°",
+        "45.0°",
+        "35.0°",
+        "65.0°",
+        "28.1°"
+      ],
+      "solutionVideoId": "ab774b67-061b-429b-b582-e698c6c05c3e",
+      "correctAnswer": "28.1°"
+    },
+    {
+      "sourceId": "Y9L23-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A 6.5 m ladder reaches 6 m up a vertical wall. Find the acute angle it makes with level ground to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "22.6°",
+        "74.4°",
+        "61.4°",
+        "9.2°",
+        "67.4°"
+      ],
+      "solutionVideoId": "3e0a4509-c3ce-436d-90aa-d04171244bb8",
+      "correctAnswer": "67.4°"
+    },
+    {
+      "sourceId": "Y9L23-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A 4.8 m ramp rises 65 cm from level ground. Find its angle to the ground to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "82.2°",
+        "14.8°",
+        "1.8°",
+        "1.4°",
+        "7.8°"
+      ],
+      "solutionVideoId": "04d06cff-9f37-42e6-8dc7-19a79baad269",
+      "correctAnswer": "7.8°"
+    },
+    {
+      "sourceId": "Y9L23-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "An observer stands 24 m from a vertical pole. The pole is 13 m high and the observer’s eye level is 1.5 m above level ground. Find the angle of elevation to the top to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "64.4°",
+        "32.6°",
+        "19.6°",
+        "4.8°",
+        "25.6°"
+      ],
+      "solutionVideoId": "6af38980-f0b7-45d9-8c6b-d13dfd4516f7",
+      "correctAnswer": "25.6°"
+    },
+    {
+      "sourceId": "Y9L23-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "From a boat, the straight-line sight distance to the top of a 36 m cliff is 85 m. Assume the line of sight starts at water level and the cliff is vertical. Find the angle of depression from the cliff top to the boat to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "64.9°",
+        "32.1°",
+        "19.1°",
+        "4.2°",
+        "25.1°"
+      ],
+      "solutionVideoId": "441cd1b2-45dc-437c-bf7d-81f0bcd30f70",
+      "correctAnswer": "25.1°"
+    },
+    {
+      "sourceId": "Y9L23-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A rectangular field is 45 m long and 28 m wide. Find the acute angle between a diagonal and the longer side, to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "58.1°",
+        "38.9°",
+        "25.9°",
+        "6.2°",
+        "31.9°"
+      ],
+      "solutionVideoId": "ecebd840-8564-49e3-b48f-2a0105cd41b6",
+      "correctAnswer": "31.9°"
+    },
+    {
+      "sourceId": "Y9L23-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A camera is 12 m above level ground. It points down to a marker 35 m horizontally from the point directly below the camera. Find the angle of depression to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "71.1°",
+        "25.9°",
+        "12.9°",
+        "3.4°",
+        "18.9°"
+      ],
+      "solutionVideoId": "e127be11-5510-4419-8d4e-bc3877eb4f20",
+      "correctAnswer": "18.9°"
+    },
+    {
+      "sourceId": "Y9L23-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A roof cross-section is an isosceles triangle with a base of 11 m and a central rise of 2.6 m. Find the acute angle between a sloping edge and the base, to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "64.7°",
+        "32.3°",
+        "19.3°",
+        "4.7°",
+        "25.3°"
+      ],
+      "solutionVideoId": "8935a1cc-00d4-4866-a684-e013d2dcb2a8",
+      "correctAnswer": "25.3°"
+    },
+    {
+      "sourceId": "Y9L23-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A wheelchair ramp has a straight sloping length of 7.5 m and a horizontal run of 7.2 m. Find its angle to level ground to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "73.7°",
+        "23.3°",
+        "10.3°",
+        "9.6°",
+        "16.3°"
+      ],
+      "solutionVideoId": "fd1dee2a-4005-4103-a5f6-e3d945900de7",
+      "correctAnswer": "16.3°"
+    },
+    {
+      "sourceId": "Y9L23-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A vertical tower is 29 m tall. From the top of a 5 m platform, the horizontal distance to the tower is 32 m. Find the angle of elevation to the top of the tower to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "53.1°",
+        "43.9°",
+        "30.9°",
+        "7.5°",
+        "36.9°"
+      ],
+      "solutionVideoId": "84867d6e-9b70-4039-842e-65080e99370d",
+      "correctAnswer": "36.9°"
+    },
+    {
+      "sourceId": "Y9L23-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A cable runs from the top of a 10.5 m vertical support to a level-ground anchor 14 m from its base. Find the angle between the cable and the support to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "36.9°",
+        "60.1°",
+        "47.1°",
+        "13.3°",
+        "53.1°"
+      ],
+      "solutionVideoId": "63c57f9c-8e15-4130-884f-fc5ed5e5280c",
+      "correctAnswer": "53.1°"
+    }
+  ]
+}
