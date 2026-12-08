@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 30,
+  "title": "Other Earnings, Deductions and Net Income",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "eab937e9-35ca-46bb-a2d0-e402f7bf76bb",
+  "questions": [
+    {
+      "sourceId": "Y9L30-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Amira earns $680 gross. The only deduction is $95 withheld. What is the net pay?",
+      "diagram": null,
+      "options": [
+        "$680.00",
+        "$775.00",
+        "$595.00",
+        "$575.00",
+        "$585.00"
+      ],
+      "solutionVideoId": "c9ec229e-b8ab-44b2-9ed3-0792d2cd2bb5",
+      "correctAnswer": "$585.00"
+    },
+    {
+      "sourceId": "Y9L30-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Sam earns $925 gross. Two deductions of $140 and $35 are taken out. What is the net pay?",
+      "diagram": null,
+      "options": [
+        "$785.00",
+        "$890.00",
+        "$1,100.00",
+        "$740.00",
+        "$750.00"
+      ],
+      "solutionVideoId": "e8006e9a-3564-404f-aa80-54e19704c14c",
+      "correctAnswer": "$750.00"
+    },
+    {
+      "sourceId": "Y9L30-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Jai earns a base wage of $540 plus a $65 weekend bonus. What is the gross pay before deductions?",
+      "diagram": null,
+      "options": [
+        "$540.00",
+        "$475.00",
+        "$595.00",
+        "$650.00",
+        "$605.00"
+      ],
+      "solutionVideoId": "19073e2e-9d02-4cdf-8404-dd9b77537fc2",
+      "correctAnswer": "$605.00"
+    },
+    {
+      "sourceId": "Y9L30-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A salesperson earns $12 commission per item sold. They sell 8 items. What commission do they earn?",
+      "diagram": null,
+      "options": [
+        "$20.00",
+        "$84.00",
+        "$108.00",
+        "$120.00",
+        "$96.00"
+      ],
+      "solutionVideoId": "e45ea4ee-b15b-4fcc-b883-40ef27a0def2",
+      "correctAnswer": "$96.00"
+    },
+    {
+      "sourceId": "Y9L30-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Lee earns a $420 base wage and $90 commission. There are no other earnings. What is the gross pay?",
+      "diagram": null,
+      "options": [
+        "$330.00",
+        "$420.00",
+        "$500.00",
+        "$590.00",
+        "$510.00"
+      ],
+      "solutionVideoId": "18b7272e-fbe1-4482-8cc3-94101a4bd0f2",
+      "correctAnswer": "$510.00"
+    },
+    {
+      "sourceId": "Y9L30-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A worker earns $72 for completed pieces and receives a $28 production bonus. What is the gross pay from these two amounts?",
+      "diagram": null,
+      "options": [
+        "$44.00",
+        "$72.00",
+        "$90.00",
+        "$128.00",
+        "$100.00"
+      ],
+      "solutionVideoId": "3240eda8-1fc2-40e3-919e-81f8daa5fcfa",
+      "correctAnswer": "$100.00"
+    },
+    {
+      "sourceId": "Y9L30-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Peta earns $620 gross and receives $535 net. How much was deducted?",
+      "diagram": null,
+      "options": [
+        "$75.00",
+        "$95.00",
+        "$535.00",
+        "$1,155.00",
+        "$85.00"
+      ],
+      "solutionVideoId": "56c60950-b5dc-4f75-b11c-40b41cb23595",
+      "correctAnswer": "$85.00"
+    },
+    {
+      "sourceId": "Y9L30-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Mina receives $760 net after $140 in total deductions. What was the gross pay?",
+      "diagram": null,
+      "options": [
+        "$620.00",
+        "$760.00",
+        "$860.00",
+        "$1,040.00",
+        "$900.00"
+      ],
+      "solutionVideoId": "fc56242c-49d7-44b1-901c-43d820f5835d",
+      "correctAnswer": "$900.00"
+    },
+    {
+      "sourceId": "Y9L30-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A worker receives a $35 meal allowance and a $45 travel allowance. Both count as earnings in this question. What is the combined allowance?",
+      "diagram": null,
+      "options": [
+        "$10.00",
+        "$45.00",
+        "$70.00",
+        "$90.00",
+        "$80.00"
+      ],
+      "solutionVideoId": "1253bfcc-43aa-4ea0-bbad-27395f48feba",
+      "correctAnswer": "$80.00"
+    },
+    {
+      "sourceId": "Y9L30-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Tay earns $480 in base pay and a $40 bonus. A total of $70 is deducted. What is net pay?",
+      "diagram": null,
+      "options": [
+        "$410.00",
+        "$440.00",
+        "$480.00",
+        "$520.00",
+        "$450.00"
+      ],
+      "solutionVideoId": "c5fd5389-4fc4-4056-9028-5665d22e1bf2",
+      "correctAnswer": "$450.00"
+    },
+    {
+      "sourceId": "Y9L30-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A salesperson earns a $480 base wage plus 5% of $3,600 in sales. Total deductions are $110. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$660.00",
+        "$370.00",
+        "$570.00",
+        "$525.00",
+        "$550.00"
+      ],
+      "solutionVideoId": "9297101a-7dae-4482-af48-5b0a85e6d26c",
+      "correctAnswer": "$550.00"
+    },
+    {
+      "sourceId": "Y9L30-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A salesperson earns a $390 base wage plus 6% of $2,750 in sales. Total deductions are $85. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$555.00",
+        "$305.00",
+        "$490.00",
+        "$445.00",
+        "$470.00"
+      ],
+      "solutionVideoId": "a2f88dea-868c-4e56-9b34-230ce02133fb",
+      "correctAnswer": "$470.00"
+    },
+    {
+      "sourceId": "Y9L30-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A picker is paid $1.40 per tray and completes 180 trays. They also earn a $35 bonus. Total deductions are $42. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$210.00",
+        "$217.00",
+        "$252.00",
+        "$287.00",
+        "$245.00"
+      ],
+      "solutionVideoId": "21698603-323b-48a4-bfde-6c950a6129db",
+      "correctAnswer": "$245.00"
+    },
+    {
+      "sourceId": "Y9L30-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Gross pay is $840. Under the rules of this question, a deduction of 12% of gross pay and a fixed $18 deduction apply. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$739.20",
+        "$822.00",
+        "$703.20",
+        "$100.80",
+        "$721.20"
+      ],
+      "solutionVideoId": "61a5201a-b111-48a8-952b-3127937a77c7",
+      "correctAnswer": "$721.20"
+    },
+    {
+      "sourceId": "Y9L30-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A worker makes $560 in base pay and receives a $70 shift allowance. A deduction of 10% of gross pay applies to the combined earnings. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$497.00",
+        "$560.00",
+        "$574.00",
+        "$630.00",
+        "$567.00"
+      ],
+      "solutionVideoId": "3106e20b-60d9-4cda-8e52-8f19718d9f4c",
+      "correctAnswer": "$567.00"
+    },
+    {
+      "sourceId": "Y9L30-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A worker gets a $50 bonus for meeting a weekly target and earns $26 per hour for 24 hours. Deductions total $88. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$536.00",
+        "$624.00",
+        "$650.00",
+        "$674.00",
+        "$586.00"
+      ],
+      "solutionVideoId": "204c92c2-f892-4e0c-97aa-5a657327c8d4",
+      "correctAnswer": "$586.00"
+    },
+    {
+      "sourceId": "Y9L30-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Gross pay is $960 and net pay is $810. The deductions include $26 in union fees. How much was withheld for the only other deduction?",
+      "diagram": null,
+      "options": [
+        "$26.00",
+        "$110.00",
+        "$150.00",
+        "$176.00",
+        "$124.00"
+      ],
+      "solutionVideoId": "d8544979-6342-443a-bf3c-ed6245bddde4",
+      "correctAnswer": "$124.00"
+    },
+    {
+      "sourceId": "Y9L30-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A delivery worker earns $430 base pay, $4 for every delivery and a $30 attendance bonus. They make 36 deliveries. Deductions total $90. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$484.00",
+        "$544.00",
+        "$574.00",
+        "$604.00",
+        "$514.00"
+      ],
+      "solutionVideoId": "57844d78-7ee7-4cf7-a783-d6aba9f3f648",
+      "correctAnswer": "$514.00"
+    },
+    {
+      "sourceId": "Y9L30-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A worker gets a $480 base wage plus a bonus equal to 15% of that base wage. Deductions are $65. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$415.00",
+        "$480.00",
+        "$502.00",
+        "$552.00",
+        "$487.00"
+      ],
+      "solutionVideoId": "e16fa334-dfe4-4c18-8fde-942f20ec42b1",
+      "correctAnswer": "$487.00"
+    },
+    {
+      "sourceId": "Y9L30-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A worker receives $702 net after a deduction of 10% of gross pay. There are no other deductions. Find gross pay.",
+      "diagram": null,
+      "options": [
+        "$631.80",
+        "$702.00",
+        "$772.20",
+        "$802.00",
+        "$780.00"
+      ],
+      "solutionVideoId": "4edc99e8-c2d6-4119-bf17-7d4b46575726",
+      "correctAnswer": "$780.00"
+    },
+    {
+      "sourceId": "Y9L30-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Commission is 3% on the first $2,000 of sales and 6% on sales above $2,000. A worker sells $3,500, earns a $410 base wage and has $95 deducted. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$420.00",
+        "$425.00",
+        "$525.00",
+        "$560.00",
+        "$465.00"
+      ],
+      "solutionVideoId": "8ebe1786-3e6d-4799-b545-cdcbcd269198",
+      "correctAnswer": "$465.00"
+    },
+    {
+      "sourceId": "Y9L30-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A worker earns $630 base pay, a $55 allowance and a $75 bonus. A 12% deduction is calculated on base pay plus bonus only. A fixed $21 is also deducted. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$647.80",
+        "$675.40",
+        "$709.60",
+        "$739.00",
+        "$654.40"
+      ],
+      "solutionVideoId": "e204fd29-5843-40be-b952-dc43eac7e060",
+      "correctAnswer": "$654.40"
+    },
+    {
+      "sourceId": "Y9L30-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Net pay is $675 after deductions of 10% of gross pay and a fixed $27. Find the gross pay.",
+      "diagram": null,
+      "options": [
+        "$702.00",
+        "$750.00",
+        "$772.20",
+        "$810.00",
+        "$780.00"
+      ],
+      "solutionVideoId": "933f33ce-4cc9-4454-b104-723a6682b236",
+      "correctAnswer": "$780.00"
+    },
+    {
+      "sourceId": "Y9L30-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "One job offers $670 gross with deductions of $120. Another offers $530 base pay plus 4% commission on $4,000 in sales, with deductions of $92. How much higher is the second job’s net pay?",
+      "diagram": null,
+      "options": [
+        "$20.00",
+        "$28.00",
+        "$68.00",
+        "$140.00",
+        "$48.00"
+      ],
+      "solutionVideoId": "319d3d21-3d2d-4500-b69f-a873f7e51e37",
+      "correctAnswer": "$48.00"
+    },
+    {
+      "sourceId": "Y9L30-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Gross pay is $1,250. A first deduction is 8% of gross pay. A second deduction is 5% of the amount remaining after the first deduction. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$1,087.50",
+        "$1,100.00",
+        "$1,150.00",
+        "$1,192.50",
+        "$1,092.50"
+      ],
+      "solutionVideoId": "d8765e7c-aa0e-46fe-a69b-4d384e2ddedf",
+      "correctAnswer": "$1,092.50"
+    },
+    {
+      "sourceId": "Y9L30-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A worker earns $450 base pay plus 5% commission on sales. Fixed deductions are $60. Their net pay is $590. How much did they sell?",
+      "diagram": null,
+      "options": [
+        "$200.00",
+        "$2,800.00",
+        "$5,000.00",
+        "$13,000.00",
+        "$4,000.00"
+      ],
+      "solutionVideoId": "a521f938-72ed-438d-ae98-f2ef4fec81d1",
+      "correctAnswer": "$4,000.00"
+    },
+    {
+      "sourceId": "Y9L30-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A worker earns $2.40 per completed unit, plus $80 base pay and a $30 bonus. They complete 175 units. A 9% deduction applies to gross pay, plus a fixed $12 deduction. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$458.30",
+        "$477.70",
+        "$482.30",
+        "$518.00",
+        "$470.30"
+      ],
+      "solutionVideoId": "b7789cb0-c024-4f46-85af-6642a33edef4",
+      "correctAnswer": "$470.30"
+    },
+    {
+      "sourceId": "Y9L30-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A worker earns $575 base pay plus a $125 bonus. The only deductions are $24.50 fixed and an unknown percentage of gross pay. Net pay is $591.50. How many dollars were deducted by the percentage deduction alone?",
+      "diagram": null,
+      "options": [
+        "$59.50",
+        "$83.00",
+        "$108.50",
+        "$133.00",
+        "$84.00"
+      ],
+      "solutionVideoId": "5b5446d6-fcf0-4a4c-ad18-4cfcb89e3135",
+      "correctAnswer": "$84.00"
+    },
+    {
+      "sourceId": "Y9L30-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Week 1 gross pay is $750, with deductions of 8% of gross pay and $20 fixed. Week 2 gross pay is $840 under the same deduction rules. Find the total net pay for both weeks.",
+      "diagram": null,
+      "options": [
+        "$1,402.80",
+        "$1,442.80",
+        "$1,462.80",
+        "$1,550.00",
+        "$1,422.80"
+      ],
+      "solutionVideoId": "b4c7e820-ca8f-43b6-a504-af8ee8c71b98",
+      "correctAnswer": "$1,422.80"
+    },
+    {
+      "sourceId": "Y9L30-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A worker receives $850 net. Their base wage is $760 and they earned a cash bonus. In this question the only deduction is 15% of the entire gross amount. Find the bonus.",
+      "diagram": null,
+      "options": [
+        "$90.00",
+        "$127.50",
+        "$204.00",
+        "$250.00",
+        "$240.00"
+      ],
+      "solutionVideoId": "58545942-1b31-4072-b464-6fee623aa99a",
+      "correctAnswer": "$240.00"
+    }
+  ]
+}
