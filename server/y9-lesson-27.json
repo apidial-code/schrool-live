@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 27,
+  "title": "Area and Surface Area of Composite Shapes and Solids",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "7211c686-cbeb-49bd-9f1f-defb0078a4d5",
+  "questions": [
+    {
+      "sourceId": "Y9L27-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A 8 m by 6 m floor has a 4 m by 3 m corner missing. What is the area of the floor?",
+      "diagram": null,
+      "options": [
+        "48 m²",
+        "12 m²",
+        "60 m²",
+        "41 m²",
+        "36 m²"
+      ],
+      "solutionVideoId": "f3061294-7d78-4c73-bcd4-cfc108cf3dba",
+      "correctAnswer": "36 m²"
+    },
+    {
+      "sourceId": "Y9L27-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Two rectangular mats, 6 cm by 4 cm and 5 cm by 2 cm, touch along an edge without overlapping. What area do they cover?",
+      "diagram": null,
+      "options": [
+        "24 cm²",
+        "30 cm²",
+        "44 cm²",
+        "48 cm²",
+        "34 cm²"
+      ],
+      "solutionVideoId": "923eb455-4483-4cf8-86f4-28bd83a27b81",
+      "correctAnswer": "34 cm²"
+    },
+    {
+      "sourceId": "Y9L27-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A flat sign is made from an 8 cm by 4 cm rectangle and a triangle joined along the 8 cm edge. The triangle has perpendicular height 3 cm. What is the total area?",
+      "diagram": null,
+      "options": [
+        "32 cm²",
+        "40 cm²",
+        "56 cm²",
+        "24 cm²",
+        "44 cm²"
+      ],
+      "solutionVideoId": "97ad5570-a380-4e80-bc67-6e80564fce97",
+      "correctAnswer": "44 cm²"
+    },
+    {
+      "sourceId": "Y9L27-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A 11 m by 7 m floor has a 3 m by 2 m corner missing. What is the area of the floor?",
+      "diagram": null,
+      "options": [
+        "77 m²",
+        "6 m²",
+        "83 m²",
+        "72 m²",
+        "71 m²"
+      ],
+      "solutionVideoId": "2ea649e3-89fc-4d49-a293-d90c9c129571",
+      "correctAnswer": "71 m²"
+    },
+    {
+      "sourceId": "Y9L27-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A rectangular card is 10 cm by 6 cm. A square hole with sides of 2 cm is cut out. What is the remaining area?",
+      "diagram": null,
+      "options": [
+        "60 cm²",
+        "64 cm²",
+        "52 cm²",
+        "58 cm²",
+        "56 cm²"
+      ],
+      "solutionVideoId": "1840ae4f-4e0e-48ff-80e8-766d7846347e",
+      "correctAnswer": "56 cm²"
+    },
+    {
+      "sourceId": "Y9L27-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "2 cubes with 3 cm edges are glued in a straight row, full face to full face. What is the outside surface area?",
+      "diagram": null,
+      "options": [
+        "108 cm²",
+        "99 cm²",
+        "54 cm²",
+        "72 cm²",
+        "90 cm²"
+      ],
+      "solutionVideoId": "e7e7d942-5fad-441e-a668-eaa374409841",
+      "correctAnswer": "90 cm²"
+    },
+    {
+      "sourceId": "Y9L27-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "3 cubes with 2 cm edges are glued in a straight row, full face to full face. What is the outside surface area?",
+      "diagram": null,
+      "options": [
+        "72 cm²",
+        "64 cm²",
+        "24 cm²",
+        "48 cm²",
+        "56 cm²"
+      ],
+      "solutionVideoId": "6cea41fc-9e39-492e-982d-8748a939bb24",
+      "correctAnswer": "56 cm²"
+    },
+    {
+      "sourceId": "Y9L27-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Two cubes with 4 cm edges are glued face to face. What is the combined area of the two faces hidden by the join?",
+      "diagram": null,
+      "options": [
+        "16 cm²",
+        "8 cm²",
+        "24 cm²",
+        "64 cm²",
+        "32 cm²"
+      ],
+      "solutionVideoId": "f5ab8648-cbea-48cb-9d86-f45e672a5178",
+      "correctAnswer": "32 cm²"
+    },
+    {
+      "sourceId": "Y9L27-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Two 1 cm cubes are joined face to face. If you paint every outside face, including the bottom, what area do you paint?",
+      "diagram": null,
+      "options": [
+        "12 cm²",
+        "11 cm²",
+        "8 cm²",
+        "6 cm²",
+        "10 cm²"
+      ],
+      "solutionVideoId": "b24cc4cd-80c4-4421-9663-c00f155099c6",
+      "correctAnswer": "10 cm²"
+    },
+    {
+      "sourceId": "Y9L27-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Three square tiles with sides of 5 cm form a flat L with no overlap. What area do they cover?",
+      "diagram": null,
+      "options": [
+        "25 cm²",
+        "50 cm²",
+        "100 cm²",
+        "15 cm²",
+        "75 cm²"
+      ],
+      "solutionVideoId": "fc5c2b54-81c9-4ed4-a996-76c4b45126e5",
+      "correctAnswer": "75 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "An L-shaped garden fits in a 12 m by 9 m rectangle. Its top edge is 7 m long and its right edge is 4 m long. The corner at the upper right is missing. Find the garden area.",
+      "diagram": null,
+      "options": [
+        "108 m²",
+        "73 m²",
+        "88 m²",
+        "58 m²",
+        "83 m²"
+      ],
+      "solutionVideoId": "fa5733dc-67fd-4dcd-b468-084249f5aa0c",
+      "correctAnswer": "83 m²"
+    },
+    {
+      "sourceId": "Y9L27-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A frame is 16 cm by 12 cm on the outside. Its border is 2 cm wide on all four sides. What is the area of the border?",
+      "diagram": null,
+      "options": [
+        "192 cm²",
+        "52 cm²",
+        "144 cm²",
+        "120 cm²",
+        "96 cm²"
+      ],
+      "solutionVideoId": "2909236b-7ad2-40a6-b20c-fe8c74f3da57",
+      "correctAnswer": "96 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Two rectangular rugs measure 9 m by 4 m and 6 m by 5 m. Their overlap is 2 m by 3 m. What area is covered by at least one rug?",
+      "diagram": null,
+      "options": [
+        "66 m²",
+        "54 m²",
+        "72 m²",
+        "36 m²",
+        "60 m²"
+      ],
+      "solutionVideoId": "84c71fb6-f3b9-46cb-959c-db80334a7985",
+      "correctAnswer": "60 m²"
+    },
+    {
+      "sourceId": "Y9L27-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A 14 cm by 9 cm cardboard rectangle has a triangle cut from one edge. The triangle has base 6 cm and perpendicular height 4 cm. How much cardboard area remains?",
+      "diagram": null,
+      "options": [
+        "126 cm²",
+        "102 cm²",
+        "138 cm²",
+        "120 cm²",
+        "114 cm²"
+      ],
+      "solutionVideoId": "f8d9b18e-697f-4c6f-a9a8-d6935311deb1",
+      "correctAnswer": "114 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "4 cubes with 3 cm edges are glued in a straight row, full face to full face. What is the outside surface area?",
+      "diagram": null,
+      "options": [
+        "216 cm²",
+        "189 cm²",
+        "54 cm²",
+        "144 cm²",
+        "162 cm²"
+      ],
+      "solutionVideoId": "467613ff-f8c5-4791-89c0-f66350375807",
+      "correctAnswer": "162 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A 4 × 3 × 2 cm box sits on a 8 × 6 × 3 cm box. Its full 4 × 3 cm base touches the larger box. What is their total exposed surface area, including the bottom?",
+      "diagram": null,
+      "options": [
+        "232 cm²",
+        "220 cm²",
+        "156 cm²",
+        "212 cm²",
+        "208 cm²"
+      ],
+      "solutionVideoId": "1f48947b-94a0-4c1d-9e8d-22f1f5a77fb7",
+      "correctAnswer": "208 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A 4 × 2 × 3 cm box sits on a 9 × 5 × 4 cm box. Its full 4 × 2 cm base touches the larger box. What is their total exposed surface area, including the bottom?",
+      "diagram": null,
+      "options": [
+        "254 cm²",
+        "246 cm²",
+        "186 cm²",
+        "244 cm²",
+        "238 cm²"
+      ],
+      "solutionVideoId": "80bec34c-d1c3-4667-bac8-4aac1f96b2e0",
+      "correctAnswer": "238 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Four cubes with 3 cm edges form a single flat 2 by 2 layer. Neighbours share full faces. What is the outside surface area?",
+      "diagram": null,
+      "options": [
+        "216 cm²",
+        "180 cm²",
+        "162 cm²",
+        "108 cm²",
+        "144 cm²"
+      ],
+      "solutionVideoId": "ec78d986-3a46-4385-a5cf-7997820e3bcd",
+      "correctAnswer": "144 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Two separate boxes have total surface areas of 94 cm² and 62 cm². They are joined along a rectangular patch 3 cm by 2 cm. Find their total exposed surface area.",
+      "diagram": null,
+      "options": [
+        "156 cm²",
+        "150 cm²",
+        "132 cm²",
+        "168 cm²",
+        "144 cm²"
+      ],
+      "solutionVideoId": "7b58b5af-d723-40d5-803a-d84acfd98d87",
+      "correctAnswer": "144 cm²"
+    },
+    {
+      "sourceId": "Y9L27-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A 10 cm long right prism has a triangular cross-section. Its end triangle has perpendicular sides of 3 cm and 4 cm and a third side of 5 cm. Find the total surface area.",
+      "diagram": null,
+      "options": [
+        "120 cm²",
+        "126 cm²",
+        "144 cm²",
+        "180 cm²",
+        "132 cm²"
+      ],
+      "solutionVideoId": "7b460afb-7133-450e-ae09-c712caea68ec",
+      "correctAnswer": "132 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A prism is 5 cm deep. Each end is a 8 × 6 cm rectangle with a 3 × 2 cm corner removed. What is the total surface area of the prism?",
+      "diagram": null,
+      "options": [
+        "182 cm²",
+        "140 cm²",
+        "236 cm²",
+        "174 cm²",
+        "224 cm²"
+      ],
+      "solutionVideoId": "dd247132-2520-4d28-ad8e-a742ec9b9185",
+      "correctAnswer": "224 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A prism is 6 cm deep. Each end is a 10 × 7 cm rectangle with a 4 × 3 cm corner removed. What is the total surface area of the prism?",
+      "diagram": null,
+      "options": [
+        "262 cm²",
+        "204 cm²",
+        "344 cm²",
+        "236 cm²",
+        "320 cm²"
+      ],
+      "solutionVideoId": "1bba9232-3ce5-468a-a36c-3c2b4a545e8e",
+      "correctAnswer": "320 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A 5 × 4 × 3 cm box sits on a 12 × 8 × 4 cm box. Its full 5 × 4 cm base touches the larger box. What is their total exposed surface area, including the bottom?",
+      "diagram": null,
+      "options": [
+        "446 cm²",
+        "426 cm²",
+        "312 cm²",
+        "412 cm²",
+        "406 cm²"
+      ],
+      "solutionVideoId": "89309795-71ac-4313-a8dd-34be3fc87a21",
+      "correctAnswer": "406 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A 6 × 5 × 4 cm box sits on a 10 × 7 × 3 cm box. Its full 6 × 5 cm base touches the larger box. What is their total exposed surface area, including the bottom?",
+      "diagram": null,
+      "options": [
+        "390 cm²",
+        "360 cm²",
+        "182 cm²",
+        "338 cm²",
+        "330 cm²"
+      ],
+      "solutionVideoId": "f3e98243-1a08-4c5b-8d84-c6efb86f0886",
+      "correctAnswer": "330 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Three separate boxes have surface areas of 100 cm², 84 cm² and 60 cm². They are joined in a row. The first join covers 12 cm² on each of two boxes. The second covers 8 cm² on each of two boxes. What is the outside surface area?",
+      "diagram": null,
+      "options": [
+        "244 cm²",
+        "224 cm²",
+        "212 cm²",
+        "196 cm²",
+        "204 cm²"
+      ],
+      "solutionVideoId": "3ef13062-809d-410f-8f10-4239a470951d",
+      "correctAnswer": "204 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A rectangular tunnel is cut straight through a 10 × 8 × 6 cm block, from one 10 × 8 cm face to the opposite face. Its opening is 4 cm by 3 cm. What is the new surface area, including the tunnel walls?",
+      "diagram": null,
+      "options": [
+        "352 cm²",
+        "460 cm²",
+        "412 cm²",
+        "376 cm²",
+        "436 cm²"
+      ],
+      "solutionVideoId": "ea7a369b-decf-477d-9065-a6abefdb69da",
+      "correctAnswer": "436 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A layer of 9 small cubes makes a solid 3 by 3 square. A tenth cube is glued on top of the central cube. Every cube has 2 cm edges. Find the total outside surface area.",
+      "diagram": null,
+      "options": [
+        "144 cm²",
+        "128 cm²",
+        "152 cm²",
+        "120 cm²",
+        "136 cm²"
+      ],
+      "solutionVideoId": "63b2d572-a23a-4450-870c-df23bad10278",
+      "correctAnswer": "136 cm²"
+    },
+    {
+      "sourceId": "Y9L27-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A 20 m by 14 m courtyard has a paved border 2 m wide inside all four sides. A separate 3 m by 4 m rectangle in the centre is paved as well. What is the total paved area?",
+      "diagram": null,
+      "options": [
+        "120 m²",
+        "148 m²",
+        "160 m²",
+        "108 m²",
+        "132 m²"
+      ],
+      "solutionVideoId": "f84f9aac-a30f-4d29-af69-640236927cbe",
+      "correctAnswer": "132 m²"
+    },
+    {
+      "sourceId": "Y9L27-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 12 m by 10 m wall has a 3 m by 2 m door and two 2 m by 2 m windows. No openings overlap. How much area needs painting on both sides of the wall? Ignore edges inside the openings.",
+      "diagram": null,
+      "options": [
+        "106 m²",
+        "240 m²",
+        "226 m²",
+        "200 m²",
+        "212 m²"
+      ],
+      "solutionVideoId": "e6c0d7e9-5b5e-43fb-a50c-7b91152928d6",
+      "correctAnswer": "212 m²"
+    },
+    {
+      "sourceId": "Y9L27-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A solid 3 by 3 by 3 cube is built from 27 cubes with 2 cm edges. One corner cube is removed. What is the surface area of the remaining solid?",
+      "diagram": null,
+      "options": [
+        "204 cm²",
+        "228 cm²",
+        "192 cm²",
+        "240 cm²",
+        "216 cm²"
+      ],
+      "solutionVideoId": "5c36f51f-d6ad-4ab7-819c-d859ce0cc35b",
+      "correctAnswer": "216 cm²"
+    }
+  ]
+}
