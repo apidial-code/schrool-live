@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 39,
+  "title": "Designing Probability Simulations and Interpreting Results",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "c487cf25-5352-4cdd-9186-6969c9ff1632",
+  "questions": [
+    {
+      "sourceId": "Y9L39-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A fair die is used to simulate rolling a six. Which outcome should count as a success?",
+      "diagram": null,
+      "options": [
+        "Any even number",
+        "Any odd number",
+        "A number above 3",
+        "A number below 6",
+        "Only a 6"
+      ],
+      "solutionVideoId": "85bacd52-24b5-43e6-bad1-f9197002fc11",
+      "correctAnswer": "Only a 6"
+    },
+    {
+      "sourceId": "Y9L39-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A fair coin is tossed once per trial. Which rule simulates an event with a 50% chance?",
+      "diagram": null,
+      "options": [
+        "Count both sides as successes.",
+        "Count neither side as a success.",
+        "Count every fifth toss regardless of the result.",
+        "Count every third toss regardless of the result.",
+        "Count heads only as a success."
+      ],
+      "solutionVideoId": "80d69925-a704-4795-ae70-3c6374fdb66d",
+      "correctAnswer": "Count heads only as a success."
+    },
+    {
+      "sourceId": "Y9L39-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A simulation records 12 successes in 40 trials. What is the estimated probability as a percentage?",
+      "diagram": null,
+      "options": [
+        "12%",
+        "28%",
+        "40%",
+        "70%",
+        "30%"
+      ],
+      "solutionVideoId": "07c879d7-a953-4875-b815-7fed1e9a6edd",
+      "correctAnswer": "30%"
+    },
+    {
+      "sourceId": "Y9L39-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A generator selects a random integer from 1 to 10, with each integer equally likely. Which rule gives a 20% chance of success?",
+      "diagram": null,
+      "options": [
+        "Success on 1 only.",
+        "Success on 1 to 3.",
+        "Success on 1 to 4.",
+        "Success on 2 to 10.",
+        "Success on 1 or 2."
+      ],
+      "solutionVideoId": "ab199cc7-9a5a-41d2-8538-2cf137c5c111",
+      "correctAnswer": "Success on 1 or 2."
+    },
+    {
+      "sourceId": "Y9L39-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "In 25 independent trials a simulation records 5 successes. How many trials were unsuccessful?",
+      "diagram": null,
+      "options": [
+        "5",
+        "15",
+        "25",
+        "30",
+        "20"
+      ],
+      "solutionVideoId": "4a7e038e-0b0b-4c0c-8eb1-932337b7eeaf",
+      "correctAnswer": "20"
+    },
+    {
+      "sourceId": "Y9L39-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A bag contains equal numbers of red and blue counters. Which tool and rule can simulate one random draw?",
+      "diagram": null,
+      "options": [
+        "Use a coin and call either side red.",
+        "Roll a fair die and call only 6 red.",
+        "Use two equally sized spinner sectors and call both blue.",
+        "Generate 1 to 10 uniformly and call only 1 blue.",
+        "Toss a fair coin and use heads for red and tails for blue."
+      ],
+      "solutionVideoId": "9b9fb5c2-3296-49b8-b956-923eccf909e1",
+      "correctAnswer": "Toss a fair coin and use heads for red and tails for blue."
+    },
+    {
+      "sourceId": "Y9L39-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A generator selects one of 20 equally likely integers. How many integers should represent an event with probability 1/4?",
+      "diagram": null,
+      "options": [
+        "2",
+        "4",
+        "8",
+        "15",
+        "5"
+      ],
+      "solutionVideoId": "bed890d9-e597-4952-b95a-f7b61113c37e",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9L39-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "An event occurs 18 times in 60 trials. What fraction of the trials were successes, in simplest form?",
+      "diagram": null,
+      "options": [
+        "1/3",
+        "2/5",
+        "3/5",
+        "7/10",
+        "3/10"
+      ],
+      "solutionVideoId": "8e722cf6-fce7-4f11-8cbc-6f15b2127185",
+      "correctAnswer": "3/10"
+    },
+    {
+      "sourceId": "Y9L39-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "One trial consists of tossing three coins and recording the number of heads. How many trials do 30 coin tosses make if the tosses are grouped as described?",
+      "diagram": null,
+      "options": [
+        "3",
+        "15",
+        "30",
+        "90",
+        "10"
+      ],
+      "solutionVideoId": "83aac467-11e6-4937-9319-048062a953ca",
+      "correctAnswer": "10"
+    },
+    {
+      "sourceId": "Y9L39-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Two groups each run 50 trials using the same random model. One records 23 successes and the other records 27. What can explain the difference?",
+      "diagram": null,
+      "options": [
+        "The probability must have changed.",
+        "One group must have counted wrong.",
+        "The results must match after 50 trials.",
+        "Neither group can estimate the probability.",
+        "Random variation can produce different counts."
+      ],
+      "solutionVideoId": "6078826a-8cac-4bfd-92ed-805a43fb59d6",
+      "correctAnswer": "Random variation can produce different counts."
+    },
+    {
+      "sourceId": "Y9L39-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A simulation uses 20 equally likely integers for three outcomes with probabilities 1/2 for red, 1/4 for blue and 1/4 for green. How many integers should represent red, blue and green respectively?",
+      "diagram": null,
+      "options": [
+        "5, 5, 10",
+        "4, 8, 8",
+        "12, 4, 4",
+        "10, 6, 4",
+        "10, 5, 5"
+      ],
+      "solutionVideoId": "59d9d076-96f5-4596-8145-e731ce6a5f65",
+      "correctAnswer": "10, 5, 5"
+    },
+    {
+      "sourceId": "Y9L39-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A fair coin is tossed twice per trial. Which outcomes represent exactly one head?",
+      "diagram": null,
+      "options": [
+        "Heads–heads only",
+        "Tails–tails only",
+        "Heads–heads and tails–tails",
+        "Heads–tails only",
+        "Heads–tails and tails–heads"
+      ],
+      "solutionVideoId": "6af1e7a5-f9ef-4ecc-9cb4-2ca9d7854e11",
+      "correctAnswer": "Heads–tails and tails–heads"
+    },
+    {
+      "sourceId": "Y9L39-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A spinner is expected to land on red 40% of the time. A simulation produces 46 reds in 100 trials. By how many percentage points is the estimate above 40%?",
+      "diagram": null,
+      "options": [
+        "4",
+        "40",
+        "46",
+        "15",
+        "6"
+      ],
+      "solutionVideoId": "311c1775-841f-47b5-b8a0-d4d73e32d455",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9L39-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A simulation models an event with probability 0.15. How many successes would you expect on average in 200 trials?",
+      "diagram": null,
+      "options": [
+        "15",
+        "20",
+        "25",
+        "35",
+        "30"
+      ],
+      "solutionVideoId": "9f2007ef-5b30-49a4-98dd-b5ba8cb66df7",
+      "correctAnswer": "30"
+    },
+    {
+      "sourceId": "Y9L39-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A simulation records 32 successes in 80 trials. At this rate, how many successes would you predict in 250 similar trials?",
+      "diagram": null,
+      "options": [
+        "80",
+        "90",
+        "110",
+        "125",
+        "100"
+      ],
+      "solutionVideoId": "287d7842-7c4c-48ae-b059-dd8f11d4c5b2",
+      "correctAnswer": "100"
+    },
+    {
+      "sourceId": "Y9L39-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A bag contains four red and six blue counters. Each simulated trial models two draws with replacement. Which procedure matches the experiment?",
+      "diagram": null,
+      "options": [
+        "Use one random integer for both draws.",
+        "Always assign the same colour to both draws.",
+        "Remove the first colour entirely before the second draw.",
+        "Use a fair coin for each draw.",
+        "Generate two independent integers from 1 to 10, using 1 to 4 for red each time."
+      ],
+      "solutionVideoId": "d55ccfe7-bbfb-4bb0-a25b-23204184f40f",
+      "correctAnswer": "Generate two independent integers from 1 to 10, using 1 to 4 for red each time."
+    },
+    {
+      "sourceId": "Y9L39-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A fair die is rolled twice in each of 90 trials. The total is 8 in 15 trials. What is the estimated probability of a total of 8?",
+      "diagram": null,
+      "options": [
+        "1/12",
+        "1/8",
+        "1/5",
+        "1/3",
+        "1/6"
+      ],
+      "solutionVideoId": "e54120ed-37b0-4895-b3f5-24c2925d4bac",
+      "correctAnswer": "1/6"
+    },
+    {
+      "sourceId": "Y9L39-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "An event has a known probability of 25%. One accurate simulation runs 40 independent trials and another runs 4,000. Which statement is generally true?",
+      "diagram": null,
+      "options": [
+        "Both runs must give exactly 25%.",
+        "The shorter run must be closer to 25%.",
+        "The longer run must be closer every time.",
+        "The number of trials changes the true probability.",
+        "The longer run usually has less variation in its estimate."
+      ],
+      "solutionVideoId": "fa6658be-df1b-45be-84a2-c05cfaefa6bc",
+      "correctAnswer": "The longer run usually has less variation in its estimate."
+    },
+    {
+      "sourceId": "Y9L39-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A simulation of 200 trials has 76 successes. How many successes would give a relative frequency of exactly 40% with the same number of trials?",
+      "diagram": null,
+      "options": [
+        "40",
+        "76",
+        "84",
+        "120",
+        "80"
+      ],
+      "solutionVideoId": "c868cb86-e5ee-4025-a9f7-300270a23f73",
+      "correctAnswer": "80"
+    },
+    {
+      "sourceId": "Y9L39-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A simulation aims to model a 30% chance of success by using 1 to 4 as successes out of the equally likely integers 1 to 10. What change fixes the model?",
+      "diagram": null,
+      "options": [
+        "Use 1 to 5 for success.",
+        "Generate 1 to 8 and keep 1 to 4 for success.",
+        "Keep the rule and run more trials.",
+        "Use 4 to 10 for success.",
+        "Use 1 to 3 for success."
+      ],
+      "solutionVideoId": "8d9ff053-a7d2-4c52-b1aa-d4b600cbb8b8",
+      "correctAnswer": "Use 1 to 3 for success."
+    },
+    {
+      "sourceId": "Y9L39-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Two runs use the same model and success rule. Run one has 18 successes in 30 trials. Run two has 49 successes in 70 trials. What is the combined estimate?",
+      "diagram": null,
+      "options": [
+        "60%",
+        "65%",
+        "69%",
+        "70%",
+        "67%"
+      ],
+      "solutionVideoId": "84ff47a1-a072-4c38-aa39-d8995aa4aad8",
+      "correctAnswer": "67%"
+    },
+    {
+      "sourceId": "Y9L39-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A game has two independent stages. The chances of winning the stages are 30% and 60%, respectively. Generate two independent random integers from 1 to 10 per trial. Which pair of rules simulates winning both stages?",
+      "diagram": null,
+      "options": [
+        "First 1 to 3 and second 1 to 3",
+        "First 1 to 6 and second 1 to 6",
+        "First 1 to 3 or second 1 to 6, including both",
+        "First 1 to 2 and second 1 to 9",
+        "First 1 to 3 and second 1 to 6"
+      ],
+      "solutionVideoId": "49b99295-109d-4aa4-9e70-d862b2cbf709",
+      "correctAnswer": "First 1 to 3 and second 1 to 6"
+    },
+    {
+      "sourceId": "Y9L39-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A bag has three red and two blue counters. Each trial models two draws without replacement. Which procedure preserves the correct probabilities?",
+      "diagram": null,
+      "options": [
+        "Draw twice from five labelled tokens and replace the first token immediately.",
+        "For each trial use a fair coin twice.",
+        "Use five labelled tokens for the first draw and all five again for the second draw.",
+        "Remove both blue tokens whenever the first draw is blue.",
+        "Draw from five labelled tokens, set aside the first for the second draw, then reset before the next trial."
+      ],
+      "solutionVideoId": "551ff7dc-d7b6-4ec9-8c07-6b8f66d6bedf",
+      "correctAnswer": "Draw from five labelled tokens, set aside the first for the second draw, then reset before the next trial."
+    },
+    {
+      "sourceId": "Y9L39-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "In 500 simulated pairs of independent fair coin tosses, 368 pairs contain at least one head. What is the simulated probability of no heads?",
+      "diagram": null,
+      "options": [
+        "13.2%",
+        "25%",
+        "36.8%",
+        "73.6%",
+        "26.4%"
+      ],
+      "solutionVideoId": "13f45be5-dbfa-4ad8-864a-17f31766d6f7",
+      "correctAnswer": "26.4%"
+    },
+    {
+      "sourceId": "Y9L39-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A simulation of 600 trials counts 240 trials where a first draw is red. Among these 240 trials, 84 have a blue second draw. What is the estimated probability of blue on the second draw given a red first draw?",
+      "diagram": null,
+      "options": [
+        "14%",
+        "24%",
+        "40%",
+        "65%",
+        "35%"
+      ],
+      "solutionVideoId": "1695eff3-964a-43ea-9a77-c2e8d3da8c6e",
+      "correctAnswer": "35%"
+    },
+    {
+      "sourceId": "Y9L39-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A random generator displays integers from 1 to 10. Its manual says each of 1 to 5 has probability 12%, and each of 6 to 10 has probability 8%. Success is assigned to 1, 2 or 3. What estimate should a large number of trials approach?",
+      "diagram": null,
+      "options": [
+        "24%",
+        "28%",
+        "30%",
+        "40%",
+        "36%"
+      ],
+      "solutionVideoId": "ba074a1f-c2e2-4f4c-b1db-1181742a95ff",
+      "correctAnswer": "36%"
+    },
+    {
+      "sourceId": "Y9L39-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A simulation models the chance of at least one 6 in four independent rolls of a fair die. It runs 200 trials, each containing four rolls. Which calculation estimates the requested probability?",
+      "diagram": null,
+      "options": [
+        "Rolls showing 6 ÷ 800",
+        "Rolls showing 6 ÷ 200",
+        "Trials containing exactly one 6 ÷ 200",
+        "Trials containing at least one 6 ÷ 800",
+        "Trials containing at least one 6 ÷ 200"
+      ],
+      "solutionVideoId": "64f7c63d-8a93-4294-aefd-1fd50818e297",
+      "correctAnswer": "Trials containing at least one 6 ÷ 200"
+    },
+    {
+      "sourceId": "Y9L39-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A simulation aims to model two independent games, each with a 20% chance of a win. It generates one random integer from 1 to 10 and reuses it for both games, counting 1 and 2 as wins. What probability of two wins does this procedure actually model?",
+      "diagram": null,
+      "options": [
+        "2%",
+        "4%",
+        "10%",
+        "40%",
+        "20%"
+      ],
+      "solutionVideoId": "731f6570-5241-4c79-81c6-2f40056ae451",
+      "correctAnswer": "20%"
+    },
+    {
+      "sourceId": "Y9L39-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A simulation counts 28 successes after 100 trials and 252 successes after 900 additional trials. Another 1,000 trials record 300 successes. What is the overall estimate across all runs?",
+      "diagram": null,
+      "options": [
+        "27%",
+        "28%",
+        "29.3%",
+        "30%",
+        "29%"
+      ],
+      "solutionVideoId": "f175f405-0106-4cf1-9368-286c7de01e09",
+      "correctAnswer": "29%"
+    },
+    {
+      "sourceId": "Y9L39-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A student runs 1,000 trials of a fair die experiment and sees no successes. The event requires a particular sequence of several rolls. What can the student conclude from this result alone?",
+      "diagram": null,
+      "options": [
+        "The event is impossible.",
+        "The exact probability is zero.",
+        "The next trial must succeed.",
+        "The event is certain to occur within another 1,000 trials.",
+        "The observed frequency is zero, but the true probability could be positive."
+      ],
+      "solutionVideoId": "21e1eae8-eaed-410e-945c-52d9e48fb9be",
+      "correctAnswer": "The observed frequency is zero, but the true probability could be positive."
+    }
+  ]
+}
