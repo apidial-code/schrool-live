@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 22,
+  "title": "Trigonometry: Finding an Unknown Side",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "ceab97f5-79f2-476e-818d-0777217815ac",
+  "questions": [
+    {
+      "sourceId": "Y9L22-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "In a right-angled triangle, θ = 30°. The hypotenuse relative to θ is 14 cm long. Find the length of the opposite side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "28.00 cm",
+        "12.12 cm",
+        "8.08 cm",
+        "16.17 cm",
+        "7.00 cm"
+      ],
+      "solutionVideoId": "3f49a393-c959-47f3-936e-548ab6182b09",
+      "correctAnswer": "7.00 cm"
+    },
+    {
+      "sourceId": "Y9L22-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "In a right-angled triangle, θ = 60°. The hypotenuse relative to θ is 18 cm long. Find the length of the adjacent side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "36.00 cm",
+        "15.59 cm",
+        "31.18 cm",
+        "20.78 cm",
+        "9.00 cm"
+      ],
+      "solutionVideoId": "0a977996-27d1-4e11-8a99-2f0e7d940ac0",
+      "correctAnswer": "9.00 cm"
+    },
+    {
+      "sourceId": "Y9L22-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "In a right-angled triangle, θ = 45°. The adjacent side relative to θ is 9 cm long. Find the length of the opposite side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "6.36 cm",
+        "12.73 cm",
+        "4.50 cm",
+        "18.00 cm",
+        "9.00 cm"
+      ],
+      "solutionVideoId": "a998ea8e-dae9-4e25-b822-ff35bec9d091",
+      "correctAnswer": "9.00 cm"
+    },
+    {
+      "sourceId": "Y9L22-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "In a right-angled triangle, θ = 30°. The opposite side relative to θ is 6 cm long. Find the length of the hypotenuse relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "3.00 cm",
+        "5.20 cm",
+        "3.46 cm",
+        "6.93 cm",
+        "12.00 cm"
+      ],
+      "solutionVideoId": "2cd36eb1-4ba3-46bf-b83f-0b9d5005ea74",
+      "correctAnswer": "12.00 cm"
+    },
+    {
+      "sourceId": "Y9L22-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "In a right-angled triangle, θ = 60°. The adjacent side relative to θ is 7 cm long. Find the length of the hypotenuse relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "3.50 cm",
+        "6.06 cm",
+        "12.12 cm",
+        "8.08 cm",
+        "14.00 cm"
+      ],
+      "solutionVideoId": "acb2ff50-6ffe-48dc-b84c-62f3d21fc7fc",
+      "correctAnswer": "14.00 cm"
+    },
+    {
+      "sourceId": "Y9L22-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "In a right-angled triangle, θ = 45°. The opposite side relative to θ is 12 cm long. Find the length of the adjacent side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "8.49 cm",
+        "16.97 cm",
+        "6.00 cm",
+        "24.00 cm",
+        "12.00 cm"
+      ],
+      "solutionVideoId": "9d753585-866f-4deb-b5ec-8d04268af941",
+      "correctAnswer": "12.00 cm"
+    },
+    {
+      "sourceId": "Y9L22-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "In a right-angled triangle, θ = 34°. The hypotenuse relative to θ is 15 cm long. Find the length of the opposite side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "26.82 cm",
+        "12.44 cm",
+        "10.12 cm",
+        "18.09 cm",
+        "8.39 cm"
+      ],
+      "solutionVideoId": "48437121-af6b-4349-aa42-f3419d7d781a",
+      "correctAnswer": "8.39 cm"
+    },
+    {
+      "sourceId": "Y9L22-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "In a right-angled triangle, θ = 42°. The hypotenuse relative to θ is 13 cm long. Find the length of the adjacent side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "17.49 cm",
+        "8.70 cm",
+        "11.71 cm",
+        "19.43 cm",
+        "9.66 cm"
+      ],
+      "solutionVideoId": "930bcd38-8d62-43a4-a7e7-f14e056eceb4",
+      "correctAnswer": "9.66 cm"
+    },
+    {
+      "sourceId": "Y9L22-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "In a right-angled triangle, θ = 28°. The adjacent side relative to θ is 11 cm long. Find the length of the opposite side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "20.69 cm",
+        "9.71 cm",
+        "5.16 cm",
+        "12.46 cm",
+        "5.85 cm"
+      ],
+      "solutionVideoId": "7d4b0467-d409-47a8-8ae6-2465ae360c00",
+      "correctAnswer": "5.85 cm"
+    },
+    {
+      "sourceId": "Y9L22-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "In a right-angled triangle, θ = 38°. The opposite side relative to θ is 8 cm long. Find the length of the adjacent side relative to θ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "6.25 cm",
+        "6.30 cm",
+        "4.93 cm",
+        "10.15 cm",
+        "10.24 cm"
+      ],
+      "solutionVideoId": "8348f3d2-b2d1-4db9-8c89-a333b1bce47c",
+      "correctAnswer": "10.24 cm"
+    },
+    {
+      "sourceId": "Y9L22-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A 6.8 m ladder makes an angle of 67° with level ground. How high up a vertical wall does it reach? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "7.39 m",
+        "2.66 m",
+        "16.02 m",
+        "17.40 m",
+        "6.26 m"
+      ],
+      "solutionVideoId": "331a5378-264d-471c-82fe-fdfa2dad6a50",
+      "correctAnswer": "6.26 m"
+    },
+    {
+      "sourceId": "Y9L22-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A straight 8.4 m ramp makes an angle of 12° with the horizontal. What is its horizontal run? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "8.59 m",
+        "1.75 m",
+        "1.79 m",
+        "40.40 m",
+        "8.22 m"
+      ],
+      "solutionVideoId": "1574d13b-6093-4cc8-a377-4142dfe24c45",
+      "correctAnswer": "8.22 m"
+    },
+    {
+      "sourceId": "Y9L22-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "From a point 16 m along level ground from a vertical tree, the angle of elevation to the top is 37°. The angle is measured at ground level. How tall is the tree? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "21.23 m",
+        "12.78 m",
+        "9.63 m",
+        "20.03 m",
+        "12.06 m"
+      ],
+      "solutionVideoId": "66f9dcc3-c4ce-47b1-8c18-99a26e461423",
+      "correctAnswer": "12.06 m"
+    },
+    {
+      "sourceId": "Y9L22-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A ramp rises 0.9 m and makes an angle of 8° with the horizontal. How long is the ramp along its slope? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "0.13 m",
+        "0.89 m",
+        "0.91 m",
+        "6.40 m",
+        "6.47 m"
+      ],
+      "solutionVideoId": "57a484e7-8eab-4616-ad91-6604ab354f21",
+      "correctAnswer": "6.47 m"
+    },
+    {
+      "sourceId": "Y9L22-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A taut guy wire makes an angle of 54° with level ground. The anchor is 5.5 m horizontally from the base of the vertical pole. How long is the wire? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "3.23 m",
+        "4.45 m",
+        "7.57 m",
+        "6.80 m",
+        "9.36 m"
+      ],
+      "solutionVideoId": "34420b3b-0d28-4958-be48-814409a79e38",
+      "correctAnswer": "9.36 m"
+    },
+    {
+      "sourceId": "Y9L22-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A straight path rises 3.6 m at an angle of 17° to the horizontal. What is its horizontal run? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "1.10 m",
+        "3.44 m",
+        "1.05 m",
+        "3.76 m",
+        "11.78 m"
+      ],
+      "solutionVideoId": "b611854a-8cb2-4d95-8831-9ae4cbbac3ab",
+      "correctAnswer": "11.78 m"
+    },
+    {
+      "sourceId": "Y9L22-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Triangle ABC is right-angled at B. AB = 12.5 cm and angle A is 49°. Find BC. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "10.87 cm",
+        "8.20 cm",
+        "9.43 cm",
+        "19.05 cm",
+        "14.38 cm"
+      ],
+      "solutionVideoId": "d652e676-8de4-44c5-8699-2cd8994c37e1",
+      "correctAnswer": "14.38 cm"
+    },
+    {
+      "sourceId": "Y9L22-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Triangle PQR is right-angled at Q. PR = 19 cm and angle R is 31°. Find PQ. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "36.89 cm",
+        "16.29 cm",
+        "11.42 cm",
+        "22.17 cm",
+        "9.79 cm"
+      ],
+      "solutionVideoId": "a893bce7-f0aa-4911-b7b1-d61f571403c4",
+      "correctAnswer": "9.79 cm"
+    },
+    {
+      "sourceId": "Y9L22-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A rectangular panel has a diagonal of 24 cm. The diagonal makes an angle of 32° with the horizontal base. Find the base length. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "28.30 cm",
+        "12.72 cm",
+        "15.00 cm",
+        "45.29 cm",
+        "20.35 cm"
+      ],
+      "solutionVideoId": "54ce3dff-27b7-4685-9bbd-dfdd4eace93f",
+      "correctAnswer": "20.35 cm"
+    },
+    {
+      "sourceId": "Y9L22-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A 7.2 m ladder leans against a vertical wall and makes an angle of 23° with the wall at the top. How far is its foot from the wall along level ground? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "18.43 m",
+        "6.63 m",
+        "3.06 m",
+        "7.82 m",
+        "2.81 m"
+      ],
+      "solutionVideoId": "dde35ff2-b068-4f38-b749-243bd34747c7",
+      "correctAnswer": "2.81 m"
+    },
+    {
+      "sourceId": "Y9L22-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "An observer’s eyes are 1.65 m above level ground. From 24 m horizontally from the base of a vertical tower, the angle of elevation to its top is 41°. Find the height of the tower. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "20.86 m",
+        "17.40 m",
+        "29.26 m",
+        "19.21 m",
+        "22.51 m"
+      ],
+      "solutionVideoId": "5f56c45f-18aa-4d05-aa4b-411e2e6f3728",
+      "correctAnswer": "22.51 m"
+    },
+    {
+      "sourceId": "Y9L22-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Two straight ramps climb in succession. Their sloping lengths are 8 m and 11 m, and their angles above the horizontal are 12° and 18° respectively. Find the total vertical rise. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "3.95 m",
+        "5.87 m",
+        "5.27 m",
+        "18.29 m",
+        "5.06 m"
+      ],
+      "solutionVideoId": "64d8469a-69eb-41e0-854a-9380c47892cd",
+      "correctAnswer": "5.06 m"
+    },
+    {
+      "sourceId": "Y9L22-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "From a lookout 30 m vertically above level ground, the angle of depression to a parked car is 24°. Find the horizontal distance from the foot of the lookout to the car. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "13.36 m",
+        "73.76 m",
+        "32.84 m",
+        "27.41 m",
+        "67.38 m"
+      ],
+      "solutionVideoId": "d4c97d07-7a9f-41f2-adb6-ce0ff2efc9d1",
+      "correctAnswer": "67.38 m"
+    },
+    {
+      "sourceId": "Y9L22-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A vertical mast stands on the flat roof of a building. From a point 28 m horizontally from the vertical line through the mast, the angles of elevation to the bottom and top of the mast are 31° and 46°. Find the mast’s height. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "7.50 m",
+        "28.99 m",
+        "5.72 m",
+        "45.82 m",
+        "12.17 m"
+      ],
+      "solutionVideoId": "f68bc9c2-8a7b-4c45-9ea1-cad9e271a2ba",
+      "correctAnswer": "12.17 m"
+    },
+    {
+      "sourceId": "Y9L22-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A symmetrical gable roof spans 9.6 m horizontally from eave to eave. Each side slopes at 35° to the horizontal. Find the sloping length from one eave to the ridge. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "11.72 m",
+        "3.93 m",
+        "8.37 m",
+        "3.36 m",
+        "5.86 m"
+      ],
+      "solutionVideoId": "57d29bb6-87d8-4295-8809-e293a0d49927",
+      "correctAnswer": "5.86 m"
+    },
+    {
+      "sourceId": "Y9L22-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A right-angled triangle has an acute angle of 29°. The side opposite that angle is 7.5 cm. Find the triangle’s perimeter. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "29.00 cm",
+        "27.13 cm",
+        "29.61 cm",
+        "38.44 cm",
+        "36.50 cm"
+      ],
+      "solutionVideoId": "3dca47c2-53f5-4cf3-80d4-b1e5c2d889cb",
+      "correctAnswer": "36.50 cm"
+    },
+    {
+      "sourceId": "Y9L22-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A zip-line cable slopes down at 14° to the horizontal. Its lower end is 3 m above level ground, and its upper end is 12 m above the same ground. Treat the cable as straight. Find its length. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "49.60 m",
+        "36.10 m",
+        "9.28 m",
+        "2.18 m",
+        "37.20 m"
+      ],
+      "solutionVideoId": "afeebd09-e859-4a13-b192-713f1e69fc18",
+      "correctAnswer": "37.20 m"
+    },
+    {
+      "sourceId": "Y9L22-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Two observers stand on opposite sides of a vertical pole on the same straight line, on level ground. The pole is 12 m tall. The observers measure angles of elevation of 33° and 48° to the top from ground level. How far apart are they? Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "7.67 m",
+        "21.12 m",
+        "38.18 m",
+        "18.48 m",
+        "29.28 m"
+      ],
+      "solutionVideoId": "adc70d9e-46e5-4e01-b000-8ddd49429728",
+      "correctAnswer": "29.28 m"
+    },
+    {
+      "sourceId": "Y9L22-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 7 m ladder makes an angle of 64° with level ground and reaches a point on a vertical wall. A second ladder reaches the same point and makes an angle of 52° with the ground. Find the length of the second ladder. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "6.14 m",
+        "10.22 m",
+        "3.89 m",
+        "6.29 m",
+        "7.98 m"
+      ],
+      "solutionVideoId": "8c726ced-e349-41f5-bff0-61eec7f7c23a",
+      "correctAnswer": "7.98 m"
+    },
+    {
+      "sourceId": "Y9L22-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A vertical tower stands on level ground. Measured from ground level, the angle of elevation to the top is 31° at one point. After walking 18 m directly towards the base without passing it, the angle is 49°. Find the tower’s height. Round to two decimal places. Use degree mode.",
+      "diagram": null,
+      "options": [
+        "10.82 m",
+        "20.71 m",
+        "5.85 m",
+        "7.10 m",
+        "22.64 m"
+      ],
+      "solutionVideoId": "5c29260e-ffec-49ab-a121-d5ac427d01f8",
+      "correctAnswer": "22.64 m"
+    }
+  ]
+}
