@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 32,
+  "title": "Instalments, Repayments and Comparing Purchase Options",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "cb8194a1-257a-4880-8a4d-d2b7ce3bbaab",
+  "questions": [
+    {
+      "sourceId": "Y9L32-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A bicycle is bought with a $80 deposit and 6 instalments of $45 each. There are no fees. What is the total paid?",
+      "diagram": null,
+      "options": [
+        "$340.00",
+        "$360.00",
+        "$395.00",
+        "$330.00",
+        "$350.00"
+      ],
+      "solutionVideoId": "c716c2ca-c6f8-4284-8051-a8dca5c9f194",
+      "correctAnswer": "$350.00"
+    },
+    {
+      "sourceId": "Y9L32-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A tablet is bought with a $55 deposit and 8 instalments of $32 each. There are no fees. What is the total paid?",
+      "diagram": null,
+      "options": [
+        "$301.00",
+        "$321.00",
+        "$343.00",
+        "$291.00",
+        "$311.00"
+      ],
+      "solutionVideoId": "40995d9f-e588-4a85-a96c-81a2008e24f0",
+      "correctAnswer": "$311.00"
+    },
+    {
+      "sourceId": "Y9L32-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A $360 purchase is paid in 6 equal instalments, with no deposit or fees. What is each instalment?",
+      "diagram": null,
+      "options": [
+        "$54.00",
+        "$66.00",
+        "$70.00",
+        "$90.00",
+        "$60.00"
+      ],
+      "solutionVideoId": "fca0dc8e-04ae-4496-9ac8-a292139ef4ff",
+      "correctAnswer": "$60.00"
+    },
+    {
+      "sourceId": "Y9L32-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A $500 desk is bought with a $140 deposit. How much of the price remains to be paid?",
+      "diagram": null,
+      "options": [
+        "$140.00",
+        "$340.00",
+        "$400.00",
+        "$640.00",
+        "$360.00"
+      ],
+      "solutionVideoId": "28e25c90-6d77-4352-9dc3-b6febfd0fcb5",
+      "correctAnswer": "$360.00"
+    },
+    {
+      "sourceId": "Y9L32-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Luca pays 5 instalments of $48 each. There is no deposit or fee. What is the total paid?",
+      "diagram": null,
+      "options": [
+        "$48.00",
+        "$192.00",
+        "$245.00",
+        "$288.00",
+        "$240.00"
+      ],
+      "solutionVideoId": "d5cdb611-74f4-4fd4-953c-44ef7da10ec2",
+      "correctAnswer": "$240.00"
+    },
+    {
+      "sourceId": "Y9L32-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A $420 chair is paid off with a $60 deposit and 9 equal instalments. There are no fees. Find each instalment.",
+      "diagram": null,
+      "options": [
+        "$38.00",
+        "$42.00",
+        "$45.00",
+        "$60.00",
+        "$40.00"
+      ],
+      "solutionVideoId": "9773c2d2-f7fc-4a72-90f4-debd0abb47a0",
+      "correctAnswer": "$40.00"
+    },
+    {
+      "sourceId": "Y9L32-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A speaker costs $200 upfront or $55 per month for 4 months with no fees or deposit. How much more does the instalment option cost?",
+      "diagram": null,
+      "options": [
+        "$5.00",
+        "$10.00",
+        "$40.00",
+        "$55.00",
+        "$20.00"
+      ],
+      "solutionVideoId": "8682e303-93f4-4bc9-b775-9b61d7d71584",
+      "correctAnswer": "$20.00"
+    },
+    {
+      "sourceId": "Y9L32-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A monitor is bought with a $120 deposit and 5 instalments of $52 each. A one-off fee of $15 also applies. What is the total paid?",
+      "diagram": null,
+      "options": [
+        "$385.00",
+        "$405.00",
+        "$447.00",
+        "$375.00",
+        "$395.00"
+      ],
+      "solutionVideoId": "e8d55d25-28c9-4a4b-8e74-c4b9336f1b24",
+      "correctAnswer": "$395.00"
+    },
+    {
+      "sourceId": "Y9L32-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A $640 purchase requires a deposit of 25% of the price. How much is the deposit?",
+      "diagram": null,
+      "options": [
+        "$128.00",
+        "$150.00",
+        "$180.00",
+        "$480.00",
+        "$160.00"
+      ],
+      "solutionVideoId": "46b110d3-59fb-401d-8a51-f14664071d4f",
+      "correctAnswer": "$160.00"
+    },
+    {
+      "sourceId": "Y9L32-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A shopper has paid 4 of the 10 scheduled instalments. Each instalment is $36. How much is still due in instalments?",
+      "diagram": null,
+      "options": [
+        "$144.00",
+        "$180.00",
+        "$252.00",
+        "$360.00",
+        "$216.00"
+      ],
+      "solutionVideoId": "61ba7004-ae54-4258-80df-936580004ce1",
+      "correctAnswer": "$216.00"
+    },
+    {
+      "sourceId": "Y9L32-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A $720 purchase is split into 12 equal monthly instalments. An extra $5 service fee is charged with each instalment. There is no deposit. What is the total monthly payment, including the fee?",
+      "diagram": null,
+      "options": [
+        "$60.00",
+        "$62.00",
+        "$70.00",
+        "$120.00",
+        "$65.00"
+      ],
+      "solutionVideoId": "cf18e497-c859-4b21-b9eb-493023abb843",
+      "correctAnswer": "$65.00"
+    },
+    {
+      "sourceId": "Y9L32-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A $950 appliance requires a 20% deposit. The remaining price is repaid in 8 equal instalments with no fees. Find each instalment.",
+      "diagram": null,
+      "options": [
+        "$76.00",
+        "$90.00",
+        "$118.75",
+        "$190.00",
+        "$95.00"
+      ],
+      "solutionVideoId": "544477d3-a968-477e-9965-654372caa108",
+      "correctAnswer": "$95.00"
+    },
+    {
+      "sourceId": "Y9L32-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A keyboard costs $335 upfront. The instalment option has a $65 deposit, 8 payments of $36 and a $12 setup fee. How much more does the instalment option cost?",
+      "diagram": null,
+      "options": [
+        "$12.00",
+        "$18.00",
+        "$35.00",
+        "$42.00",
+        "$30.00"
+      ],
+      "solutionVideoId": "ccc532df-6310-4b42-83f2-3ea953985514",
+      "correctAnswer": "$30.00"
+    },
+    {
+      "sourceId": "Y9L32-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Two plans have no fees. Plan A is $100 upfront and 6 payments of $50. Plan B is $40 upfront and 8 payments of $48. How much cheaper is Plan A?",
+      "diagram": null,
+      "options": [
+        "$8.00",
+        "$20.00",
+        "$40.00",
+        "$60.00",
+        "$24.00"
+      ],
+      "solutionVideoId": "33e1bc87-ddb5-4056-bab3-ed7a6334a6dc",
+      "correctAnswer": "$24.00"
+    },
+    {
+      "sourceId": "Y9L32-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A coffee machine costs $540. A 15% discount applies if paid in full. How much is paid after the discount?",
+      "diagram": null,
+      "options": [
+        "$81.00",
+        "$445.00",
+        "$475.00",
+        "$621.00",
+        "$459.00"
+      ],
+      "solutionVideoId": "a861b02e-76be-460a-b50d-9860b8561b6d",
+      "correctAnswer": "$459.00"
+    },
+    {
+      "sourceId": "Y9L32-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A payment plan has a $70 deposit, a $22 fee, and 9 equal instalments. The total paid is $524. Find the amount of each instalment.",
+      "diagram": null,
+      "options": [
+        "$42.00",
+        "$46.00",
+        "$50.44",
+        "$58.00",
+        "$48.00"
+      ],
+      "solutionVideoId": "30c241d0-a436-4675-ba8c-83a61b74392b",
+      "correctAnswer": "$48.00"
+    },
+    {
+      "sourceId": "Y9L32-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A $900 balance is repaid at $70 per week for 12 weeks, followed by a smaller final payment. There are no fees or interest. What is that final payment?",
+      "diagram": null,
+      "options": [
+        "$30.00",
+        "$50.00",
+        "$70.00",
+        "$90.00",
+        "$60.00"
+      ],
+      "solutionVideoId": "d5392eda-045f-4b41-a7a8-523f18137ba8",
+      "correctAnswer": "$60.00"
+    },
+    {
+      "sourceId": "Y9L32-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A $1,000 purchase is funded by a $300 deposit and financing of the rest. A one-off charge of 8% of the financed amount is added to the balance. How much is then repaid in instalments altogether, excluding the deposit?",
+      "diagram": null,
+      "options": [
+        "$700.00",
+        "$724.00",
+        "$780.00",
+        "$1,056.00",
+        "$756.00"
+      ],
+      "solutionVideoId": "ad64f7e1-2b2b-488e-9ff0-9ad95071643c",
+      "correctAnswer": "$756.00"
+    },
+    {
+      "sourceId": "Y9L32-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A plan requires a $120 deposit and 12 monthly payments of $65. A $3 monthly fee is added to each payment. What is the total cost including fees?",
+      "diagram": null,
+      "options": [
+        "$780.00",
+        "$903.00",
+        "$912.00",
+        "$948.00",
+        "$936.00"
+      ],
+      "solutionVideoId": "4cc5b117-f561-4d02-b3bf-1edf84d98047",
+      "correctAnswer": "$936.00"
+    },
+    {
+      "sourceId": "Y9L32-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A machine costs $840 upfront. The payment plan has a total cost of $966. By what dollar amount does the plan exceed the upfront cost?",
+      "diagram": null,
+      "options": [
+        "$96.00",
+        "$116.00",
+        "$136.00",
+        "$196.00",
+        "$126.00"
+      ],
+      "solutionVideoId": "18ff02b5-5126-4bc9-91ab-37ba1527f19e",
+      "correctAnswer": "$126.00"
+    },
+    {
+      "sourceId": "Y9L32-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A refrigerator costs $1,200 before discounts. The upfront option has a 10% discount. The instalment option is a $180 deposit plus 12 payments of $82, with a $24 setup fee. How much cheaper is the upfront option?",
+      "diagram": null,
+      "options": [
+        "$84.00",
+        "$96.00",
+        "$120.00",
+        "$132.00",
+        "$108.00"
+      ],
+      "solutionVideoId": "d0dfe36b-5d44-4fdf-b456-f6bd2feb6bfe",
+      "correctAnswer": "$108.00"
+    },
+    {
+      "sourceId": "Y9L32-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A $1,500 purchase has a 20% deposit. A one-off finance charge of 6% applies to the amount left after the deposit. The balance plus this charge is repaid in 12 equal instalments. Find each instalment.",
+      "diagram": null,
+      "options": [
+        "$100.00",
+        "$105.00",
+        "$107.50",
+        "$125.00",
+        "$106.00"
+      ],
+      "solutionVideoId": "5e3f51e6-beb7-4220-9d81-f43f17272743",
+      "correctAnswer": "$106.00"
+    },
+    {
+      "sourceId": "Y9L32-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Plan A has a $150 deposit, 10 repayments of $52 and a $4 fee with each repayment. Plan B has a $100 deposit, no fees and 10 equal repayments. How much must each Plan B repayment be for both plans to cost the same?",
+      "diagram": null,
+      "options": [
+        "$52.00",
+        "$56.00",
+        "$57.00",
+        "$71.00",
+        "$61.00"
+      ],
+      "solutionVideoId": "8ee1708d-144c-4c61-8bbc-248c0cfaf2c9",
+      "correctAnswer": "$61.00"
+    },
+    {
+      "sourceId": "Y9L32-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A plan has no deposit. A $35 setup fee is paid separately. The financed balance is $645 with no interest. The first 8 monthly payments are $70 and a final payment clears the balance. What is the total cost including the fee?",
+      "diagram": null,
+      "options": [
+        "$595.00",
+        "$645.00",
+        "$665.00",
+        "$715.00",
+        "$680.00"
+      ],
+      "solutionVideoId": "73f1c404-4535-4c9f-86c4-34d37db0a61a",
+      "correctAnswer": "$680.00"
+    },
+    {
+      "sourceId": "Y9L32-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "An item is listed at $1,050. An upfront buyer receives 12% off and pays $25 delivery. An instalment buyer pays $120 upfront, 10 payments of $92 and $15 delivery. How much cheaper is the upfront option?",
+      "diagram": null,
+      "options": [
+        "$81.00",
+        "$91.00",
+        "$116.00",
+        "$131.00",
+        "$106.00"
+      ],
+      "solutionVideoId": "3155539d-06bb-4b18-9ef8-8ab469b8d3ea",
+      "correctAnswer": "$106.00"
+    },
+    {
+      "sourceId": "Y9L32-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "An instalment plan totals $1,134 after a one-off finance charge of 8% of the original price. There are no other fees and no deposit. What was the original price?",
+      "diagram": null,
+      "options": [
+        "$1,000.00",
+        "$1,043.28",
+        "$1,060.00",
+        "$1,224.72",
+        "$1,050.00"
+      ],
+      "solutionVideoId": "adcfffe9-82d8-408f-9e77-335d16436ef5",
+      "correctAnswer": "$1,050.00"
+    },
+    {
+      "sourceId": "Y9L32-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A $1,760 computer has a 25% deposit. The seller adds a flat $132 finance charge to the amount financed. The balance and charge are split into 11 equal instalments. What is the total paid after the first 4 instalments, including the deposit?",
+      "diagram": null,
+      "options": [
+        "$528.00",
+        "$880.00",
+        "$920.00",
+        "$1,012.00",
+        "$968.00"
+      ],
+      "solutionVideoId": "1ca1546e-67aa-4d90-a81b-5831e12502f5",
+      "correctAnswer": "$968.00"
+    },
+    {
+      "sourceId": "Y9L32-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "An item can be bought upfront for $850. A payment plan charges a $90 deposit and 10 payments of $72. A monthly fee is added to each payment. What monthly fee would make the plan cost exactly the same as the upfront option?",
+      "diagram": null,
+      "options": [
+        "$2.00",
+        "$3.00",
+        "$5.00",
+        "$40.00",
+        "$4.00"
+      ],
+      "solutionVideoId": "3d92fd65-11ed-4ce9-ae23-3857b257e1ea",
+      "correctAnswer": "$4.00"
+    },
+    {
+      "sourceId": "Y9L32-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A purchase is financed at simple interest of 6% per year for 18 months. The financed amount is $800 and there are no other charges. What total will be repaid?",
+      "diagram": null,
+      "options": [
+        "$848.00",
+        "$860.00",
+        "$880.00",
+        "$896.00",
+        "$872.00"
+      ],
+      "solutionVideoId": "7e7e260c-ef8b-45d5-892c-a4a10fee3046",
+      "correctAnswer": "$872.00"
+    },
+    {
+      "sourceId": "Y9L32-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A $1,000 item has a 15% deposit. The outstanding amount is repaid with 9 payments of $75 and a final payment. An $18 fee is paid with that final payment. What is the final payment including its fee?",
+      "diagram": null,
+      "options": [
+        "$157.00",
+        "$175.00",
+        "$185.00",
+        "$211.00",
+        "$193.00"
+      ],
+      "solutionVideoId": "e3d4cd99-1bce-4f7d-9938-7bf2b49171b8",
+      "correctAnswer": "$193.00"
+    }
+  ]
+}
