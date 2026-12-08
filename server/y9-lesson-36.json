@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 36,
+  "title": "Independent and Dependent Events",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "44e461b0-6109-4dac-b714-a42ac39ce118",
+  "questions": [
+    {
+      "sourceId": "Y9L36-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Two flips of a fair coin are carried out independently. Event A is heads on the first flip and event B is heads on the second. Which statement describes A and B? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "Dependent, because heads is possible both times.",
+        "Dependent, because the same coin is used.",
+        "Mutually exclusive, because both flips cannot be heads.",
+        "Independent, because the chance of B becomes zero after A.",
+        "Independent, because knowing A leaves the chance of B unchanged."
+      ],
+      "solutionVideoId": "2d663545-eccb-42d8-b027-894d160196b5",
+      "correctAnswer": "Independent, because knowing A leaves the chance of B unchanged."
+    },
+    {
+      "sourceId": "Y9L36-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Two independent fair-coin flips are made. What is the probability of heads on both? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "1/3",
+        "3/4",
+        "1",
+        "1/4"
+      ],
+      "solutionVideoId": "2b332eee-8476-4b2d-8f18-fc593fd79f3a",
+      "correctAnswer": "1/4"
+    },
+    {
+      "sourceId": "Y9L36-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A fair coin is flipped and a fair six-sided die is rolled independently. What is the probability of heads and a six? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/6",
+        "1/8",
+        "1/3",
+        "2/3",
+        "1/12"
+      ],
+      "solutionVideoId": "5ad9baf1-34b9-4f7d-9878-1a51b95c3b20",
+      "correctAnswer": "1/12"
+    },
+    {
+      "sourceId": "Y9L36-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A bag contains 3 red and 2 blue counters. A counter is drawn at random and replaced. What is the probability of red on the next random draw? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "2/5",
+        "3/4",
+        "1/5",
+        "3/5"
+      ],
+      "solutionVideoId": "25f607f3-a774-44e4-a83a-322745344eb5",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L36-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A bag contains 3 red and 2 blue counters. A red is removed. What is the probability that the next random draw is red? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "3/5",
+        "1/4",
+        "2/5",
+        "3/4",
+        "1/2"
+      ],
+      "solutionVideoId": "a4a86585-99b2-4e4c-8d35-3b4b4c05ecce",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L36-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A jar contains 4 green and 3 yellow counters. Two are drawn at random without replacement. Are green first and green second independent or dependent? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "Independent, because the draws are random.",
+        "Independent, because both draws use the same jar.",
+        "Mutually exclusive, because two greens are impossible.",
+        "Dependent, because a first green guarantees a second green.",
+        "Dependent, because a first green changes the chance of a second green."
+      ],
+      "solutionVideoId": "73524b9a-c4b2-48a4-8f73-59227c5b9ab5",
+      "correctAnswer": "Dependent, because a first green changes the chance of a second green."
+    },
+    {
+      "sourceId": "Y9L36-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A spinner has four equal sectors, one blue and three orange. It is spun twice independently. What is the probability both spins are blue? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "1/8",
+        "3/16",
+        "1/2",
+        "1/16"
+      ],
+      "solutionVideoId": "899ea1cb-adf2-42cc-8e6b-315aa1b73b04",
+      "correctAnswer": "1/16"
+    },
+    {
+      "sourceId": "Y9L36-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A bag contains 2 white counters and 3 black counters. Two random draws are made with replacement. What is the probability of white then black? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "2/5",
+        "3/5",
+        "1/5",
+        "3/10",
+        "6/25"
+      ],
+      "solutionVideoId": "68401e29-7c2d-4d5c-a34a-0957aa6cefd9",
+      "correctAnswer": "6/25"
+    },
+    {
+      "sourceId": "Y9L36-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A bag contains 2 white counters and 3 black counters. The first random draw is white and the counter is kept out. What is the probability the second is black? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "3/5",
+        "1/2",
+        "1/4",
+        "2/5",
+        "3/4"
+      ],
+      "solutionVideoId": "9783d484-5d30-4a7d-a484-464079a7c405",
+      "correctAnswer": "3/4"
+    },
+    {
+      "sourceId": "Y9L36-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "On one roll of a fair six-sided die, event A is rolling a 2 and event B is rolling a 5. Which statement is correct? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "They are mutually exclusive and independent.",
+        "They can occur together and are independent.",
+        "They can occur together and are dependent.",
+        "Each has probability zero.",
+        "They are mutually exclusive and dependent."
+      ],
+      "solutionVideoId": "64c5f40d-8bdd-45b7-94ca-6597f64ca8ef",
+      "correctAnswer": "They are mutually exclusive and dependent."
+    },
+    {
+      "sourceId": "Y9L36-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A bag has 5 red and 3 blue counters. Two are drawn at random without replacement. What is the probability both are red? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "25/64",
+        "5/8",
+        "2/7",
+        "5/16",
+        "5/14"
+      ],
+      "solutionVideoId": "aa375db6-0bb2-4e82-8a02-62a22f51984a",
+      "correctAnswer": "5/14"
+    },
+    {
+      "sourceId": "Y9L36-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A bag has 4 green and 2 yellow counters. Two are drawn at random without replacement. What is the probability of yellow then green? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "2/9",
+        "1/3",
+        "2/15",
+        "4/5",
+        "4/15"
+      ],
+      "solutionVideoId": "90715cc4-6b83-40a3-8289-74ab7d5b619d",
+      "correctAnswer": "4/15"
+    },
+    {
+      "sourceId": "Y9L36-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A jar has 3 red and 2 blue counters. Two are drawn at random without replacement. What is the probability of exactly one red? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "3/10",
+        "6/25",
+        "12/25",
+        "2/5",
+        "3/5"
+      ],
+      "solutionVideoId": "64ecbc1e-7fed-4312-ba71-506625447c3d",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L36-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Two fair six-sided dice are rolled independently. What is the probability of getting at least one six? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/36",
+        "1/6",
+        "1/3",
+        "25/36",
+        "11/36"
+      ],
+      "solutionVideoId": "b420c81c-9fc3-43a9-9134-5215f88e9e3f",
+      "correctAnswer": "11/36"
+    },
+    {
+      "sourceId": "Y9L36-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Events A and B are independent. P(A) = 0.4 and P(B) = 0.7. What is P(A and B)? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "2/5",
+        "7/10",
+        "3/10",
+        "11/20",
+        "7/25"
+      ],
+      "solutionVideoId": "11a2ec8f-1546-4da2-9361-db437ae94a37",
+      "correctAnswer": "7/25"
+    },
+    {
+      "sourceId": "Y9L36-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "P(A) = 0.5, P(B) = 0.4 and P(A and B) = 0.2. What does this show? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "A and B are dependent because 0.5 and 0.4 differ.",
+        "A and B are mutually exclusive.",
+        "A and B are dependent because the joint probability is positive.",
+        "There is insufficient information.",
+        "A and B are independent because 0.5 × 0.4 = 0.2."
+      ],
+      "solutionVideoId": "ba378429-b640-431b-af61-5144e5b1ae3e",
+      "correctAnswer": "A and B are independent because 0.5 × 0.4 = 0.2."
+    },
+    {
+      "sourceId": "Y9L36-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A class has 18 students. Ten play sport, and 6 of those 10 also play music. A student is selected at random. Given that they play sport, what is the probability they play music? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/3",
+        "5/9",
+        "2/5",
+        "1/2",
+        "3/5"
+      ],
+      "solutionVideoId": "f46709f5-75d2-44bd-bacd-bcf8ee1fe7cf",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L36-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A bag has 4 red and 2 blue counters. Two are drawn at random with replacement. What is the probability the two colours match? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "4/9",
+        "1/9",
+        "1/2",
+        "4/5",
+        "5/9"
+      ],
+      "solutionVideoId": "827f88d9-1421-42c3-bac3-a4cfca18ee3f",
+      "correctAnswer": "5/9"
+    },
+    {
+      "sourceId": "Y9L36-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "P(A) = 0.6 and P(B given A) = 0.25. What is P(A and B)? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "3/5",
+        "17/20",
+        "7/20",
+        "3/20"
+      ],
+      "solutionVideoId": "aa61b5b5-4198-49b9-b9be-00e3ff32c094",
+      "correctAnswer": "3/20"
+    },
+    {
+      "sourceId": "Y9L36-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A deck contains 10 cards numbered 1 to 10. Two cards are drawn uniformly at random without replacement. Given that the first card is even, what is the probability the second card is even? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "5/9",
+        "2/5",
+        "1/3",
+        "4/9"
+      ],
+      "solutionVideoId": "3c4e5090-f94c-4a54-a51f-09cff2fa8043",
+      "correctAnswer": "4/9"
+    },
+    {
+      "sourceId": "Y9L36-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A bag contains 5 red and 4 blue counters. Three counters are drawn at random without replacement. What is the probability of exactly two reds? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "10/63",
+        "5/21",
+        "4/9",
+        "5/9",
+        "10/21"
+      ],
+      "solutionVideoId": "70479b27-47c7-44ab-a774-856f513e9b13",
+      "correctAnswer": "10/21"
+    },
+    {
+      "sourceId": "Y9L36-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A bag has 5 red and 3 blue counters. Two are drawn at random without replacement. What is the probability of at least one blue? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "5/14",
+        "3/8",
+        "3/4",
+        "39/64",
+        "9/14"
+      ],
+      "solutionVideoId": "ad7ef0c8-a27e-4e7d-a7ce-38ed41e11dd1",
+      "correctAnswer": "9/14"
+    },
+    {
+      "sourceId": "Y9L36-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A bag has 3 red and 2 blue counters. Two are drawn at random without replacement. Given that the two colours differ, what is the probability the first was red? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "3/5",
+        "3/10",
+        "2/5",
+        "3/4",
+        "1/2"
+      ],
+      "solutionVideoId": "2ed3ab4a-87d1-4c67-8134-2feada36fbe6",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9L36-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A fair coin selects bag A on heads or bag B on tails. Bag A has 4 red and 1 blue counter. Bag B has 2 red and 3 blue counters. One counter is drawn at random from the selected bag. What is the probability it is red? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "2/5",
+        "4/5",
+        "1/2",
+        "8/25",
+        "3/5"
+      ],
+      "solutionVideoId": "02e606fc-8e56-4d58-b401-c8d255691945",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L36-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A fair coin selects bag A on heads or bag B on tails. Bag A has 4 red and 1 blue counter. Bag B has 2 red and 3 blue counters. A randomly drawn counter from the selected bag is red. What is the probability bag A was selected? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "2/5",
+        "4/5",
+        "1/3",
+        "2/3"
+      ],
+      "solutionVideoId": "f7f016b7-5337-4732-8a22-81319432ae05",
+      "correctAnswer": "2/3"
+    },
+    {
+      "sourceId": "Y9L36-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Two independent sensors each have probability 0.2 of failing during a test. What is the probability exactly one fails? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "1/25",
+        "4/25",
+        "9/25",
+        "16/25",
+        "8/25"
+      ],
+      "solutionVideoId": "6109c0aa-17de-403c-a7df-6f34a1374793",
+      "correctAnswer": "8/25"
+    },
+    {
+      "sourceId": "Y9L36-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Of 80 randomly selectable students, 40 play a team sport, 24 play an instrument, and 14 do both. Are the events playing a team sport and playing an instrument independent? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "Independent, because 40 is half of 80.",
+        "Independent, because both groups contain some of the same students.",
+        "Mutually exclusive, because the activities are different.",
+        "There is insufficient information.",
+        "Dependent, because 14/40 differs from 24/80."
+      ],
+      "solutionVideoId": "d23da960-fbc8-4acd-ac5f-2100856022d6",
+      "correctAnswer": "Dependent, because 14/40 differs from 24/80."
+    },
+    {
+      "sourceId": "Y9L36-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "P(A) = 0.6 and P(B) = 0.5. The events are independent. Given that at least one occurs, what is the probability both occur? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "3/10",
+        "1/2",
+        "4/5",
+        "3/5",
+        "3/8"
+      ],
+      "solutionVideoId": "3b782302-46a4-4a99-aa4b-060cdf95ad8f",
+      "correctAnswer": "3/8"
+    },
+    {
+      "sourceId": "Y9L36-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Of 100 people equally likely to be selected, 40 take the train and 30 buy lunch. If these two events are independent, how many people do both? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "10",
+        "15",
+        "18",
+        "24",
+        "12"
+      ],
+      "solutionVideoId": "ccb16efe-47de-4e0b-a527-adb2cf0b0789",
+      "correctAnswer": "12"
+    },
+    {
+      "sourceId": "Y9L36-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A bag starts with 2 red and 3 blue counters. Draw one at random, then put it back along with one extra counter of the same colour. Draw again at random. What is the probability the two colours match? Use the stated drawing rules. With replacement means the selected item is returned before the next draw. Probability choices written as fractions are in simplest form.",
+      "diagram": null,
+      "options": [
+        "13/25",
+        "2/5",
+        "1/2",
+        "7/10",
+        "3/5"
+      ],
+      "solutionVideoId": "635e196e-5e3e-43dd-ae4c-82f44fee78cb",
+      "correctAnswer": "3/5"
+    }
+  ]
+}
