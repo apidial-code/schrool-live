@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 21,
+  "title": "Sine, Cosine and Tangent Ratios in Right-Angled Triangles",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "7b9186be-ea7a-47af-b17e-8d1190d4da87",
+  "questions": [
+    {
+      "sourceId": "Y9L21-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Relative to angle θ, the opposite side is 3 cm, the adjacent side is 4 cm and the hypotenuse is 5 cm. Find sin θ.",
+      "diagram": null,
+      "options": [
+        "3/4",
+        "4/3",
+        "5/3",
+        "4/5",
+        "3/5"
+      ],
+      "solutionVideoId": "b96b45ed-d4d9-4709-8a9b-c449c546e91a",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L21-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Relative to angle θ, the opposite side is 5 cm, the adjacent side is 12 cm and the hypotenuse is 13 cm. Find cos θ.",
+      "diagram": null,
+      "options": [
+        "5/12",
+        "12/5",
+        "5/13",
+        "13/5",
+        "12/13"
+      ],
+      "solutionVideoId": "5722ea2f-9f05-454a-9066-e834e850d855",
+      "correctAnswer": "12/13"
+    },
+    {
+      "sourceId": "Y9L21-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Relative to angle θ, the opposite side is 8 cm, the adjacent side is 15 cm and the hypotenuse is 17 cm. Find tan θ.",
+      "diagram": null,
+      "options": [
+        "15/8",
+        "8/17",
+        "17/8",
+        "15/17",
+        "8/15"
+      ],
+      "solutionVideoId": "cc89d30e-3e95-436f-911f-13d0e95f9927",
+      "correctAnswer": "8/15"
+    },
+    {
+      "sourceId": "Y9L21-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Relative to angle θ, the opposite side is 4 cm, the adjacent side is 3 cm and the hypotenuse is 5 cm. Find cos θ.",
+      "diagram": null,
+      "options": [
+        "4/3",
+        "3/4",
+        "4/5",
+        "5/4",
+        "3/5"
+      ],
+      "solutionVideoId": "03537172-07b9-43c6-a211-ac01f931d3c3",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9L21-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Relative to angle θ, the opposite side is 20 cm, the adjacent side is 21 cm and the hypotenuse is 29 cm. Find sin θ.",
+      "diagram": null,
+      "options": [
+        "20/21",
+        "21/20",
+        "29/20",
+        "21/29",
+        "20/29"
+      ],
+      "solutionVideoId": "e7b7da3f-25b1-4d2d-89a9-9f59b48b70f9",
+      "correctAnswer": "20/29"
+    },
+    {
+      "sourceId": "Y9L21-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Relative to angle θ, the opposite side is 12 cm, the adjacent side is 5 cm and the hypotenuse is 13 cm. Find tan θ.",
+      "diagram": null,
+      "options": [
+        "5/12",
+        "12/13",
+        "13/12",
+        "5/13",
+        "12/5"
+      ],
+      "solutionVideoId": "b20bc360-5013-4d58-9a21-10b74537097f",
+      "correctAnswer": "12/5"
+    },
+    {
+      "sourceId": "Y9L21-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Which side is always the hypotenuse in a right-angled triangle?",
+      "diagram": null,
+      "options": [
+        "The side next to the chosen angle.",
+        "The shortest side.",
+        "The side opposite the chosen acute angle.",
+        "The horizontal side.",
+        "The side opposite the right angle."
+      ],
+      "solutionVideoId": "3820cb9d-55c8-435f-b0c1-2181ab48d332",
+      "correctAnswer": "The side opposite the right angle."
+    },
+    {
+      "sourceId": "Y9L21-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Which ratio equals opposite divided by adjacent?",
+      "diagram": null,
+      "options": [
+        "Sine",
+        "Cosine",
+        "Sine divided by tangent",
+        "Cosine divided by sine",
+        "Tangent"
+      ],
+      "solutionVideoId": "3b5ad483-b535-4d8b-acfe-cc02a6215ed8",
+      "correctAnswer": "Tangent"
+    },
+    {
+      "sourceId": "Y9L21-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Triangle ABC is right-angled at C. AC = 24 cm, BC = 7 cm and AB = 25 cm. Find sin A.",
+      "diagram": null,
+      "options": [
+        "7/24",
+        "24/7",
+        "25/7",
+        "24/25",
+        "7/25"
+      ],
+      "solutionVideoId": "f10a5f99-ba5c-4709-b5a6-b1428acce1a3",
+      "correctAnswer": "7/25"
+    },
+    {
+      "sourceId": "Y9L21-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Triangle ABC is right-angled at C. AC = 8 cm, BC = 15 cm and AB = 17 cm. Find cos A.",
+      "diagram": null,
+      "options": [
+        "15/8",
+        "8/15",
+        "15/17",
+        "17/15",
+        "8/17"
+      ],
+      "solutionVideoId": "4890b3dc-6ba8-41ea-842e-566830b3566c",
+      "correctAnswer": "8/17"
+    },
+    {
+      "sourceId": "Y9L21-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Triangle ABC is right-angled at C. AC = 6 cm, BC = 8 cm and AB = 10 cm. Find sin A.",
+      "diagram": null,
+      "options": [
+        "4/3",
+        "3/4",
+        "5/4",
+        "3/5",
+        "4/5"
+      ],
+      "solutionVideoId": "2c21ec09-f2ec-4af6-932f-701a78a6736c",
+      "correctAnswer": "4/5"
+    },
+    {
+      "sourceId": "Y9L21-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Triangle ABC is right-angled at C. AC = 12 cm, BC = 9 cm and AB = 15 cm. Find cos A.",
+      "diagram": null,
+      "options": [
+        "3/4",
+        "4/3",
+        "3/5",
+        "5/3",
+        "4/5"
+      ],
+      "solutionVideoId": "56c67d2b-2ed0-4b55-a6d1-9fc8a4a5175f",
+      "correctAnswer": "4/5"
+    },
+    {
+      "sourceId": "Y9L21-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Triangle ABC is right-angled at C. AC = 24 cm, BC = 18 cm and AB = 30 cm. Find tan A.",
+      "diagram": null,
+      "options": [
+        "4/3",
+        "3/5",
+        "5/3",
+        "4/5",
+        "3/4"
+      ],
+      "solutionVideoId": "9b8b00c1-d1ec-458a-b239-9ede12f59ba9",
+      "correctAnswer": "3/4"
+    },
+    {
+      "sourceId": "Y9L21-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Triangle ABC is right-angled at C. AC = 15 cm and BC = 8 cm. Find sin A as a simplified fraction.",
+      "diagram": null,
+      "options": [
+        "8/15",
+        "15/8",
+        "17/8",
+        "15/17",
+        "8/17"
+      ],
+      "solutionVideoId": "88cd7fb6-5fc9-4df6-8a0b-98558ad087b4",
+      "correctAnswer": "8/17"
+    },
+    {
+      "sourceId": "Y9L21-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Triangle ABC is right-angled at C. AC = 5 cm and BC = 12 cm. Find cos A as a simplified fraction.",
+      "diagram": null,
+      "options": [
+        "12/5",
+        "5/12",
+        "12/13",
+        "13/12",
+        "5/13"
+      ],
+      "solutionVideoId": "4cf34023-7301-4927-abd6-289dcad8b6f2",
+      "correctAnswer": "5/13"
+    },
+    {
+      "sourceId": "Y9L21-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Triangle ABC is right-angled at C. AC = 24 cm and BC = 7 cm. Find cos A as a simplified fraction.",
+      "diagram": null,
+      "options": [
+        "7/24",
+        "24/7",
+        "7/25",
+        "25/7",
+        "24/25"
+      ],
+      "solutionVideoId": "12aca401-17e3-4317-aa36-228f52947a37",
+      "correctAnswer": "24/25"
+    },
+    {
+      "sourceId": "Y9L21-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Triangle ABC is right-angled at C. AC = 12 cm, BC = 5 cm and AB = 13 cm. Find sin B.",
+      "diagram": null,
+      "options": [
+        "5/13",
+        "5/12",
+        "12/5",
+        "13/12",
+        "12/13"
+      ],
+      "solutionVideoId": "62529d97-e659-4df5-96dd-7b045d41f583",
+      "correctAnswer": "12/13"
+    },
+    {
+      "sourceId": "Y9L21-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "In a right-angled triangle, sin θ = 8/17 and cos θ = 15/17. Find tan θ.",
+      "diagram": null,
+      "options": [
+        "15/8",
+        "8/17",
+        "15/17",
+        "17/8",
+        "8/15"
+      ],
+      "solutionVideoId": "b1cbae92-1ff9-4fc7-ab36-c4fb7be2a343",
+      "correctAnswer": "8/15"
+    },
+    {
+      "sourceId": "Y9L21-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "For acute angle θ in a right-angled triangle, tan θ = 5/12. Which pair gives cos θ and sin θ, in that order?",
+      "diagram": null,
+      "options": [
+        "5/13 and 12/13",
+        "12/5 and 5/12",
+        "12/17 and 5/17",
+        "5/12 and 12/13",
+        "12/13 and 5/13"
+      ],
+      "solutionVideoId": "c2ba236a-f9c8-4dd0-b098-28efb382a154",
+      "correctAnswer": "12/13 and 5/13"
+    },
+    {
+      "sourceId": "Y9L21-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A 10 m ladder rests against a vertical wall. Its base is 6 m from the wall. What is the sine of the angle the ladder makes with the ground?",
+      "diagram": null,
+      "options": [
+        "3/5",
+        "3/4",
+        "4/3",
+        "5/4",
+        "4/5"
+      ],
+      "solutionVideoId": "7d286ee7-eebe-4014-98ca-07e83ee6968a",
+      "correctAnswer": "4/5"
+    },
+    {
+      "sourceId": "Y9L21-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A right-angled triangle has an acute angle of 37°. The hypotenuse is 14 cm. Find the side opposite the angle to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "23.26 cm",
+        "11.18 cm",
+        "18.58 cm",
+        "14.00 cm",
+        "8.43 cm"
+      ],
+      "solutionVideoId": "f9777ad4-ceb3-4480-919c-ba023d3c2142",
+      "correctAnswer": "8.43 cm"
+    },
+    {
+      "sourceId": "Y9L21-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A right-angled triangle has an acute angle of 52°. The side adjacent to the angle is 9 cm. Find the hypotenuse to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "5.54 cm",
+        "7.09 cm",
+        "7.03 cm",
+        "9.00 cm",
+        "14.62 cm"
+      ],
+      "solutionVideoId": "efdd31d1-eee6-4265-8377-5641098380fc",
+      "correctAnswer": "14.62 cm"
+    },
+    {
+      "sourceId": "Y9L21-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A right-angled triangle has an acute angle of 28°. The side adjacent to the angle is 16 cm. Find the side opposite the angle to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "30.09 cm",
+        "7.51 cm",
+        "14.13 cm",
+        "16.00 cm",
+        "8.51 cm"
+      ],
+      "solutionVideoId": "17e27285-135f-42ed-9663-3064c9d23544",
+      "correctAnswer": "8.51 cm"
+    },
+    {
+      "sourceId": "Y9L21-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A right-angled triangle has an acute angle of 41°. The side opposite the angle is 11 cm. Find the side adjacent to the angle to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "9.56 cm",
+        "7.22 cm",
+        "8.30 cm",
+        "11.00 cm",
+        "12.65 cm"
+      ],
+      "solutionVideoId": "71c37f9d-14d4-46d7-94f6-39a8244ceb0d",
+      "correctAnswer": "12.65 cm"
+    },
+    {
+      "sourceId": "Y9L21-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A right-angled triangle has an acute angle of 33°. The side opposite the angle is 8 cm. Find the hypotenuse to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "4.36 cm",
+        "6.71 cm",
+        "12.32 cm",
+        "8.00 cm",
+        "14.69 cm"
+      ],
+      "solutionVideoId": "24b7862c-9674-4bd7-b049-d982a0dbedba",
+      "correctAnswer": "14.69 cm"
+    },
+    {
+      "sourceId": "Y9L21-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A right-angled triangle has an acute angle of 64°. The hypotenuse is 21 cm. Find the side adjacent to the angle to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "47.90 cm",
+        "18.87 cm",
+        "10.24 cm",
+        "21.00 cm",
+        "9.21 cm"
+      ],
+      "solutionVideoId": "6f812ddc-718b-4f55-8cd6-40f280721c48",
+      "correctAnswer": "9.21 cm"
+    },
+    {
+      "sourceId": "Y9L21-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "The opposite side of an acute angle θ is 9 cm and the adjacent side is 14 cm in a right-angled triangle. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "57.3°",
+        "0.6°",
+        "37.7°",
+        "27.7°",
+        "32.7°"
+      ],
+      "solutionVideoId": "d4d95df0-47e2-4863-8f07-b56bab8aeb61",
+      "correctAnswer": "32.7°"
+    },
+    {
+      "sourceId": "Y9L21-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "The opposite side of an acute angle θ is 7 cm and the hypotenuse side is 15 cm in a right-angled triangle. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "62.2°",
+        "0.5°",
+        "32.8°",
+        "22.8°",
+        "27.8°"
+      ],
+      "solutionVideoId": "02558f57-a5c2-4581-afdb-800467e3c9be",
+      "correctAnswer": "27.8°"
+    },
+    {
+      "sourceId": "Y9L21-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 4.5 m ramp makes an angle of 12° with level ground. How high is its upper end above the ground, to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "0.80 m",
+        "0.96 m",
+        "2.25 m",
+        "4.40 m",
+        "0.94 m"
+      ],
+      "solutionVideoId": "3bf2b428-9057-43c9-add8-0651baa766c7",
+      "correctAnswer": "0.94 m"
+    },
+    {
+      "sourceId": "Y9L21-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A surveyor stands 18 m from the base of a vertical pole on level ground. The angle from eye level to the top is 36°. The surveyor’s eye level is 1.6 m above ground. Find the pole’s full height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "11.48 m",
+        "13.08 m",
+        "14.56 m",
+        "24.78 m",
+        "14.68 m"
+      ],
+      "solutionVideoId": "3399c979-c16c-49de-828c-0e771e6e3ab4",
+      "correctAnswer": "14.68 m"
+    }
+  ]
+}
