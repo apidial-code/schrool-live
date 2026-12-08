@@ -1,0 +1,490 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9",
+  "sourceLessonNumber": 26,
+  "title": "Curved and Total Surface Area of Cylinders",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "d999e45b-32be-418b-8f99-209ff820ed2d",
+  "questions": [
+    {
+      "sourceId": "Y9L26-E1",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A cylinder has radius 3 cm and height 7 cm. Find its curved surface area.",
+      "diagram": null,
+      "options": [
+        "21π cm²",
+        "9π cm²",
+        "49π cm²",
+        "60π cm²",
+        "42π cm²"
+      ],
+      "solutionVideoId": "0815c5fd-657e-4150-9c18-f4aab486766b",
+      "correctAnswer": "42π cm²"
+    },
+    {
+      "sourceId": "Y9L26-E2",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A closed cylinder has radius 4 cm and height 5 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "40π cm²",
+        "56π cm²",
+        "32π cm²",
+        "80π cm²",
+        "72π cm²"
+      ],
+      "solutionVideoId": "82cde0d9-766a-427a-acac-a6f92a6307ba",
+      "correctAnswer": "72π cm²"
+    },
+    {
+      "sourceId": "Y9L26-E3",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A cylinder has diameter 10 cm and height 6 cm. Find its curved surface area.",
+      "diagram": null,
+      "options": [
+        "30π cm²",
+        "120π cm²",
+        "25π cm²",
+        "110π cm²",
+        "60π cm²"
+      ],
+      "solutionVideoId": "df18181e-ddbe-4671-8e5a-3722e5301382",
+      "correctAnswer": "60π cm²"
+    },
+    {
+      "sourceId": "Y9L26-E4",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A cylinder has radius 6 cm. Find the area of one circular end.",
+      "diagram": null,
+      "options": [
+        "12π cm²",
+        "18π cm²",
+        "72π cm²",
+        "144π cm²",
+        "36π cm²"
+      ],
+      "solutionVideoId": "02af653a-f215-46f4-af67-12fd78f81137",
+      "correctAnswer": "36π cm²"
+    },
+    {
+      "sourceId": "Y9L26-E5",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A cylinder of radius 2 cm and height 9 cm is open at the top and has a bottom. Find its surface area, counting the curved wall once.",
+      "diagram": null,
+      "options": [
+        "36π cm²",
+        "44π cm²",
+        "4π cm²",
+        "22π cm²",
+        "40π cm²"
+      ],
+      "solutionVideoId": "fe302d87-badb-41a0-b52c-f9941cde1e4d",
+      "correctAnswer": "40π cm²"
+    },
+    {
+      "sourceId": "Y9L26-E6",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A closed cylinder has radius 5 m and height 3 m. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "30π m²",
+        "55π m²",
+        "50π m²",
+        "65π m²",
+        "80π m²"
+      ],
+      "solutionVideoId": "1286b15d-8dc3-4e24-ba32-6d1e0fff92e5",
+      "correctAnswer": "80π m²"
+    },
+    {
+      "sourceId": "Y9L26-E7",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A cylinder has radius 7 cm and height 4 cm. What are the dimensions of the rectangle formed by unrolling its curved surface?",
+      "diagram": null,
+      "options": [
+        "7π cm by 4 cm",
+        "14 cm by 4 cm",
+        "49π cm by 4 cm",
+        "14π cm by 8 cm",
+        "14π cm by 4 cm"
+      ],
+      "solutionVideoId": "485206e2-00fb-4f04-85a8-d264fae3d2ca",
+      "correctAnswer": "14π cm by 4 cm"
+    },
+    {
+      "sourceId": "Y9L26-E8",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "The curved area of a cylinder is 54π cm² and each circular end has area 9π cm². What is its total surface area when closed?",
+      "diagram": null,
+      "options": [
+        "54π cm²",
+        "63π cm²",
+        "81π cm²",
+        "18π cm²",
+        "72π cm²"
+      ],
+      "solutionVideoId": "5a41bf92-5641-43cb-a204-7bd13a77acc2",
+      "correctAnswer": "72π cm²"
+    },
+    {
+      "sourceId": "Y9L26-E9",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A cylindrical tin has diameter 8 cm. A label wraps all the way around it and is 3 cm high. Find the area of the label with no overlap.",
+      "diagram": null,
+      "options": [
+        "12π cm²",
+        "48π cm²",
+        "16π cm²",
+        "40π cm²",
+        "24π cm²"
+      ],
+      "solutionVideoId": "4aec6b0b-ed3a-4676-bd83-2f6cd86b8a0f",
+      "correctAnswer": "24π cm²"
+    },
+    {
+      "sourceId": "Y9L26-E10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A cylinder has radius 3 cm and height 5 cm. Which expression gives the total surface area of the closed cylinder?",
+      "diagram": null,
+      "options": [
+        "2π × 3 × 5",
+        "π × 3² × 5",
+        "2π × 3 × 5 + π × 3²",
+        "2π × 5 × 3 + 2π × 5²",
+        "2π × 3 × 5 + 2π × 3²"
+      ],
+      "solutionVideoId": "4d266809-a3e8-4b22-a9ee-7f3a7c5da3ec",
+      "correctAnswer": "2π × 3 × 5 + 2π × 3²"
+    },
+    {
+      "sourceId": "Y9L26-M1",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A closed cylinder has diameter 12 cm and height 11 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "132π cm²",
+        "168π cm²",
+        "276π cm²",
+        "552π cm²",
+        "204π cm²"
+      ],
+      "solutionVideoId": "982e3e15-a79f-4a85-a271-fae48737e093",
+      "correctAnswer": "204π cm²"
+    },
+    {
+      "sourceId": "Y9L26-M2",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A cylinder has curved area 96π cm² and radius 6 cm. Find its height.",
+      "diagram": null,
+      "options": [
+        "4 cm",
+        "12 cm",
+        "16 cm",
+        "24 cm",
+        "8 cm"
+      ],
+      "solutionVideoId": "74c1bfb0-2622-466c-8bf1-76ba03f5c2f4",
+      "correctAnswer": "8 cm"
+    },
+    {
+      "sourceId": "Y9L26-M3",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A closed cylinder has total surface area 150π cm² and radius 5 cm. Find its height.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "12.5 cm",
+        "15 cm",
+        "20 cm",
+        "10 cm"
+      ],
+      "solutionVideoId": "31ac9815-9745-4205-8c15-c73f0034d102",
+      "correctAnswer": "10 cm"
+    },
+    {
+      "sourceId": "Y9L26-M4",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A cylindrical duct is open at both ends. It has diameter 18 cm and length 35 cm. Find the area of sheet needed to form its curved wall, with no overlap.",
+      "diagram": null,
+      "options": [
+        "315π cm²",
+        "711π cm²",
+        "792π cm²",
+        "1,260π cm²",
+        "630π cm²"
+      ],
+      "solutionVideoId": "913ada21-b98e-4c60-9712-5d61aa7bbc81",
+      "correctAnswer": "630π cm²"
+    },
+    {
+      "sourceId": "Y9L26-M5",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A closed cylinder has diameter 80 mm and height 15 cm. Find its total surface area in square centimetres.",
+      "diagram": null,
+      "options": [
+        "120π cm²",
+        "136π cm²",
+        "184π cm²",
+        "368π cm²",
+        "152π cm²"
+      ],
+      "solutionVideoId": "deb5877d-44a0-4627-aab6-d74bc01dc116",
+      "correctAnswer": "152π cm²"
+    },
+    {
+      "sourceId": "Y9L26-M6",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A label wraps around a cylinder of radius 5 cm. It is 9 cm high and has a 2 cm overlap measured along the wrap direction. Find the area of the rectangular label before wrapping.",
+      "diagram": null,
+      "options": [
+        "90π cm²",
+        "(90π + 2) cm²",
+        "110π cm²",
+        "(45π + 18) cm²",
+        "(90π + 18) cm²"
+      ],
+      "solutionVideoId": "b8be71be-5e13-4ee8-8ee0-c1f9384d53d6",
+      "correctAnswer": "(90π + 18) cm²"
+    },
+    {
+      "sourceId": "Y9L26-M7",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A cylinder has height 12 cm and curved surface area 168π cm². Find its diameter.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "12 cm",
+        "21 cm",
+        "28 cm",
+        "14 cm"
+      ],
+      "solutionVideoId": "a7b681d6-9df1-4876-ac7a-78eeba1e1923",
+      "correctAnswer": "14 cm"
+    },
+    {
+      "sourceId": "Y9L26-M8",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A closed cylinder has radius 4 cm and height 9 cm. Find its total surface area to the nearest square centimetre. Use the π key.",
+      "diagram": null,
+      "options": [
+        "226 cm²",
+        "276 cm²",
+        "302 cm²",
+        "377 cm²",
+        "327 cm²"
+      ],
+      "solutionVideoId": "c297a4de-2194-443e-8347-2b058548f517",
+      "correctAnswer": "327 cm²"
+    },
+    {
+      "sourceId": "Y9L26-M9",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Cylinder A has radius 3 cm and height 10 cm. Cylinder B has radius 5 cm and height 6 cm. Both are closed. How much greater is B’s total surface area than A’s?",
+      "diagram": null,
+      "options": [
+        "0 cm²",
+        "16π cm²",
+        "28π cm²",
+        "50π cm²",
+        "32π cm²"
+      ],
+      "solutionVideoId": "16ba107b-e806-4ca5-8294-7c08af26d0ac",
+      "correctAnswer": "32π cm²"
+    },
+    {
+      "sourceId": "Y9L26-M10",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A cylindrical container with a bottom and no top has diameter 14 cm. Its surface area, counting the curved wall once, is 161π cm². Find its height.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "10 cm",
+        "11.5 cm",
+        "16 cm",
+        "8 cm"
+      ],
+      "solutionVideoId": "16475c9e-65fa-4f72-beba-c05935ee7813",
+      "correctAnswer": "8 cm"
+    },
+    {
+      "sourceId": "Y9L26-C1",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Two closed cylinders, each of radius 3 cm, have heights 4 cm and 7 cm. They are stacked and joined along a full circular face. Find the exposed surface area of the combined solid.",
+      "diagram": null,
+      "options": [
+        "66π cm²",
+        "93π cm²",
+        "102π cm²",
+        "120π cm²",
+        "84π cm²"
+      ],
+      "solutionVideoId": "35ff8f1b-4d60-4afd-b79d-58f869e5e65c",
+      "correctAnswer": "84π cm²"
+    },
+    {
+      "sourceId": "Y9L26-C2",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A solid cylinder of radius 2 cm and height 5 cm is centred on top of a solid cylinder of radius 5 cm and height 4 cm. The joined faces are hidden. Find the total exposed area.",
+      "diagram": null,
+      "options": [
+        "102π cm²",
+        "106π cm²",
+        "114π cm²",
+        "118π cm²",
+        "110π cm²"
+      ],
+      "solutionVideoId": "c1850168-15f7-442d-93d2-48f684fa7468",
+      "correctAnswer": "110π cm²"
+    },
+    {
+      "sourceId": "Y9L26-C3",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A hollow cylinder has outer radius 5 cm, inner radius 3 cm and length 10 cm. Find its exposed area, including both curved walls and both ring-shaped ends.",
+      "diagram": null,
+      "options": [
+        "160π cm²",
+        "176π cm²",
+        "210π cm²",
+        "228π cm²",
+        "192π cm²"
+      ],
+      "solutionVideoId": "8caf3ac4-997f-49e9-9377-8cad8b566455",
+      "correctAnswer": "192π cm²"
+    },
+    {
+      "sourceId": "Y9L26-C4",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A closed cylinder has radius 6 cm and height 10 cm. A smaller similar cylinder has every length multiplied by three quarters. Find the smaller cylinder’s total surface area.",
+      "diagram": null,
+      "options": [
+        "81π cm²",
+        "144π cm²",
+        "156π cm²",
+        "192π cm²",
+        "108π cm²"
+      ],
+      "solutionVideoId": "64abf280-3645-4dff-a11c-038647d99fe9",
+      "correctAnswer": "108π cm²"
+    },
+    {
+      "sourceId": "Y9L26-C5",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A closed cylinder’s height is twice its radius. Its total surface area is 216π cm². Find its diameter.",
+      "diagram": null,
+      "options": [
+        "6 cm",
+        "9 cm",
+        "18 cm",
+        "24 cm",
+        "12 cm"
+      ],
+      "solutionVideoId": "be280161-96ef-499e-9a4d-148d8505da8a",
+      "correctAnswer": "12 cm"
+    },
+    {
+      "sourceId": "Y9L26-C6",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A cylinder of radius 5 cm and height 12 cm is sliced lengthwise through its axis into two equal halves. Find the total surface area of one half, including the rectangular cut face.",
+      "diagram": null,
+      "options": [
+        "85π cm²",
+        "(60π + 120) cm²",
+        "(110π + 120) cm²",
+        "(85π + 60) cm²",
+        "(85π + 120) cm²"
+      ],
+      "solutionVideoId": "f0a99ef5-e39b-469b-96b3-a45d870a1047",
+      "correctAnswer": "(85π + 120) cm²"
+    },
+    {
+      "sourceId": "Y9L26-C7",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A closed cylinder has radius 4 cm and height 9 cm. It is cut into three equal shorter cylinders by two cuts parallel to the ends. The pieces are separated. How much does their combined surface area exceed the original surface area?",
+      "diagram": null,
+      "options": [
+        "16π cm²",
+        "32π cm²",
+        "48π cm²",
+        "96π cm²",
+        "64π cm²"
+      ],
+      "solutionVideoId": "2aa163e7-8895-485f-92ac-0d5d39f4e538",
+      "correctAnswer": "64π cm²"
+    },
+    {
+      "sourceId": "Y9L26-C8",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A closed cylinder has radius 4 cm and height 8 cm. A second closed cylinder has radius 6 cm and the same total surface area. Find the height of the second cylinder.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "4 cm",
+        "6 cm",
+        "8 cm",
+        "2 cm"
+      ],
+      "solutionVideoId": "d12842a8-9252-4c3b-9a02-7d74842d0b7c",
+      "correctAnswer": "2 cm"
+    },
+    {
+      "sourceId": "Y9L26-C9",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A cylindrical cup has outer radius 6 cm, inner radius 5 cm and outer height 10 cm. The cavity is 9 cm deep. Find the total area of the outer wall, underside, top rim, inner wall and cavity floor.",
+      "diagram": null,
+      "options": [
+        "246π cm²",
+        "271π cm²",
+        "292π cm²",
+        "307π cm²",
+        "282π cm²"
+      ],
+      "solutionVideoId": "20b7d00a-f535-45fa-8e5f-71aba9436036",
+      "correctAnswer": "282π cm²"
+    },
+    {
+      "sourceId": "Y9L26-C10",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Six cylindrical posts each have diameter 0.30 m and stand 1.2 m above the ground. Paint covers each exposed curved wall and top, excluding the bottom. Find the total area to the nearest hundredth of a square metre. Use the π key.",
+      "diagram": null,
+      "options": [
+        "6.79 m²",
+        "7.63 m²",
+        "1.20 m²",
+        "15.27 m²",
+        "7.21 m²"
+      ],
+      "solutionVideoId": "4a665b2b-d032-4f42-a220-681d2174c7c3",
+      "correctAnswer": "7.21 m²"
+    }
+  ]
+}
