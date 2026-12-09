@@ -33,6 +33,14 @@ export function TutorRevision() {
         {roster.data?.map(row => (
           <li key={row.enrollmentId} className="space-y-2 rounded border p-3">
             <h2 className="font-semibold">{row.studentName || `Enrolment ${row.enrollmentId}`}</h2>
+            {row.review && <div className="rounded bg-amber-50 p-3 text-amber-950">
+              <p className="font-semibold">Review recommended</p>
+              {row.review.firstEasyBelowPass && <p>First Easy submission scored below 8/10.</p>}
+              {row.review.repeatedLevels.map(level => (
+                <p key={level}>Four or more submitted attempts at the {level} level.</p>
+              ))}
+              <p>Assign BODMAS if the student needs practice with order of operations.</p>
+            </div>}
             {row.assignmentId ? <>
               <p>{completion(row.completedAt)}</p>
               {!row.completedAt && <label className="block">Student link

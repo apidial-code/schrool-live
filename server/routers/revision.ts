@@ -1,10 +1,10 @@
-import { and, asc, eq, isNotNull, isNull, sql } from "drizzle-orm";
+import { and, asc, eq, inArray, isNotNull, isNull, sql } from "drizzle-orm";
 import type { MySql2Database } from "drizzle-orm/mysql2";
 import type * as schema from "../../drizzle/schema.js";
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 import {
-  eliteAllocations, enrollments, lessonQuestions, lessons,
+  eliteAllocations, enrollments, lessonAttempts, lessonQuestions, lessons,
   parentStudentLinks, revisionAssignments, users,
 } from "../../drizzle/schema.js";
 import { accessPeriodOpen } from "../../shared/courseAccessPeriod.js";
@@ -66,7 +66,35 @@ export const revisionRouter = router({
       .innerJoin(users, and(eq(users.id, enrollments.studentId), eq(users.role, "student"), eq(users.accountStatus, "active")))
       .leftJoin(revisionAssignments, eq(revisionAssignments.enrollmentId, enrollments.id))
       .where(and(active, eq(eliteAllocations.teacherId, ctx.user.id))).orderBy(asc(enrollments.studentName));
-    return rows.filter(row => accessPeriodOpen("elite", row.accessEndsAt, Date.now()));
+    const eligible = rows.filter(row => accessPeriodOpen("elite", row.accessEndsAt, Date.now()));
+    const pending = eligible.filter(row => !row.assignmentId).map(row => row.enrollmentId);
+    const reviews = new Map<number, { firstEasyBelowPass: boolean; repeatedLevels: string[] }>();
+    if (pending.length) {
+      const attempts = await ctx.db.select({
+        enrollmentId: lessonAttempts.enrollmentId, difficulty: lessonAttempts.difficulty,
+        validScore: lessonAttempts.validScore,
+      }).from(lessonAttempts)
+        .innerJoin(enrollments, and(eq(enrollments.id, lessonAttempts.enrollmentId),
+          eq(enrollments.studentId, lessonAttempts.studentId)))
+        .where(and(inArray(lessonAttempts.enrollmentId, pending),
+          eq(lessonAttempts.lessonId, 42), eq(lessonAttempts.status, "submitted"),
+          isNotNull(lessonAttempts.submittedAt), isNotNull(lessonAttempts.validScore)))
+        .orderBy(asc(lessonAttempts.submittedAt), asc(lessonAttempts.id));
+      const counts = new Map<string, number>();
+      for (const attempt of attempts) {
+        const key = `${attempt.enrollmentId}:${attempt.difficulty}`;
+        const count = (counts.get(key) ?? 0) + 1;
+        counts.set(key, count);
+        const firstEasyBelowPass = attempt.difficulty === "easy" && count === 1 &&
+          attempt.validScore !== null && !hasPassedRevision(attempt.validScore);
+        if (!firstEasyBelowPass && count !== 4) continue;
+        const review = reviews.get(attempt.enrollmentId) ?? { firstEasyBelowPass: false, repeatedLevels: [] };
+        if (firstEasyBelowPass) review.firstEasyBelowPass = true;
+        if (count === 4) review.repeatedLevels.push(attempt.difficulty);
+        reviews.set(attempt.enrollmentId, review);
+      }
+    }
+    return eligible.map(row => ({ ...row, review: reviews.get(row.enrollmentId) ?? null }));
   }),
   assign: teacher.input(enrollmentInput).mutation(async ({ ctx, input }) => {
     await ctx.db.execute(sql`
