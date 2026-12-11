@@ -33,12 +33,24 @@ const significantFigures = {
   reason: "Practise significant figures and rounding at the end before returning to Lesson 5.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures] as const;
+const gradientIntercepts = {
+  key: "year-9-gradient-intercepts",
+  coreCourseId: 5,
+  coreLessonId: 100,
+  coreTitle: "Year 9 Lesson 15 · Straight Line Intercepts and Horizontal and Vertical Lines",
+  courseId: 6,
+  lessonId: 127,
+  title: "Gradient, Intercepts and Special Lines",
+  reason: "Practise gradient, intercepts and special lines before returning to Lesson 15.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
+  if (yearLevel === 9 && lessonNumber === 15) return gradientIntercepts;
   return undefined;
 }
 
