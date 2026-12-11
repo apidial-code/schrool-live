@@ -2,14 +2,32 @@ export const revisionPassScore = 8;
 
 const bodmas = {
   key: "year-5-6-bodmas",
+  coreCourseId: 3,
+  coreLessonId: 42,
+  coreTitle: "Year 7 Lesson 17 · Substitution and Simple Formulae",
   courseId: 2,
   lessonId: 8,
   title: "Year 5/6 BODMAS",
   reason: "Practise the order of operations before returning to substitution.",
 } as const;
 
+const measurement = {
+  key: "year-9-measurement-error",
+  coreCourseId: 5,
+  coreLessonId: 91,
+  coreTitle: "Year 9 Lesson 6 · Measurement Precision and Absolute and Percentage Error",
+  courseId: 6,
+  lessonId: 125,
+  title: "Measurement Precision and Percentage Error",
+  reason: "Practise measurement precision and percentage error before returning to Lesson 6.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement] as const;
+
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
-  return yearLevel === 7 && lessonNumber === 17 ? bodmas : undefined;
+  if (yearLevel === 7 && lessonNumber === 17) return bodmas;
+  if (yearLevel === 9 && lessonNumber === 6) return measurement;
+  return undefined;
 }
 
 type SubmittedAttempt = {
@@ -34,7 +52,7 @@ export function revisionDecision(attempt: SubmittedAttempt) {
   const reason = firstEasyBelowPass ? "first-easy-below-pass" : "fourth-submission";
   const recommendation = revisionRecommendation(attempt.yearLevel, attempt.lessonNumber);
 
-  if (recommendation && attempt.diagnosedSkill === "order-of-operations") {
+  if (recommendation?.key === bodmas.key && attempt.diagnosedSkill === "order-of-operations") {
     return { action: "assign", reason, recommendation } as const;
   }
   return { action: "review", reason, recommendation } as const;

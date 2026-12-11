@@ -23,23 +23,22 @@ export function TutorRevision() {
     <main className="mx-auto max-w-3xl space-y-4 p-6">
       <a className="underline" href="/teacher">Back to tutor dashboard</a>
       <h1 className="text-2xl font-semibold">One-off revision</h1>
-      <p>Year 7 Lesson 17 · Substitution and Simple Formulae</p>
-      <p>Year 5/6 BODMAS · Practise the order of operations before returning to substitution.</p>
       {roster.isLoading && <p>Loading students…</p>}
       {roster.error && <p role="alert">Unable to load students.</p>}
-      {roster.data?.length === 0 && <p>No eligible Year 7 students are allocated to you.</p>}
+      {roster.data?.length === 0 && <p>No eligible students are allocated to you.</p>}
       {assign.error && <p role="alert">{assign.error.message}</p>}
       <ul className="space-y-3">
         {roster.data?.map(row => (
           <li key={row.enrollmentId} className="space-y-2 rounded border p-3">
             <h2 className="font-semibold">{row.studentName || `Enrolment ${row.enrollmentId}`}</h2>
+            <p>{row.route.coreTitle}</p>
+            <p>{row.route.title} · {row.route.reason}</p>
             {row.review && <div className="rounded bg-amber-50 p-3 text-amber-950">
               <p className="font-semibold">Review recommended</p>
               {row.review.firstEasyBelowPass && <p>First Easy submission scored below 8/10.</p>}
               {row.review.repeatedLevels.map(level => (
                 <p key={level}>Four or more submitted attempts at the {level} level.</p>
               ))}
-              <p>Assign BODMAS if the student needs practice with order of operations.</p>
             </div>}
             {row.assignmentId ? <>
               <p>{completion(row.completedAt)}</p>
@@ -50,7 +49,7 @@ export function TutorRevision() {
               </label>}
             </> : <button className="rounded bg-[#1560B0] px-3 py-2 text-white"
               disabled={assign.isPending} onClick={() => assign.mutate({ enrollmentId: row.enrollmentId })}>
-              Assign BODMAS revision
+              Assign {row.route.title} revision
             </button>}
           </li>
         ))}
@@ -71,7 +70,7 @@ export function ParentRevision() {
       <ul className="space-y-3">
         {assignments.data?.map(row => (
           <li key={row.enrollmentId} className="space-y-2 rounded border p-3">
-            <h2 className="font-semibold">{row.studentName} · Year 5/6 BODMAS</h2>
+            <h2 className="font-semibold">{row.studentName} · {row.title}</h2>
             <p>{row.reason}</p>
             <p>{completion(row.completedAt)}</p>
           </li>
@@ -101,9 +100,14 @@ export function StudentRevision() {
       {!valid || revision.error ? <p role="alert">This assignment is unavailable.</p>
         : revision.isLoading ? <p>Loading revision…</p> : null}
       {task && <p>{task.reason}</p>}
-      {task && (task.completedAt || submit.data?.passed ? <p role="status">Revision completed.</p> :
+      {task && (task.completedAt || submit.data?.passed ? <>
+        <p role="status">Revision completed.</p>
+        <a className="underline" href={`/student/lesson?enrollmentId=${enrollmentId}&lessonId=${task.coreLessonId}`}>
+          Return to the core lesson
+        </a>
+      </> :
         <>
-          <iframe className="aspect-video w-full rounded" title="BODMAS explainer" src={task.video} allowFullScreen />
+          <iframe className="aspect-video w-full rounded" title={`${task.title} explainer`} src={task.video} allowFullScreen />
           <p>Answer at least 8 out of 10 correctly to complete this revision.</p>
           <form className="space-y-5" onSubmit={event => {
             event.preventDefault();
@@ -127,6 +131,8 @@ export function StudentRevision() {
                     <MathText text={option} />
                   </label>
                 ))}
+                {question.solutionUrl && <a href={question.solutionUrl} target="_blank"
+                  rel="noopener noreferrer" className="inline-block underline">Watch worked solution</a>}
               </fieldset>
             ))}
             {submit.error && <p role="alert">{submit.error.message}</p>}

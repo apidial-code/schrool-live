@@ -8,13 +8,20 @@ import {
   parentStudentLinks, revisionAssignments, users,
 } from "../../drizzle/schema.js";
 import { accessPeriodOpen } from "../../shared/courseAccessPeriod.js";
-import { hasPassedRevision, revisionRecommendation } from "../../shared/revisionPolicy.js";
+import { hasPassedRevision, pilotRevisionRoutes } from "../../shared/revisionPolicy.js";
 import { protectedProcedure, router } from "../_core/trpc.js";
 import { getDb } from "../db.js";
 
-const recommendation = revisionRecommendation(7, 17)!;
+function routeFor(courseId: number | null) {
+  return pilotRevisionRoutes.find(route => route.coreCourseId === courseId);
+}
+function requiredRoute(courseId: number | null) {
+  const route = routeFor(courseId);
+  if (!route) throw notFound();
+  return route;
+}
 const enrollmentInput = z.object({ enrollmentId: z.number().int().positive().safe() });
-const active = and(eq(enrollments.courseId, 3), eq(enrollments.status, "active"),
+const active = and(inArray(enrollments.courseId, pilotRevisionRoutes.map(route => route.coreCourseId)), eq(enrollments.status, "active"),
   eq(enrollments.paymentStatus, "paid"), eq(enrollments.tier, "elite"));
 const notFound = () => new TRPCError({ code: "NOT_FOUND", message: "Revision assignment unavailable." });
 
@@ -37,17 +44,19 @@ const student = pilot.input(enrollmentInput).use(async ({ ctx, input, next }) =>
   const [entry] = await ctx.db.select({
     id: revisionAssignments.id, reason: revisionAssignments.reason,
     completedAt: revisionAssignments.completedAt, accessEndsAt: enrollments.accessEndsAt,
+    courseId: enrollments.courseId,
   }).from(revisionAssignments).innerJoin(enrollments, eq(enrollments.id, revisionAssignments.enrollmentId))
     .where(and(active, eq(enrollments.id, input.enrollmentId), eq(enrollments.studentId, ctx.user.id))).limit(1);
   if (!entry || !accessPeriodOpen("elite", entry.accessEndsAt, Date.now())) throw notFound();
-  return next({ ctx: { ...ctx, entry } });
+  return next({ ctx: { ...ctx, entry, route: requiredRoute(entry.courseId) } });
 });
 
-async function questions(db: MySql2Database<typeof schema>) {
+async function questions(db: MySql2Database<typeof schema>, lessonId: number) {
   const rows = await db.select({
     id: lessonQuestions.id, question: lessonQuestions.questionText, options: lessonQuestions.optionsJson,
     answer: lessonQuestions.correctAnswer, diagram: lessonQuestions.diagram,
-  }).from(lessonQuestions).where(and(eq(lessonQuestions.lessonId, recommendation.lessonId),
+    solutionVideoId: lessonQuestions.solutionVideoId,
+  }).from(lessonQuestions).where(and(eq(lessonQuestions.lessonId, lessonId),
     eq(lessonQuestions.difficulty, "easy"))).orderBy(asc(lessonQuestions.orderIndex));
   if (rows.length !== 10) throw notFound();
   return rows.map(row => {
@@ -61,6 +70,7 @@ export const revisionRouter = router({
   roster: teacher.query(async ({ ctx }) => {
     const rows = await ctx.db.select({
       enrollmentId: enrollments.id, studentName: enrollments.studentName, accessEndsAt: enrollments.accessEndsAt,
+      courseId: enrollments.courseId,
       assignmentId: revisionAssignments.id, completedAt: revisionAssignments.completedAt,
     }).from(eliteAllocations).innerJoin(enrollments, eq(enrollments.id, eliteAllocations.enrollmentId))
       .innerJoin(users, and(eq(users.id, enrollments.studentId), eq(users.role, "student"), eq(users.accountStatus, "active")))
@@ -72,16 +82,18 @@ export const revisionRouter = router({
     if (pending.length) {
       const attempts = await ctx.db.select({
         enrollmentId: lessonAttempts.enrollmentId, difficulty: lessonAttempts.difficulty,
+        lessonId: lessonAttempts.lessonId, courseId: enrollments.courseId,
         validScore: lessonAttempts.validScore,
       }).from(lessonAttempts)
         .innerJoin(enrollments, and(eq(enrollments.id, lessonAttempts.enrollmentId),
           eq(enrollments.studentId, lessonAttempts.studentId)))
         .where(and(inArray(lessonAttempts.enrollmentId, pending),
-          eq(lessonAttempts.lessonId, 42), eq(lessonAttempts.status, "submitted"),
+          inArray(lessonAttempts.lessonId, pilotRevisionRoutes.map(route => route.coreLessonId)), eq(lessonAttempts.status, "submitted"),
           isNotNull(lessonAttempts.submittedAt), isNotNull(lessonAttempts.validScore)))
         .orderBy(asc(lessonAttempts.submittedAt), asc(lessonAttempts.id));
       const counts = new Map<string, number>();
       for (const attempt of attempts) {
+        if (routeFor(attempt.courseId)?.coreLessonId !== attempt.lessonId) continue;
         const key = `${attempt.enrollmentId}:${attempt.difficulty}`;
         const count = (counts.get(key) ?? 0) + 1;
         counts.set(key, count);
@@ -94,9 +106,15 @@ export const revisionRouter = router({
         reviews.set(attempt.enrollmentId, review);
       }
     }
-    return eligible.map(row => ({ ...row, review: reviews.get(row.enrollmentId) ?? null }));
+    return eligible.map(row => ({ ...row, route: requiredRoute(row.courseId), review: reviews.get(row.enrollmentId) ?? null }));
   }),
   assign: teacher.input(enrollmentInput).mutation(async ({ ctx, input }) => {
+    const [enrolment] = await ctx.db.select({ courseId: enrollments.courseId }).from(enrollments)
+      .innerJoin(eliteAllocations, eq(eliteAllocations.enrollmentId, enrollments.id))
+      .where(and(active, eq(enrollments.id, input.enrollmentId),
+        eq(eliteAllocations.teacherId, ctx.user.id))).limit(1);
+    if (!enrolment) throw notFound();
+    const recommendation = requiredRoute(enrolment.courseId);
     await ctx.db.execute(sql`
       INSERT INTO revision_assignments (enrollment_id, reason)
       SELECT e.id, ${recommendation.reason}
@@ -104,7 +122,7 @@ export const revisionRouter = router({
       JOIN enrollments e ON e.id = a.enrollment_id
       JOIN users u ON u.id = e.student_id AND u.role = 'student' AND u.account_status = 'active'
       WHERE e.id = ${input.enrollmentId} AND a.teacher_id = ${ctx.user.id}
-        AND e.course_id = 3 AND e.tier = 'elite' AND e.status = 'active' AND e.payment_status = 'paid'
+        AND e.course_id = ${recommendation.coreCourseId} AND e.tier = 'elite' AND e.status = 'active' AND e.payment_status = 'paid'
         AND (e.access_ends_at IS NULL OR e.access_ends_at > CURRENT_TIMESTAMP)
       ON DUPLICATE KEY UPDATE completed_at = revision_assignments.completed_at
     `);
@@ -117,29 +135,45 @@ export const revisionRouter = router({
   }),
   family: pilot.query(async ({ ctx }) => {
     if (ctx.user.role !== "parent") throw notFound();
-    return ctx.db.select({
-      enrollmentId: enrollments.id, studentName: enrollments.studentName,
+    const rows = await ctx.db.select({
+      enrollmentId: enrollments.id, studentName: enrollments.studentName, courseId: enrollments.courseId,
       reason: revisionAssignments.reason, completedAt: revisionAssignments.completedAt,
     }).from(revisionAssignments).innerJoin(enrollments, eq(enrollments.id, revisionAssignments.enrollmentId))
       .innerJoin(parentStudentLinks, and(eq(parentStudentLinks.studentId, enrollments.studentId),
         eq(parentStudentLinks.parentId, ctx.user.id), eq(parentStudentLinks.status, "active"),
         isNotNull(parentStudentLinks.verifiedAt)))
-      .where(eq(enrollments.parentId, ctx.user.id));
+      .where(and(inArray(enrollments.courseId, pilotRevisionRoutes.map(route => route.coreCourseId)),
+        eq(enrollments.parentId, ctx.user.id)));
+    return rows.map(row => ({ ...row, title: requiredRoute(row.courseId).title }));
+  }),
+  availability: pilot.input(enrollmentInput).query(async ({ ctx, input }) => {
+    if (ctx.user.role !== "student") return false;
+    const [row] = await ctx.db.select({ accessEndsAt: enrollments.accessEndsAt })
+      .from(revisionAssignments).innerJoin(enrollments, eq(enrollments.id, revisionAssignments.enrollmentId))
+      .where(and(active, eq(enrollments.id, input.enrollmentId),
+        eq(enrollments.studentId, ctx.user.id), eq(enrollments.courseId, 5))).limit(1);
+    return !!row && accessPeriodOpen("elite", row.accessEndsAt, Date.now());
   }),
   open: student.query(async ({ ctx }) => {
+    const recommendation = ctx.route;
     const [lesson] = await ctx.db.select().from(lessons).where(and(eq(lessons.id, recommendation.lessonId),
       eq(lessons.courseId, recommendation.courseId))).limit(1);
     if (!lesson?.bunnyLibraryId || !lesson.bunnyVideoId) throw notFound();
     return {
-      title: recommendation.title, reason: ctx.entry.reason, completedAt: ctx.entry.completedAt,
+      title: recommendation.title, coreLessonId: recommendation.coreLessonId, reason: ctx.entry.reason, completedAt: ctx.entry.completedAt,
       video: `https://iframe.mediadelivery.net/embed/${lesson.bunnyLibraryId}/${lesson.bunnyVideoId}`,
-      questions: ctx.entry.completedAt ? [] : (await questions(ctx.db)).map(({ answer, ...question }) => question),
+      questions: ctx.entry.completedAt ? [] : (await questions(ctx.db, recommendation.lessonId)).map(({ answer, solutionVideoId, ...question }) => ({
+        ...question,
+        solutionUrl: recommendation.key === "year-9-measurement-error" && solutionVideoId
+          ? `https://iframe.mediadelivery.net/embed/${lesson.bunnyLibraryId}/${solutionVideoId}`
+          : null,
+      })),
     };
   }),
   submit: student.input(z.object({ answers: z.array(z.number().int().nonnegative()).length(10) }))
     .mutation(async ({ ctx, input }) => {
       if (ctx.entry.completedAt) return { passed: true };
-      const rows = await questions(ctx.db);
+      const rows = await questions(ctx.db, ctx.route.lessonId);
       if (rows.some((row, index) => input.answers[index] >= row.options.length)) {
         throw new TRPCError({ code: "BAD_REQUEST", message: "Choose an answer for every question." });
       }
