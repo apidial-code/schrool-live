@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Significant Figures and Rounding at the End",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "26b3e9de-2ea2-4886-ba18-b96544a781b0",
+  "questions": [
+    {
+      "sourceId": "Y9C-SF-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "How many significant figures are in 583?",
+      "diagram": null,
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "solutionVideoId": "dbc1b8e5-44e7-4ac3-a2f2-2db68b3e9758",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9C-SF-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "How many significant figures are in 0.0047?",
+      "diagram": null,
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "solutionVideoId": "7351fd99-4f46-49ab-9413-312b28196543",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9C-SF-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "How many significant figures are in 3.06?",
+      "diagram": null,
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "solutionVideoId": "24cf2f46-2cbe-4911-b3f5-80620dce8304",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9C-SF-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "How many significant figures are in 6.20?",
+      "diagram": null,
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "solutionVideoId": "723c5073-d3e1-49c8-bec8-86226dfa8eeb",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9C-SF-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Round 74 to 1 significant figure.",
+      "diagram": null,
+      "options": [
+        "7",
+        "74",
+        "70",
+        "75",
+        "80"
+      ],
+      "solutionVideoId": "9c0d550c-5bb0-4993-ac50-2ce52614b471",
+      "correctAnswer": "70"
+    },
+    {
+      "sourceId": "Y9C-SF-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Round 86 to 1 significant figure.",
+      "diagram": null,
+      "options": [
+        "8",
+        "80",
+        "90",
+        "85",
+        "86"
+      ],
+      "solutionVideoId": "54c38c3b-9e92-4743-83b1-3b8371be997e",
+      "correctAnswer": "90"
+    },
+    {
+      "sourceId": "Y9C-SF-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Round 4.73 to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "4.0",
+        "4.73",
+        "4.8",
+        "5.0",
+        "4.7"
+      ],
+      "solutionVideoId": "f3da0823-d2f8-4cbd-8c00-215a3e75e645",
+      "correctAnswer": "4.7"
+    },
+    {
+      "sourceId": "Y9C-SF-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Round 0.0638 to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.060",
+        "0.064",
+        "0.063",
+        "0.065",
+        "0.0064"
+      ],
+      "solutionVideoId": "6b664662-f00b-421e-bd97-9346e7ba3e90",
+      "correctAnswer": "0.064"
+    },
+    {
+      "sourceId": "Y9C-SF-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which number is written with exactly 3 significant figures?",
+      "diagram": null,
+      "options": [
+        "0.45",
+        "0.0045",
+        "0.04500",
+        "0.450",
+        "4.500"
+      ],
+      "solutionVideoId": "b656f847-819c-429e-aaf8-2274099840e1",
+      "correctAnswer": "0.450"
+    },
+    {
+      "sourceId": "Y9C-SF-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Round 608 to 2 significant figures. Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6.1 × 10²",
+        "6.0 × 10²",
+        "6.08 × 10²",
+        "6.8 × 10²",
+        "6.1 × 10¹"
+      ],
+      "solutionVideoId": "47fc3cc9-2b29-4173-9255-2b5e33e086b2",
+      "correctAnswer": "6.1 × 10²"
+    },
+    {
+      "sourceId": "Y9C-SF-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Round 0.009951 to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.0099",
+        "0.00995",
+        "0.011",
+        "0.100",
+        "0.010"
+      ],
+      "solutionVideoId": "d391ccc4-2bb9-4b9c-8e7e-24750284de82",
+      "correctAnswer": "0.010"
+    },
+    {
+      "sourceId": "Y9C-SF-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Round 2.995 to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "3.00",
+        "2.99",
+        "2.90",
+        "3.01",
+        "3.10"
+      ],
+      "solutionVideoId": "6de1e8d1-d41c-4564-b4dc-41b95b49f096",
+      "correctAnswer": "3.00"
+    },
+    {
+      "sourceId": "Y9C-SF-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Which value is 0.04786 rounded to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "0.048",
+        "0.0479",
+        "0.04",
+        "0.05",
+        "0.10"
+      ],
+      "solutionVideoId": "f3794ade-06d0-4cc5-b288-e24efdc8709e",
+      "correctAnswer": "0.05"
+    },
+    {
+      "sourceId": "Y9C-SF-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Which value is 0.04786 rounded to 2 significant figures?",
+      "diagram": null,
+      "options": [
+        "0.05",
+        "0.048",
+        "0.047",
+        "0.0479",
+        "0.0048"
+      ],
+      "solutionVideoId": "7921b15c-652d-41df-8e6f-25c28ad01e18",
+      "correctAnswer": "0.048"
+    },
+    {
+      "sourceId": "Y9C-SF-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Round 12,649 to 3 significant figures. Give your answer in scientific notation.",
+      "diagram": null,
+      "options": [
+        "1.25 × 10⁴",
+        "1.27 × 10⁴",
+        "1.26 × 10⁴",
+        "1.264 × 10⁴",
+        "1.26 × 10³"
+      ],
+      "solutionVideoId": "e75a9c74-e80b-428a-bbc6-4e6e0cb81ec2",
+      "correctAnswer": "1.26 × 10⁴"
+    },
+    {
+      "sourceId": "Y9C-SF-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Round 91.05 to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "91.1",
+        "91.0",
+        "91.05",
+        "91.5",
+        "92.0"
+      ],
+      "solutionVideoId": "75310011-b786-475a-bd05-fabd95d5b49f",
+      "correctAnswer": "91.1"
+    },
+    {
+      "sourceId": "Y9C-SF-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Calculate 5.84 × 3.27. Round the final result to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "18",
+        "19.1",
+        "19",
+        "20",
+        "21"
+      ],
+      "solutionVideoId": "b1ce1143-9229-4f44-b6bd-613632f1c6e6",
+      "correctAnswer": "19"
+    },
+    {
+      "sourceId": "Y9C-SF-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Calculate 12.6 ÷ 7.5. Round the final result to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "1.6",
+        "1.68",
+        "1.8",
+        "2.0",
+        "1.7"
+      ],
+      "solutionVideoId": "f9053541-81e4-480e-aa25-b2f21edcde86",
+      "correctAnswer": "1.7"
+    },
+    {
+      "sourceId": "Y9C-SF-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Calculate 0.348 + 0.267. Round the final result to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "0.60",
+        "0.62",
+        "0.61",
+        "0.615",
+        "0.63"
+      ],
+      "solutionVideoId": "f305bb5b-76bb-4e8a-adf6-65c36da19da3",
+      "correctAnswer": "0.62"
+    },
+    {
+      "sourceId": "Y9C-SF-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Calculate 8.047 − 0.691. Round the final result to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "7.35",
+        "7.356",
+        "7.40",
+        "7.36",
+        "7.37"
+      ],
+      "solutionVideoId": "443eea30-c038-444f-b818-3d0a2f827335",
+      "correctAnswer": "7.36"
+    },
+    {
+      "sourceId": "Y9C-SF-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Calculate 3.46 × (7.28 − 1.59). Round only the final result to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "19.6",
+        "19.8",
+        "19.69",
+        "19.7",
+        "19.9"
+      ],
+      "solutionVideoId": "3abdf5f0-fcee-48b2-b168-17d8c06e61cf",
+      "correctAnswer": "19.7"
+    },
+    {
+      "sourceId": "Y9C-SF-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Calculate (8.47 ÷ 3.2) × 4.6. Round only the final result to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "12.1",
+        "12.2",
+        "12.17",
+        "12.4",
+        "12.3"
+      ],
+      "solutionVideoId": "ab415b43-4c66-4107-8aa2-2d5f79ee33bf",
+      "correctAnswer": "12.2"
+    },
+    {
+      "sourceId": "Y9C-SF-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A rectangle is 2.84 m by 1.73 m. Find its area to 2 significant figures.",
+      "diagram": null,
+      "options": [
+        "4.8 m²",
+        "4.91 m²",
+        "4.9 m²",
+        "5.0 m²",
+        "5.1 m²"
+      ],
+      "solutionVideoId": "65f50a8b-8cb8-422d-8315-67a58982a455",
+      "correctAnswer": "4.9 m²"
+    },
+    {
+      "sourceId": "Y9C-SF-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A car travels 145.6 km in 2.38 hours. Find its average speed to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "61.2 km/h",
+        "61.1 km/h",
+        "61.0 km/h",
+        "61.3 km/h",
+        "62.0 km/h"
+      ],
+      "solutionVideoId": "1ee531a2-6cda-4d07-ac19-734563e84205",
+      "correctAnswer": "61.2 km/h"
+    },
+    {
+      "sourceId": "Y9C-SF-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Calculate 0.00846 × 0.0352. Give the final result to 2 significant figures in scientific notation.",
+      "diagram": null,
+      "options": [
+        "2.9 × 10⁻⁴",
+        "2.98 × 10⁻⁴",
+        "3.0 × 10⁻³",
+        "3.1 × 10⁻⁴",
+        "3.0 × 10⁻⁴"
+      ],
+      "solutionVideoId": "36a3c7e3-9893-4e86-a706-77fe7b404b2a",
+      "correctAnswer": "3.0 × 10⁻⁴"
+    },
+    {
+      "sourceId": "Y9C-SF-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A student rounds both factors in 4.46 × 5.55 to 2 significant figures before multiplying. How much higher is that unrounded product than the product using the original factors?",
+      "diagram": null,
+      "options": [
+        "0.047",
+        "0.45",
+        "0.447",
+        "0.247",
+        "0.553"
+      ],
+      "solutionVideoId": "38ed5c8c-cbbc-4c52-942a-830d843310b8",
+      "correctAnswer": "0.447"
+    },
+    {
+      "sourceId": "Y9C-SF-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A student calculates 36.75 ÷ 2.8, then multiplies by 0.84. What is the final result to 3 significant figures?",
+      "diagram": null,
+      "options": [
+        "11.0",
+        "10.9",
+        "11.02",
+        "11.1",
+        "11.03"
+      ],
+      "solutionVideoId": "cbde51ba-1ddd-4d54-b53d-859f43707ea5",
+      "correctAnswer": "11.0"
+    },
+    {
+      "sourceId": "Y9C-SF-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Calculate 7.94 × 1.76. Which pair gives the result to 2 significant figures and to 2 decimal places, in that order?",
+      "diagram": null,
+      "options": [
+        "14 and 13.98",
+        "14 and 13.97",
+        "13 and 13.97",
+        "13.97 and 14",
+        "14 and 13.90"
+      ],
+      "solutionVideoId": "d150edfb-fb31-48be-a684-20547febd448",
+      "correctAnswer": "14 and 13.97"
+    },
+    {
+      "sourceId": "Y9C-SF-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A cylinder has radius 1.24 cm and height 3.17 cm. Using the calculator’s π key, find its volume to 3 significant figures. Use V = πr²h.",
+      "diagram": null,
+      "options": [
+        "15.2 cm³",
+        "15.31 cm³",
+        "15.4 cm³",
+        "16.0 cm³",
+        "15.3 cm³"
+      ],
+      "solutionVideoId": "739ce99a-a5d9-4504-becd-2bb41ec1c5fc",
+      "correctAnswer": "15.3 cm³"
+    },
+    {
+      "sourceId": "Y9C-SF-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Use 23.5 ÷ (6.83 − 6.47) and round the final result to 2 significant figures. Which result uses the given values throughout the working?",
+      "diagram": null,
+      "options": [
+        "59",
+        "60",
+        "66",
+        "65",
+        "67"
+      ],
+      "solutionVideoId": "0abb4ca8-e597-401e-a1ae-768ea2984001",
+      "correctAnswer": "65"
+    }
+  ]
+}
