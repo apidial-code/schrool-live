@@ -6,8 +6,8 @@ import { MathText } from "./ProtectedLesson.tsx";
 export const showRevisionPilot =
   window.location.hostname === "schrool-platform-staging-3583c1139100.herokuapp.com";
 
-function assignmentPath(enrollmentId: number) {
-  return `/student/revision?enrollmentId=${enrollmentId}`;
+function assignmentPath(enrollmentId: number, coreLessonId: number) {
+  return `/student/revision?enrollmentId=${enrollmentId}&coreLessonId=${coreLessonId}`;
 }
 
 function completion(completedAt: Date | string | null) {
@@ -29,7 +29,7 @@ export function TutorRevision() {
       {assign.error && <p role="alert">{assign.error.message}</p>}
       <ul className="space-y-3">
         {roster.data?.map(row => (
-          <li key={row.enrollmentId} className="space-y-2 rounded border p-3">
+          <li key={`${row.enrollmentId}:${row.route.coreLessonId}`} className="space-y-2 rounded border p-3">
             <h2 className="font-semibold">{row.studentName || `Enrolment ${row.enrollmentId}`}</h2>
             <p>{row.route.coreTitle}</p>
             <p>{row.route.title} · {row.route.reason}</p>
@@ -45,10 +45,10 @@ export function TutorRevision() {
               {!row.completedAt && <label className="block">Student link
                 <input className="block w-full rounded border p-2" readOnly
                   onFocus={event => event.currentTarget.select()}
-                  value={new URL(assignmentPath(row.enrollmentId), window.location.origin).href} />
+                  value={new URL(assignmentPath(row.enrollmentId, row.route.coreLessonId), window.location.origin).href} />
               </label>}
             </> : <button className="rounded bg-[#1560B0] px-3 py-2 text-white"
-              disabled={assign.isPending} onClick={() => assign.mutate({ enrollmentId: row.enrollmentId })}>
+              disabled={assign.isPending} onClick={() => assign.mutate({ enrollmentId: row.enrollmentId, coreLessonId: row.route.coreLessonId })}>
               Assign {row.route.title} revision
             </button>}
           </li>
@@ -83,8 +83,9 @@ export function ParentRevision() {
 export function StudentRevision() {
   const search = useSearch();
   const enrollmentId = Number(new URLSearchParams(search).get("enrollmentId"));
+  const coreLessonId = Number(new URLSearchParams(search).get("coreLessonId")) || undefined;
   const valid = Number.isSafeInteger(enrollmentId) && enrollmentId > 0;
-  const revision = trpc.revision.open.useQuery({ enrollmentId }, { enabled: valid, retry: false });
+  const revision = trpc.revision.open.useQuery({ enrollmentId, coreLessonId }, { enabled: valid, retry: false });
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const submit = trpc.revision.submit.useMutation({
     onSuccess: result => {
@@ -112,7 +113,7 @@ export function StudentRevision() {
           <form className="space-y-5" onSubmit={event => {
             event.preventDefault();
             if (!submit.isPending && task.questions.every(question => answers[question.id] !== undefined)) {
-              submit.mutate({ enrollmentId, answers: task.questions.map(question => answers[question.id]) });
+              submit.mutate({ enrollmentId, coreLessonId, answers: task.questions.map(question => answers[question.id]) });
             }
           }}>
             {task.questions.map((question, index) => (

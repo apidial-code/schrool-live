@@ -293,8 +293,8 @@ function GuidedPractice({ tasks }: { tasks: GuidedTask[] }) {
 
 function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId: number }) {
   const valid = enrollmentId > 0 && lessonId > 0;
-  const revision = trpc.revision.availability.useQuery({ enrollmentId }, {
-    enabled: valid && lessonId === 91 &&
+  const revision = trpc.revision.availability.useQuery({ enrollmentId, coreLessonId: lessonId }, {
+    enabled: valid && (lessonId === 90 || lessonId === 91) &&
       window.location.hostname === "schrool-platform-staging-3583c1139100.herokuapp.com",
     retry: false,
   });
@@ -334,7 +334,8 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
               </header>
             ) : <h1 className="text-2xl font-bold text-[#1560B0]">{lessonTitle}</h1>}
             {revision.data && <p><a className="underline"
-              href={`/student/revision?enrollmentId=${enrollmentId}`}>Open assigned Measurement Error revision</a></p>}
+              href={`/student/revision?enrollmentId=${enrollmentId}&coreLessonId=${lessonId}`}>
+              Open assigned {lessonId === 90 ? "Significant Figures" : "Measurement Error"} revision</a></p>}
             {lesson.data.navigationNextLesson && (
               <a className="mt-4 inline-block font-semibold text-[#1560B0] underline"
                 href={`/student/lesson?enrollmentId=${enrollmentId}&lessonId=${lesson.data.navigationNextLesson.id}`}>

@@ -366,7 +366,10 @@ export const eliteSessionCovers = mysqlTable("elite_session_covers", {
 
 export const revisionAssignments = mysqlTable("revision_assignments", {
   id: serial("id").primaryKey(),
-  enrollmentId: int("enrollment_id").notNull().unique(),
+  enrollmentId: int("enrollment_id").notNull(),
+  coreLessonId: int("core_lesson_id").notNull().default(0),
   reason: varchar("reason", { length: 255 }).notNull(),
   completedAt: timestamp("completed_at"),
-});
+}, table => ({
+  enrollmentCoreLesson: uniqueIndex("revision_enrollment_core_lesson").on(table.enrollmentId, table.coreLessonId),
+}));

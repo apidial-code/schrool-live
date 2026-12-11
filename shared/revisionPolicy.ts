@@ -22,10 +22,22 @@ const measurement = {
   reason: "Practise measurement precision and percentage error before returning to Lesson 6.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement] as const;
+const significantFigures = {
+  key: "year-9-significant-figures",
+  coreCourseId: 5,
+  coreLessonId: 90,
+  coreTitle: "Year 9 Lesson 5 · Significant Figures and Accuracy in Calculations",
+  courseId: 6,
+  lessonId: 126,
+  title: "Significant Figures and Rounding at the End",
+  reason: "Practise significant figures and rounding at the end before returning to Lesson 5.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
+  if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
   return undefined;
 }
