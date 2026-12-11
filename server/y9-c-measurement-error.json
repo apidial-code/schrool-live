@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Measurement Precision and Percentage Error",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "6490831d-cf57-4d81-85cf-67d040301d1a",
+  "questions": [
+    {
+      "sourceId": "Y9C-ME-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A ruler has 10 equal intervals between its 0 cm and 1 cm marks. What is the smallest marked interval?",
+      "diagram": null,
+      "options": [
+        "0.1 mm",
+        "1 mm",
+        "2 mm",
+        "5 mm",
+        "10 mm"
+      ],
+      "solutionVideoId": "1faf4cb8-0f00-4099-b1e0-0e412315dcf3",
+      "correctAnswer": "1 mm"
+    },
+    {
+      "sourceId": "Y9C-ME-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A digital scale shows adjacent readings of 2.34 kg and 2.35 kg. What is the display increment?",
+      "diagram": null,
+      "options": [
+        "0.1 kg",
+        "0.001 kg",
+        "0.02 kg",
+        "0.01 kg",
+        "1 kg"
+      ],
+      "solutionVideoId": "678f48cb-000c-421d-a960-ceb91e3c7e73",
+      "correctAnswer": "0.01 kg"
+    },
+    {
+      "sourceId": "Y9C-ME-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A length is recorded to the nearest centimetre. What is the half-step rounding bound?",
+      "diagram": null,
+      "options": [
+        "0.5 cm",
+        "0.05 cm",
+        "1 cm",
+        "1.5 cm",
+        "2 cm"
+      ],
+      "solutionVideoId": "3d61fa37-8699-4291-85a4-e6048c6b1233",
+      "correctAnswer": "0.5 cm"
+    },
+    {
+      "sourceId": "Y9C-ME-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A reference length is 20 cm and the measured length is 19 cm. What is the absolute error?",
+      "diagram": null,
+      "options": [
+        "−1 cm",
+        "19 cm",
+        "20 cm",
+        "39 cm",
+        "1 cm"
+      ],
+      "solutionVideoId": "7e51a1f9-5a38-47b5-9f07-6c6e371ba624",
+      "correctAnswer": "1 cm"
+    },
+    {
+      "sourceId": "Y9C-ME-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A measured mass is 52 g and the reference mass is 50 g. What is the signed error, measured minus reference?",
+      "diagram": null,
+      "options": [
+        "−2 g",
+        "+4 g",
+        "+2 g",
+        "−4 g",
+        "+102 g"
+      ],
+      "solutionVideoId": "1823d996-9c0c-41d8-987d-833ebdd3a4d2",
+      "correctAnswer": "+2 g"
+    },
+    {
+      "sourceId": "Y9C-ME-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A reference mass is 100 g and the absolute error is 3 g. What is the percentage error?",
+      "diagram": null,
+      "options": [
+        "0.03%",
+        "30%",
+        "3%",
+        "33.3%",
+        "97%"
+      ],
+      "solutionVideoId": "d5d1ecf7-b9e9-4d1d-ba6a-52bcf4a37b2b",
+      "correctAnswer": "3%"
+    },
+    {
+      "sourceId": "Y9C-ME-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Which value belongs in the denominator of the percentage error formula?",
+      "diagram": null,
+      "options": [
+        "The measured value",
+        "The absolute error",
+        "The rounding increment",
+        "The sum of measured and reference values",
+        "The reference value"
+      ],
+      "solutionVideoId": "61572153-7efa-4f21-93e6-9393fd56c3d9",
+      "correctAnswer": "The reference value"
+    },
+    {
+      "sourceId": "Y9C-ME-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A measurement of 8.46 cm is rounded to the nearest tenth of a centimetre. What is recorded?",
+      "diagram": null,
+      "options": [
+        "8.4 cm",
+        "8.5 cm",
+        "8.0 cm",
+        "8.45 cm",
+        "9.0 cm"
+      ],
+      "solutionVideoId": "c5ce1e3f-bd92-491b-9bcd-00068f99e2a6",
+      "correctAnswer": "8.5 cm"
+    },
+    {
+      "sourceId": "Y9C-ME-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A scale reads to the nearest 2 g. What is half its rounding increment?",
+      "diagram": null,
+      "options": [
+        "0.5 g",
+        "2 g",
+        "4 g",
+        "1 g",
+        "10 g"
+      ],
+      "solutionVideoId": "35d26b52-5050-463a-91d2-299cf8b61d25",
+      "correctAnswer": "1 g"
+    },
+    {
+      "sourceId": "Y9C-ME-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A clock records time to the nearest second. Which later recording has a finer stated resolution?",
+      "diagram": null,
+      "options": [
+        "Nearest tenth of a second",
+        "Nearest second",
+        "Nearest two seconds",
+        "Nearest minute",
+        "Nearest ten seconds"
+      ],
+      "solutionVideoId": "3d29cdfa-09ce-4661-a5f0-710c621e7311",
+      "correctAnswer": "Nearest tenth of a second"
+    },
+    {
+      "sourceId": "Y9C-ME-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A length of 36 cm is measured against a reference of 40 cm. Find the percentage error.",
+      "diagram": null,
+      "options": [
+        "4%",
+        "9%",
+        "11.1%",
+        "90%",
+        "10%"
+      ],
+      "solutionVideoId": "5f63d94d-916b-4399-b404-fbb4ad5deb69",
+      "correctAnswer": "10%"
+    },
+    {
+      "sourceId": "Y9C-ME-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A reading of 105 mL is compared with a reference of 100 mL. By what percentage is it above the reference?",
+      "diagram": null,
+      "options": [
+        "5%",
+        "4.76%",
+        "0.05%",
+        "50%",
+        "105%"
+      ],
+      "solutionVideoId": "2ee92659-31ee-48f2-8d64-706b0d2745ff",
+      "correctAnswer": "5%"
+    },
+    {
+      "sourceId": "Y9C-ME-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A reading is 2.8 kg, taken to the nearest 0.1 kg. Which is the lower rounding boundary?",
+      "diagram": null,
+      "options": [
+        "2.70 kg",
+        "2.79 kg",
+        "2.85 kg",
+        "2.75 kg",
+        "2.90 kg"
+      ],
+      "solutionVideoId": "aacb08c8-6b13-430c-8141-2fa799e61dd1",
+      "correctAnswer": "2.75 kg"
+    },
+    {
+      "sourceId": "Y9C-ME-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A length is recorded as 63 cm to the nearest centimetre. Which could be the unrounded length?",
+      "diagram": null,
+      "options": [
+        "62.4 cm",
+        "63.4 cm",
+        "63.6 cm",
+        "64.0 cm",
+        "62.0 cm"
+      ],
+      "solutionVideoId": "fc274376-f6b5-482a-a9d1-87f9c9d23dcc",
+      "correctAnswer": "63.4 cm"
+    },
+    {
+      "sourceId": "Y9C-ME-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A measurement is 95 g and the reference is 100 g. Another is 190 g and the reference is 200 g. Compare their percentage errors.",
+      "diagram": null,
+      "options": [
+        "The first is 5% and the second is 10%.",
+        "The first is 10% and the second is 5%.",
+        "Both are 5%.",
+        "Both are 10%.",
+        "The first is 5% and the second is 2.5%."
+      ],
+      "solutionVideoId": "d96f6a6e-ce90-4c00-b75f-21c600eca6a7",
+      "correctAnswer": "Both are 5%."
+    },
+    {
+      "sourceId": "Y9C-ME-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A distance is measured as 1.47 m. Its reference value is 150 cm. Find the absolute error in centimetres.",
+      "diagram": null,
+      "options": [
+        "3 cm",
+        "0.03 cm",
+        "2 cm",
+        "30 cm",
+        "297 cm"
+      ],
+      "solutionVideoId": "77670ed1-8b22-4a3b-ad10-bffc23fca017",
+      "correctAnswer": "3 cm"
+    },
+    {
+      "sourceId": "Y9C-ME-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A reference reading is 80 units. A second reading is 15% below it. Find the second reading.",
+      "diagram": null,
+      "options": [
+        "65 units",
+        "72 units",
+        "68 units",
+        "92 units",
+        "12 units"
+      ],
+      "solutionVideoId": "2798a264-6015-4cc8-9bfa-10aff55528a0",
+      "correctAnswer": "68 units"
+    },
+    {
+      "sourceId": "Y9C-ME-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A reading of 26°C is rounded to the nearest 2°C. What is the upper rounding boundary?",
+      "diagram": null,
+      "options": [
+        "26.2°C",
+        "26.5°C",
+        "28°C",
+        "25°C",
+        "27°C"
+      ],
+      "solutionVideoId": "df291490-cbfa-4fb1-a83e-36c5ae095f51",
+      "correctAnswer": "27°C"
+    },
+    {
+      "sourceId": "Y9C-ME-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Two instruments measure a 50 g reference. Instrument A reads 50.8 g to the nearest 0.1 g. Instrument B reads 50 g to the nearest gram. Which statement is supported?",
+      "diagram": null,
+      "options": [
+        "A has the coarser display increment, and B's reading is closer.",
+        "A has the finer display increment, and B's reading is closer to the reference.",
+        "A is finer and its reading is closer.",
+        "Both report the same absolute error.",
+        "B is finer and its reading is closer."
+      ],
+      "solutionVideoId": "04f31499-3dde-4057-b0ab-0b39329db7d2",
+      "correctAnswer": "A has the finer display increment, and B's reading is closer to the reference."
+    },
+    {
+      "sourceId": "Y9C-ME-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A reference is 24 L and the reading is 23 L. Find the percentage error to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "4.3%",
+        "1.0%",
+        "0.4%",
+        "4.2%",
+        "23.0%"
+      ],
+      "solutionVideoId": "a07dcae5-a149-404b-9160-46e8b8be6046",
+      "correctAnswer": "4.2%"
+    },
+    {
+      "sourceId": "Y9C-ME-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "The sides of a rectangle are recorded as 8 cm and 5 cm, each to the nearest centimetre. What is the lower bound for its area?",
+      "diagram": null,
+      "options": [
+        "37.5 cm²",
+        "40 cm²",
+        "46.75 cm²",
+        "33.75 cm²",
+        "35.75 cm²"
+      ],
+      "solutionVideoId": "2cc10bf0-ba60-482d-bb45-ddd6f907b620",
+      "correctAnswer": "33.75 cm²"
+    },
+    {
+      "sourceId": "Y9C-ME-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A rectangle's sides are recorded as 12 cm and 7 cm, each to the nearest centimetre. Find the upper bound for its perimeter.",
+      "diagram": null,
+      "options": [
+        "38 cm",
+        "40 cm",
+        "39 cm",
+        "36 cm",
+        "37 cm"
+      ],
+      "solutionVideoId": "03129a05-6096-4534-94e7-373f2771cc4c",
+      "correctAnswer": "40 cm"
+    },
+    {
+      "sourceId": "Y9C-ME-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A mass is recorded as 4.6 kg to the nearest 0.2 kg. What are the lower and upper rounding boundaries?",
+      "diagram": null,
+      "options": [
+        "4.4 kg and 4.8 kg",
+        "4.55 kg and 4.65 kg",
+        "4.5 kg and 4.7 kg",
+        "4.6 kg and 4.8 kg",
+        "4.4 kg and 4.6 kg"
+      ],
+      "solutionVideoId": "d468933f-1a0d-45e6-a5fd-794463ccadde",
+      "correctAnswer": "4.5 kg and 4.7 kg"
+    },
+    {
+      "sourceId": "Y9C-ME-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A measurement of 144 cm is 4% below the reference length. Find the reference length.",
+      "diagram": null,
+      "options": [
+        "150 cm",
+        "149.76 cm",
+        "138.24 cm",
+        "140 cm",
+        "148 cm"
+      ],
+      "solutionVideoId": "3b349c6e-add1-4859-be83-2ef0c6c4d27d",
+      "correctAnswer": "150 cm"
+    },
+    {
+      "sourceId": "Y9C-ME-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A measurement of 52.5 mL is 5% above a reference value. Find the absolute error.",
+      "diagram": null,
+      "options": [
+        "2.625 mL",
+        "5 mL",
+        "0.5 mL",
+        "7.5 mL",
+        "2.5 mL"
+      ],
+      "solutionVideoId": "e72bb908-4be0-4832-a574-d187a87a9d7a",
+      "correctAnswer": "2.5 mL"
+    },
+    {
+      "sourceId": "Y9C-ME-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A balance displays 125 g to the nearest gram. A certified reference is 123 g. What are the absolute error in the displayed reading and the half-step rounding bound?",
+      "diagram": null,
+      "options": [
+        "0.5 g and 2 g",
+        "2 g and 1 g",
+        "2 g and 0.5 g",
+        "0 g and 0.5 g",
+        "2.5 g and 0.5 g"
+      ],
+      "solutionVideoId": "32b64c3d-76c6-47bd-ae03-877dae8dbbf2",
+      "correctAnswer": "2 g and 0.5 g"
+    },
+    {
+      "sourceId": "Y9C-ME-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A distance is recorded as 9.2 m to the nearest 0.1 m. Using 9.2 m as the denominator, express the half-step as a percentage to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "0.54%",
+        "1.09%",
+        "0.05%",
+        "5.43%",
+        "0.92%"
+      ],
+      "solutionVideoId": "92cd7951-f3ac-40fa-9558-69049c36aa6e",
+      "correctAnswer": "0.54%"
+    },
+    {
+      "sourceId": "Y9C-ME-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A reference length is 2.40 m and a reading is 244 cm. Find the percentage error to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "1.64%",
+        "1.67%",
+        "0.17%",
+        "4.00%",
+        "16.67%"
+      ],
+      "solutionVideoId": "f0fc4c6c-325f-48f5-a8e2-62c5d5964638",
+      "correctAnswer": "1.67%"
+    },
+    {
+      "sourceId": "Y9C-ME-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Reading A has an absolute error of 6 mL against a 120 mL reference. Reading B has an absolute error of 5 mL against an 80 mL reference. Which has the smaller percentage error?",
+      "diagram": null,
+      "options": [
+        "B, because 5 mL is less than 6 mL.",
+        "B, because 5% is less than 6%.",
+        "A, because 6% is less than 8%.",
+        "They are equal.",
+        "A, because 5% is less than 6.25%."
+      ],
+      "solutionVideoId": "f788c37e-dcdb-46bc-b336-32b136dddf85",
+      "correctAnswer": "A, because 5% is less than 6.25%."
+    },
+    {
+      "sourceId": "Y9C-ME-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A 200 g reference is used to check a scale. A reading is accepted if its percentage error is at most 2%. Which interval contains all accepted readings?",
+      "diagram": null,
+      "options": [
+        "198 g to 202 g, inclusive",
+        "196 g to 202 g, inclusive",
+        "200 g to 204 g, inclusive",
+        "196 g to 204 g, inclusive",
+        "190 g to 210 g, inclusive"
+      ],
+      "solutionVideoId": "084071ee-8862-4a9c-87bb-c4c9d127e6a5",
+      "correctAnswer": "196 g to 204 g, inclusive"
+    }
+  ]
+}
