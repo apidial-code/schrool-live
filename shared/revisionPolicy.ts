@@ -77,7 +77,18 @@ const similarFigures = {
   reason: "Practise scale drawings and corresponding lengths before returning to Lesson 20.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures] as const;
+const compositeVolumes = {
+  key: "year-9-composite-volumes",
+  coreCourseId: 5,
+  coreLessonId: 113,
+  coreTitle: "Year 9 Lesson 28 · Volume of Composite Solids Made from Prisms and Cylinders",
+  courseId: 6,
+  lessonId: 131,
+  title: "Volume of Composite Solids",
+  reason: "Practise adding and subtracting volumes before returning to Lesson 28.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -87,6 +98,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
   if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
   if (yearLevel === 9 && lessonNumber === 20) return similarFigures;
+  if (yearLevel === 9 && lessonNumber === 28) return compositeVolumes;
   return undefined;
 }
 
