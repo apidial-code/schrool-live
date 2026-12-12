@@ -298,6 +298,7 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
     [91, "Measurement Error"],
     [100, "Gradient, Intercepts and Special Lines"],
     [118, "Quartiles, Box Plots and Spread"],
+    [122, "Probability Trees, Replacement and Simulations"],
   ]).get(lessonId);
   const revision = trpc.revision.availability.useQuery({ enrollmentId, coreLessonId: lessonId }, {
     enabled: valid && !!revisionTitle &&

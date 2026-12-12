@@ -55,7 +55,18 @@ const quartilesBoxPlots = {
   reason: "Practise quartiles, box plots and spread before returning to Lesson 33.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots] as const;
+const probabilityTrees = {
+  key: "year-9-probability-trees",
+  coreCourseId: 5,
+  coreLessonId: 122,
+  coreTitle: "Year 9 Lesson 37 · Multistage Outcomes and Probability Trees",
+  courseId: 6,
+  lessonId: 129,
+  title: "Probability Trees, Replacement and Simulations",
+  reason: "Practise probability trees, replacement and simulations before returning to Lesson 37.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -63,6 +74,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
   if (yearLevel === 9 && lessonNumber === 15) return gradientIntercepts;
   if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
+  if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
   return undefined;
 }
 
