@@ -44,13 +44,25 @@ const gradientIntercepts = {
   reason: "Practise gradient, intercepts and special lines before returning to Lesson 15.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts] as const;
+const quartilesBoxPlots = {
+  key: "year-9-quartiles-box-plots",
+  coreCourseId: 5,
+  coreLessonId: 118,
+  coreTitle: "Year 9 Lesson 33 · Quartiles, Five-Number Summaries and Interquartile Range",
+  courseId: 6,
+  lessonId: 128,
+  title: "Quartiles, Box Plots and Spread",
+  reason: "Practise quartiles, box plots and spread before returning to Lesson 33.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
   if (yearLevel === 9 && lessonNumber === 15) return gradientIntercepts;
+  if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
   return undefined;
 }
 
