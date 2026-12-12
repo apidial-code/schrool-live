@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Probability Trees, Replacement and Simulations",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "91cb46df-aa0d-484f-978b-d1ea82152687",
+  "questions": [
+    {
+      "sourceId": "Y9C-PT-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A bag contains 3 red and 2 blue counters. One counter is drawn at random. What is the probability it is blue?",
+      "diagram": null,
+      "options": [
+        "3/5",
+        "2/5",
+        "1/5",
+        "1/2",
+        "2/3"
+      ],
+      "solutionVideoId": "e0733cad-3b62-4d29-b7d2-352f00fed422",
+      "correctAnswer": "2/5"
+    },
+    {
+      "sourceId": "Y9C-PT-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A red counter is drawn from a bag of 3 red and 2 blue counters and is replaced. What is the probability the next draw is red?",
+      "diagram": null,
+      "options": [
+        "2/5",
+        "1/2",
+        "2/3",
+        "3/5",
+        "3/4"
+      ],
+      "solutionVideoId": "988b40b0-c47c-4e1e-a229-eae02ac73996",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9C-PT-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A red counter is drawn from a bag of 3 red and 2 blue counters and is kept out. What is the probability the next draw is blue?",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "2/5",
+        "3/5",
+        "1/4",
+        "3/4"
+      ],
+      "solutionVideoId": "f6342390-1d13-4db1-bb25-6d5a2c51627b",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9C-PT-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "What does “with replacement” mean in a two-draw experiment?",
+      "diagram": null,
+      "options": [
+        "Return both items only after the second draw.",
+        "Keep the first item out until both draws finish.",
+        "Swap the first item for a different item.",
+        "Draw two items at the same time.",
+        "Return the first item before drawing again."
+      ],
+      "solutionVideoId": "c001e63d-8477-4397-a206-8725117a20f4",
+      "correctAnswer": "Return the first item before drawing again."
+    },
+    {
+      "sourceId": "Y9C-PT-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A fair coin is tossed twice. What is the probability of heads on both tosses?",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "3/4",
+        "1/4",
+        "1/8",
+        "1"
+      ],
+      "solutionVideoId": "caeacdf5-0432-4228-9a33-4d2a8d768f60",
+      "correctAnswer": "1/4"
+    },
+    {
+      "sourceId": "Y9C-PT-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Two branches leave a point on a tree. One has probability 2/7. What is the probability of the other branch?",
+      "diagram": null,
+      "options": [
+        "2/7",
+        "1/7",
+        "5/7",
+        "3/7",
+        "4/7"
+      ],
+      "solutionVideoId": "731e6ed5-220b-405a-843e-b3d0f9abfd93",
+      "correctAnswer": "5/7"
+    },
+    {
+      "sourceId": "Y9C-PT-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "In a probability tree, what does a complete path from the start to a final outcome represent?",
+      "diagram": null,
+      "options": [
+        "Only the first outcome",
+        "Only the final branch probability",
+        "The sum of all branch probabilities in the tree",
+        "The number of trials performed",
+        "An ordered sequence of outcomes"
+      ],
+      "solutionVideoId": "e7980bb4-5c93-4ff1-84b0-88552f5cd85e",
+      "correctAnswer": "An ordered sequence of outcomes"
+    },
+    {
+      "sourceId": "Y9C-PT-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A die roll is being used to simulate an event with probability 1/3. Which faces can represent success?",
+      "diagram": null,
+      "options": [
+        "1 only",
+        "1 and 2",
+        "1, 2 and 3",
+        "1, 2, 3 and 4",
+        "All six faces"
+      ],
+      "solutionVideoId": "891a1375-3868-4986-a2b0-5685259b0f06",
+      "correctAnswer": "1 and 2"
+    },
+    {
+      "sourceId": "Y9C-PT-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A simulation gives 12 successes in 40 trials. What is the experimental probability?",
+      "diagram": null,
+      "options": [
+        "1/3",
+        "7/10",
+        "1/4",
+        "3/10",
+        "2/5"
+      ],
+      "solutionVideoId": "e5165253-1cbb-4120-a951-f7fc135dd8e9",
+      "correctAnswer": "3/10"
+    },
+    {
+      "sourceId": "Y9C-PT-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Two events are independent. The first event has probability 1/3 and the second has probability 1/4. What is the probability both happen?",
+      "diagram": null,
+      "options": [
+        "1/12",
+        "7/12",
+        "1/7",
+        "1/4",
+        "1/3"
+      ],
+      "solutionVideoId": "1ea5f08e-07a8-4a32-ba78-38e861da40ce",
+      "correctAnswer": "1/12"
+    },
+    {
+      "sourceId": "Y9C-PT-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A bag contains 4 green and 3 yellow counters. Draw twice with replacement. Find the probability of green then yellow.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "1/4",
+        "16/49",
+        "12/42",
+        "12/49"
+      ],
+      "solutionVideoId": "cd56ae18-de46-4925-b7b8-5a09a67e54af",
+      "correctAnswer": "12/49"
+    },
+    {
+      "sourceId": "Y9C-PT-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A bag contains 4 green and 3 yellow counters. Draw twice without replacement. Find the probability of green then yellow.",
+      "diagram": null,
+      "options": [
+        "2/7",
+        "12/49",
+        "3/7",
+        "1/4",
+        "4/7"
+      ],
+      "solutionVideoId": "507e0ffc-d604-46be-a288-6449bf6255a0",
+      "correctAnswer": "2/7"
+    },
+    {
+      "sourceId": "Y9C-PT-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A bag contains 3 red and 2 blue counters. Draw twice without replacement. Find the probability of exactly one red.",
+      "diagram": null,
+      "options": [
+        "3/10",
+        "1/2",
+        "2/5",
+        "3/5",
+        "6/25"
+      ],
+      "solutionVideoId": "a642df81-2193-471a-9287-9c015cf51090",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9C-PT-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Two fair coins are tossed. What is the probability of at least one tail?",
+      "diagram": null,
+      "options": [
+        "1/4",
+        "3/4",
+        "1/2",
+        "1/8",
+        "1"
+      ],
+      "solutionVideoId": "d35bf370-9c2d-479a-b951-aef88d8cc623",
+      "correctAnswer": "3/4"
+    },
+    {
+      "sourceId": "Y9C-PT-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Roll one fair die and toss one fair coin independently. Find the probability of an even roll and heads.",
+      "diagram": null,
+      "options": [
+        "1/2",
+        "1/6",
+        "1/4",
+        "1/12",
+        "3/4"
+      ],
+      "solutionVideoId": "25fea2ee-ecfe-4cfa-a05b-1ae68e703f60",
+      "correctAnswer": "1/4"
+    },
+    {
+      "sourceId": "Y9C-PT-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A bag holds 5 black and 3 white counters. Draw twice without replacement. What is the probability of white on both draws?",
+      "diagram": null,
+      "options": [
+        "3/28",
+        "9/64",
+        "3/8",
+        "1/7",
+        "5/28"
+      ],
+      "solutionVideoId": "5b212213-fa48-4b5d-97da-419b92361c68",
+      "correctAnswer": "3/28"
+    },
+    {
+      "sourceId": "Y9C-PT-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A bag holds 2 red and 4 blue counters. Draw twice with replacement. What is the probability of different colours?",
+      "diagram": null,
+      "options": [
+        "2/9",
+        "5/9",
+        "4/9",
+        "8/15",
+        "1/3"
+      ],
+      "solutionVideoId": "632e7e83-762b-4828-981a-8b5b92afcf40",
+      "correctAnswer": "4/9"
+    },
+    {
+      "sourceId": "Y9C-PT-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A simulator chooses an integer from 0 to 9 uniformly. Which assignment models a success probability of 0.4?",
+      "diagram": null,
+      "options": [
+        "Success on 0, 1, 2, 3 or 4",
+        "Success on 1, 2 or 3",
+        "Success on 1 or 2",
+        "Success on every digit except 4",
+        "Success on 0, 1, 2 or 3"
+      ],
+      "solutionVideoId": "37eb6026-5067-4a18-9570-36f8fc4170f6",
+      "correctAnswer": "Success on 0, 1, 2 or 3"
+    },
+    {
+      "sourceId": "Y9C-PT-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A fair die is rolled 120 times in a simulation. A six appears 24 times. Which statement is justified?",
+      "diagram": null,
+      "options": [
+        "The theoretical probability of a six is 1/5.",
+        "The experimental probability of a six is 1/5.",
+        "Exactly 20 sixes must appear next time.",
+        "The experimental probability is 1/6.",
+        "The next roll cannot be a six."
+      ],
+      "solutionVideoId": "53ce2635-4831-459d-92e2-5d2b70f54aea",
+      "correctAnswer": "The experimental probability of a six is 1/5."
+    },
+    {
+      "sourceId": "Y9C-PT-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A coin simulation uses one independently generated random digit per toss, with 0–4 for heads and 5–9 for tails. How many tosses does 3078 represent, and how many were heads?",
+      "diagram": null,
+      "options": [
+        "4 tosses, 1 head",
+        "3 tosses, 2 heads",
+        "4 tosses, 3 heads",
+        "4 tosses, 2 heads",
+        "3 tosses, 1 head"
+      ],
+      "solutionVideoId": "b6e58bff-fa93-4123-a7d1-07c6af19b599",
+      "correctAnswer": "4 tosses, 2 heads"
+    },
+    {
+      "sourceId": "Y9C-PT-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A bag contains 5 red and 3 blue counters. Draw twice without replacement. Find the probability of at least one blue.",
+      "diagram": null,
+      "options": [
+        "5/14",
+        "39/64",
+        "15/28",
+        "9/14",
+        "3/8"
+      ],
+      "solutionVideoId": "be0f3bd3-77f5-4958-a6d8-abce5eabd69b",
+      "correctAnswer": "9/14"
+    },
+    {
+      "sourceId": "Y9C-PT-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A bag contains 4 red and 2 blue counters. Draw twice without replacement. Find the probability the counters have the same colour.",
+      "diagram": null,
+      "options": [
+        "5/9",
+        "7/15",
+        "8/15",
+        "2/5",
+        "2/3"
+      ],
+      "solutionVideoId": "c01fd9de-f2f0-4cdd-a1fa-a6a31d54edce",
+      "correctAnswer": "7/15"
+    },
+    {
+      "sourceId": "Y9C-PT-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A bag contains 3 red and 2 blue counters. Draw three times without replacement. What is the probability of exactly two reds?",
+      "diagram": null,
+      "options": [
+        "1/5",
+        "3/10",
+        "3/5",
+        "2/5",
+        "54/125"
+      ],
+      "solutionVideoId": "7e59a9a7-88aa-42c0-b9f5-c6bd30cd7df9",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9C-PT-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A spinner lands on red with probability 1/4. It is spun three times independently. Find the probability of exactly one red.",
+      "diagram": null,
+      "options": [
+        "27/64",
+        "9/64",
+        "37/64",
+        "1/64",
+        "7/16"
+      ],
+      "solutionVideoId": "04cd81d3-7bd4-4d00-aa95-0d51afa7d4d4",
+      "correctAnswer": "27/64"
+    },
+    {
+      "sourceId": "Y9C-PT-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A bag holds 4 red and 2 blue counters. Draw twice without replacement. Given that the two counters are different colours, what is the probability the first was red?",
+      "diagram": null,
+      "options": [
+        "2/3",
+        "1/3",
+        "4/15",
+        "8/15",
+        "1/2"
+      ],
+      "solutionVideoId": "0f041bdf-2b6a-44fa-b1ce-3f1e754071d0",
+      "correctAnswer": "1/2"
+    },
+    {
+      "sourceId": "Y9C-PT-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A bag has 2 red and 3 blue counters. Draw twice. How much greater is the probability of two blues with replacement than without replacement?",
+      "diagram": null,
+      "options": [
+        "3/10",
+        "9/25",
+        "3/50",
+        "1/20",
+        "1/10"
+      ],
+      "solutionVideoId": "fc4c7c34-079c-4f3f-8c08-a91fa7dd984d",
+      "correctAnswer": "3/50"
+    },
+    {
+      "sourceId": "Y9C-PT-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "You want to simulate two draws without replacement from 3 red and 2 blue counters. Which procedure matches the experiment?",
+      "diagram": null,
+      "options": [
+        "Start each trial with 3 red and 2 blue labels. Randomly select one label, remove it, then randomly select another from those left.",
+        "Choose each label independently from the same five labels.",
+        "Remove a red label before the second pick regardless of the first colour.",
+        "Remove every label of the first colour before the second pick.",
+        "Remove the first label permanently and start the next trial with the remaining labels."
+      ],
+      "solutionVideoId": "985f3bdd-9057-4025-b6d7-f0dd7d56b3d3",
+      "correctAnswer": "Start each trial with 3 red and 2 blue labels. Randomly select one label, remove it, then randomly select another from those left."
+    },
+    {
+      "sourceId": "Y9C-PT-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A trial is three independent tosses of a fair coin. Simulation A records 6 all-heads trials out of 40. Simulation B records 124 out of 1,000. Which estimate is closer to the theoretical probability?",
+      "diagram": null,
+      "options": [
+        "A, because 0.15 is closer to 0.125.",
+        "B, because 0.124 is closer to 0.125.",
+        "Both, because both results are above 0.1.",
+        "A, because it records fewer all-heads trials.",
+        "B, because the theoretical probability is 0.124."
+      ],
+      "solutionVideoId": "aa6f3e19-3fec-4828-9e64-69f99fcfbe6a",
+      "correctAnswer": "B, because 0.124 is closer to 0.125."
+    },
+    {
+      "sourceId": "Y9C-PT-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A spinner has P(Red) = 1/3. A matching simulation uses an independent fair die roll for each spin, 1–2 for red and 3–6 for non-red. A trial uses two spins. The rolls 2, 5, 1, 3, 6, 2, 4, 5 are grouped into consecutive pairs. What fraction of trials had exactly one red?",
+      "diagram": null,
+      "options": [
+        "3/8",
+        "1/2",
+        "1/4",
+        "1",
+        "3/4"
+      ],
+      "solutionVideoId": "571be07b-ab10-43c2-b97b-3ea967a21643",
+      "correctAnswer": "3/4"
+    },
+    {
+      "sourceId": "Y9C-PT-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "In a two-stage experiment, the first result is R with probability 2/5 and B with probability 3/5. The probability of success at stage two is 3/4 after R and 1/3 after B. Find the overall probability of success.",
+      "diagram": null,
+      "options": [
+        "13/60",
+        "3/10",
+        "1/5",
+        "1/2",
+        "13/30"
+      ],
+      "solutionVideoId": "42dbde00-ecc2-4615-bbd7-6cb2d7467546",
+      "correctAnswer": "1/2"
+    }
+  ]
+}
