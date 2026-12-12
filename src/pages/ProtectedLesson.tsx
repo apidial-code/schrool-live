@@ -297,6 +297,7 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
     [90, "Significant Figures"],
     [91, "Measurement Error"],
     [100, "Gradient, Intercepts and Special Lines"],
+    [105, "Similar Figures and Scale Drawings"],
     [118, "Quartiles, Box Plots and Spread"],
     [122, "Probability Trees, Replacement and Simulations"],
   ]).get(lessonId);

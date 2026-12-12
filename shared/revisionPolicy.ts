@@ -66,7 +66,18 @@ const probabilityTrees = {
   reason: "Practise probability trees, replacement and simulations before returning to Lesson 37.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees] as const;
+const similarFigures = {
+  key: "year-9-similar-figures-scale-drawings",
+  coreCourseId: 5,
+  coreLessonId: 105,
+  coreTitle: "Year 9 Lesson 20 · Scale Drawings and Unknown Lengths in Similar Figures",
+  courseId: 6,
+  lessonId: 130,
+  title: "Similar Figures and Scale Drawings",
+  reason: "Practise scale drawings and corresponding lengths before returning to Lesson 20.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -75,6 +86,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 9 && lessonNumber === 15) return gradientIntercepts;
   if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
   if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
+  if (yearLevel === 9 && lessonNumber === 20) return similarFigures;
   return undefined;
 }
 
