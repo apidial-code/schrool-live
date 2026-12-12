@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Volume of Composite Solids",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "50b40d16-3c4f-40be-93f1-5742806789e0",
+  "questions": [
+    {
+      "sourceId": "Y9C-CV-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Find the volume of a rectangular prism measuring 4 cm by 3 cm by 5 cm.",
+      "diagram": null,
+      "options": [
+        "12 cm³",
+        "60 cm³",
+        "20 cm³",
+        "15 cm³",
+        "65 cm³"
+      ],
+      "solutionVideoId": "3f2c0a51-3357-4584-9c95-d9674b11d535",
+      "correctAnswer": "60 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Find the volume of a rectangular prism measuring 6 cm by 2 cm by 7 cm.",
+      "diagram": null,
+      "options": [
+        "12 cm³",
+        "42 cm³",
+        "14 cm³",
+        "84 cm³",
+        "91 cm³"
+      ],
+      "solutionVideoId": "b5ebb9e8-6ceb-4a54-b395-c8ae67a9a3ae",
+      "correctAnswer": "84 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Find the volume of a rectangular prism measuring 5 cm by 5 cm by 3 cm.",
+      "diagram": null,
+      "options": [
+        "75 cm³",
+        "25 cm³",
+        "15 cm³",
+        "78 cm³",
+        "72 cm³"
+      ],
+      "solutionVideoId": "d6530753-652f-406d-99e5-f00ae288cfa4",
+      "correctAnswer": "75 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Find the volume of a rectangular prism measuring 8 cm by 4 cm by 2 cm.",
+      "diagram": null,
+      "options": [
+        "32 cm³",
+        "16 cm³",
+        "8 cm³",
+        "66 cm³",
+        "64 cm³"
+      ],
+      "solutionVideoId": "43ee8fff-9fdd-4aef-a6a0-f48e8ab654de",
+      "correctAnswer": "64 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Find the volume of a rectangular prism measuring 9 cm by 3 cm by 4 cm.",
+      "diagram": null,
+      "options": [
+        "27 cm³",
+        "36 cm³",
+        "108 cm³",
+        "12 cm³",
+        "112 cm³"
+      ],
+      "solutionVideoId": "9a0cad27-9151-41de-9d58-cf2727d3bcca",
+      "correctAnswer": "108 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Find the exact volume of a cylinder with radius 2 cm and height 5 cm.",
+      "diagram": null,
+      "options": [
+        "10π cm³",
+        "25π cm³",
+        "20π cm³",
+        "15π cm³",
+        "80π cm³"
+      ],
+      "solutionVideoId": "8a821f58-d641-4236-8ff5-7f3d62bd8da7",
+      "correctAnswer": "20π cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Find the exact volume of a cylinder with radius 3 cm and height 4 cm.",
+      "diagram": null,
+      "options": [
+        "12π cm³",
+        "24π cm³",
+        "40π cm³",
+        "32π cm³",
+        "36π cm³"
+      ],
+      "solutionVideoId": "e1224bab-c35a-4ffe-a313-df9cb1bdd283",
+      "correctAnswer": "36π cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Find the exact volume of a cylinder with radius 4 cm and height 3 cm.",
+      "diagram": null,
+      "options": [
+        "12π cm³",
+        "48π cm³",
+        "24π cm³",
+        "51π cm³",
+        "45π cm³"
+      ],
+      "solutionVideoId": "135bc84c-49c8-46d8-90a2-944025fba97b",
+      "correctAnswer": "48π cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Find the exact volume of a cylinder with radius 5 cm and height 6 cm.",
+      "diagram": null,
+      "options": [
+        "30π cm³",
+        "60π cm³",
+        "156π cm³",
+        "150π cm³",
+        "144π cm³"
+      ],
+      "solutionVideoId": "2bc0320f-bf02-46b6-875a-9c2f544928a7",
+      "correctAnswer": "150π cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Find the exact volume of a cylinder with radius 6 cm and height 2 cm.",
+      "diagram": null,
+      "options": [
+        "72π cm³",
+        "12π cm³",
+        "24π cm³",
+        "74π cm³",
+        "70π cm³"
+      ],
+      "solutionVideoId": "a81b3f02-c230-41e7-91bd-42d4a427627a",
+      "correctAnswer": "72π cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A triangular prism is 7 cm long. Its end triangle has base 3 cm and perpendicular height 4 cm. Find its volume.",
+      "diagram": null,
+      "options": [
+        "84 cm³",
+        "12 cm³",
+        "21/2 cm³",
+        "48 cm³",
+        "42 cm³"
+      ],
+      "solutionVideoId": "25dbd6e1-3c58-4db2-a7e1-4625b898c1fb",
+      "correctAnswer": "42 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A triangular prism is 4 cm long. Its end triangle has base 5 cm and perpendicular height 6 cm. Find its volume.",
+      "diagram": null,
+      "options": [
+        "60 cm³",
+        "120 cm³",
+        "30 cm³",
+        "10 cm³",
+        "68 cm³"
+      ],
+      "solutionVideoId": "708994c7-d5ef-4b1f-bd74-bb35eda1fc79",
+      "correctAnswer": "60 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A triangular prism is 9 cm long. Its end triangle has base 4 cm and perpendicular height 5 cm. Find its volume.",
+      "diagram": null,
+      "options": [
+        "180 cm³",
+        "20 cm³",
+        "18 cm³",
+        "90 cm³",
+        "100 cm³"
+      ],
+      "solutionVideoId": "3f4f9367-4812-4c7a-98ae-8a0fd119ce99",
+      "correctAnswer": "90 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A triangular prism is 3 cm long. Its end triangle has base 6 cm and perpendicular height 7 cm. Find its volume.",
+      "diagram": null,
+      "options": [
+        "126 cm³",
+        "63 cm³",
+        "42 cm³",
+        "9 cm³",
+        "68 cm³"
+      ],
+      "solutionVideoId": "bc47be9f-227a-41ed-a8af-219c6b465342",
+      "correctAnswer": "63 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A triangular prism is 2 cm long. Its end triangle has base 8 cm and perpendicular height 9 cm. Find its volume.",
+      "diagram": null,
+      "options": [
+        "144 cm³",
+        "8 cm³",
+        "72 cm³",
+        "84 cm³",
+        "60 cm³"
+      ],
+      "solutionVideoId": "819e843d-02d9-4df7-96df-e7b1d3f30fcf",
+      "correctAnswer": "72 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A cylinder of radius 2 cm and height 5 cm is mounted on a 10 cm by 8 cm by 3 cm block. Their bases touch without overlap. Find the exact combined volume.",
+      "diagram": null,
+      "options": [
+        "(240 + 20π) cm³",
+        "(240 − 20π) cm³",
+        "(240 + 40π) cm³",
+        "(243 + 20π) cm³",
+        "(240 + 10π) cm³"
+      ],
+      "solutionVideoId": "28a0e05b-f14e-442d-bab9-665733cafb67",
+      "correctAnswer": "(240 + 20π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A cylinder of radius 3 cm and height 2 cm is mounted on a 12 cm by 9 cm by 4 cm block. Their bases touch without overlap. Find the exact combined volume.",
+      "diagram": null,
+      "options": [
+        "(432 − 18π) cm³",
+        "(432 + 36π) cm³",
+        "(432 + 18π) cm³",
+        "(436 + 18π) cm³",
+        "(432 + 6π) cm³"
+      ],
+      "solutionVideoId": "380e7ceb-44ab-4722-8acd-da3de44679da",
+      "correctAnswer": "(432 + 18π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A cylinder of radius 2 cm and height 7 cm is mounted on a 8 cm by 8 cm by 5 cm block. Their bases touch without overlap. Find the exact combined volume.",
+      "diagram": null,
+      "options": [
+        "(320 − 28π) cm³",
+        "(320 + 56π) cm³",
+        "(325 + 28π) cm³",
+        "(320 + 14π) cm³",
+        "(320 + 28π) cm³"
+      ],
+      "solutionVideoId": "cc13244b-18a9-475c-b844-a6b7e3547d83",
+      "correctAnswer": "(320 + 28π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A cylinder of radius 4 cm and height 3 cm is mounted on a 16 cm by 12 cm by 2 cm block. Their bases touch without overlap. Find the exact combined volume.",
+      "diagram": null,
+      "options": [
+        "(384 − 48π) cm³",
+        "(384 + 48π) cm³",
+        "(384 + 96π) cm³",
+        "(386 + 48π) cm³",
+        "(384 + 12π) cm³"
+      ],
+      "solutionVideoId": "ca575674-d997-442a-a062-659e6eb2b1ad",
+      "correctAnswer": "(384 + 48π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A cylinder of radius 3 cm and height 4 cm is mounted on a 14 cm by 10 cm by 5 cm block. Their bases touch without overlap. Find the exact combined volume.",
+      "diagram": null,
+      "options": [
+        "(700 − 36π) cm³",
+        "(700 + 72π) cm³",
+        "(705 + 36π) cm³",
+        "(700 + 36π) cm³",
+        "(700 + 12π) cm³"
+      ],
+      "solutionVideoId": "c2ec0447-463e-429f-8de8-bbd15401840d",
+      "correctAnswer": "(700 + 36π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A cylindrical hole of radius 2 cm is drilled through the full 3 cm thickness of a block with a 10 cm by 8 cm base. Find the exact volume remaining.",
+      "diagram": null,
+      "options": [
+        "(240 + 12π) cm³",
+        "(240 − 24π) cm³",
+        "(240 − 6π) cm³",
+        "(240 − 12π) cm³",
+        "(237 − 12π) cm³"
+      ],
+      "solutionVideoId": "64405e9e-c9eb-4386-bdd1-084a08ef0082",
+      "correctAnswer": "(240 − 12π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A cylindrical hole of radius 3 cm is drilled through the full 5 cm thickness of a block with a 12 cm by 10 cm base. Find the exact volume remaining.",
+      "diagram": null,
+      "options": [
+        "(600 + 45π) cm³",
+        "(600 − 45π) cm³",
+        "(600 − 90π) cm³",
+        "(600 − 15π) cm³",
+        "(595 − 45π) cm³"
+      ],
+      "solutionVideoId": "1d4f0d14-a5f9-4955-86d4-9c07bec657d3",
+      "correctAnswer": "(600 − 45π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A cylindrical hole of radius 2 cm is drilled through the full 4 cm thickness of a block with a 15 cm by 9 cm base. Find the exact volume remaining.",
+      "diagram": null,
+      "options": [
+        "(540 + 16π) cm³",
+        "(540 − 32π) cm³",
+        "(540 − 16π) cm³",
+        "(540 − 8π) cm³",
+        "(536 − 16π) cm³"
+      ],
+      "solutionVideoId": "ebaf0901-b60c-4d69-aa26-d48be2e20aa3",
+      "correctAnswer": "(540 − 16π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A cylindrical hole of radius 4 cm is drilled through the full 6 cm thickness of a block with a 16 cm by 12 cm base. Find the exact volume remaining.",
+      "diagram": null,
+      "options": [
+        "(1152 − 96π) cm³",
+        "(1152 + 96π) cm³",
+        "(1152 − 192π) cm³",
+        "(1152 − 24π) cm³",
+        "(1146 − 96π) cm³"
+      ],
+      "solutionVideoId": "32e4a845-5c0c-49bd-989c-c5f559740b7f",
+      "correctAnswer": "(1152 − 96π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A cylindrical hole of radius 5 cm is drilled through the full 5 cm thickness of a block with a 20 cm by 14 cm base. Find the exact volume remaining.",
+      "diagram": null,
+      "options": [
+        "(1400 + 125π) cm³",
+        "(1400 − 250π) cm³",
+        "(1400 − 25π) cm³",
+        "(1395 − 125π) cm³",
+        "(1400 − 125π) cm³"
+      ],
+      "solutionVideoId": "f05c5cdc-4341-4fbd-b3bf-6b756c161d87",
+      "correctAnswer": "(1400 − 125π) cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A 4 cm by 3 cm by 2 cm rectangular corner is cut from an 9 cm by 6 cm by 5 cm block. Find the volume left.",
+      "diagram": null,
+      "options": [
+        "294 cm³",
+        "270 cm³",
+        "246 cm³",
+        "24 cm³",
+        "248 cm³"
+      ],
+      "solutionVideoId": "416d8c51-4772-4953-b1b5-d36420fabeb8",
+      "correctAnswer": "246 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A 5 cm by 4 cm by 3 cm rectangular corner is cut from an 12 cm by 8 cm by 7 cm block. Find the volume left.",
+      "diagram": null,
+      "options": [
+        "612 cm³",
+        "732 cm³",
+        "672 cm³",
+        "60 cm³",
+        "615 cm³"
+      ],
+      "solutionVideoId": "d94f63d3-f0af-406e-baa4-f8ad14b796ac",
+      "correctAnswer": "612 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A 6 cm by 2 cm by 4 cm rectangular corner is cut from an 10 cm by 9 cm by 8 cm block. Find the volume left.",
+      "diagram": null,
+      "options": [
+        "768 cm³",
+        "672 cm³",
+        "720 cm³",
+        "48 cm³",
+        "676 cm³"
+      ],
+      "solutionVideoId": "e18415d3-e771-4e13-8570-1bcb258e2d8c",
+      "correctAnswer": "672 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 7 cm by 4 cm by 5 cm rectangular corner is cut from an 15 cm by 10 cm by 6 cm block. Find the volume left.",
+      "diagram": null,
+      "options": [
+        "1040 cm³",
+        "900 cm³",
+        "140 cm³",
+        "765 cm³",
+        "760 cm³"
+      ],
+      "solutionVideoId": "c943c104-3961-44c3-b37a-6233b5ccf24b",
+      "correctAnswer": "760 cm³"
+    },
+    {
+      "sourceId": "Y9C-CV-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A 8 cm by 3 cm by 6 cm rectangular corner is cut from an 14 cm by 12 cm by 9 cm block. Find the volume left.",
+      "diagram": null,
+      "options": [
+        "1656 cm³",
+        "1512 cm³",
+        "144 cm³",
+        "1368 cm³",
+        "1374 cm³"
+      ],
+      "solutionVideoId": "6a76e721-50e0-47ed-9893-44ab24b48c60",
+      "correctAnswer": "1368 cm³"
+    }
+  ]
+}
