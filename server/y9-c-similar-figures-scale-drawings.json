@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Similar Figures and Scale Drawings",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "8e1b8c94-41d3-4c83-94fe-207c58ce80e9",
+  "questions": [
+    {
+      "sourceId": "Y9C-SD-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A side on a small shape is 3 cm. Its corresponding side on an enlargement uses scale factor 2. Find the enlarged length.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "6 cm",
+        "3 cm",
+        "2 cm",
+        "3/2 cm"
+      ],
+      "solutionVideoId": "97411f04-ed53-4371-afe6-dbe6be9ddb25",
+      "correctAnswer": "6 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A side on a small shape is 4 cm. Its corresponding side on an enlargement uses scale factor 3. Find the enlarged length.",
+      "diagram": null,
+      "options": [
+        "7 cm",
+        "4 cm",
+        "3 cm",
+        "12 cm",
+        "4/3 cm"
+      ],
+      "solutionVideoId": "aeecec4e-7fae-4a73-9806-88dc288fe407",
+      "correctAnswer": "12 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A side on a small shape is 7 cm. Its corresponding side on an enlargement uses scale factor 2. Find the enlarged length.",
+      "diagram": null,
+      "options": [
+        "14 cm",
+        "9 cm",
+        "7 cm",
+        "2 cm",
+        "7/2 cm"
+      ],
+      "solutionVideoId": "598b52f2-de2e-4af7-ba73-a9627e951ab8",
+      "correctAnswer": "14 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A side on a small shape is 5 cm. Its corresponding side on an enlargement uses scale factor 4. Find the enlarged length.",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "5 cm",
+        "4 cm",
+        "5/4 cm",
+        "20 cm"
+      ],
+      "solutionVideoId": "4ceef8fd-e046-403d-998e-19590428dc06",
+      "correctAnswer": "20 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A side on a small shape is 6 cm. Its corresponding side on an enlargement uses scale factor 3. Find the enlarged length.",
+      "diagram": null,
+      "options": [
+        "9 cm",
+        "6 cm",
+        "18 cm",
+        "3 cm",
+        "2 cm"
+      ],
+      "solutionVideoId": "7da82f47-9d46-4ac6-be0f-eafa8d65c246",
+      "correctAnswer": "18 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A drawing uses scale 1:25. A side is 4 cm on the drawing. Find the real length in centimetres.",
+      "diagram": null,
+      "options": [
+        "4/25 cm",
+        "29 cm",
+        "100 cm",
+        "25 cm",
+        "104 cm"
+      ],
+      "solutionVideoId": "7845e6fe-7e70-438e-ab4d-cdb061a12e88",
+      "correctAnswer": "100 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A drawing uses scale 1:40. A side is 3 cm on the drawing. Find the real length in centimetres.",
+      "diagram": null,
+      "options": [
+        "3/40 cm",
+        "43 cm",
+        "40 cm",
+        "123 cm",
+        "120 cm"
+      ],
+      "solutionVideoId": "675b76c3-378f-478c-8f3e-bfe175c7a6c9",
+      "correctAnswer": "120 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A drawing uses scale 1:15. A side is 8 cm on the drawing. Find the real length in centimetres.",
+      "diagram": null,
+      "options": [
+        "8/15 cm",
+        "120 cm",
+        "23 cm",
+        "15 cm",
+        "128 cm"
+      ],
+      "solutionVideoId": "1060505a-6771-46fa-906b-a44c5f991532",
+      "correctAnswer": "120 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A drawing uses scale 1:20. A side is 7 cm on the drawing. Find the real length in centimetres.",
+      "diagram": null,
+      "options": [
+        "7/20 cm",
+        "27 cm",
+        "20 cm",
+        "140 cm",
+        "147 cm"
+      ],
+      "solutionVideoId": "a2147c26-0861-4287-88c2-5585c4cd585d",
+      "correctAnswer": "140 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A drawing uses scale 1:50. A side is 6 cm on the drawing. Find the real length in centimetres.",
+      "diagram": null,
+      "options": [
+        "300 cm",
+        "3/25 cm",
+        "56 cm",
+        "50 cm",
+        "306 cm"
+      ],
+      "solutionVideoId": "a2fa3eea-2a92-4639-8b90-158fe52ea40c",
+      "correctAnswer": "300 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Two similar triangles have corresponding sides of 4 cm and 10 cm in that order. Another side on the first triangle is 6 cm. Find its partner on the second triangle.",
+      "diagram": null,
+      "options": [
+        "12/5 cm",
+        "12 cm",
+        "16 cm",
+        "14 cm",
+        "15 cm"
+      ],
+      "solutionVideoId": "fc49b321-b337-48ed-84f9-58754c8a4a13",
+      "correctAnswer": "15 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Two similar triangles have corresponding sides of 6 cm and 9 cm in that order. Another side on the first triangle is 14 cm. Find its partner on the second triangle.",
+      "diagram": null,
+      "options": [
+        "21 cm",
+        "28/3 cm",
+        "17 cm",
+        "23 cm",
+        "22 cm"
+      ],
+      "solutionVideoId": "55400b62-2f9b-4d10-b3c1-45d5b514f51d",
+      "correctAnswer": "21 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Two similar triangles have corresponding sides of 8 cm and 12 cm in that order. Another side on the first triangle is 10 cm. Find its partner on the second triangle.",
+      "diagram": null,
+      "options": [
+        "20/3 cm",
+        "14 cm",
+        "22 cm",
+        "15 cm",
+        "16 cm"
+      ],
+      "solutionVideoId": "551e0483-e289-42e0-8581-66d0cbbff782",
+      "correctAnswer": "15 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Two similar triangles have corresponding sides of 9 cm and 6 cm in that order. Another side on the first triangle is 15 cm. Find its partner on the second triangle.",
+      "diagram": null,
+      "options": [
+        "45/2 cm",
+        "10 cm",
+        "12 cm",
+        "21 cm",
+        "11 cm"
+      ],
+      "solutionVideoId": "c9a5d08a-a7a5-4c7e-b390-68f2357159e7",
+      "correctAnswer": "10 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "A triangle has sides 4 cm, 6 cm and 8 cm. Which set of sides belongs to a similar triangle?",
+      "diagram": null,
+      "options": [
+        "6 cm, 8 cm, 10 cm",
+        "4 cm, 8 cm, 12 cm",
+        "6 cm, 9 cm, 12 cm",
+        "8 cm, 10 cm, 12 cm",
+        "6 cm, 9 cm, 11 cm"
+      ],
+      "solutionVideoId": "de4437b3-d595-4998-a581-f98d5f4c8eab",
+      "correctAnswer": "6 cm, 9 cm, 12 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A real length of 6 m is represented on a 1:150 plan. What is its length on the plan in centimetres?",
+      "diagram": null,
+      "options": [
+        "4 cm",
+        "1/25 cm",
+        "40 cm",
+        "2/5 cm",
+        "6 cm"
+      ],
+      "solutionVideoId": "7c757d55-7042-4453-8f32-a9475b7c8f01",
+      "correctAnswer": "4 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A real length of 15 m is represented on a 1:250 plan. What is its length on the plan in centimetres?",
+      "diagram": null,
+      "options": [
+        "3/50 cm",
+        "60 cm",
+        "6 cm",
+        "3/5 cm",
+        "8 cm"
+      ],
+      "solutionVideoId": "c07b9e8d-e846-461c-bcc4-e3a7261f5ef1",
+      "correctAnswer": "6 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A real length of 3 m is represented on a 1:120 plan. What is its length on the plan in centimetres?",
+      "diagram": null,
+      "options": [
+        "1/40 cm",
+        "25 cm",
+        "1/4 cm",
+        "9/2 cm",
+        "5/2 cm"
+      ],
+      "solutionVideoId": "d9f5d5a9-f377-42d6-9533-d500161e2ade",
+      "correctAnswer": "5/2 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A real length of 18 m is represented on a 1:400 plan. What is its length on the plan in centimetres?",
+      "diagram": null,
+      "options": [
+        "9/200 cm",
+        "9/2 cm",
+        "45 cm",
+        "9/20 cm",
+        "13/2 cm"
+      ],
+      "solutionVideoId": "3766df82-3a43-43d6-a311-b906985c682e",
+      "correctAnswer": "9/2 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A real length of 12 m is represented on a 1:160 plan. What is its length on the plan in centimetres?",
+      "diagram": null,
+      "options": [
+        "3/40 cm",
+        "75 cm",
+        "3/4 cm",
+        "15/2 cm",
+        "19/2 cm"
+      ],
+      "solutionVideoId": "79f77ca4-2f26-40b2-a804-5aed4db00f85",
+      "correctAnswer": "15/2 cm"
+    },
+    {
+      "sourceId": "Y9C-SD-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A rectangular site measures 8 cm by 6 cm on a plan at scale 1:50. Find the real area in square metres.",
+      "diagram": null,
+      "options": [
+        "7 m²",
+        "14 m²",
+        "120 m²",
+        "12 m²",
+        "6/5 m²"
+      ],
+      "solutionVideoId": "3e3dac9d-22b9-4527-b26d-3b522f97721d",
+      "correctAnswer": "12 m²"
+    },
+    {
+      "sourceId": "Y9C-SD-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A rectangular site measures 9 cm by 5 cm on a plan at scale 1:100. Find the real area in square metres.",
+      "diagram": null,
+      "options": [
+        "14 m²",
+        "45 m²",
+        "28 m²",
+        "450 m²",
+        "9/2 m²"
+      ],
+      "solutionVideoId": "b2a4ef59-6c88-4449-9f8e-caedec01d812",
+      "correctAnswer": "45 m²"
+    },
+    {
+      "sourceId": "Y9C-SD-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A rectangular site measures 10 cm by 6 cm on a plan at scale 1:80. Find the real area in square metres.",
+      "diagram": null,
+      "options": [
+        "64/5 m²",
+        "128/5 m²",
+        "192/5 m²",
+        "384 m²",
+        "96/25 m²"
+      ],
+      "solutionVideoId": "fbd562f5-b907-4d95-bc82-9bf2cb82854b",
+      "correctAnswer": "192/5 m²"
+    },
+    {
+      "sourceId": "Y9C-SD-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A rectangular site measures 12 cm by 8 cm on a plan at scale 1:75. Find the real area in square metres.",
+      "diagram": null,
+      "options": [
+        "54 m²",
+        "15 m²",
+        "30 m²",
+        "540 m²",
+        "27/5 m²"
+      ],
+      "solutionVideoId": "c03635a5-3adf-4289-a697-bcd209f8dd44",
+      "correctAnswer": "54 m²"
+    },
+    {
+      "sourceId": "Y9C-SD-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A rectangular site measures 15 cm by 10 cm on a plan at scale 1:40. Find the real area in square metres.",
+      "diagram": null,
+      "options": [
+        "10 m²",
+        "20 m²",
+        "240 m²",
+        "12/5 m²",
+        "24 m²"
+      ],
+      "solutionVideoId": "79a9857a-33a6-4367-91c1-e8dd0e03d394",
+      "correctAnswer": "24 m²"
+    },
+    {
+      "sourceId": "Y9C-SD-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Two similar figures have matching sides of 3 cm and 6 cm. The first has area 18 cm². Find the area of the second.",
+      "diagram": null,
+      "options": [
+        "36 cm²",
+        "9 cm²",
+        "72 cm²",
+        "9/2 cm²",
+        "90 cm²"
+      ],
+      "solutionVideoId": "4364ec4c-3161-47f0-a09c-8055c58e7957",
+      "correctAnswer": "72 cm²"
+    },
+    {
+      "sourceId": "Y9C-SD-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Two similar figures have matching sides of 4 cm and 12 cm. The first has area 20 cm². Find the area of the second.",
+      "diagram": null,
+      "options": [
+        "180 cm²",
+        "60 cm²",
+        "20/3 cm²",
+        "20/9 cm²",
+        "200 cm²"
+      ],
+      "solutionVideoId": "0852af28-07ce-4d74-88ea-9b1236d00060",
+      "correctAnswer": "180 cm²"
+    },
+    {
+      "sourceId": "Y9C-SD-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Two similar figures have matching sides of 6 cm and 9 cm. The first has area 24 cm². Find the area of the second.",
+      "diagram": null,
+      "options": [
+        "36 cm²",
+        "54 cm²",
+        "16 cm²",
+        "32/3 cm²",
+        "78 cm²"
+      ],
+      "solutionVideoId": "fa66e025-3396-400f-b7d8-bdc9f22a4d97",
+      "correctAnswer": "54 cm²"
+    },
+    {
+      "sourceId": "Y9C-SD-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Two similar figures have matching sides of 5 cm and 5/2 cm. The first has area 30 cm². Find the area of the second.",
+      "diagram": null,
+      "options": [
+        "15 cm²",
+        "60 cm²",
+        "120 cm²",
+        "75/2 cm²",
+        "15/2 cm²"
+      ],
+      "solutionVideoId": "9c99aa41-1c85-4fd9-9be6-39944b4dcd44",
+      "correctAnswer": "15/2 cm²"
+    },
+    {
+      "sourceId": "Y9C-SD-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Two similar figures have matching sides of 8 cm and 20 cm. The first has area 40 cm². Find the area of the second.",
+      "diagram": null,
+      "options": [
+        "100 cm²",
+        "16 cm²",
+        "32/5 cm²",
+        "250 cm²",
+        "290 cm²"
+      ],
+      "solutionVideoId": "cfe71a1e-0275-4531-9bd7-74106c17623a",
+      "correctAnswer": "250 cm²"
+    }
+  ]
+}
