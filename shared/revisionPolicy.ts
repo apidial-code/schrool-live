@@ -132,10 +132,22 @@ const coordinateMidpoint = {
   reason: "Practise finding midpoints and missing endpoints before returning to Lesson 12.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint] as const;
+const powersOfTen = {
+  key: "year-9-powers-of-ten",
+  coreCourseId: 5,
+  coreLessonId: 88,
+  coreTitle: "Year 9 Lesson 3 · Scientific Notation for Very Large and Very Small Numbers",
+  courseId: 6,
+  lessonId: 136,
+  title: "Powers of Ten and Scientific Notation",
+  reason: "Practise powers of ten and scientific notation before returning to Lesson 3.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
+  if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
   if (yearLevel === 9 && lessonNumber === 7) return algebraicFractions;
