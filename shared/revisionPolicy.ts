@@ -88,7 +88,18 @@ const compositeVolumes = {
   reason: "Practise adding and subtracting volumes before returning to Lesson 28.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes] as const;
+const financialMaths = {
+  key: "year-9-financial-maths",
+  coreCourseId: 5,
+  coreLessonId: 114,
+  coreTitle: "Year 9 Lesson 29 · Wages, Salaries and Overtime",
+  courseId: 6,
+  lessonId: 132,
+  title: "Financial Maths Applications",
+  reason: "Practise calculating pay, simple interest and instalments before returning to Lesson 29.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -99,6 +110,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
   if (yearLevel === 9 && lessonNumber === 20) return similarFigures;
   if (yearLevel === 9 && lessonNumber === 28) return compositeVolumes;
+  if (yearLevel === 9 && lessonNumber === 29) return financialMaths;
   return undefined;
 }
 
