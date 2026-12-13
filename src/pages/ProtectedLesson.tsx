@@ -297,6 +297,7 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
     [90, "Significant Figures"],
     [91, "Measurement Error"],
     [92, "Algebraic Fractions and Clearing Denominators"],
+    [97, "Midpoint on the Cartesian Plane"],
     [100, "Gradient, Intercepts and Special Lines"],
     [105, "Similar Figures and Scale Drawings"],
     [110, "Faces, Nets and Hidden Joins"],

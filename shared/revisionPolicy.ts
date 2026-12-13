@@ -121,13 +121,25 @@ const algebraicFractions = {
   reason: "Practise finding common denominators and clearing fractions before returning to Lesson 7.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions] as const;
+const coordinateMidpoint = {
+  key: "year-9-coordinate-midpoint",
+  coreCourseId: 5,
+  coreLessonId: 97,
+  coreTitle: "Year 9 Lesson 12 · Midpoint of a Line Segment on the Cartesian Plane",
+  courseId: 6,
+  lessonId: 135,
+  title: "Midpoint on the Cartesian Plane",
+  reason: "Practise finding midpoints and missing endpoints before returning to Lesson 12.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
   if (yearLevel === 9 && lessonNumber === 7) return algebraicFractions;
+  if (yearLevel === 9 && lessonNumber === 12) return coordinateMidpoint;
   if (yearLevel === 9 && lessonNumber === 15) return gradientIntercepts;
   if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
   if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
