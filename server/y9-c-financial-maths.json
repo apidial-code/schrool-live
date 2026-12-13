@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Financial Maths Applications",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "23ce51a7-bdcf-47bf-8bc7-52ec963d4d0d",
+  "questions": [
+    {
+      "sourceId": "Y9C-FM-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "An employee works 6 ordinary hours at $24.00 per hour. Find the gross pay.",
+      "diagram": null,
+      "options": [
+        "$120.00",
+        "$144.00",
+        "$168.00",
+        "$192.00",
+        "$30.00"
+      ],
+      "solutionVideoId": "78858fc2-b046-4825-8c37-c338eb4883b1",
+      "correctAnswer": "$144.00"
+    },
+    {
+      "sourceId": "Y9C-FM-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "An employee works 8 ordinary hours at $19.00 per hour. Find the gross pay.",
+      "diagram": null,
+      "options": [
+        "$133.00",
+        "$171.00",
+        "$190.00",
+        "$152.00",
+        "$27.00"
+      ],
+      "solutionVideoId": "96fe4829-3c5a-4237-9aa1-4bc89573e0ac",
+      "correctAnswer": "$152.00"
+    },
+    {
+      "sourceId": "Y9C-FM-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "An employee works 12 ordinary hours at $21.00 per hour. Find the gross pay.",
+      "diagram": null,
+      "options": [
+        "$252.00",
+        "$231.00",
+        "$273.00",
+        "$294.00",
+        "$33.00"
+      ],
+      "solutionVideoId": "1c5142fd-e12c-4868-89b2-aaeeeb1712ac",
+      "correctAnswer": "$252.00"
+    },
+    {
+      "sourceId": "Y9C-FM-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "An employee works 7 ordinary hours at $28.00 per hour. Find the gross pay.",
+      "diagram": null,
+      "options": [
+        "$168.00",
+        "$224.00",
+        "$252.00",
+        "$35.00",
+        "$196.00"
+      ],
+      "solutionVideoId": "d6596f00-2c27-4a9b-8bc6-98b78a9c4520",
+      "correctAnswer": "$196.00"
+    },
+    {
+      "sourceId": "Y9C-FM-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A yearly salary of $62,400.00 is split into 26 equal fortnightly pays. Find the gross pay per fortnight.",
+      "diagram": null,
+      "options": [
+        "$1,200.00",
+        "$2,600.00",
+        "$2,400.00",
+        "$5,200.00",
+        "$4,800.00"
+      ],
+      "solutionVideoId": "3932b3a9-43f6-4699-a53b-5bed263a8a4a",
+      "correctAnswer": "$2,400.00"
+    },
+    {
+      "sourceId": "Y9C-FM-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Gross pay is $480.00 and total deductions are $74.00. Find the net pay.",
+      "diagram": null,
+      "options": [
+        "$554.00",
+        "$480.00",
+        "$406.00",
+        "$74.00",
+        "$396.00"
+      ],
+      "solutionVideoId": "b8e29a1d-3430-4691-ae86-d21b8120870c",
+      "correctAnswer": "$406.00"
+    },
+    {
+      "sourceId": "Y9C-FM-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Gross pay is $550.00 and total deductions are $92.00. Find the net pay.",
+      "diagram": null,
+      "options": [
+        "$642.00",
+        "$550.00",
+        "$92.00",
+        "$448.00",
+        "$458.00"
+      ],
+      "solutionVideoId": "ef259f21-05a7-4350-a4cc-a40757395f55",
+      "correctAnswer": "$458.00"
+    },
+    {
+      "sourceId": "Y9C-FM-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Gross pay is $725.00 and total deductions are $108.00. Find the net pay.",
+      "diagram": null,
+      "options": [
+        "$833.00",
+        "$617.00",
+        "$725.00",
+        "$108.00",
+        "$607.00"
+      ],
+      "solutionVideoId": "af546540-bdc1-4d9d-b7fd-6a585698f362",
+      "correctAnswer": "$617.00"
+    },
+    {
+      "sourceId": "Y9C-FM-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Gross pay is $612.00 and total deductions are $85.00. Find the net pay.",
+      "diagram": null,
+      "options": [
+        "$697.00",
+        "$612.00",
+        "$85.00",
+        "$527.00",
+        "$517.00"
+      ],
+      "solutionVideoId": "58a01285-374d-4836-9356-3daf02eac5d9",
+      "correctAnswer": "$527.00"
+    },
+    {
+      "sourceId": "Y9C-FM-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Gross pay is $840.00 and total deductions are $132.00. Find the net pay.",
+      "diagram": null,
+      "options": [
+        "$708.00",
+        "$972.00",
+        "$840.00",
+        "$132.00",
+        "$698.00"
+      ],
+      "solutionVideoId": "2f1258b5-8e88-4a82-99c2-f520b75844e0",
+      "correctAnswer": "$708.00"
+    },
+    {
+      "sourceId": "Y9C-FM-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A worker earns $24.00 per hour for 20 ordinary hours and time-and-a-half for 3 overtime hours. Find gross pay.",
+      "diagram": null,
+      "options": [
+        "$552.00",
+        "$624.00",
+        "$792.00",
+        "$612.00",
+        "$588.00"
+      ],
+      "solutionVideoId": "04f923be-d05e-4795-8f8b-01bb76cf501c",
+      "correctAnswer": "$588.00"
+    },
+    {
+      "sourceId": "Y9C-FM-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A worker earns $28.00 per hour for 18 ordinary hours and time-and-a-half for 4 overtime hours. Find gross pay.",
+      "diagram": null,
+      "options": [
+        "$672.00",
+        "$616.00",
+        "$728.00",
+        "$868.00",
+        "$700.00"
+      ],
+      "solutionVideoId": "6fc6196b-af34-48fb-a49a-1c8c1ff12270",
+      "correctAnswer": "$672.00"
+    },
+    {
+      "sourceId": "Y9C-FM-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A worker earns $22.00 per hour for 30 ordinary hours and time-and-a-half for 5 overtime hours. Find gross pay.",
+      "diagram": null,
+      "options": [
+        "$770.00",
+        "$880.00",
+        "$1,100.00",
+        "$825.00",
+        "$847.00"
+      ],
+      "solutionVideoId": "0a753818-c79c-450c-a479-ab46095130c5",
+      "correctAnswer": "$825.00"
+    },
+    {
+      "sourceId": "Y9C-FM-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A worker earns $24.00 per hour and works 20 ordinary hours and 5 overtime hours. The first 2 overtime hours are paid at time-and-a-half. The remaining 3 are paid at double time. Find the gross pay.",
+      "diagram": null,
+      "options": [
+        "$660.00",
+        "$696.00",
+        "$720.00",
+        "$480.00",
+        "$672.00"
+      ],
+      "solutionVideoId": "19e2f940-2cfb-4a28-b79e-56403827ec6c",
+      "correctAnswer": "$696.00"
+    },
+    {
+      "sourceId": "Y9C-FM-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Find the simple interest on $800.00 at 5% per year for 2 years.",
+      "diagram": null,
+      "options": [
+        "$880.00",
+        "$40.00",
+        "$80.00",
+        "$160.00",
+        "$70.00"
+      ],
+      "solutionVideoId": "299a182f-7b44-488c-ac4a-1e8b87aa4281",
+      "correctAnswer": "$80.00"
+    },
+    {
+      "sourceId": "Y9C-FM-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Find the simple interest on $1,200.00 at 4% per year for 3 years.",
+      "diagram": null,
+      "options": [
+        "$144.00",
+        "$1,344.00",
+        "$48.00",
+        "$288.00",
+        "$134.00"
+      ],
+      "solutionVideoId": "30c4179e-d9f9-4589-b704-bbc4e077ee36",
+      "correctAnswer": "$144.00"
+    },
+    {
+      "sourceId": "Y9C-FM-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Find the simple interest on $1,500.00 at 6% per year for 2 years.",
+      "diagram": null,
+      "options": [
+        "$1,680.00",
+        "$90.00",
+        "$180.00",
+        "$360.00",
+        "$170.00"
+      ],
+      "solutionVideoId": "105ba78e-eac5-4d04-a05d-256bf062a165",
+      "correctAnswer": "$180.00"
+    },
+    {
+      "sourceId": "Y9C-FM-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A purchase requires a $80.00 deposit, 12 monthly instalments of $35.00 and a one-off fee of $15.00. Find the total paid.",
+      "diagram": null,
+      "options": [
+        "$500.00",
+        "$435.00",
+        "$680.00",
+        "$480.00",
+        "$515.00"
+      ],
+      "solutionVideoId": "1b2d2284-9abf-4850-be09-788edd1b6828",
+      "correctAnswer": "$515.00"
+    },
+    {
+      "sourceId": "Y9C-FM-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A purchase requires a $140.00 deposit, 10 monthly instalments of $42.00 and a one-off fee of $20.00. Find the total paid.",
+      "diagram": null,
+      "options": [
+        "$560.00",
+        "$580.00",
+        "$440.00",
+        "$760.00",
+        "$538.00"
+      ],
+      "solutionVideoId": "04210ace-b443-4c8c-a112-8823d6b970dc",
+      "correctAnswer": "$580.00"
+    },
+    {
+      "sourceId": "Y9C-FM-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A purchase requires a $100.00 deposit, 18 monthly instalments of $28.00 and a one-off fee of $25.00. Find the total paid.",
+      "diagram": null,
+      "options": [
+        "$604.00",
+        "$529.00",
+        "$1,054.00",
+        "$629.00",
+        "$601.00"
+      ],
+      "solutionVideoId": "04c14315-9919-448b-a3d9-979c7e7554eb",
+      "correctAnswer": "$629.00"
+    },
+    {
+      "sourceId": "Y9C-FM-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A worker has 30 ordinary hours at $22.00 per hour, 4 overtime hours at time-and-a-half, a $36.00 allowance and $78.00 in deductions. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$828.00",
+        "$714.00",
+        "$906.00",
+        "$750.00",
+        "$706.00"
+      ],
+      "solutionVideoId": "70f54b70-d024-48bc-bcb7-f4ee810d9449",
+      "correctAnswer": "$750.00"
+    },
+    {
+      "sourceId": "Y9C-FM-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A worker has 28 ordinary hours at $24.00 per hour, 6 overtime hours at time-and-a-half, a $40.00 allowance and $92.00 in deductions. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$928.00",
+        "$836.00",
+        "$796.00",
+        "$1,020.00",
+        "$764.00"
+      ],
+      "solutionVideoId": "966c3957-03ed-4124-b6a6-b47382ef4b5f",
+      "correctAnswer": "$836.00"
+    },
+    {
+      "sourceId": "Y9C-FM-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A worker has 32 ordinary hours at $26.00 per hour, 5 overtime hours at time-and-a-half, a $55.00 allowance and $108.00 in deductions. Find net pay.",
+      "diagram": null,
+      "options": [
+        "$1,082.00",
+        "$919.00",
+        "$974.00",
+        "$1,190.00",
+        "$909.00"
+      ],
+      "solutionVideoId": "56b5ebb9-393c-48ed-8d3b-a45e52b5a84f",
+      "correctAnswer": "$974.00"
+    },
+    {
+      "sourceId": "Y9C-FM-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A deposit of $1,200.00 earns 6% simple interest per year for 9 months. Find the final balance.",
+      "diagram": null,
+      "options": [
+        "$1,254.00",
+        "$54.00",
+        "$1,272.00",
+        "$1,848.00",
+        "$1,264.00"
+      ],
+      "solutionVideoId": "545dad52-1aeb-48ce-919b-70aa998de378",
+      "correctAnswer": "$1,254.00"
+    },
+    {
+      "sourceId": "Y9C-FM-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A deposit of $2,500.00 earns 4% simple interest per year for 15 months. Find the final balance.",
+      "diagram": null,
+      "options": [
+        "$125.00",
+        "$2,600.00",
+        "$4,000.00",
+        "$2,635.00",
+        "$2,625.00"
+      ],
+      "solutionVideoId": "0e7e4a37-a698-4704-a0d7-c5dcb9d8c43c",
+      "correctAnswer": "$2,625.00"
+    },
+    {
+      "sourceId": "Y9C-FM-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A deposit of $1,800.00 earns 5% simple interest per year for 8 months. Find the final balance.",
+      "diagram": null,
+      "options": [
+        "$60.00",
+        "$1,890.00",
+        "$1,860.00",
+        "$2,520.00",
+        "$1,870.00"
+      ],
+      "solutionVideoId": "114c5fc8-212f-476d-995c-42e2eb50010c",
+      "correctAnswer": "$1,860.00"
+    },
+    {
+      "sourceId": "Y9C-FM-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A cash price is $920.00. The instalment option has a $140.00 deposit, a one-off $30.00 fee and 10 equal instalments. What instalment amount makes the total equal to the cash price?",
+      "diagram": null,
+      "options": [
+        "$75.00",
+        "$78.00",
+        "$89.00",
+        "$92.00",
+        "$85.00"
+      ],
+      "solutionVideoId": "6b6a91be-651f-4052-8b65-c8fb0cde9d26",
+      "correctAnswer": "$75.00"
+    },
+    {
+      "sourceId": "Y9C-FM-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A cash price is $750.00. The instalment option has a $120.00 deposit, a one-off $30.00 fee and 12 equal instalments. What instalment amount makes the total equal to the cash price?",
+      "diagram": null,
+      "options": [
+        "$52.50",
+        "$50.00",
+        "$60.00",
+        "$62.50",
+        "$40.00"
+      ],
+      "solutionVideoId": "0b90e8dc-b9bf-4de0-86e8-63a527e9d6ca",
+      "correctAnswer": "$50.00"
+    },
+    {
+      "sourceId": "Y9C-FM-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A cash price is $1,320.00. The instalment option has a $216.00 deposit, a one-off $60.00 fee and 12 equal instalments. What instalment amount makes the total equal to the cash price?",
+      "diagram": null,
+      "options": [
+        "$92.00",
+        "$105.00",
+        "$110.00",
+        "$97.00",
+        "$87.00"
+      ],
+      "solutionVideoId": "68ba7852-097d-4611-8e54-bb410e4b13cd",
+      "correctAnswer": "$87.00"
+    },
+    {
+      "sourceId": "Y9C-FM-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A cash price is $1,020.00. The alternative has a $180.00 deposit, twelve $68.00 instalments and a one-off $36.00 fee. How much more does the instalment option cost?",
+      "diagram": null,
+      "options": [
+        "$24.00",
+        "$36.00",
+        "$48.00",
+        "$12.00",
+        "$68.00"
+      ],
+      "solutionVideoId": "bb0d8d82-199b-444a-ae49-2a39d02fca2e",
+      "correctAnswer": "$12.00"
+    }
+  ]
+}
