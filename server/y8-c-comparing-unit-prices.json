@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8 C Revision",
+  "title": "Comparing Unit Prices",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "582d0e91-455d-4709-b495-5c9d5ab97ee0",
+  "questions": [
+    {
+      "sourceId": "Y8C-UP-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A pack of 4 pens costs $2.80. What is the cost per pen?",
+      "diagram": null,
+      "options": [
+        "$0.60 per pen",
+        "$0.90 per pen",
+        "$1.40 per pen",
+        "$2.80 per pen",
+        "$0.70 per pen"
+      ],
+      "solutionVideoId": "090b98f1-ac75-416f-87ba-1fae50bd1e74",
+      "correctAnswer": "$0.70 per pen"
+    },
+    {
+      "sourceId": "Y8C-UP-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A pack of 6 apples costs $4.50. What is the cost per apple?",
+      "diagram": null,
+      "options": [
+        "$0.65 per apple",
+        "$0.95 per apple",
+        "$1.50 per apple",
+        "$4.50 per apple",
+        "$0.75 per apple"
+      ],
+      "solutionVideoId": "c907d099-e08b-4449-a8b0-98bcc1d11397",
+      "correctAnswer": "$0.75 per apple"
+    },
+    {
+      "sourceId": "Y8C-UP-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A pack of 3 notebooks costs $5.40. What is the cost per notebook?",
+      "diagram": null,
+      "options": [
+        "$1.70 per notebook",
+        "$2.00 per notebook",
+        "$3.60 per notebook",
+        "$5.40 per notebook",
+        "$1.80 per notebook"
+      ],
+      "solutionVideoId": "fdd29abb-123a-4d6b-9e04-48c5bffe5e79",
+      "correctAnswer": "$1.80 per notebook"
+    },
+    {
+      "sourceId": "Y8C-UP-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A pack of 8 bottles costs $7.20. What is the cost per bottle?",
+      "diagram": null,
+      "options": [
+        "$0.80 per bottle",
+        "$1.10 per bottle",
+        "$1.80 per bottle",
+        "$7.20 per bottle",
+        "$0.90 per bottle"
+      ],
+      "solutionVideoId": "342d0622-aa66-4f8b-b457-06492d7a31b5",
+      "correctAnswer": "$0.90 per bottle"
+    },
+    {
+      "sourceId": "Y8C-UP-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A pack of 5 glue sticks costs $6.25. What is the cost per glue stick?",
+      "diagram": null,
+      "options": [
+        "$1.15 per glue stick",
+        "$1.45 per glue stick",
+        "$2.50 per glue stick",
+        "$6.25 per glue stick",
+        "$1.25 per glue stick"
+      ],
+      "solutionVideoId": "d4334ee0-7cad-4122-b5e4-de1edbbb81ed",
+      "correctAnswer": "$1.25 per glue stick"
+    },
+    {
+      "sourceId": "Y8C-UP-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A pack of 10 markers costs $8.50. What is the cost per marker?",
+      "diagram": null,
+      "options": [
+        "$0.75 per marker",
+        "$1.05 per marker",
+        "$1.70 per marker",
+        "$8.50 per marker",
+        "$0.85 per marker"
+      ],
+      "solutionVideoId": "b16f0d37-4fcd-4422-97d7-6260a7153f7b",
+      "correctAnswer": "$0.85 per marker"
+    },
+    {
+      "sourceId": "Y8C-UP-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A pack of 12 erasers costs $6.60. What is the cost per eraser?",
+      "diagram": null,
+      "options": [
+        "$0.45 per eraser",
+        "$0.75 per eraser",
+        "$1.10 per eraser",
+        "$6.60 per eraser",
+        "$0.55 per eraser"
+      ],
+      "solutionVideoId": "d495c0b7-2fdb-4d44-b89d-9e912c7a3432",
+      "correctAnswer": "$0.55 per eraser"
+    },
+    {
+      "sourceId": "Y8C-UP-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A pack of 4 tins costs $9.60. What is the cost per tin?",
+      "diagram": null,
+      "options": [
+        "$2.30 per tin",
+        "$2.60 per tin",
+        "$4.80 per tin",
+        "$9.60 per tin",
+        "$2.40 per tin"
+      ],
+      "solutionVideoId": "66499db7-4abb-4adb-bf1d-db2b3ac4af20",
+      "correctAnswer": "$2.40 per tin"
+    },
+    {
+      "sourceId": "Y8C-UP-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A pack of 6 brushes costs $10.50. What is the cost per brush?",
+      "diagram": null,
+      "options": [
+        "$1.65 per brush",
+        "$1.95 per brush",
+        "$3.50 per brush",
+        "$10.50 per brush",
+        "$1.75 per brush"
+      ],
+      "solutionVideoId": "195c3c4a-6feb-4ea6-9272-38a0235ec730",
+      "correctAnswer": "$1.75 per brush"
+    },
+    {
+      "sourceId": "Y8C-UP-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "A pack of 9 pencils costs $5.85. What is the cost per pencil?",
+      "diagram": null,
+      "options": [
+        "$0.55 per pencil",
+        "$0.85 per pencil",
+        "$1.30 per pencil",
+        "$5.85 per pencil",
+        "$0.65 per pencil"
+      ],
+      "solutionVideoId": "60f0c602-6380-444e-b943-0b7f07fdb56e",
+      "correctAnswer": "$0.65 per pencil"
+    },
+    {
+      "sourceId": "Y8C-UP-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Pack A contains 400 g of oats and costs $2.80. Pack B contains 600 g and costs $4.80. What is Pack A’s price per 100 g?",
+      "diagram": null,
+      "options": [
+        "$0.50 per 100 g",
+        "$0.60 per 100 g",
+        "$0.80 per 100 g",
+        "$0.90 per 100 g",
+        "$0.70 per 100 g"
+      ],
+      "solutionVideoId": "747a668a-79af-4789-8ba2-e5b4ff061865",
+      "correctAnswer": "$0.70 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Pack A contains 300 g of rice and costs $2.40. Pack B contains 500 g and costs $3.50. What is Pack B’s price per 100 g?",
+      "diagram": null,
+      "options": [
+        "$0.50 per 100 g",
+        "$0.60 per 100 g",
+        "$0.80 per 100 g",
+        "$0.90 per 100 g",
+        "$0.70 per 100 g"
+      ],
+      "solutionVideoId": "e722a23e-23dd-4b54-872f-bd12e7317056",
+      "correctAnswer": "$0.70 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Pack A contains 400 g of yoghurt and costs $3.00. Pack B contains 600 g and costs $4.20. Which pack has the lower unit price, and what is that price?",
+      "diagram": null,
+      "options": [
+        "Pack A at $0.85 per 100 g",
+        "Pack B at $0.80 per 100 g",
+        "Pack A at $0.75 per 100 g",
+        "The packs have equal unit prices.",
+        "Pack B at $0.70 per 100 g"
+      ],
+      "solutionVideoId": "4cfdfce3-ca5e-4020-8418-ea150089531b",
+      "correctAnswer": "Pack B at $0.70 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Pack A contains 200 g of spice and costs $3.00. Pack B contains 400 g and costs $5.20. How much less does the cheaper pack cost per 100 g?",
+      "diagram": null,
+      "options": [
+        "$0.10 per 100 g",
+        "$0.40 per 100 g",
+        "$0.35 per 100 g",
+        "$0.45 per 100 g",
+        "$0.20 per 100 g"
+      ],
+      "solutionVideoId": "ecfc37a1-0a8e-4185-a39d-2419f07a6f90",
+      "correctAnswer": "$0.20 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Pack A contains 500 g of flour and costs $2.75. Pack B contains 800 g and costs $4.00. Which pack has the lower unit price, and what is that price?",
+      "diagram": null,
+      "options": [
+        "Pack A at $0.65 per 100 g",
+        "Pack B at $0.60 per 100 g",
+        "Pack A at $0.55 per 100 g",
+        "The packs have equal unit prices.",
+        "Pack B at $0.50 per 100 g"
+      ],
+      "solutionVideoId": "21430c73-08bc-45ec-87b7-fb46c5deb267",
+      "correctAnswer": "Pack B at $0.50 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Pack A contains 250 g of crackers and costs $2.50. Pack B contains 400 g and costs $3.20. What is Pack B’s price per 100 g?",
+      "diagram": null,
+      "options": [
+        "$0.60 per 100 g",
+        "$0.70 per 100 g",
+        "$0.90 per 100 g",
+        "$1.00 per 100 g",
+        "$0.80 per 100 g"
+      ],
+      "solutionVideoId": "bc33234a-a937-4f72-aeda-0583f8a77c3e",
+      "correctAnswer": "$0.80 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Pack A contains 300 g of sultanas and costs $2.70. Pack B contains 450 g and costs $4.50. Which pack has the lower unit price, and what is that price?",
+      "diagram": null,
+      "options": [
+        "Pack A at $1.00 per 100 g",
+        "Pack B at $1.10 per 100 g",
+        "Pack B at $1.00 per 100 g",
+        "The packs have equal unit prices.",
+        "Pack A at $0.90 per 100 g"
+      ],
+      "solutionVideoId": "911a8f12-543f-4a03-be2e-18a254400435",
+      "correctAnswer": "Pack A at $0.90 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Pack A contains 500 g of frozen peas and costs $3.50. Pack B contains 800 g and costs $4.80. How much less does the cheaper pack cost per 100 g?",
+      "diagram": null,
+      "options": [
+        "$0.05 per 100 g",
+        "$0.20 per 100 g",
+        "$0.25 per 100 g",
+        "$0.35 per 100 g",
+        "$0.10 per 100 g"
+      ],
+      "solutionVideoId": "3ea1e259-a7c9-4bab-b56c-bcb196070bc2",
+      "correctAnswer": "$0.10 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Pack A contains 350 g of pasta and costs $2.10. Pack B contains 600 g and costs $4.50. Which pack has the lower unit price, and what is that price?",
+      "diagram": null,
+      "options": [
+        "Pack A at $0.70 per 100 g",
+        "Pack B at $0.85 per 100 g",
+        "Pack B at $0.75 per 100 g",
+        "The packs have equal unit prices.",
+        "Pack A at $0.60 per 100 g"
+      ],
+      "solutionVideoId": "58e27a96-79c4-48f3-b0b3-254236ac2cce",
+      "correctAnswer": "Pack A at $0.60 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Pack A contains 450 g of cereal and costs $3.60. Pack B contains 750 g and costs $5.25. How much less does the cheaper pack cost per 100 g?",
+      "diagram": null,
+      "options": [
+        "$0.05 per 100 g",
+        "$0.20 per 100 g",
+        "$0.25 per 100 g",
+        "$0.35 per 100 g",
+        "$0.10 per 100 g"
+      ],
+      "solutionVideoId": "d1210c07-e590-4e4a-bdb9-a2c10baa5307",
+      "correctAnswer": "$0.10 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A 1.2 kg bag of flour costs $4.80. A 750 g bag costs $3.30. Which costs less per kilogram, and at what rate?",
+      "diagram": null,
+      "options": [
+        "750 g bag at $3.30/kg",
+        "750 g bag at $4.00/kg",
+        "1.2 kg bag at $4.80/kg",
+        "1.2 kg bag at $4.40/kg",
+        "1.2 kg bag at $4.00/kg"
+      ],
+      "solutionVideoId": "6fbbefd4-e670-4587-b8e9-de42e3af6596",
+      "correctAnswer": "1.2 kg bag at $4.00/kg"
+    },
+    {
+      "sourceId": "Y8C-UP-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A 1.5 L bottle of juice costs $4.50. A 750 mL bottle costs $2.25. How do their prices per litre compare?",
+      "diagram": null,
+      "options": [
+        "The larger bottle costs $1.50 less per litre.",
+        "The smaller bottle costs $2.25 less per litre.",
+        "The larger bottle costs $3.00 less per litre.",
+        "The smaller bottle costs $0.75 less per litre.",
+        "Both cost $3.00 per litre."
+      ],
+      "solutionVideoId": "4599654a-c106-4579-8946-b59f7d6a3d9b",
+      "correctAnswer": "Both cost $3.00 per litre."
+    },
+    {
+      "sourceId": "Y8C-UP-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A 400 g pack costs $3.20 and a 1 kg pack costs $6.50. You can spend at most $5 on one pack, and either size is enough. Which should you buy under that budget?",
+      "diagram": null,
+      "options": [
+        "1 kg pack, because it has the lower unit price.",
+        "Both packs for $9.70.",
+        "1 kg pack, because $6.50 is within the budget.",
+        "Neither pack fits the budget.",
+        "400 g pack for $3.20."
+      ],
+      "solutionVideoId": "b74597bc-e3d0-4a99-8da1-323058501819",
+      "correctAnswer": "400 g pack for $3.20."
+    },
+    {
+      "sourceId": "Y8C-UP-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A 350 mL bottle of soap costs $2.10 and a 1.4 L refill costs $7.70. How much less per litre does the refill cost?",
+      "diagram": null,
+      "options": [
+        "$0.05 per L",
+        "$0.20 per L",
+        "$1.50 per L",
+        "$5.60 per L",
+        "$0.50 per L"
+      ],
+      "solutionVideoId": "057ce870-62d6-4360-9cb3-60bfad246ed8",
+      "correctAnswer": "$0.50 per L"
+    },
+    {
+      "sourceId": "Y8C-UP-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "An 8-pack of batteries costs $8.40 and a 12-pack costs $12.60. You need one pack with at least 7 batteries. Both are within budget. Which choice gives the lowest total spend?",
+      "diagram": null,
+      "options": [
+        "12-pack, because each battery is cheaper.",
+        "12-pack, because it costs less at checkout.",
+        "Both packs cost the same at checkout.",
+        "Neither pack contains enough batteries.",
+        "8-pack, because the unit prices are equal and it costs $8.40."
+      ],
+      "solutionVideoId": "3edbd1e8-1a5c-491f-ba1e-28bedef46406",
+      "correctAnswer": "8-pack, because the unit prices are equal and it costs $8.40."
+    },
+    {
+      "sourceId": "Y8C-UP-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A 2 kg bag of rice costs $8.00. A 750 g bag costs $3.15. You need at least 1.5 kg and may buy more than one bag. Which purchase meets the need for the lowest total price?",
+      "diagram": null,
+      "options": [
+        "One 750 g bag for $3.15.",
+        "One 2 kg bag for $8.00.",
+        "Three 750 g bags for $9.45.",
+        "One of each for $11.15.",
+        "Two 750 g bags for $6.30."
+      ],
+      "solutionVideoId": "16d2555e-1d1f-479f-a0d6-958aa4bbde19",
+      "correctAnswer": "Two 750 g bags for $6.30."
+    },
+    {
+      "sourceId": "Y8C-UP-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A 650 g bag of nuts costs $7.15. A 1.1 kg bag costs $11.55. Which bag has the lower price per 100 g?",
+      "diagram": null,
+      "options": [
+        "650 g bag at $1.05 per 100 g",
+        "1.1 kg bag at $1.15 per 100 g",
+        "650 g bag at $1.10 per 100 g",
+        "They both cost $1.10 per 100 g.",
+        "1.1 kg bag at $1.05 per 100 g"
+      ],
+      "solutionVideoId": "eee2a3a2-222b-4f8d-8992-deeb4649e45c",
+      "correctAnswer": "1.1 kg bag at $1.05 per 100 g"
+    },
+    {
+      "sourceId": "Y8C-UP-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A 480 g tub costs $3.84. What price would give a 750 g tub exactly the same price per 100 g?",
+      "diagram": null,
+      "options": [
+        "$3.84",
+        "$4.64",
+        "$5.76",
+        "$7.50",
+        "$6.00"
+      ],
+      "solutionVideoId": "db9e42f1-6ce6-4518-8c79-1d66690a1a54",
+      "correctAnswer": "$6.00"
+    },
+    {
+      "sourceId": "Y8C-UP-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A 6-pack of drinks costs $7.20. A 10-pack normally costs $13.00, but has a $2.00 discount on the whole pack. Which pack has the lower price per drink after the discount?",
+      "diagram": null,
+      "options": [
+        "6-pack at $1.10 per drink",
+        "10-pack at $1.30 per drink",
+        "6-pack at $1.20 per drink",
+        "Both cost $1.20 per drink.",
+        "10-pack at $1.10 per drink"
+      ],
+      "solutionVideoId": "d41465c3-b47b-4255-86fa-7eadb9a0cfe0",
+      "correctAnswer": "10-pack at $1.10 per drink"
+    },
+    {
+      "sourceId": "Y8C-UP-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A 900 mL bottle costs $3.60. A 1.25 L bottle costs $5.00. You need at least 1 L and can buy only one bottle. Which statement is correct?",
+      "diagram": null,
+      "options": [
+        "Buy 900 mL because it costs less per litre.",
+        "Buy 900 mL because it contains at least 1 L.",
+        "Buy 1.25 L because it costs less per litre.",
+        "Either bottle supplies enough at the same rate.",
+        "Buy 1.25 L. Both cost $4.00/L, and it is the only bottle large enough."
+      ],
+      "solutionVideoId": "91366325-4f08-4167-a8ee-b6142927dac1",
+      "correctAnswer": "Buy 1.25 L. Both cost $4.00/L, and it is the only bottle large enough."
+    }
+  ]
+}
