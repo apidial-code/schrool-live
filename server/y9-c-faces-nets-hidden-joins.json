@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Faces, Nets and Hidden Joins",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "6ca109e8-66f7-497e-a1ba-78ca9f50ef8a",
+  "questions": [
+    {
+      "sourceId": "Y9C-FN-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "How many faces does a closed rectangular prism have?",
+      "diagram": null,
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8",
+        "12"
+      ],
+      "solutionVideoId": "4ef473f9-55c2-46bd-8a73-c4e1dd87e65f",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9C-FN-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Which net folds into the closed rectangular prism shown? It is a cube with 2 cm edges, and every square in each option is 2 cm by 2 cm.",
+      "diagram": "data:image/png;base64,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",
+      "options": [
+        "Net A",
+        "Net B",
+        "Net C",
+        "Net D",
+        "Net E"
+      ],
+      "solutionVideoId": "84e6c5e9-7901-46ce-b11a-bcffbaf060f6",
+      "correctAnswer": "Net D"
+    },
+    {
+      "sourceId": "Y9C-FN-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "What is the area of one face of a cube with side length 5 cm?",
+      "diagram": null,
+      "options": [
+        "25 cm²",
+        "10 cm²",
+        "20 cm²",
+        "30 cm²",
+        "125 cm²"
+      ],
+      "solutionVideoId": "58c1de66-05f7-44a2-a291-89992f09165a",
+      "correctAnswer": "25 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Find the total surface area of a cube with side length 3 cm.",
+      "diagram": null,
+      "options": [
+        "9 cm²",
+        "18 cm²",
+        "27 cm²",
+        "36 cm²",
+        "54 cm²"
+      ],
+      "solutionVideoId": "f7dc587c-a7ef-4646-a678-a65b0df390ac",
+      "correctAnswer": "54 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A rectangular prism is 7 cm long, 4 cm wide and 2 cm high. What is the area of its base?",
+      "diagram": null,
+      "options": [
+        "8 cm²",
+        "14 cm²",
+        "28 cm²",
+        "22 cm²",
+        "56 cm²"
+      ],
+      "solutionVideoId": "62ebe00c-56ac-47d1-8bf9-1e901f7e6749",
+      "correctAnswer": "28 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "What shapes make up the net of a closed circular cylinder?",
+      "diagram": null,
+      "options": [
+        "One rectangle and one circle",
+        "Two rectangles and two circles",
+        "One rectangle and two equal circles",
+        "One rectangle and two semicircles",
+        "Two rectangles and one circle"
+      ],
+      "solutionVideoId": "23bb1f56-2d6b-474b-b001-0ed14a57c32d",
+      "correctAnswer": "One rectangle and two equal circles"
+    },
+    {
+      "sourceId": "Y9C-FN-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A cylinder has radius 4 cm. How long is the edge of the unrolled rectangle that wraps around its circular base?",
+      "diagram": null,
+      "options": [
+        "4π cm",
+        "16π cm",
+        "2π cm",
+        "32π cm",
+        "8π cm"
+      ],
+      "solutionVideoId": "77f908d3-a9d0-4756-8239-0867bead32f9",
+      "correctAnswer": "8π cm"
+    },
+    {
+      "sourceId": "Y9C-FN-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "What is the exact area of one circular end of a cylinder with radius 3 cm?",
+      "diagram": null,
+      "options": [
+        "3π cm²",
+        "9π cm²",
+        "6π cm²",
+        "12π cm²",
+        "18π cm²"
+      ],
+      "solutionVideoId": "4fae513a-69d4-4979-a164-b54e5cd9156f",
+      "correctAnswer": "9π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Two solids touch over one complete square face each. How many such faces are hidden in total?",
+      "diagram": null,
+      "options": [
+        "0",
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "solutionVideoId": "53901a3f-0641-40ab-a4ad-41dc964d0eb1",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9C-FN-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Which unit should be used for the surface area of a box measured in centimetres?",
+      "diagram": null,
+      "options": [
+        "cm²",
+        "cm",
+        "cm³",
+        "mL",
+        "g"
+      ],
+      "solutionVideoId": "8c089813-9b24-4a30-9ec1-08243db6e415",
+      "correctAnswer": "cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Find the total surface area of a closed rectangular prism measuring 6 cm by 4 cm by 3 cm.",
+      "diagram": null,
+      "options": [
+        "54 cm²",
+        "72 cm²",
+        "96 cm²",
+        "120 cm²",
+        "108 cm²"
+      ],
+      "solutionVideoId": "b7335df0-f3fa-454a-9c58-e6202ea1e403",
+      "correctAnswer": "108 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "An open-top rectangular box has a 5 cm by 4 cm base and is 3 cm high. Find its outside surface area. Ignore thickness.",
+      "diagram": null,
+      "options": [
+        "74 cm²",
+        "54 cm²",
+        "94 cm²",
+        "62 cm²",
+        "114 cm²"
+      ],
+      "solutionVideoId": "bdb0fe20-845d-4464-8711-68dc3a8ce157",
+      "correctAnswer": "74 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A right triangular prism is 8 cm long. Its ends are right triangles with sides 3 cm, 4 cm and 5 cm. Find its total surface area.",
+      "diagram": null,
+      "options": [
+        "96 cm²",
+        "102 cm²",
+        "120 cm²",
+        "108 cm²",
+        "144 cm²"
+      ],
+      "solutionVideoId": "19c9b552-dd1e-473f-a76f-b26e94f23c4c",
+      "correctAnswer": "108 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Find the exact curved surface area of a cylinder with radius 3 cm and height 7 cm.",
+      "diagram": null,
+      "options": [
+        "21π cm²",
+        "42π cm²",
+        "18π cm²",
+        "60π cm²",
+        "63π cm²"
+      ],
+      "solutionVideoId": "9fa5184b-5abd-44c7-870b-16b2de7780e7",
+      "correctAnswer": "42π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Find the exact total surface area of a closed cylinder with radius 2 cm and height 6 cm.",
+      "diagram": null,
+      "options": [
+        "24π cm²",
+        "28π cm²",
+        "32π cm²",
+        "40π cm²",
+        "48π cm²"
+      ],
+      "solutionVideoId": "6ad851de-a713-4725-8491-3b3524602b26",
+      "correctAnswer": "32π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A cylindrical cup is open at the top. Its radius is 3 cm and its height is 5 cm. Find the exact outside surface area. Ignore thickness.",
+      "diagram": null,
+      "options": [
+        "39π cm²",
+        "30π cm²",
+        "48π cm²",
+        "21π cm²",
+        "45π cm²"
+      ],
+      "solutionVideoId": "328a0ee4-268d-4074-ab28-5b4a7cc3a41f",
+      "correctAnswer": "39π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Two cubes with side length 4 cm are joined along a complete face. Find their combined outside surface area.",
+      "diagram": null,
+      "options": [
+        "192 cm²",
+        "176 cm²",
+        "160 cm²",
+        "128 cm²",
+        "144 cm²"
+      ],
+      "solutionVideoId": "bc875c6a-c01d-40df-ad9a-630da577611b",
+      "correctAnswer": "160 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Solids have individual surface areas of 60 cm² and 84 cm². They share a contact patch of 12 cm². Find the combined outside surface area.",
+      "diagram": null,
+      "options": [
+        "144 cm²",
+        "132 cm²",
+        "108 cm²",
+        "156 cm²",
+        "120 cm²"
+      ],
+      "solutionVideoId": "078faa83-1caf-4e48-831a-a75a07b6de07",
+      "correctAnswer": "120 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A cylinder has diameter 10 cm and height 4 cm. Find the exact curved surface area.",
+      "diagram": null,
+      "options": [
+        "20π cm²",
+        "40π cm²",
+        "80π cm²",
+        "90π cm²",
+        "100π cm²"
+      ],
+      "solutionVideoId": "e0b369af-2a5b-49f3-b341-a36a585d16fe",
+      "correctAnswer": "40π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A closed cylinder has height 5 cm and curved surface area 30π cm². Find its radius.",
+      "diagram": null,
+      "options": [
+        "1.5 cm",
+        "5 cm",
+        "6 cm",
+        "3 cm",
+        "15 cm"
+      ],
+      "solutionVideoId": "71eb5984-e31f-4d5b-8290-08324c16e977",
+      "correctAnswer": "3 cm"
+    },
+    {
+      "sourceId": "Y9C-FN-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A 4 cm cube sits on a 10 cm by 8 cm by 2 cm rectangular block. Its full base touches the block. Find total outside surface area.",
+      "diagram": null,
+      "options": [
+        "328 cm²",
+        "312 cm²",
+        "280 cm²",
+        "296 cm²",
+        "232 cm²"
+      ],
+      "solutionVideoId": "e7b3d6a3-c66e-469b-99da-807581f715c5",
+      "correctAnswer": "296 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A closed cylinder of radius 3 cm and height 5 cm is attached by its entire base to the top of a 10 cm by 8 cm by 2 cm block. Find the exact outside area.",
+      "diagram": null,
+      "options": [
+        "(232 + 48π) cm²",
+        "(232 + 30π) cm²",
+        "(232 + 39π) cm²",
+        "(232 + 12π) cm²",
+        "(232 + 21π) cm²"
+      ],
+      "solutionVideoId": "21097e22-cc34-4cc2-bec6-6e9c81087e73",
+      "correctAnswer": "(232 + 30π) cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Two closed cylinders of radius 4 cm, with heights 5 cm and 7 cm, are joined end to end. Find the exact outside area.",
+      "diagram": null,
+      "options": [
+        "160π cm²",
+        "144π cm²",
+        "128π cm²",
+        "96π cm²",
+        "112π cm²"
+      ],
+      "solutionVideoId": "e1952a85-96c3-45c2-84ad-0eba9ef466e7",
+      "correctAnswer": "128π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "An 8 cm cube has a 2 cm by 2 cm by 2 cm cube removed from one corner. Find the remaining surface area.",
+      "diagram": null,
+      "options": [
+        "384 cm²",
+        "372 cm²",
+        "396 cm²",
+        "360 cm²",
+        "408 cm²"
+      ],
+      "solutionVideoId": "726e7b4c-0e79-4e8d-9008-02538abdc199",
+      "correctAnswer": "384 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A right prism is 7 cm long. Each L-shaped end is formed by removing a 2 cm by 3 cm corner from a 6 cm by 5 cm rectangle. Find total surface area.",
+      "diagram": null,
+      "options": [
+        "154 cm²",
+        "188 cm²",
+        "214 cm²",
+        "230 cm²",
+        "202 cm²"
+      ],
+      "solutionVideoId": "952fc1dc-496b-4d65-870a-81e8b6e92cd2",
+      "correctAnswer": "202 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A box with a 1 m by 50 cm base and height 40 cm is open at the top. How much outer area does it have in square centimetres? Ignore thickness.",
+      "diagram": null,
+      "options": [
+        "12,000 cm²",
+        "22,000 cm²",
+        "17,000 cm²",
+        "15,000 cm²",
+        "19,000 cm²"
+      ],
+      "solutionVideoId": "e6295b7e-8454-4503-aa6b-9e41907b968d",
+      "correctAnswer": "17,000 cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A closed cylinder has radius 0.25 m and height 80 cm. Find its exact surface area in square centimetres.",
+      "diagram": null,
+      "options": [
+        "5250π cm²",
+        "4000π cm²",
+        "4625π cm²",
+        "6500π cm²",
+        "5000π cm²"
+      ],
+      "solutionVideoId": "17f927e8-c24c-4cc7-9421-38f48f4230c8",
+      "correctAnswer": "5250π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A square-based prism has base side 5 cm and total surface area 170 cm². It is closed. Find its height.",
+      "diagram": null,
+      "options": [
+        "5 cm",
+        "6 cm",
+        "7 cm",
+        "8 cm",
+        "12 cm"
+      ],
+      "solutionVideoId": "cc31aa3e-8766-4f44-8634-3e4ca99fbd67",
+      "correctAnswer": "6 cm"
+    },
+    {
+      "sourceId": "Y9C-FN-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A closed cylinder of radius 2 cm and height 4 cm sits centrally on a closed cylinder of radius 5 cm and height 3 cm. The smaller base is fully in contact. Find exact outside area.",
+      "diagram": null,
+      "options": [
+        "104π cm²",
+        "100π cm²",
+        "88π cm²",
+        "80π cm²",
+        "96π cm²"
+      ],
+      "solutionVideoId": "d30077fd-e3de-42d3-b66b-d2e3d8d854c6",
+      "correctAnswer": "96π cm²"
+    },
+    {
+      "sourceId": "Y9C-FN-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A centred circular hole of radius 2 cm goes perpendicularly through the 3 cm thickness of a block with a 10 cm by 8 cm base. Include the wall of the hole. Find the exact surface area.",
+      "diagram": null,
+      "options": [
+        "(268 + 12π) cm²",
+        "(268 − 8π) cm²",
+        "(268 + 20π) cm²",
+        "(268 + 4π) cm²",
+        "(268 − 4π) cm²"
+      ],
+      "solutionVideoId": "9e910f28-e7b3-437e-8e84-15cd9767b1f1",
+      "correctAnswer": "(268 + 4π) cm²"
+    }
+  ]
+}
