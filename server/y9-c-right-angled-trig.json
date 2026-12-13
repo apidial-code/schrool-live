@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Right-Angled Trig Foundations",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "47ca64c1-e48b-465b-94b6-5e6dceac9dc5",
+  "questions": [
+    {
+      "sourceId": "Y9C-RT-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Which side of a right triangle is its hypotenuse?",
+      "diagram": null,
+      "options": [
+        "The shortest side",
+        "The side opposite the right angle",
+        "Either side that forms the right angle",
+        "The side opposite the smaller acute angle",
+        "The horizontal side"
+      ],
+      "solutionVideoId": "91e632e5-458f-4f8b-9459-60717b121759",
+      "correctAnswer": "The side opposite the right angle"
+    },
+    {
+      "sourceId": "Y9C-RT-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Triangle ABC is right-angled at C. Relative to angle A, which side is opposite?",
+      "diagram": null,
+      "options": [
+        "AC",
+        "AB",
+        "All three sides",
+        "BC",
+        "Both AC and AB"
+      ],
+      "solutionVideoId": "a4d130d0-192c-4b63-9232-14680f20296d",
+      "correctAnswer": "BC"
+    },
+    {
+      "sourceId": "Y9C-RT-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Triangle ABC is right-angled at C. Relative to angle A, which leg is adjacent?",
+      "diagram": null,
+      "options": [
+        "AC",
+        "BC",
+        "AB",
+        "All three sides",
+        "Both AB and BC"
+      ],
+      "solutionVideoId": "503b0862-ccab-4f71-88a8-3afa3ef98249",
+      "correctAnswer": "AC"
+    },
+    {
+      "sourceId": "Y9C-RT-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "In a right triangle, the opposite side is 3 cm and the hypotenuse is 5 cm. Find sin θ.",
+      "diagram": null,
+      "options": [
+        "5/3",
+        "4/5",
+        "3/4",
+        "4/3",
+        "3/5"
+      ],
+      "solutionVideoId": "82f3f067-09ff-4702-aa32-d718b32a1368",
+      "correctAnswer": "3/5"
+    },
+    {
+      "sourceId": "Y9C-RT-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "In a right triangle, the adjacent leg is 12 cm and the hypotenuse is 13 cm. Find cos θ.",
+      "diagram": null,
+      "options": [
+        "13/12",
+        "5/13",
+        "12/13",
+        "5/12",
+        "12/5"
+      ],
+      "solutionVideoId": "76d5206b-0e50-45fe-8ca3-4b1b42a80bec",
+      "correctAnswer": "12/13"
+    },
+    {
+      "sourceId": "Y9C-RT-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Relative to θ in a right triangle, the opposite side is 8 cm and the adjacent leg is 15 cm. Find tan θ.",
+      "diagram": null,
+      "options": [
+        "15/8",
+        "8/17",
+        "8/15",
+        "15/17",
+        "17/8"
+      ],
+      "solutionVideoId": "aa1a3f37-cfae-4de1-8df6-98f89625e66b",
+      "correctAnswer": "8/15"
+    },
+    {
+      "sourceId": "Y9C-RT-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "You know the hypotenuse and need the opposite side. Which ratio connects those sides?",
+      "diagram": null,
+      "options": [
+        "Cosine",
+        "Tangent",
+        "No trigonometric ratio",
+        "All three ratios",
+        "Sine"
+      ],
+      "solutionVideoId": "cf800690-8a07-4e8f-b001-007b77472ee6",
+      "correctAnswer": "Sine"
+    },
+    {
+      "sourceId": "Y9C-RT-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "You know both legs of a right triangle. Which ratio uses just those two sides?",
+      "diagram": null,
+      "options": [
+        "Sine",
+        "Tangent",
+        "Cosine",
+        "Sine and cosine together",
+        "No trigonometric ratio"
+      ],
+      "solutionVideoId": "3b6eecb3-0679-49e5-8ce3-9d3be1fc84ab",
+      "correctAnswer": "Tangent"
+    },
+    {
+      "sourceId": "Y9C-RT-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which calculator setting should you use to evaluate sin 35°?",
+      "diagram": null,
+      "options": [
+        "Radian mode",
+        "Gradian mode",
+        "Scientific display mode",
+        "Degree mode",
+        "Fraction display mode"
+      ],
+      "solutionVideoId": "2e276f1a-db68-4240-ab69-386854484666",
+      "correctAnswer": "Degree mode"
+    },
+    {
+      "sourceId": "Y9C-RT-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Which expression finds θ if sin θ = 0.6 and θ is acute?",
+      "diagram": null,
+      "options": [
+        "sin⁻¹(0.6)",
+        "sin(0.6)",
+        "1 ÷ sin(0.6)",
+        "cos⁻¹(0.6)",
+        "tan⁻¹(0.6)"
+      ],
+      "solutionVideoId": "ec8a26e8-d80c-48cc-a67e-6886906b62f7",
+      "correctAnswer": "sin⁻¹(0.6)"
+    },
+    {
+      "sourceId": "Y9C-RT-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A right triangle has a hypotenuse of 14 cm. Find the side opposite 30°.",
+      "diagram": null,
+      "options": [
+        "12.12 cm",
+        "8.08 cm",
+        "14 cm",
+        "28 cm",
+        "7 cm"
+      ],
+      "solutionVideoId": "143cd0fc-1fe1-49bb-a3e7-11b124836f1c",
+      "correctAnswer": "7 cm"
+    },
+    {
+      "sourceId": "Y9C-RT-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A ladder is 10 m long and makes a 60° angle with level ground. How far is its foot from the base of the wall?",
+      "diagram": null,
+      "options": [
+        "5 m",
+        "8.66 m",
+        "5.77 m",
+        "10 m",
+        "20 m"
+      ],
+      "solutionVideoId": "ecaeff03-488b-438e-992e-19540d025a40",
+      "correctAnswer": "5 m"
+    },
+    {
+      "sourceId": "Y9C-RT-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "An acute angle is 40° and its adjacent leg is 9 cm. Find its opposite leg to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "6.89 cm",
+        "5.79 cm",
+        "10.73 cm",
+        "7.55 cm",
+        "11.75 cm"
+      ],
+      "solutionVideoId": "ad1c643d-4d62-4ba9-be84-6d21d55fb6e8",
+      "correctAnswer": "7.55 cm"
+    },
+    {
+      "sourceId": "Y9C-RT-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "The side opposite 35° is 6 cm. Find the hypotenuse to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "3.44 cm",
+        "10.46 cm",
+        "7.32 cm",
+        "8.57 cm",
+        "4.91 cm"
+      ],
+      "solutionVideoId": "2639a126-51f7-4eea-8353-ba1a3dd16959",
+      "correctAnswer": "10.46 cm"
+    },
+    {
+      "sourceId": "Y9C-RT-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "The opposite leg is 5 cm and the adjacent leg is 7 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "54.5°",
+        "45.6°",
+        "35.5°",
+        "44.4°",
+        "55.0°"
+      ],
+      "solutionVideoId": "6481cc4b-15b0-4a3e-9b52-9d5f94284ae6",
+      "correctAnswer": "35.5°"
+    },
+    {
+      "sourceId": "Y9C-RT-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "The adjacent leg is 8 cm and the hypotenuse is 10 cm. Find θ to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "36.9°",
+        "53.1°",
+        "38.7°",
+        "51.3°",
+        "45.0°"
+      ],
+      "solutionVideoId": "cf962cf5-6f9f-4fdd-bcc3-f476e2852ba1",
+      "correctAnswer": "36.9°"
+    },
+    {
+      "sourceId": "Y9C-RT-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Triangle ABC is right-angled at C. AC = 5 cm, BC = 12 cm and AB = 13 cm. Find tan B.",
+      "diagram": null,
+      "options": [
+        "12/5",
+        "5/13",
+        "5/12",
+        "12/13",
+        "13/12"
+      ],
+      "solutionVideoId": "548420dd-aa91-420b-83c6-1d69e5725605",
+      "correctAnswer": "5/12"
+    },
+    {
+      "sourceId": "Y9C-RT-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "The leg adjacent to 50° is 8 cm. Find the hypotenuse to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "5.14 cm",
+        "10.44 cm",
+        "9.53 cm",
+        "6.13 cm",
+        "12.45 cm"
+      ],
+      "solutionVideoId": "6fd8ea25-1950-42d7-9d5c-539cf459b3d2",
+      "correctAnswer": "12.45 cm"
+    },
+    {
+      "sourceId": "Y9C-RT-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "The opposite leg is 4 cm and the adjacent leg is 4 cm. Find the acute angle.",
+      "diagram": null,
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°",
+        "0°"
+      ],
+      "solutionVideoId": "1efebb5e-0f56-4aa5-8507-79946dc0f251",
+      "correctAnswer": "45°"
+    },
+    {
+      "sourceId": "Y9C-RT-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A ramp rises 0.9 m over a horizontal run of 6 m. Find the angle it makes with the horizontal to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "81.5°",
+        "15.0°",
+        "9.0°",
+        "8.5°",
+        "6.7°"
+      ],
+      "solutionVideoId": "475fc4ff-7693-4d7d-a997-d346de8df80d",
+      "correctAnswer": "8.5°"
+    },
+    {
+      "sourceId": "Y9C-RT-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A person’s eye is 1.6 m above level ground. They stand 24 m from a vertical tree and look up at its top at 32°. Find the total tree height to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "15.00 m",
+        "14.32 m",
+        "22.08 m",
+        "16.60 m",
+        "40.01 m"
+      ],
+      "solutionVideoId": "29983619-7932-478e-a486-e9f912335019",
+      "correctAnswer": "16.60 m"
+    },
+    {
+      "sourceId": "Y9C-RT-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A 7.5 m ladder has its foot 2.8 m from the base of a wall. Find the angle it makes with level ground to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "21.9°",
+        "68.1°",
+        "22.9°",
+        "69.5°",
+        "60.1°"
+      ],
+      "solutionVideoId": "5358c5f2-6001-4418-8a2e-ce80489b51f1",
+      "correctAnswer": "68.1°"
+    },
+    {
+      "sourceId": "Y9C-RT-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "From the top of an 18 m cliff, the angle of depression to a boat is 27°. Find the horizontal distance to the boat to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "9.17 m",
+        "39.65 m",
+        "35.33 m",
+        "20.20 m",
+        "16.04 m"
+      ],
+      "solutionVideoId": "e41aec71-76f6-4e4b-958c-3c023bb314ad",
+      "correctAnswer": "35.33 m"
+    },
+    {
+      "sourceId": "Y9C-RT-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A ramp must rise 0.75 m and meet level ground at 6°. Find the length along the ramp to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "7.18 m",
+        "7.14 m",
+        "0.75 m",
+        "0.08 m",
+        "8.12 m"
+      ],
+      "solutionVideoId": "315a68f1-984b-46fc-b966-bd7bfea0bb43",
+      "correctAnswer": "7.18 m"
+    },
+    {
+      "sourceId": "Y9C-RT-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A rectangle is 16 m long and 9 m wide. Find the acute angle between its diagonal and a longer side to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "60.6°",
+        "34.2°",
+        "55.8°",
+        "45.0°",
+        "29.4°"
+      ],
+      "solutionVideoId": "1b750bb7-dc38-4b19-925d-faaa77dc8d9d",
+      "correctAnswer": "29.4°"
+    },
+    {
+      "sourceId": "Y9C-RT-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A wire runs from the top of an 11 m vertical pole to level ground. It makes a 58° angle with the ground. How far from the pole is the anchor to 2 decimal places?",
+      "diagram": null,
+      "options": [
+        "12.97 m",
+        "17.60 m",
+        "6.87 m",
+        "9.33 m",
+        "5.83 m"
+      ],
+      "solutionVideoId": "f157b03b-32d2-489c-8c26-159919c79958",
+      "correctAnswer": "6.87 m"
+    },
+    {
+      "sourceId": "Y9C-RT-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Two students stand on the same side of a tower, 20 m and 35 m from its base. The nearer student sees the top at 48° from ground level. Find the farther student’s angle of elevation to 1 decimal place.",
+      "diagram": null,
+      "options": [
+        "32.4°",
+        "27.4°",
+        "48.0°",
+        "57.6°",
+        "64.0°"
+      ],
+      "solutionVideoId": "d4fecd19-6af6-429f-9b5f-d9311634687a",
+      "correctAnswer": "32.4°"
+    },
+    {
+      "sourceId": "Y9C-RT-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A hiker walks 150 m along a straight slope inclined at 12° above the horizontal. What is the horizontal distance covered to 1 decimal place?",
+      "diagram": null,
+      "options": [
+        "31.2 m",
+        "146.7 m",
+        "153.4 m",
+        "31.9 m",
+        "138.0 m"
+      ],
+      "solutionVideoId": "27c6bd12-ef4b-4dd5-bb35-9272225af926",
+      "correctAnswer": "146.7 m"
+    },
+    {
+      "sourceId": "Y9C-RT-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A student uses sin θ = 12/5 when the opposite leg is 5 cm and the hypotenuse is 13 cm. What is the corrected expression for θ?",
+      "diagram": null,
+      "options": [
+        "sin⁻¹(13/5)",
+        "cos⁻¹(5/13)",
+        "tan⁻¹(5/13)",
+        "sin(5/13)",
+        "sin⁻¹(5/13)"
+      ],
+      "solutionVideoId": "5a5ebc9b-4d59-489d-a0b5-777be880bb7d",
+      "correctAnswer": "sin⁻¹(5/13)"
+    },
+    {
+      "sourceId": "Y9C-RT-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A building is 15 m tall. From its roof, a person sees a car at an angle of depression of 34°. Find the straight-line distance from the roof to the car to 2 decimal places.",
+      "diagram": null,
+      "options": [
+        "22.24 m",
+        "18.09 m",
+        "10.12 m",
+        "26.82 m",
+        "8.39 m"
+      ],
+      "solutionVideoId": "8fee1de5-2aee-4d4e-a120-c19256d7fc3a",
+      "correctAnswer": "26.82 m"
+    }
+  ]
+}
