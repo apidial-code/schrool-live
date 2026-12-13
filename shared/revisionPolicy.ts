@@ -99,7 +99,18 @@ const financialMaths = {
   reason: "Practise calculating pay, simple interest and instalments before returning to Lesson 29.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths] as const;
+const facesNets = {
+  key: "year-9-faces-nets-hidden-joins",
+  coreCourseId: 5,
+  coreLessonId: 110,
+  coreTitle: "Year 9 Lesson 25 · Surface Area of Right Prisms Using Faces and Nets",
+  courseId: 6,
+  lessonId: 133,
+  title: "Faces, Nets and Hidden Joins",
+  reason: "Practise folding nets and finding exposed surface area before returning to Lesson 25.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -109,6 +120,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
   if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
   if (yearLevel === 9 && lessonNumber === 20) return similarFigures;
+  if (yearLevel === 9 && lessonNumber === 25) return facesNets;
   if (yearLevel === 9 && lessonNumber === 28) return compositeVolumes;
   if (yearLevel === 9 && lessonNumber === 29) return financialMaths;
   return undefined;

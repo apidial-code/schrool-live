@@ -298,6 +298,7 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
     [91, "Measurement Error"],
     [100, "Gradient, Intercepts and Special Lines"],
     [105, "Similar Figures and Scale Drawings"],
+    [110, "Faces, Nets and Hidden Joins"],
     [113, "Volume of Composite Solids"],
     [114, "Financial Maths Applications"],
     [118, "Quartiles, Box Plots and Spread"],
