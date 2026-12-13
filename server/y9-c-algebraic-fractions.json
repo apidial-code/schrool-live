@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Algebraic Fractions and Clearing Denominators",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "e725e7a2-cc2b-4db2-9223-ab0a8c6dbcad",
+  "questions": [
+    {
+      "sourceId": "Y9C-AF-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Simplify 2x/7 + 3x/7.",
+      "diagram": null,
+      "options": [
+        "−x/7",
+        "5x/7",
+        "5x/14",
+        "5x",
+        "6x/7"
+      ],
+      "solutionVideoId": "ad4f42aa-f61a-4b28-a577-b91224660301",
+      "correctAnswer": "5x/7"
+    },
+    {
+      "sourceId": "Y9C-AF-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Simplify 5x/9 + 1x/9.",
+      "diagram": null,
+      "options": [
+        "4x/9",
+        "x/3",
+        "6x",
+        "2x/3",
+        "5x/9"
+      ],
+      "solutionVideoId": "d7abb829-1fe2-4886-994c-002e134b898d",
+      "correctAnswer": "2x/3"
+    },
+    {
+      "sourceId": "Y9C-AF-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Simplify 7x/5 + 2x/5.",
+      "diagram": null,
+      "options": [
+        "9x/5",
+        "x",
+        "9x/10",
+        "9x",
+        "14x/5"
+      ],
+      "solutionVideoId": "b8439465-c210-491c-9054-139e978f661e",
+      "correctAnswer": "9x/5"
+    },
+    {
+      "sourceId": "Y9C-AF-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Simplify 1x/6 + 4x/6.",
+      "diagram": null,
+      "options": [
+        "−x/2",
+        "5x/12",
+        "5x",
+        "2x/3",
+        "5x/6"
+      ],
+      "solutionVideoId": "0721b802-955e-4b92-9c9a-c7aa42c776f9",
+      "correctAnswer": "5x/6"
+    },
+    {
+      "sourceId": "Y9C-AF-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Simplify 3x/11 + 5x/11.",
+      "diagram": null,
+      "options": [
+        "−2x/11",
+        "4x/11",
+        "8x/11",
+        "8x",
+        "15x/11"
+      ],
+      "solutionVideoId": "542cb901-3c6d-4ac2-b689-311a21c32822",
+      "correctAnswer": "8x/11"
+    },
+    {
+      "sourceId": "Y9C-AF-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Solve x/3 = 7.",
+      "diagram": null,
+      "options": [
+        "7",
+        "7/3",
+        "21",
+        "24",
+        "18"
+      ],
+      "solutionVideoId": "7a73d747-87c7-436f-90b3-c4cbe98277da",
+      "correctAnswer": "21"
+    },
+    {
+      "sourceId": "Y9C-AF-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Solve x/4 = −3.",
+      "diagram": null,
+      "options": [
+        "−3",
+        "−3/4",
+        "−8",
+        "−16",
+        "−12"
+      ],
+      "solutionVideoId": "8f8b2929-f495-42e1-a3ec-7aaff9c03cbd",
+      "correctAnswer": "−12"
+    },
+    {
+      "sourceId": "Y9C-AF-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Solve x/5 = 6.",
+      "diagram": null,
+      "options": [
+        "6",
+        "30",
+        "6/5",
+        "35",
+        "25"
+      ],
+      "solutionVideoId": "b9d1ec4d-77ca-467e-b84d-b98267103f44",
+      "correctAnswer": "30"
+    },
+    {
+      "sourceId": "Y9C-AF-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Solve x/8 = 2.",
+      "diagram": null,
+      "options": [
+        "2",
+        "1/4",
+        "24",
+        "16",
+        "8"
+      ],
+      "solutionVideoId": "f832f8d2-5fa1-4afc-ae6c-257c30395501",
+      "correctAnswer": "16"
+    },
+    {
+      "sourceId": "Y9C-AF-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Solve x/6 = −4.",
+      "diagram": null,
+      "options": [
+        "−24",
+        "−4",
+        "−2/3",
+        "−18",
+        "−30"
+      ],
+      "solutionVideoId": "bd10d9d1-5ae5-4c61-80be-99eb49ee8c58",
+      "correctAnswer": "−24"
+    },
+    {
+      "sourceId": "Y9C-AF-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Simplify 2x/3 + 1x/4.",
+      "diagram": null,
+      "options": [
+        "x/4",
+        "5x/12",
+        "x",
+        "5x/6",
+        "11x/12"
+      ],
+      "solutionVideoId": "dba0535d-8fb0-474a-9a82-a1d4742b3d9b",
+      "correctAnswer": "11x/12"
+    },
+    {
+      "sourceId": "Y9C-AF-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Simplify 1x/6 + 1x/4.",
+      "diagram": null,
+      "options": [
+        "5x/12",
+        "x/6",
+        "−x/12",
+        "5x/24",
+        "x/2"
+      ],
+      "solutionVideoId": "9b2694df-f965-442e-ac4f-e7aff9afc5ac",
+      "correctAnswer": "5x/12"
+    },
+    {
+      "sourceId": "Y9C-AF-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Simplify 3x/5 − 1x/2.",
+      "diagram": null,
+      "options": [
+        "x/5",
+        "11x/10",
+        "0",
+        "x/10",
+        "21x/10"
+      ],
+      "solutionVideoId": "4772d7f4-783d-48bb-8efb-ac32a9b427a2",
+      "correctAnswer": "x/10"
+    },
+    {
+      "sourceId": "Y9C-AF-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Simplify 5x/6 − 1x/3.",
+      "diagram": null,
+      "options": [
+        "2x/3",
+        "x/2",
+        "7x/6",
+        "x/6",
+        "x/3"
+      ],
+      "solutionVideoId": "209839b5-6cc1-4495-91e1-60fe0110b1ac",
+      "correctAnswer": "x/2"
+    },
+    {
+      "sourceId": "Y9C-AF-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Simplify 1x/8 + 3x/4.",
+      "diagram": null,
+      "options": [
+        "x/2",
+        "−5x/8",
+        "7x/8",
+        "7x/32",
+        "x"
+      ],
+      "solutionVideoId": "383c030f-6179-4cca-a7c3-87c18859e0e3",
+      "correctAnswer": "7x/8"
+    },
+    {
+      "sourceId": "Y9C-AF-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Solve (2x + 1)/5 = 3.",
+      "diagram": null,
+      "options": [
+        "7",
+        "5",
+        "9",
+        "11",
+        "3"
+      ],
+      "solutionVideoId": "3ab010d0-363e-41bf-899b-278a8c6b2403",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y9C-AF-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Solve (3x − 2)/4 = 4.",
+      "diagram": null,
+      "options": [
+        "4",
+        "8",
+        "6",
+        "10",
+        "2"
+      ],
+      "solutionVideoId": "7b4e2b9e-ae72-4fba-9d0e-954cf5c4797f",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9C-AF-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Solve (5x − 3)/7 = 6.",
+      "diagram": null,
+      "options": [
+        "7",
+        "11",
+        "13",
+        "5",
+        "9"
+      ],
+      "solutionVideoId": "d42a5cce-5529-4515-a441-6f8e00be71b0",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y9C-AF-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Solve (4x + 3)/5 = 3.",
+      "diagram": null,
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "−1"
+      ],
+      "solutionVideoId": "f7debf99-975a-4971-be18-382664e4a78e",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9C-AF-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Solve (2x − 5)/3 = −3.",
+      "diagram": null,
+      "options": [
+        "−4",
+        "0",
+        "2",
+        "−2",
+        "−6"
+      ],
+      "solutionVideoId": "4e971b19-269a-4e2f-9eaf-493ecf781719",
+      "correctAnswer": "−2"
+    },
+    {
+      "sourceId": "Y9C-AF-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Simplify (2x + 3)/5 − (x + 2)/3.",
+      "diagram": null,
+      "options": [
+        "x/15 + 1/15",
+        "11x/15 − 1/15",
+        "16x/15 − 1/15",
+        "x/15 − 1/15",
+        "x/15 + 14/15"
+      ],
+      "solutionVideoId": "2da0ba24-808e-4b31-a794-fef7c4f5e01b",
+      "correctAnswer": "x/15 − 1/15"
+    },
+    {
+      "sourceId": "Y9C-AF-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Simplify (3x − 1)/4 − (2x + 5)/6.",
+      "diagram": null,
+      "options": [
+        "5x/12 + 13/12",
+        "5x/12 − 13/12",
+        "13x/12 − 13/12",
+        "17x/12 − 13/12",
+        "5x/12 − 1/12"
+      ],
+      "solutionVideoId": "956c8925-2e90-4841-9e92-a8318080dcba",
+      "correctAnswer": "5x/12 − 13/12"
+    },
+    {
+      "sourceId": "Y9C-AF-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Simplify (x + 2)/3 − (x − 2)/7.",
+      "diagram": null,
+      "options": [
+        "4x/21 − 20/21",
+        "10x/21 + 20/21",
+        "4x/21 + 20/21",
+        "25x/21 + 20/21",
+        "4x/21 + 41/21"
+      ],
+      "solutionVideoId": "a264a49f-c351-415e-94a3-3e18084ee899",
+      "correctAnswer": "4x/21 + 20/21"
+    },
+    {
+      "sourceId": "Y9C-AF-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Simplify (2x + 1)/7 − (3x + 2)/5.",
+      "diagram": null,
+      "options": [
+        "−11x/35 − 9/35",
+        "−11x/35 + 9/35",
+        "31x/35 − 9/35",
+        "24x/35 − 9/35",
+        "−11x/35 + 26/35"
+      ],
+      "solutionVideoId": "752b0b0b-e07f-4fbb-b0c7-c8ddbbe2ab64",
+      "correctAnswer": "−11x/35 − 9/35"
+    },
+    {
+      "sourceId": "Y9C-AF-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "Simplify (x + 4)/6 − (5x + 3)/8.",
+      "diagram": null,
+      "options": [
+        "−11x/24 − 7/24",
+        "19x/24 + 7/24",
+        "13x/24 + 7/24",
+        "−11x/24 + 31/24",
+        "−11x/24 + 7/24"
+      ],
+      "solutionVideoId": "ecbd5d2a-9911-4efd-bda2-3abe8d905cc9",
+      "correctAnswer": "−11x/24 + 7/24"
+    },
+    {
+      "sourceId": "Y9C-AF-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "Solve (2x + 1)/3 − (x + 4)/5 = 7/15.",
+      "diagram": null,
+      "options": [
+        "0",
+        "4",
+        "2",
+        "6",
+        "−2"
+      ],
+      "solutionVideoId": "9ee42060-8452-4ba6-a9af-6ea4a7f00e53",
+      "correctAnswer": "2"
+    },
+    {
+      "sourceId": "Y9C-AF-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Solve (3x − 2)/4 − (x + 5)/6 = −23/12.",
+      "diagram": null,
+      "options": [
+        "−1",
+        "−3",
+        "1",
+        "3",
+        "−5"
+      ],
+      "solutionVideoId": "fcbf003f-6a77-452d-925b-ed3669ee924b",
+      "correctAnswer": "−1"
+    },
+    {
+      "sourceId": "Y9C-AF-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Solve (4x + 3)/5 − (x − 2)/3 = 47/15.",
+      "diagram": null,
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "0"
+      ],
+      "solutionVideoId": "7e1eae93-c61a-4642-8dd2-e41d95054af4",
+      "correctAnswer": "4"
+    },
+    {
+      "sourceId": "Y9C-AF-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "Solve (2x − 5)/7 − (3x + 1)/4 = −33/14.",
+      "diagram": null,
+      "options": [
+        "1",
+        "5",
+        "7",
+        "−1",
+        "3"
+      ],
+      "solutionVideoId": "c05e9aea-e25c-4295-9d8e-7caa0d3f0eb7",
+      "correctAnswer": "3"
+    },
+    {
+      "sourceId": "Y9C-AF-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Solve (5x + 2)/6 − (2x + 7)/5 = −29/15.",
+      "diagram": null,
+      "options": [
+        "−4",
+        "0",
+        "2",
+        "−2",
+        "−6"
+      ],
+      "solutionVideoId": "0e41136e-b3de-4558-8920-9b80e365b1f0",
+      "correctAnswer": "−2"
+    }
+  ]
+}
