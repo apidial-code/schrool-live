@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Powers of Ten and Scientific Notation",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "426e0db8-0cc6-46da-b5d1-69b0950f17db",
+  "questions": [
+    {
+      "sourceId": "Y9C-PT-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "What is 10³?",
+      "diagram": null,
+      "options": [
+        "30",
+        "1,000",
+        "100",
+        "10,000",
+        "0.001"
+      ],
+      "solutionVideoId": "521eb9db-80fa-4ec9-adb7-d4233f9f5bf0",
+      "correctAnswer": "1,000"
+    },
+    {
+      "sourceId": "Y9C-PT-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "What is 10⁰?",
+      "diagram": null,
+      "options": [
+        "0",
+        "10",
+        "0.1",
+        "1",
+        "100"
+      ],
+      "solutionVideoId": "9b9b55c0-ef06-4428-af5e-853736f9a773",
+      "correctAnswer": "1"
+    },
+    {
+      "sourceId": "Y9C-PT-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "What is 10⁻²?",
+      "diagram": null,
+      "options": [
+        "0.01",
+        "−100",
+        "−0.01",
+        "0.02",
+        "100"
+      ],
+      "solutionVideoId": "dcdf8688-9d62-4022-8dac-fdc75fb7db67",
+      "correctAnswer": "0.01"
+    },
+    {
+      "sourceId": "Y9C-PT-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Evaluate 2⁻³.",
+      "diagram": null,
+      "options": [
+        "−8",
+        "−1/8",
+        "1/6",
+        "8",
+        "1/8"
+      ],
+      "solutionVideoId": "efa8659d-600f-4c3a-85cf-1e52ff24ccb3",
+      "correctAnswer": "1/8"
+    },
+    {
+      "sourceId": "Y9C-PT-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Write 7,000 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "7 × 10²",
+        "7 × 10⁻³",
+        "7 × 10³",
+        "70 × 10³",
+        "0.7 × 10⁵"
+      ],
+      "solutionVideoId": "e661a964-333d-460b-b1f5-8cbb7256fead",
+      "correctAnswer": "7 × 10³"
+    },
+    {
+      "sourceId": "Y9C-PT-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Write 0.006 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "6 × 10³",
+        "6 × 10⁻²",
+        "6 × 10⁻³",
+        "0.6 × 10⁻³",
+        "60 × 10⁻³"
+      ],
+      "solutionVideoId": "787a1e9c-ee70-462d-9c8e-d9c2320c9577",
+      "correctAnswer": "6 × 10⁻³"
+    },
+    {
+      "sourceId": "Y9C-PT-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Write 3.4 × 10² in ordinary decimal form.",
+      "diagram": null,
+      "options": [
+        "34",
+        "3,400",
+        "0.034",
+        "0.34",
+        "340"
+      ],
+      "solutionVideoId": "68d9684d-7308-4dca-a9bb-f042957d9126",
+      "correctAnswer": "340"
+    },
+    {
+      "sourceId": "Y9C-PT-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Write 8.2 × 10⁻² in ordinary decimal form.",
+      "diagram": null,
+      "options": [
+        "0.82",
+        "0.082",
+        "0.0082",
+        "82",
+        "820"
+      ],
+      "solutionVideoId": "f178bf1c-58e6-45f4-a592-36aefa6cae20",
+      "correctAnswer": "0.082"
+    },
+    {
+      "sourceId": "Y9C-PT-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Which expression is in standard scientific notation?",
+      "diagram": null,
+      "options": [
+        "45 × 10⁵",
+        "0.45 × 10⁷",
+        "450 × 10⁴",
+        "4.5 × 10⁶",
+        "0.045 × 10⁸"
+      ],
+      "solutionVideoId": "490a004d-ae25-499f-a510-c2eaf2d94599",
+      "correctAnswer": "4.5 × 10⁶"
+    },
+    {
+      "sourceId": "Y9C-PT-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Write 52,000 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "5.2 × 10⁴",
+        "5.2 × 10³",
+        "5.2 × 10⁵",
+        "52 × 10⁴",
+        "0.52 × 10⁴"
+      ],
+      "solutionVideoId": "5dcacf9d-4d9a-4c8f-90cb-4ea62d30fc72",
+      "correctAnswer": "5.2 × 10⁴"
+    },
+    {
+      "sourceId": "Y9C-PT-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Write 0.000304 in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3.04 × 10⁻³",
+        "3.04 × 10⁴",
+        "3.4 × 10⁻⁴",
+        "30.4 × 10⁻⁴",
+        "3.04 × 10⁻⁴"
+      ],
+      "solutionVideoId": "d1c2f9ad-1ab3-475d-a121-c1a822219fc6",
+      "correctAnswer": "3.04 × 10⁻⁴"
+    },
+    {
+      "sourceId": "Y9C-PT-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Write the value of 56 × 10⁴ in standard scientific notation.",
+      "diagram": null,
+      "options": [
+        "5.6 × 10⁵",
+        "5.6 × 10³",
+        "5.6 × 10⁴",
+        "5.6 × 10⁶",
+        "56 × 10⁵"
+      ],
+      "solutionVideoId": "71f92178-8497-474f-9513-154bd0c8bbbb",
+      "correctAnswer": "5.6 × 10⁵"
+    },
+    {
+      "sourceId": "Y9C-PT-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Write the value of 0.72 × 10⁻³ in standard scientific notation.",
+      "diagram": null,
+      "options": [
+        "7.2 × 10⁻²",
+        "7.2 × 10⁻³",
+        "7.2 × 10⁻⁵",
+        "7.2 × 10⁻⁴",
+        "7.2 × 10³"
+      ],
+      "solutionVideoId": "4206316b-a1ac-4ec9-b4ac-8e6f91ff603a",
+      "correctAnswer": "7.2 × 10⁻⁴"
+    },
+    {
+      "sourceId": "Y9C-PT-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Evaluate (2 × 10³) × (4 × 10⁻⁵).",
+      "diagram": null,
+      "options": [
+        "8 × 10⁻⁸",
+        "8 × 10⁻²",
+        "8 × 10²",
+        "6 × 10⁻²",
+        "8 × 10⁻³"
+      ],
+      "solutionVideoId": "f75523c4-d51e-4fed-a124-09e87cb7a28e",
+      "correctAnswer": "8 × 10⁻²"
+    },
+    {
+      "sourceId": "Y9C-PT-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Evaluate (6 × 10⁷) ÷ (3 × 10²).",
+      "diagram": null,
+      "options": [
+        "2 × 10⁹",
+        "2 × 10⁻⁵",
+        "2 × 10⁵",
+        "3 × 10⁵",
+        "18 × 10⁵"
+      ],
+      "solutionVideoId": "11abfc32-1df2-48eb-afe5-6129b6f4e8cd",
+      "correctAnswer": "2 × 10⁵"
+    },
+    {
+      "sourceId": "Y9C-PT-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "Evaluate (5 × 10⁻³) × (6 × 10⁴). Give the result in scientific notation.",
+      "diagram": null,
+      "options": [
+        "3 × 10²",
+        "3 × 10¹",
+        "3 × 10⁰",
+        "3 × 10³",
+        "3 × 10⁻²"
+      ],
+      "solutionVideoId": "6f5486dc-440d-41d5-8935-150ef2bec9cf",
+      "correctAnswer": "3 × 10¹"
+    },
+    {
+      "sourceId": "Y9C-PT-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "Evaluate 3.6 × 10⁵ + 2.1 × 10⁵.",
+      "diagram": null,
+      "options": [
+        "5.7 × 10¹⁰",
+        "1.5 × 10⁵",
+        "5.7 × 10⁵",
+        "5.7 × 10⁴",
+        "5.7 × 10⁶"
+      ],
+      "solutionVideoId": "57453576-2f60-4d4d-927e-f465fb1f1555",
+      "correctAnswer": "5.7 × 10⁵"
+    },
+    {
+      "sourceId": "Y9C-PT-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "Evaluate 4.2 × 10⁴ + 3 × 10³.",
+      "diagram": null,
+      "options": [
+        "7.2 × 10⁴",
+        "7.2 × 10³",
+        "4.23 × 10⁴",
+        "4.5 × 10³",
+        "4.5 × 10⁴"
+      ],
+      "solutionVideoId": "f0d0a893-d652-4c66-a53a-f50e27389610",
+      "correctAnswer": "4.5 × 10⁴"
+    },
+    {
+      "sourceId": "Y9C-PT-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Evaluate 8.5 × 10⁻² − 2 × 10⁻³.",
+      "diagram": null,
+      "options": [
+        "6.5 × 10⁻²",
+        "8.3 × 10⁻²",
+        "6.5 × 10⁻³",
+        "8.7 × 10⁻²",
+        "8.48 × 10⁻²"
+      ],
+      "solutionVideoId": "83be8854-45a7-4953-a3f1-29058af0d84c",
+      "correctAnswer": "8.3 × 10⁻²"
+    },
+    {
+      "sourceId": "Y9C-PT-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "Which number is largest?",
+      "diagram": null,
+      "options": [
+        "9 × 10⁻⁴",
+        "8 × 10⁻⁵",
+        "4 × 10⁻³",
+        "5 × 10⁻³",
+        "7 × 10⁻⁴"
+      ],
+      "solutionVideoId": "f36cb2bd-daa4-47c7-b034-5702ca73f097",
+      "correctAnswer": "5 × 10⁻³"
+    },
+    {
+      "sourceId": "Y9C-PT-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A file transfer moves 3.2 × 10⁶ bytes per second for 4.5 × 10² seconds. How many bytes are transferred?",
+      "diagram": null,
+      "options": [
+        "1.44 × 10⁸",
+        "1.44 × 10⁴",
+        "7.7 × 10⁸",
+        "1.44 × 10⁹",
+        "1.44 × 10¹⁰"
+      ],
+      "solutionVideoId": "35df7189-943b-4f1c-b45f-bc50a0a94614",
+      "correctAnswer": "1.44 × 10⁹"
+    },
+    {
+      "sourceId": "Y9C-PT-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A sample of mass 6.4 × 10⁻³ g is shared equally between 8 × 10² containers. What mass goes in each container?",
+      "diagram": null,
+      "options": [
+        "8 × 10⁻⁵ g",
+        "8 × 10⁻⁶ g",
+        "8 × 10⁻⁴ g",
+        "8 × 10⁻⁷ g",
+        "8 × 10⁻¹ g"
+      ],
+      "solutionVideoId": "909d8340-5397-4464-a64d-cc745a66b464",
+      "correctAnswer": "8 × 10⁻⁶ g"
+    },
+    {
+      "sourceId": "Y9C-PT-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Two distances are 2.45 × 10⁷ m and 8.5 × 10⁵ m. What is their sum?",
+      "diagram": null,
+      "options": [
+        "2.4585 × 10⁷ m",
+        "3.30 × 10⁷ m",
+        "2.535 × 10⁷ m",
+        "1.095 × 10⁸ m",
+        "2.365 × 10⁷ m"
+      ],
+      "solutionVideoId": "41191b9e-96c1-4147-b791-3bf0793ad267",
+      "correctAnswer": "2.535 × 10⁷ m"
+    },
+    {
+      "sourceId": "Y9C-PT-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "Evaluate 1.02 × 10⁶ − 9.8 × 10⁵.",
+      "diagram": null,
+      "options": [
+        "4 × 10⁴",
+        "4 × 10⁵",
+        "4 × 10⁶",
+        "4 × 10³",
+        "8 × 10⁴"
+      ],
+      "solutionVideoId": "56dce700-abbd-4802-ab09-e62363e0d3e4",
+      "correctAnswer": "4 × 10⁴"
+    },
+    {
+      "sourceId": "Y9C-PT-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "How many times as large is 4 × 10⁵ as 8 × 10²?",
+      "diagram": null,
+      "options": [
+        "5 × 10³",
+        "5 × 10¹",
+        "2 × 10²",
+        "2 × 10³",
+        "5 × 10²"
+      ],
+      "solutionVideoId": "87e23ca6-f6ed-414d-9c0e-5074ba5e449a",
+      "correctAnswer": "5 × 10²"
+    },
+    {
+      "sourceId": "Y9C-PT-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A rectangular surface is 2.5 × 10⁻² m long and 3.6 × 10⁻³ m wide. Find its area.",
+      "diagram": null,
+      "options": [
+        "9 × 10⁻⁶ m²",
+        "9 × 10⁻¹ m²",
+        "9 × 10⁻⁵ m²",
+        "6.1 × 10⁻⁵ m²",
+        "9 × 10⁵ m²"
+      ],
+      "solutionVideoId": "6808b6a4-4bb3-4677-9edc-dc83dcbc3bcc",
+      "correctAnswer": "9 × 10⁻⁵ m²"
+    },
+    {
+      "sourceId": "Y9C-PT-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "Evaluate [(2 × 10⁴) × (9 × 10⁻³)] ÷ (3 × 10²).",
+      "diagram": null,
+      "options": [
+        "6 × 10⁻¹",
+        "6 × 10⁻²",
+        "6 × 10¹",
+        "6 × 10⁻³",
+        "6 × 10²"
+      ],
+      "solutionVideoId": "b90451f8-ccdf-4f23-9f48-c3e4f2455c2c",
+      "correctAnswer": "6 × 10⁻¹"
+    },
+    {
+      "sourceId": "Y9C-PT-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A tank holds 2.4 × 10³ L. Add 6 × 10² L, then divide the total equally between 5 tanks. How much goes into each tank?",
+      "diagram": null,
+      "options": [
+        "6 × 10³ L",
+        "6 × 10² L",
+        "4.8 × 10² L",
+        "3 × 10² L",
+        "3 × 10³ L"
+      ],
+      "solutionVideoId": "4b20ca3c-e83d-4e63-b0d7-6d76bffb78cf",
+      "correctAnswer": "6 × 10² L"
+    },
+    {
+      "sourceId": "Y9C-PT-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "What integer n makes (3 × 10ⁿ) × (2 × 10⁻⁴) = 6 × 10²?",
+      "diagram": null,
+      "options": [
+        "−6",
+        "−2",
+        "2",
+        "8",
+        "6"
+      ],
+      "solutionVideoId": "5ed2e33f-b7b2-43c7-a45a-ee0c81d93b0b",
+      "correctAnswer": "6"
+    },
+    {
+      "sourceId": "Y9C-PT-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A measurement is 3.996 × 10⁻⁴ m. Write it in scientific notation to 3 significant figures.",
+      "diagram": null,
+      "options": [
+        "4.0 × 10⁻⁴ m",
+        "3.99 × 10⁻⁴ m",
+        "4.00 × 10⁻³ m",
+        "4.00 × 10⁻⁴ m",
+        "3.00 × 10⁻⁴ m"
+      ],
+      "solutionVideoId": "1b341613-db02-41b2-ad1d-d009e0d57494",
+      "correctAnswer": "4.00 × 10⁻⁴ m"
+    }
+  ]
+}
