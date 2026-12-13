@@ -176,11 +176,23 @@ const unitPrices = {
   reason: "Practise comparing prices using the same unit before returning to Lesson 4.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices] as const;
+const distanceTimeGraphs = {
+  key: "year-8-distance-time-graphs",
+  coreCourseId: 4,
+  coreLessonId: 59,
+  coreTitle: "Year 8 Lesson 6 · Distance–Time Graphs",
+  courseId: 7,
+  lessonId: 140,
+  title: "Reading Distance–Time Graphs",
+  reason: "Practise reading axes, scales and flat sections before returning to Lesson 6.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
   if (yearLevel === 8 && lessonNumber === 4) return unitPrices;
+  if (yearLevel === 8 && lessonNumber === 6) return distanceTimeGraphs;
   if (yearLevel === 8 && lessonNumber === 16) return circumference;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
