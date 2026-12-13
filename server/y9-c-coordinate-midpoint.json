@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math IV Year 9 C Revision",
+  "title": "Midpoint on the Cartesian Plane",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "63f4849f-733a-4626-8e8d-c2d2557d2cf6",
+  "questions": [
+    {
+      "sourceId": "Y9C-CM-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "Find the midpoint of the segment joining (2, 3) and (8, 3).",
+      "diagram": null,
+      "options": [
+        "(6, 3)",
+        "(5, 3)",
+        "(5, 2)",
+        "(4, 4)",
+        "(7, 1)"
+      ],
+      "solutionVideoId": "ec2277d7-f723-486b-9206-d8ac7bf166a3",
+      "correctAnswer": "(5, 3)"
+    },
+    {
+      "sourceId": "Y9C-CM-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "Find the midpoint of the segment joining (5, 2) and (5, 10).",
+      "diagram": null,
+      "options": [
+        "(6, 6)",
+        "(5, 5)",
+        "(4, 7)",
+        "(5, 6)",
+        "(7, 4)"
+      ],
+      "solutionVideoId": "1d95b655-aa6d-4e6c-bb74-a30c0cbb70a1",
+      "correctAnswer": "(5, 6)"
+    },
+    {
+      "sourceId": "Y9C-CM-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Find the midpoint of the segment joining (0, 0) and (8, 4).",
+      "diagram": null,
+      "options": [
+        "(4, 2)",
+        "(5, 2)",
+        "(4, 1)",
+        "(3, 3)",
+        "(6, 0)"
+      ],
+      "solutionVideoId": "6de468a6-d0b8-4ee0-b277-528fe488c981",
+      "correctAnswer": "(4, 2)"
+    },
+    {
+      "sourceId": "Y9C-CM-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "Find the midpoint of the segment joining (2, 1) and (4, 7).",
+      "diagram": null,
+      "options": [
+        "(4, 4)",
+        "(3, 3)",
+        "(2, 5)",
+        "(5, 2)",
+        "(3, 4)"
+      ],
+      "solutionVideoId": "c0c15763-da10-439f-8f22-7e156703faa1",
+      "correctAnswer": "(3, 4)"
+    },
+    {
+      "sourceId": "Y9C-CM-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Find the midpoint of the segment joining (−6, 4) and (2, 4).",
+      "diagram": null,
+      "options": [
+        "(−1, 4)",
+        "(−2, 3)",
+        "(−2, 4)",
+        "(−3, 5)",
+        "(0, 2)"
+      ],
+      "solutionVideoId": "1d2817fa-22ef-4ea8-a4ca-e8ba6ba259ca",
+      "correctAnswer": "(−2, 4)"
+    },
+    {
+      "sourceId": "Y9C-CM-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Find the midpoint of the segment joining (3, −4) and (3, 6).",
+      "diagram": null,
+      "options": [
+        "(4, 1)",
+        "(3, 0)",
+        "(3, 1)",
+        "(2, 2)",
+        "(5, −1)"
+      ],
+      "solutionVideoId": "53b1046e-8602-4260-873b-d47d75f56621",
+      "correctAnswer": "(3, 1)"
+    },
+    {
+      "sourceId": "Y9C-CM-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Find the midpoint of the segment joining (0, 6) and (10, 0).",
+      "diagram": null,
+      "options": [
+        "(6, 3)",
+        "(5, 2)",
+        "(4, 4)",
+        "(7, 1)",
+        "(5, 3)"
+      ],
+      "solutionVideoId": "6b4ab9ea-6b35-4ae3-a210-85b2b9cbca79",
+      "correctAnswer": "(5, 3)"
+    },
+    {
+      "sourceId": "Y9C-CM-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "Find the midpoint of the segment joining (−8, 2) and (−2, 2).",
+      "diagram": null,
+      "options": [
+        "(−4, 2)",
+        "(−5, 2)",
+        "(−5, 1)",
+        "(−6, 3)",
+        "(−3, 0)"
+      ],
+      "solutionVideoId": "ee13575b-24cd-42a1-b5ff-bb1156f2eb67",
+      "correctAnswer": "(−5, 2)"
+    },
+    {
+      "sourceId": "Y9C-CM-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "Find the midpoint of the segment joining (4, 4) and (10, 8).",
+      "diagram": null,
+      "options": [
+        "(8, 6)",
+        "(7, 5)",
+        "(6, 7)",
+        "(7, 6)",
+        "(9, 4)"
+      ],
+      "solutionVideoId": "3bbc02b7-f939-48a5-bb5f-c25c7cbe52b2",
+      "correctAnswer": "(7, 6)"
+    },
+    {
+      "sourceId": "Y9C-CM-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Find the midpoint of the segment joining (1, 9) and (7, 3).",
+      "diagram": null,
+      "options": [
+        "(4, 6)",
+        "(5, 6)",
+        "(4, 5)",
+        "(3, 7)",
+        "(6, 4)"
+      ],
+      "solutionVideoId": "1c48de6f-7c32-4ae8-8aca-9845ab69b640",
+      "correctAnswer": "(4, 6)"
+    },
+    {
+      "sourceId": "Y9C-CM-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "Find the midpoint of the segment joining (−3, 4) and (6, −5).",
+      "diagram": null,
+      "options": [
+        "(5/2, −1/2)",
+        "(3/2, −3/2)",
+        "(1/2, 1/2)",
+        "(7/2, −5/2)",
+        "(3/2, −1/2)"
+      ],
+      "solutionVideoId": "6bc778aa-6ea0-4e46-a336-8722c13c116d",
+      "correctAnswer": "(3/2, −1/2)"
+    },
+    {
+      "sourceId": "Y9C-CM-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Find the midpoint of the segment joining (−7, −5) and (−2, 4).",
+      "diagram": null,
+      "options": [
+        "(−9/2, −1/2)",
+        "(−7/2, −1/2)",
+        "(−9/2, −3/2)",
+        "(−11/2, 1/2)",
+        "(−5/2, −5/2)"
+      ],
+      "solutionVideoId": "4ac1bba0-22ec-4f4f-bd6f-6a9b561c45fa",
+      "correctAnswer": "(−9/2, −1/2)"
+    },
+    {
+      "sourceId": "Y9C-CM-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Find the midpoint of the segment joining (1, −9) and (−4, −4).",
+      "diagram": null,
+      "options": [
+        "(−1/2, −13/2)",
+        "(−3/2, −15/2)",
+        "(−5/2, −11/2)",
+        "(−3/2, −13/2)",
+        "(1/2, −17/2)"
+      ],
+      "solutionVideoId": "8ac0bb08-0796-4fc3-8dc2-36ab488ce7d4",
+      "correctAnswer": "(−3/2, −13/2)"
+    },
+    {
+      "sourceId": "Y9C-CM-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "Find the midpoint of the segment joining (5/2, 6/5) and (15/2, 19/5).",
+      "diagram": null,
+      "options": [
+        "(6, 5/2)",
+        "(5, 5/2)",
+        "(5, 3/2)",
+        "(4, 7/2)",
+        "(7, 1/2)"
+      ],
+      "solutionVideoId": "4f535fbc-b326-4735-9075-2c0c8e2ad621",
+      "correctAnswer": "(5, 5/2)"
+    },
+    {
+      "sourceId": "Y9C-CM-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Find the midpoint of the segment joining (0, −9) and (7, 0).",
+      "diagram": null,
+      "options": [
+        "(9/2, −9/2)",
+        "(7/2, −11/2)",
+        "(7/2, −9/2)",
+        "(5/2, −7/2)",
+        "(11/2, −13/2)"
+      ],
+      "solutionVideoId": "9a74ebc6-1659-405c-946a-cda4c7b31085",
+      "correctAnswer": "(7/2, −9/2)"
+    },
+    {
+      "sourceId": "Y9C-CM-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "One endpoint is (2, 3) and the midpoint is (5, 5). Find the other endpoint.",
+      "diagram": null,
+      "options": [
+        "(8, 7)",
+        "(10, 7)",
+        "(8, 9)",
+        "(6, 8)",
+        "(9, 5)"
+      ],
+      "solutionVideoId": "c39ea2d9-9c8d-4b1a-ae01-011f264ce684",
+      "correctAnswer": "(8, 7)"
+    },
+    {
+      "sourceId": "Y9C-CM-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "One endpoint is (−3, 2) and the midpoint is (1, −1). Find the other endpoint.",
+      "diagram": null,
+      "options": [
+        "(7, −4)",
+        "(5, −2)",
+        "(5, −4)",
+        "(3, −3)",
+        "(6, −6)"
+      ],
+      "solutionVideoId": "88adfef6-4250-441d-948f-b1e358a15514",
+      "correctAnswer": "(5, −4)"
+    },
+    {
+      "sourceId": "Y9C-CM-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "One endpoint is (5, −1) and the midpoint is (1/2, −9/2). Find the other endpoint.",
+      "diagram": null,
+      "options": [
+        "(−2, −8)",
+        "(−4, −6)",
+        "(−6, −7)",
+        "(−3, −10)",
+        "(−4, −8)"
+      ],
+      "solutionVideoId": "8acb92fd-9341-41e4-b3e2-de817e381a3c",
+      "correctAnswer": "(−4, −8)"
+    },
+    {
+      "sourceId": "Y9C-CM-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "One endpoint is (−6, −8) and the midpoint is (−3, −2). Find the other endpoint.",
+      "diagram": null,
+      "options": [
+        "(2, 4)",
+        "(0, 4)",
+        "(0, 6)",
+        "(−2, 5)",
+        "(1, 2)"
+      ],
+      "solutionVideoId": "62ff6630-e506-45c2-a6d9-f0a0c2e9fffc",
+      "correctAnswer": "(0, 4)"
+    },
+    {
+      "sourceId": "Y9C-CM-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "One endpoint is (3, 7) and the midpoint is (4, 5/2). Find the other endpoint.",
+      "diagram": null,
+      "options": [
+        "(7, −2)",
+        "(5, 0)",
+        "(3, −1)",
+        "(5, −2)",
+        "(6, −4)"
+      ],
+      "solutionVideoId": "986d9cbf-00e4-4720-9ad8-0d6beeca46f4",
+      "correctAnswer": "(5, −2)"
+    },
+    {
+      "sourceId": "Y9C-CM-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A walking trail is straight. One endpoint on the grid is (−4, 5) and the halfway marker is (3, 1). Where is the other endpoint?",
+      "diagram": null,
+      "options": [
+        "(12, −3)",
+        "(10, −1)",
+        "(8, −2)",
+        "(10, −3)",
+        "(11, −5)"
+      ],
+      "solutionVideoId": "a6bc4116-0f4d-4aac-8d92-650e1c86d54d",
+      "correctAnswer": "(10, −3)"
+    },
+    {
+      "sourceId": "Y9C-CM-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A rectangle has opposite vertices (5, −7) and an unknown point. Its centre is (−3/2, −3/2). Find the unknown vertex.",
+      "diagram": null,
+      "options": [
+        "(−6, 4)",
+        "(−8, 4)",
+        "(−8, 6)",
+        "(−10, 5)",
+        "(−7, 2)"
+      ],
+      "solutionVideoId": "90789d4b-c926-4d95-8518-dfdb5267e716",
+      "correctAnswer": "(−8, 4)"
+    },
+    {
+      "sourceId": "Y9C-CM-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Point (−9, −2) is reflected through point (−3/2, 5/2). Find its image.",
+      "diagram": null,
+      "options": [
+        "(8, 7)",
+        "(6, 9)",
+        "(6, 7)",
+        "(4, 8)",
+        "(7, 5)"
+      ],
+      "solutionVideoId": "ee4ccc38-15e0-4d8c-ac7b-88fc51f84d95",
+      "correctAnswer": "(6, 7)"
+    },
+    {
+      "sourceId": "Y9C-CM-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A line segment starts at (7, 1). Its midpoint is (2, 6). What is its endpoint?",
+      "diagram": null,
+      "options": [
+        "(−3, 11)",
+        "(−1, 11)",
+        "(−3, 13)",
+        "(−5, 12)",
+        "(−2, 9)"
+      ],
+      "solutionVideoId": "b500df1c-274b-4b96-93ba-4c63173d54e0",
+      "correctAnswer": "(−3, 11)"
+    },
+    {
+      "sourceId": "Y9C-CM-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A parallelogram has a diagonal from (−8, 12) to an unknown vertex. The diagonals intersect at (−2, 3). Find the other end of that diagonal.",
+      "diagram": null,
+      "options": [
+        "(6, −6)",
+        "(4, −4)",
+        "(2, −5)",
+        "(5, −8)",
+        "(4, −6)"
+      ],
+      "solutionVideoId": "b56fb0eb-3bff-4e0f-a89e-d2131ee66347",
+      "correctAnswer": "(4, −6)"
+    },
+    {
+      "sourceId": "Y9C-CM-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "The midpoint of the segment from (−6, 10) to (k, −2) is (−1/2, 4). Find k.",
+      "diagram": null,
+      "options": [
+        "3",
+        "7",
+        "5",
+        "9",
+        "1"
+      ],
+      "solutionVideoId": "9b028504-8f7e-4b77-875d-09d336645fa1",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y9C-CM-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "The midpoint of the segment from (9, −4) to (k, 8) is (1/2, 2). Find k.",
+      "diagram": null,
+      "options": [
+        "−8",
+        "−10",
+        "−6",
+        "−4",
+        "−12"
+      ],
+      "solutionVideoId": "03b90cb2-2dc5-4e20-862c-8882d7ba7334",
+      "correctAnswer": "−8"
+    },
+    {
+      "sourceId": "Y9C-CM-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "The midpoint of the segment from (−3, 7) to (k, −9) is (−7, −1). Find k.",
+      "diagram": null,
+      "options": [
+        "−13",
+        "−11",
+        "−9",
+        "−7",
+        "−15"
+      ],
+      "solutionVideoId": "449ddb31-4b72-4cac-acc4-f59c900d4526",
+      "correctAnswer": "−11"
+    },
+    {
+      "sourceId": "Y9C-CM-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "The midpoint of the segment from (4, −3) to (k, 2) is (17/2, −1/2). Find k.",
+      "diagram": null,
+      "options": [
+        "11",
+        "15",
+        "17",
+        "9",
+        "13"
+      ],
+      "solutionVideoId": "97efb515-a7b1-42ef-b39a-a2a2b3b3533e",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y9C-CM-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "The midpoint of the segment from (−5, 11) to (k, 0) is (3/2, 11/2). Find k.",
+      "diagram": null,
+      "options": [
+        "6",
+        "10",
+        "12",
+        "8",
+        "4"
+      ],
+      "solutionVideoId": "dd1effec-f7e9-46d2-8634-0a0fb81fb727",
+      "correctAnswer": "8"
+    }
+  ]
+}
