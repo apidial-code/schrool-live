@@ -165,10 +165,22 @@ const circumference = {
   reason: "Practise identifying circle measurements and calculating circumference before returning to Lesson 16.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference] as const;
+const unitPrices = {
+  key: "year-8-comparing-unit-prices",
+  coreCourseId: 4,
+  coreLessonId: 57,
+  coreTitle: "Year 8 Lesson 4 · Rates, Unit Prices and Best Buys",
+  courseId: 7,
+  lessonId: 139,
+  title: "Comparing Unit Prices",
+  reason: "Practise comparing prices using the same unit before returning to Lesson 4.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
+  if (yearLevel === 8 && lessonNumber === 4) return unitPrices;
   if (yearLevel === 8 && lessonNumber === 16) return circumference;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
