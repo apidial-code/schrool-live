@@ -296,6 +296,7 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
   const revisionTitle = new Map([
     [90, "Significant Figures"],
     [91, "Measurement Error"],
+    [92, "Algebraic Fractions and Clearing Denominators"],
     [100, "Gradient, Intercepts and Special Lines"],
     [105, "Similar Figures and Scale Drawings"],
     [110, "Faces, Nets and Hidden Joins"],

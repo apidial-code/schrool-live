@@ -110,12 +110,24 @@ const facesNets = {
   reason: "Practise folding nets and finding exposed surface area before returning to Lesson 25.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets] as const;
+const algebraicFractions = {
+  key: "year-9-algebraic-fractions",
+  coreCourseId: 5,
+  coreLessonId: 92,
+  coreTitle: "Year 9 Lesson 7 · Operations with Algebraic Fractions with Numerical Denominators",
+  courseId: 6,
+  lessonId: 134,
+  title: "Algebraic Fractions and Clearing Denominators",
+  reason: "Practise finding common denominators and clearing fractions before returning to Lesson 7.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
+  if (yearLevel === 9 && lessonNumber === 7) return algebraicFractions;
   if (yearLevel === 9 && lessonNumber === 15) return gradientIntercepts;
   if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
   if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
