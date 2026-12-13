@@ -154,10 +154,22 @@ const rightAngledTrig = {
   reason: "Practise choosing trigonometric ratios and finding missing sides and angles before returning to Lesson 21.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig] as const;
+const circumference = {
+  key: "year-8-circumference",
+  coreCourseId: 4,
+  coreLessonId: 69,
+  coreTitle: "Year 8 Lesson 16 · Circumference of Circles",
+  courseId: 7,
+  lessonId: 138,
+  title: "Radius, Diameter and Circumference",
+  reason: "Practise identifying circle measurements and calculating circumference before returning to Lesson 16.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
+  if (yearLevel === 8 && lessonNumber === 16) return circumference;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;

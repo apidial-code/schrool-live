@@ -294,6 +294,7 @@ function GuidedPractice({ tasks }: { tasks: GuidedTask[] }) {
 function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId: number }) {
   const valid = enrollmentId > 0 && lessonId > 0;
   const revisionTitle = new Map([
+    [69, "Radius, Diameter and Circumference"],
     [88, "Powers of Ten and Scientific Notation"],
     [90, "Significant Figures"],
     [91, "Measurement Error"],

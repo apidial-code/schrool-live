@@ -185,12 +185,15 @@ export const revisionRouter = router({
   }),
   availability: pilot.input(enrollmentInput).query(async ({ ctx, input }) => {
     if (ctx.user.role !== "student") return null;
-    const route = routeFor(5, input.coreLessonId);
+    const route = input.coreLessonId === undefined
+      ? routeFor(5)
+      : pilotRevisionRoutes.find(candidate =>
+          candidate.coreCourseId !== 3 && candidate.coreLessonId === input.coreLessonId);
     if (!route) return null;
     const [row] = await ctx.db.select({ accessEndsAt: enrollments.accessEndsAt })
       .from(revisionAssignments).innerJoin(enrollments, eq(enrollments.id, revisionAssignments.enrollmentId))
       .where(and(active, eq(enrollments.id, input.enrollmentId),
-        eq(enrollments.studentId, ctx.user.id), eq(enrollments.courseId, 5), matchesAssignment(route))).limit(1);
+        eq(enrollments.studentId, ctx.user.id), eq(enrollments.courseId, route.coreCourseId), matchesAssignment(route))).limit(1);
     return row && accessPeriodOpen("elite", row.accessEndsAt, Date.now()) ? route.coreLessonId : null;
   }),
   open: student.query(async ({ ctx }) => {
@@ -203,7 +206,7 @@ export const revisionRouter = router({
       video: `https://iframe.mediadelivery.net/embed/${lesson.bunnyLibraryId}/${lesson.bunnyVideoId}`,
       questions: ctx.entry.completedAt ? [] : (await questions(ctx.db, recommendation.lessonId)).map(({ answer, solutionVideoId, ...question }) => ({
         ...question,
-        solutionUrl: recommendation.coreCourseId === 5 && solutionVideoId
+        solutionUrl: recommendation.coreCourseId !== 3 && solutionVideoId
           ? `https://iframe.mediadelivery.net/embed/${lesson.bunnyLibraryId}/${solutionVideoId}`
           : null,
       })),
