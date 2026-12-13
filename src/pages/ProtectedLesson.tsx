@@ -301,6 +301,7 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
     [97, "Midpoint on the Cartesian Plane"],
     [100, "Gradient, Intercepts and Special Lines"],
     [105, "Similar Figures and Scale Drawings"],
+    [106, "Right-Angled Trig Foundations"],
     [110, "Faces, Nets and Hidden Joins"],
     [113, "Volume of Composite Solids"],
     [114, "Financial Maths Applications"],

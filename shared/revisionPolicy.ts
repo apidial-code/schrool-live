@@ -143,7 +143,18 @@ const powersOfTen = {
   reason: "Practise powers of ten and scientific notation before returning to Lesson 3.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen] as const;
+const rightAngledTrig = {
+  key: "year-9-right-angled-trig",
+  coreCourseId: 5,
+  coreLessonId: 106,
+  coreTitle: "Year 9 Lesson 21 · Sine, Cosine and Tangent Ratios in Right-Angled Triangles",
+  courseId: 6,
+  lessonId: 137,
+  title: "Right-Angled Trig Foundations",
+  reason: "Practise choosing trigonometric ratios and finding missing sides and angles before returning to Lesson 21.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -156,6 +167,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 9 && lessonNumber === 33) return quartilesBoxPlots;
   if (yearLevel === 9 && lessonNumber === 37) return probabilityTrees;
   if (yearLevel === 9 && lessonNumber === 20) return similarFigures;
+  if (yearLevel === 9 && lessonNumber === 21) return rightAngledTrig;
   if (yearLevel === 9 && lessonNumber === 25) return facesNets;
   if (yearLevel === 9 && lessonNumber === 28) return compositeVolumes;
   if (yearLevel === 9 && lessonNumber === 29) return financialMaths;
