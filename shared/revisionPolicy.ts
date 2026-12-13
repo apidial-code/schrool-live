@@ -187,12 +187,24 @@ const distanceTimeGraphs = {
   reason: "Practise reading axes, scales and flat sections before returning to Lesson 6.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs] as const;
+const rightTriangles = {
+  key: "year-8-right-triangles",
+  coreCourseId: 4,
+  coreLessonId: 60,
+  coreTitle: "Year 8 Lesson 7 · Pythagoras: Finding the Hypotenuse",
+  courseId: 7,
+  lessonId: 141,
+  title: "Right Triangles and Their Sides",
+  reason: "Practise identifying right angles and hypotenuses before returning to Lesson 7.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
   if (yearLevel === 8 && lessonNumber === 4) return unitPrices;
   if (yearLevel === 8 && lessonNumber === 6) return distanceTimeGraphs;
+  if (yearLevel === 8 && lessonNumber === 7) return rightTriangles;
   if (yearLevel === 8 && lessonNumber === 16) return circumference;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;

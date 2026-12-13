@@ -296,6 +296,7 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
   const revisionTitle = new Map([
     [57, "Comparing Unit Prices"],
     [59, "Reading Distance–Time Graphs"],
+    [60, "Right Triangles and Their Sides"],
     [69, "Radius, Diameter and Circumference"],
     [88, "Powers of Ten and Scientific Notation"],
     [90, "Significant Figures"],
