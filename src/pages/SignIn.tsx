@@ -152,7 +152,9 @@ export default function SignIn() {
           </label>
 
           <p style={{ fontSize: 14 }}>
-            For family accounts on a personal device only.
+            {window.location.hostname === "schrool-platform-staging-3583c1139100.herokuapp.com"
+              ? "For family and tutor accounts on a personal device only."
+              : "For family accounts on a personal device only."}
             Leave unchecked on shared devices.
             Staff sessions last up to eight hours.
           </p>

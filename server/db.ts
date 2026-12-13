@@ -461,9 +461,11 @@ export async function consumeLoginLink(data: {
       return undefined;
     }
 
-    const rememberDevice =
-      ["student", "parent"].includes(user.role) &&
-      link.rememberDevice === true;
+    const stagingTutor = user.role === "teacher" &&
+      process.env.APP_BASE_URL?.trim() === "https://schrool-platform-staging-3583c1139100.herokuapp.com" &&
+      !!process.env.JAWSDB_URL && process.env.DATABASE_URL === process.env.JAWSDB_URL;
+    const rememberDevice = link.rememberDevice === true &&
+      (user.role === "student" || user.role === "parent" || stagingTutor);
 
     const lifetimeMs = rememberDevice
       ? 30 * 24 * 60 * 60 * 1000
