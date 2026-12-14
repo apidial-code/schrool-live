@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8 C Revision",
+  "title": "Populations and Samples",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "ce762827-f30f-4ce9-8f5b-02da8e8298c6",
+  "questions": [
+    {
+      "sourceId": "Y8C-PS-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A school wants to know the favourite school sport of all 420 of its students. It asks 50 students. Who is the population?",
+      "diagram": null,
+      "options": [
+        "The 50 students asked",
+        "Students who play sport",
+        "All 420 students at the school",
+        "Only the school’s teachers",
+        "Students at every school"
+      ],
+      "solutionVideoId": "c32e469e-5219-477e-b0d9-269df3549641",
+      "correctAnswer": "All 420 students at the school"
+    },
+    {
+      "sourceId": "Y8C-PS-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A library asks 24 of its 180 members which opening time they prefer. Who is the sample?",
+      "diagram": null,
+      "options": [
+        "The 24 members asked",
+        "All 180 members",
+        "Only the library staff",
+        "Everyone in town",
+        "Members who were not asked"
+      ],
+      "solutionVideoId": "5d7beb31-9294-45ce-a9e1-5833792c445a",
+      "correctAnswer": "The 24 members asked"
+    },
+    {
+      "sourceId": "Y8C-PS-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "A principal asks every student at the school how they travel to school. What is this?",
+      "diagram": null,
+      "options": [
+        "A sample survey only",
+        "A prediction",
+        "A tally of cyclists only",
+        "A survey of one year level",
+        "A census"
+      ],
+      "solutionVideoId": "05bc6183-c308-4e48-95ac-ed50d577e25c",
+      "correctAnswer": "A census"
+    },
+    {
+      "sourceId": "Y8C-PS-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A coach wants to know the preferred training day of all 18 players on one team. She asks 6 of those players. Who is the population?",
+      "diagram": null,
+      "options": [
+        "The 6 players asked",
+        "All 18 players on that team",
+        "Only players who prefer Saturday",
+        "All players in the competition",
+        "The coaches of all teams"
+      ],
+      "solutionVideoId": "3bb97a43-fd0a-4acd-a77a-a772eac6f831",
+      "correctAnswer": "All 18 players on that team"
+    },
+    {
+      "sourceId": "Y8C-PS-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "A museum asks 35 visitors about the displays. It wants to understand the views of all 280 visitors who came that day. Who is the sample?",
+      "diagram": null,
+      "options": [
+        "All 280 visitors that day",
+        "All visitors this year",
+        "Everyone who visited a particular display",
+        "The 35 visitors asked",
+        "Museum staff"
+      ],
+      "solutionVideoId": "df998761-7363-49e6-8a5d-6fb5719cca87",
+      "correctAnswer": "The 35 visitors asked"
+    },
+    {
+      "sourceId": "Y8C-PS-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "A council wants to know what all households in one suburb think of a new park. Which plan is a census of that population?",
+      "diagram": null,
+      "options": [
+        "Ask 60 randomly selected households",
+        "Ask only households next to the park",
+        "Ask every household on one street",
+        "Ask every household in that suburb",
+        "Ask only people inside the park"
+      ],
+      "solutionVideoId": "61e4ae6d-858d-4c9a-8cd5-7d143e78882d",
+      "correctAnswer": "Ask every household in that suburb"
+    },
+    {
+      "sourceId": "Y8C-PS-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "A school asks 30 Year 8 students which clubs they like. It wants to understand the preferences of every Year 8 student at the school. Who is the population?",
+      "diagram": null,
+      "options": [
+        "The 30 Year 8 students asked",
+        "Every Year 8 student at that school",
+        "Everyone in every year level",
+        "The members of one club",
+        "The teachers who run the clubs"
+      ],
+      "solutionVideoId": "8fab2202-1389-4dd8-933a-f1614f9def45",
+      "correctAnswer": "Every Year 8 student at that school"
+    },
+    {
+      "sourceId": "Y8C-PS-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A bakery checks every loaf in today’s batch of 75 for the same quality measure. Which group is the population?",
+      "diagram": null,
+      "options": [
+        "All 75 loaves in today’s batch",
+        "Only loaves that pass the check",
+        "The first 10 loaves checked",
+        "Every loaf the bakery has ever made",
+        "The employees who made the loaves"
+      ],
+      "solutionVideoId": "956eb881-eb16-4ceb-bf37-d3cf94753986",
+      "correctAnswer": "All 75 loaves in today’s batch"
+    },
+    {
+      "sourceId": "Y8C-PS-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A teacher asks 8 of the 26 students in a class what kind of assignment they prefer. What is the sample size?",
+      "diagram": null,
+      "options": [
+        "18",
+        "26",
+        "34",
+        "1",
+        "8"
+      ],
+      "solutionVideoId": "4bc87d5e-9374-4a58-a9a0-8dd4687280df",
+      "correctAnswer": "8"
+    },
+    {
+      "sourceId": "Y8C-PS-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Which statement describes a census?",
+      "diagram": null,
+      "options": [
+        "Only a randomly chosen part of the population is asked.",
+        "Only volunteers are asked.",
+        "Data are collected from every member of the target population.",
+        "The people closest to the researcher are asked.",
+        "A conclusion is made before any data are collected."
+      ],
+      "solutionVideoId": "232e0fc2-f92f-4f70-a113-f9b2b329485b",
+      "correctAnswer": "Data are collected from every member of the target population."
+    },
+    {
+      "sourceId": "Y8C-PS-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A school wants all students’ views on library opening hours. Which sample best covers the school?",
+      "diagram": null,
+      "options": [
+        "Ask the first 60 students entering the library.",
+        "Randomly choose students from each year level, in proportion to its enrolment.",
+        "Ask 60 volunteers in a library club.",
+        "Ask everyone in one Year 8 class.",
+        "Ask 60 students boarding one bus."
+      ],
+      "solutionVideoId": "fff7c859-0138-4cd7-804d-c44cb8b6a324",
+      "correctAnswer": "Randomly choose students from each year level, in proportion to its enrolment."
+    },
+    {
+      "sourceId": "Y8C-PS-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "A club wants to know which activity its 200 members prefer. Which gives each member the same chance of being chosen?",
+      "diagram": null,
+      "options": [
+        "Draw 30 distinct names at random from a complete membership list.",
+        "Ask the first 30 members to arrive on Monday.",
+        "Ask 30 members who volunteer on social media.",
+        "Ask the coach to choose 30 friends.",
+        "Ask members of one team only."
+      ],
+      "solutionVideoId": "c4c6c5b2-a18e-42f7-8595-ce718660cbb2",
+      "correctAnswer": "Draw 30 distinct names at random from a complete membership list."
+    },
+    {
+      "sourceId": "Y8C-PS-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "A school wants to estimate how often all students bring lunch from home. Which group is least suitable?",
+      "diagram": null,
+      "options": [
+        "A random sample from the school roll",
+        "A random sample within each year level",
+        "Randomly chosen students from all school houses",
+        "Students drawn at random from a complete list of all students",
+        "Only students already lined up to buy lunch"
+      ],
+      "solutionVideoId": "9f2a04d5-74eb-4043-bda2-99bb461a4d1f",
+      "correctAnswer": "Only students already lined up to buy lunch"
+    },
+    {
+      "sourceId": "Y8C-PS-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A town wants opinions about weekend buses from all residents. What is the main problem with asking only people at the bus station?",
+      "diagram": null,
+      "options": [
+        "The method asks every town resident.",
+        "Everyone has the same chance to take part.",
+        "Residents who rarely use the station may be missed.",
+        "A bus station survey cannot contain useful information for any purpose.",
+        "The town’s population becomes the people at the station."
+      ],
+      "solutionVideoId": "bd875169-37da-49dc-b64f-495b5b8c7bdf",
+      "correctAnswer": "Residents who rarely use the station may be missed."
+    },
+    {
+      "sourceId": "Y8C-PS-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "One student wants to estimate the preferred school lunch. Which method is an example of a voluntary-response sample?",
+      "diagram": null,
+      "options": [
+        "Draw a random list of students from the roll.",
+        "Select students randomly within every year level.",
+        "Invite every student to complete a required form and collect all responses.",
+        "Post a link and use the answers from students who choose to respond.",
+        "Pick one name randomly from each class list."
+      ],
+      "solutionVideoId": "b6a860e1-e24d-4ad8-9d85-633441d0e979",
+      "correctAnswer": "Post a link and use the answers from students who choose to respond."
+    },
+    {
+      "sourceId": "Y8C-PS-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A school has four year levels of equal size. It wants 80 students in the sample, with each year equally represented. Which plan fits best?",
+      "diagram": null,
+      "options": [
+        "Randomly choose 80 from one year.",
+        "Ask 40 students from each of two years.",
+        "Randomly choose 20 students from each year.",
+        "Ask the first 80 students from one assembly row.",
+        "Ask 80 friends of the student council."
+      ],
+      "solutionVideoId": "77e920b3-6b35-4c02-ae4d-043e42414e4e",
+      "correctAnswer": "Randomly choose 20 students from each year."
+    },
+    {
+      "sourceId": "Y8C-PS-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A lunch survey asks 45 students, all from Year 7. What improves the coverage of all year levels?",
+      "diagram": null,
+      "options": [
+        "Ask the same group on two different days.",
+        "Add more Year 7 students only.",
+        "Ask only club members who bought lunch.",
+        "Select students at random within every year level.",
+        "Remove Year 7 and ask only Year 8."
+      ],
+      "solutionVideoId": "9708f6cd-6d95-4fda-ac80-e5c057a0efa9",
+      "correctAnswer": "Select students at random within every year level."
+    },
+    {
+      "sourceId": "Y8C-PS-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A principal compares a random sample of 60 students from the full roll with a sample of 120 tuckshop customers. Which statement is best?",
+      "diagram": null,
+      "options": [
+        "The larger tuckshop sample can still overrepresent customers.",
+        "The tuckshop sample must be better because 120 is larger.",
+        "The sample of 60 is a census.",
+        "Both methods select from the entire roll.",
+        "Random selection guarantees that sample results are identical to the population."
+      ],
+      "solutionVideoId": "233e24ae-1b6f-478c-8c12-037dbdb92a28",
+      "correctAnswer": "The larger tuckshop sample can still overrepresent customers."
+    },
+    {
+      "sourceId": "Y8C-PS-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "A school invites all 600 students to answer. Only 180 reply. What is the main issue when using the answers to estimate all students’ views?",
+      "diagram": null,
+      "options": [
+        "The 180 answers describe all 600 students exactly.",
+        "The target group changes to school staff.",
+        "The school has complete census responses.",
+        "Non-response makes the 180 answers impossible to describe.",
+        "Students who reply may have different views from those who do not."
+      ],
+      "solutionVideoId": "9318e5b2-e101-4135-9095-6b17c413e6ec",
+      "correctAnswer": "Students who reply may have different views from those who do not."
+    },
+    {
+      "sourceId": "Y8C-PS-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A school has a complete alphabetised roll and wants a simple random sample of 40. Which plan does that?",
+      "diagram": null,
+      "options": [
+        "Take the first 40 names on the roll.",
+        "Use a random number generator to draw 40 distinct roll positions.",
+        "Take the last 40 names on the roll.",
+        "Choose every student with the same initial.",
+        "Ask the first 40 students to volunteer."
+      ],
+      "solutionVideoId": "531a85a5-a1a2-43e6-9a9f-cd4b511745e8",
+      "correctAnswer": "Use a random number generator to draw 40 distinct roll positions."
+    },
+    {
+      "sourceId": "Y8C-PS-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "A school surveys only students arriving at the bike racks about travel to school. Which result is most likely to be overstated for the whole school?",
+      "diagram": null,
+      "options": [
+        "The percentage who come by train",
+        "The percentage who arrive by car",
+        "The percentage who walk",
+        "The percentage who cycle",
+        "The total number on the school roll"
+      ],
+      "solutionVideoId": "0bf1e96c-68d3-40a6-a01c-27768a2b2058",
+      "correctAnswer": "The percentage who cycle"
+    },
+    {
+      "sourceId": "Y8C-PS-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "A school asks 40 chess club members whether they want more chess sets. Thirty support buying more. Which conclusion is certain from the survey alone?",
+      "diagram": null,
+      "options": [
+        "Three quarters of all students support buying more chess sets.",
+        "30 of the 40 members surveyed support buying more chess sets.",
+        "Every chess club member supports buying more chess sets.",
+        "All students outside the club oppose it.",
+        "Exactly 30 people in the entire school support it."
+      ],
+      "solutionVideoId": "52dcb8da-0e45-4798-8dcb-de8fc77a6fa3",
+      "correctAnswer": "30 of the 40 members surveyed support buying more chess sets."
+    },
+    {
+      "sourceId": "Y8C-PS-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "A town surveys only families who use a playground each weekend and asks whether the town should spend more on it. Which bias is plausible?",
+      "diagram": null,
+      "options": [
+        "All residents have an equal chance of selection.",
+        "The sample is likely to overrepresent people who never visit the playground.",
+        "Regular users may be more supportive of spending than residents who do not use it.",
+        "The findings are guaranteed to match the whole town.",
+        "Asking more regular users automatically removes the bias."
+      ],
+      "solutionVideoId": "2456fb2a-9820-430e-a31f-02292e33ee64",
+      "correctAnswer": "Regular users may be more supportive of spending than residents who do not use it."
+    },
+    {
+      "sourceId": "Y8C-PS-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "A cinema randomly chooses 50 customers from a list of everyone who bought a Friday ticket. Which group can this sample most reasonably help describe?",
+      "diagram": null,
+      "options": [
+        "All customers at that cinema on every day",
+        "All residents in the town",
+        "Everyone who visited any cinema on Friday",
+        "Only people who bought popcorn",
+        "People who bought a Friday ticket at that cinema"
+      ],
+      "solutionVideoId": "c53a8c6f-11c7-4c61-949e-fc26bffa9b13",
+      "correctAnswer": "People who bought a Friday ticket at that cinema"
+    },
+    {
+      "sourceId": "Y8C-PS-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A teacher asks only students who have already finished a difficult assignment whether the class needs more time. Which bias is plausible?",
+      "diagram": null,
+      "options": [
+        "The survey may understate how many students need more time.",
+        "The survey must overstate how many students need more time.",
+        "The survey includes students at every stage of progress.",
+        "The survey provides an exact answer about the whole class.",
+        "The survey is a census of the whole class."
+      ],
+      "solutionVideoId": "4d35f5f4-8e11-4d65-b4db-48191d6d2da0",
+      "correctAnswer": "The survey may understate how many students need more time."
+    },
+    {
+      "sourceId": "Y8C-PS-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A school surveys one sports team twice and gets similar answers both times. Why might the result still poorly represent the school?",
+      "diagram": null,
+      "options": [
+        "Similar answers prove the results represent the school.",
+        "Both surveys leave out the views of students outside that team.",
+        "The second survey automatically includes other students.",
+        "A repeated survey is always a census.",
+        "The target population becomes all sports teams in the state."
+      ],
+      "solutionVideoId": "5fc20c9e-a1ec-488e-a527-81b0973a01c0",
+      "correctAnswer": "Both surveys leave out the views of students outside that team."
+    },
+    {
+      "sourceId": "Y8C-PS-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A school emails a lunch survey to a random sample from the roll. Students who buy lunch are much more likely to reply. What should the school be cautious about?",
+      "diagram": null,
+      "options": [
+        "Random invitations guarantee that the replies represent all students.",
+        "Everyone invited counts as a completed response.",
+        "The target population is now tuckshop staff.",
+        "The replies may overrepresent students who buy lunch.",
+        "The reply rate cannot affect which views are heard."
+      ],
+      "solutionVideoId": "36338c25-a012-4298-89b0-bdcc040d9595",
+      "correctAnswer": "The replies may overrepresent students who buy lunch."
+    },
+    {
+      "sourceId": "Y8C-PS-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "A library interviews only people who enter between 9 and 10 on Tuesday morning. Most ask for more morning sessions. Which statement is supported directly?",
+      "diagram": null,
+      "options": [
+        "Most library users on every day want more morning sessions.",
+        "Most residents want more morning sessions.",
+        "Most people interviewed want more morning sessions.",
+        "Most evening users prefer mornings.",
+        "Everyone who visited on Tuesday wants more morning sessions."
+      ],
+      "solutionVideoId": "aa149956-4cf6-4126-a485-59e93320329b",
+      "correctAnswer": "Most people interviewed want more morning sessions."
+    },
+    {
+      "sourceId": "Y8C-PS-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A school wants all students’ opinions. It gives every student a number and draws 60 at random, but replaces absent students with the researcher’s friends. What is the problem?",
+      "diagram": null,
+      "options": [
+        "The replacements give the researcher’s friends an extra route into the sample.",
+        "Both stages give every student the same chance of inclusion.",
+        "The researchers have carried out a census.",
+        "Only absent students can enter the final sample.",
+        "The replacements guarantee better representation."
+      ],
+      "solutionVideoId": "da9a1a82-5384-454f-9f16-617674dae3ba",
+      "correctAnswer": "The replacements give the researcher’s friends an extra route into the sample."
+    },
+    {
+      "sourceId": "Y8C-PS-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "A school asks 50 students in the tuckshop queue and 50 students who bring lunch. Both groups are chosen randomly from complete lists for their group. If 80% of the school bring lunch and the other 20% buy it at the tuckshop, what should the school do when estimating the overall result?",
+      "diagram": null,
+      "options": [
+        "Weight the two groups equally because the samples are the same size.",
+        "Give the tuckshop group 80% of the weight.",
+        "Use only the tuckshop results.",
+        "Use only the lunch-from-home results.",
+        "Give the lunch-from-home group 80% of the weight and the tuckshop group 20%."
+      ],
+      "solutionVideoId": "4b55b964-0258-4bc2-a2d3-e5255c993914",
+      "correctAnswer": "Give the lunch-from-home group 80% of the weight and the tuckshop group 20%."
+    }
+  ]
+}
