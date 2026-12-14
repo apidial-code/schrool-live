@@ -231,7 +231,18 @@ const parallelLines = {
   reason: "Practise using angle facts and parallel markings before returning to Lesson 20.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles, populationsAndSamples, readingDataDisplays, parallelLines] as const;
+const wordsToEquation = {
+  key: "year-8-words-to-equation",
+  coreCourseId: 4,
+  coreLessonId: 82,
+  coreTitle: "Year 8 Lesson 29 · Word Problems and Equations from Formulas",
+  courseId: 7,
+  lessonId: 145,
+  title: "From Words to a Simple Equation",
+  reason: "Practise turning word problems into equations before returning to Lesson 29.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles, populationsAndSamples, readingDataDisplays, parallelLines, wordsToEquation] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -242,6 +253,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 8 && lessonNumber === 13) return readingDataDisplays;
   if (yearLevel === 8 && lessonNumber === 16) return circumference;
   if (yearLevel === 8 && lessonNumber === 20) return parallelLines;
+  if (yearLevel === 8 && lessonNumber === 29) return wordsToEquation;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
