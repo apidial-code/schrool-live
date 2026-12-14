@@ -209,7 +209,18 @@ const populationsAndSamples = {
   reason: "Practise identifying populations, samples and sampling bias before returning to Lesson 12.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles, populationsAndSamples] as const;
+const readingDataDisplays = {
+  key: "year-8-reading-data-displays",
+  coreCourseId: 4,
+  coreLessonId: 66,
+  coreTitle: "Year 8 Lesson 13 · Outliers and the Shape of Distributions",
+  courseId: 7,
+  lessonId: 143,
+  title: "Reading Data Displays and Spotting Unusual Values",
+  reason: "Practise reading dot plots and explaining how unusual values affect the mean and median before returning to Lesson 13.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles, populationsAndSamples, readingDataDisplays] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -217,6 +228,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 8 && lessonNumber === 6) return distanceTimeGraphs;
   if (yearLevel === 8 && lessonNumber === 7) return rightTriangles;
   if (yearLevel === 8 && lessonNumber === 12) return populationsAndSamples;
+  if (yearLevel === 8 && lessonNumber === 13) return readingDataDisplays;
   if (yearLevel === 8 && lessonNumber === 16) return circumference;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
