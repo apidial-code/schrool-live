@@ -46,12 +46,19 @@ export function nextReplacement<T extends ReplacementCase>(cases:T[],rows:{id:nu
   }
   return undefined;
 }
-export function teachingComplete(rows:{id:number;status:string}[],cases:{originalId:number;replacementId:number|null;status:string}[],reportedIds:number[]) {
-  if(rows.filter(s=>s.status!=="missed" && s.status!=="cancelled").length!==46) return false;
+export function teachingComplete(
+  rows: TeachingBooking[], cases: Omit<ReplacementCase, "id">[], reportedIds: number[],
+  lessonIds: number[], sessionsPerLesson: number, now = Date.now(),
+) {
+  const delivered = rows.filter(s => s.status === "delivered");
+  const reported = new Set(reportedIds);
+  if (delivered.length !== lessonIds.length * sessionsPerLesson) return false;
+  if (delivered.some(s => !reported.has(s.id) || +s.endsAt > now || +s.endsAt - +s.startsAt !== 3600000)) return false;
+  if (!lessonIds.every(id => delivered.filter(s => s.lessonId === id).length === sessionsPerLesson)) return false;
   function resolved(id:number,seen=new Set<number>()):boolean {
     if(seen.has(id))return false;seen.add(id);
     const session=rows.find(s=>s.id===id);
-    if(session?.status==="delivered")return reportedIds.includes(id);
+    if(session?.status==="delivered")return reported.has(id);
     const replacement=cases.find(c=>c.originalId===id && c.status==="delivered");
     return session?.status==="missed" && !!replacement?.replacementId && resolved(replacement.replacementId,seen);
   }

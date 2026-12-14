@@ -26,7 +26,7 @@ export default function TeacherElitePortal() {
     <button className="text-blue-800 underline" disabled={logout.isPending} onClick={async()=>{try{await logout.mutateAsync();window.location.replace("/login");}catch{setMessage("Unable to sign out. Try again.");}}}>Sign out</button>
     <h1 className="text-2xl font-semibold">Elite teaching commitments</h1>
     <section className="rounded border p-5 space-y-3"><h2 className="text-xl font-semibold">Regular availability</h2>
-      {availability.isLoading?<p>Loading availability…</p>:availability.error?<p role="alert">Unable to load availability.</p>:!availability.data?.approved?<p>Admin approval for Year 5/6 Elite is required before committing availability.</p>:<>
+      {availability.isLoading?<p>Loading availability…</p>:availability.error?<p role="alert">Unable to load availability.</p>:!availability.data?.approved?<p>Admin approval for Elite tutoring is required before committing availability.</p>:<>
         <label className="block">Your time zone<input className="ml-3 rounded border p-2" value={timezone} onChange={e=>setTimezone(e.target.value)}/></label>
         {weekdays.map((day,index)=>{const window=windows.find(w=>w.day===index);return <div key={day} className="flex flex-wrap items-center gap-3">
           <label><input type="checkbox" checked={!!window} onChange={e=>setWindows(e.target.checked?[...windows,{day:index,start:1020,end:1200}]:windows.filter(w=>w.day!==index))}/> {day}</label>

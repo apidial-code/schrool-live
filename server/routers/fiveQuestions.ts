@@ -1,5 +1,6 @@
+import { eliteCourseLevels, eliteCourseRules } from "../../shared/eliteCourseRules.js";
 import { TRPCError } from "@trpc/server";
-import { and, asc, desc, eq } from "drizzle-orm";
+import { and, asc, desc, eq, inArray } from "drizzle-orm";
 import { z } from "zod";
 import { router, protectedProcedure } from "../_core/trpc.js";
 import { getDb } from "../db.js";
@@ -34,7 +35,7 @@ async function permission(db:any,user:any,enrollmentId:number,writing=false) {
   if(!["student","teacher","parent","admin"].includes(user.role))deny();
   const row=user.role==="parent"?await parentEnrollment(db,user.id,enrollmentId):
     (await db.select().from(enrollments).where(eq(enrollments.id,enrollmentId)).limit(1))[0];
-  if(!row || row.yearLevel!=="year5-6" || row.tier!=="elite" || !row.studentId || !row.courseId)deny();
+  if(!row || !eliteCourseRules(row.yearLevel) || row.tier!=="elite" || !row.studentId || !row.courseId)deny();
   if(user.role==="student") {
     if(row.studentId!==user.id)deny();
     await requireCourseAccess(user,enrollmentId);
@@ -93,7 +94,7 @@ export const fiveQuestionsRouter=router({
     if(!tutor?.approved || !tutor.commitmentAt)return [];
     return db.select({enrollmentId:enrollments.id,studentName:enrollments.studentName}).from(eliteAllocations)
       .innerJoin(enrollments,eq(enrollments.id,eliteAllocations.enrollmentId))
-      .where(and(eq(eliteAllocations.teacherId,ctx.user.id),eq(enrollments.yearLevel,"year5-6"),eq(enrollments.tier,"elite"),eq(enrollments.status,"active")))
+      .where(and(eq(eliteAllocations.teacherId,ctx.user.id),inArray(enrollments.yearLevel, eliteCourseLevels),eq(enrollments.tier,"elite"),eq(enrollments.status,"active")))
       .orderBy(asc(enrollments.id));
   }),
   course:read.input(z.object({enrollmentId:id})).query(async({ctx,input})=>{

@@ -1,3 +1,4 @@
+import { eliteSessionsPerLesson } from "../shared/eliteCourseRules.js";
 import { TRPCError } from "@trpc/server";
 import { and, asc, eq, gte, inArray, lte } from "drizzle-orm";
 import { lessons, lessonAttempts, fiveQuestionReviews, fiveQuestionSubmissions, eliteTeachingSessions, eliteSessionReports, eliteSessionCovers } from "../drizzle/schema.js";
@@ -30,7 +31,7 @@ export async function approvalRequirements(db:any,row:any,lessonId:number) {
       eq(eliteTeachingSessions.lessonId,lessonId),eq(eliteTeachingSessions.status,"delivered")));
   const reports:{sessionId:number}[]=sessions.length?await db.selectDistinct({sessionId:eliteSessionReports.sessionId})
     .from(eliteSessionReports).where(inArray(eliteSessionReports.sessionId,sessions.map(s=>s.id))):[];
-  const teaching=sessions.filter(s=>+s.endsAt<=Date.now()&&+s.endsAt-+s.startsAt===3600000&&reports.some(r=>r.sessionId===s.id)).length>=2;
+  const teaching=sessions.filter(s=>+s.endsAt<=Date.now()&&+s.endsAt-+s.startsAt===3600000&&reports.some(r=>r.sessionId===s.id)).length >= eliteSessionsPerLesson;
   const covers:{status:string}[]=await db.select({status:eliteSessionCovers.status}).from(eliteSessionCovers)
     .innerJoin(eliteTeachingSessions,eq(eliteTeachingSessions.id,eliteSessionCovers.sessionId))
     .where(and(eq(eliteSessionCovers.enrollmentId,row.id),eq(eliteTeachingSessions.lessonId,lessonId),lte(eliteTeachingSessions.endsAt,new Date())));

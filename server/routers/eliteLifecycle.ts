@@ -1,8 +1,10 @@
+import { requireMatchingEliteAgreement } from "../eliteCourseAgreement.js";
+import { eliteCourseRules, eliteSessionsPerLesson } from "../../shared/eliteCourseRules.js";
 import { randomUUID } from "node:crypto";
 import { TRPCError } from "@trpc/server";
 import { and, eq, gte, inArray } from "drizzle-orm";
 import { z } from "zod";
-import { enrollments, lessons, lessonAttempts, studentFileEntries, eliteTeachingSessions, eliteSessionReports, eliteReplacements, eliteScheduleLock, eliteSessionCovers } from "../../drizzle/schema.js";
+import { enrollments, lessonAttempts, studentFileEntries, eliteTeachingSessions, eliteSessionReports, eliteReplacements, eliteScheduleLock, eliteSessionCovers } from "../../drizzle/schema.js";
 import { adminProcedure, router } from "../_core/trpc.js";
 import { getDb } from "../db.js";
 import { getSignInOrigin } from "../_core/signInEmail.js";
@@ -29,40 +31,40 @@ export const eliteLifecycleRouter = router({
     return db.transaction(async (tx: any) => {
       await tx.select().from(eliteScheduleLock).where(eq(eliteScheduleLock.id,1)).for("update");
       const [row] = await tx.select().from(enrollments).where(eq(enrollments.id, input.enrollmentId)).limit(1).for("update");
-      if (!row || row.tier !== "elite" || row.yearLevel !== "year5-6" ||
+      const rules = row && eliteCourseRules(row.yearLevel);
+      if (!row || !rules || row.tier !== "elite" ||
           row.paymentStatus !== "paid" || !row.studentId || !row.courseId || !row.acceptedAt || !row.activatedAt)
-        throw new TRPCError({ code: "PRECONDITION_FAILED", message: "An activated, paid Year 5/6 Elite enrolment is required." });
+        throw new TRPCError({ code: "PRECONDITION_FAILED", message: "An activated, paid Elite enrolment on a supported course is required." });
       // Serialize with exercise writes and make repeated submissions harmless.
       if (input.action === "complete" && row.status === "completed") return { status: "completed" };
       if (row.status !== "active")
         throw new TRPCError({ code: "PRECONDITION_FAILED", message: "This enrolment is not active." });
       if (input.action === "completion_access" && row.accessEndsAt === null) return { status: "active" };
+      requireMatchingEliteAgreement(row.agreementSnapshot, rules.sessionCount);
       let content = "Elite access corrected to end on confirmed course completion. Previous recorded expiry: " +
         (row.accessEndsAt?.toISOString() ?? "none") + ". Accepted agreement retained unchanged.";
       const now = new Date();
       if (input.action === "complete") {
-        const course: { id: number; title: string | null }[] = (await tx.select({ id: lessons.id, title: lessons.title }).from(lessons)
-          .where(eq(lessons.courseId, row.courseId)))
-          .filter((l: { title: string | null }) => l.title?.trim().toLowerCase() !== "access verification");
-        if (course.length !== 23)
-          throw new TRPCError({ code: "PRECONDITION_FAILED", message: "The 23-lesson course must be available before completion can be recorded." });
-        const {approved}=await fiveCourse(tx,row.id,row.courseId,row.studentId);
+        const { course, approved } = await fiveCourse(tx, row.id, row.courseId, row.studentId);
+        if (course.length !== rules.lessonCount)
+          throw new TRPCError({ code: "PRECONDITION_FAILED", message: `The ${rules.lessonCount}-lesson course must be available before completion can be recorded.` });
         if(!course.every(l=>approved.has(l.id)))
-          throw new TRPCError({code:"PRECONDITION_FAILED",message:"The regular tutor must approve the recorded five-question work for all 23 lessons."});
+          throw new TRPCError({code:"PRECONDITION_FAILED",message:`The regular tutor must approve the recorded five-question work for all ${rules.lessonCount} lessons.`});
         const scores: { lessonId: number; difficulty: string }[] = await tx.selectDistinct({ lessonId: lessonAttempts.lessonId, difficulty: lessonAttempts.difficulty })
           .from(lessonAttempts).where(and(eq(lessonAttempts.enrollmentId,row.id),
             eq(lessonAttempts.studentId,row.studentId), eq(lessonAttempts.status,"submitted"),
             gte(lessonAttempts.validScore,8), inArray(lessonAttempts.lessonId,course.map(l => l.id))));
         if (!course.every(l => ["easy","medium","challenging"].every(level =>
           scores.some(s => s.lessonId === l.id && s.difficulty === level))))
-          throw new TRPCError({ code: "PRECONDITION_FAILED", message: "All 23 lessons must have valid passes at all three difficulties." });
-        const teaching: { id:number; sequence:number; status:string }[] = await tx.select({id:eliteTeachingSessions.id,sequence:eliteTeachingSessions.sequence,status:eliteTeachingSessions.status})
-          .from(eliteTeachingSessions).where(eq(eliteTeachingSessions.enrollmentId,row.id));
+          throw new TRPCError({ code: "PRECONDITION_FAILED", message: `All ${rules.lessonCount} lessons must have valid passes at all three difficulties.` });
+        const teaching: typeof eliteTeachingSessions.$inferSelect[] = await tx.select()
+          .from(eliteTeachingSessions).where(and(eq(eliteTeachingSessions.enrollmentId,row.id),
+            eq(eliteTeachingSessions.studentId,row.studentId)));
         const reports: { sessionId:number }[] = teaching.length ? await tx.selectDistinct({sessionId:eliteSessionReports.sessionId}).from(eliteSessionReports)
           .where(inArray(eliteSessionReports.sessionId,teaching.map(s=>s.id))) : [];
         const replacements=await tx.select().from(eliteReplacements).where(eq(eliteReplacements.enrollmentId,row.id));
-        if(!teachingComplete(teaching,replacements,reports.map(r=>r.sessionId)))
-          throw new TRPCError({code:"PRECONDITION_FAILED",message:"All 46 teaching hours must be delivered and documented, including approved replacements for missed bookings."});
+        if(!teachingComplete(teaching, replacements, reports.map(r => r.sessionId), course.map(l => l.id), eliteSessionsPerLesson, now.getTime()))
+          throw new TRPCError({code:"PRECONDITION_FAILED",message:`All ${rules.sessionCount} teaching hours must be delivered and documented, two per lesson, including approved replacements for missed bookings.`});
         const covers=await tx.select().from(eliteSessionCovers).where(eq(eliteSessionCovers.enrollmentId,row.id));
         if(covers.some((c:any)=>!["cancelled","returned"].includes(c.status)))
           throw new TRPCError({code:"PRECONDITION_FAILED",message:"The regular tutor must review all exceptional covering reports and return notes before course completion."});

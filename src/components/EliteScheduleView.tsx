@@ -26,7 +26,7 @@ export default function EliteScheduleView({enrollmentId,admin=false}:{enrollment
     <h3 className="text-xl font-semibold">Elite teaching schedule</h3>
     {schedule.isLoading?<p>Loading schedule…</p>:schedule.error?<p role="alert">Unable to load the schedule. <button className="underline" onClick={()=>schedule.refetch()}>Try again</button></p>:schedule.data?.allocation?<>
       <p>Tutor: {schedule.data.allocation.tutorName} · Time zone: {schedule.data.allocation.timezone}</p>
-      <p>One committed tutor and 46 delivered teaching hours. Each lesson has two one-hour sessions. Missed bookings and approved additional hours remain in the record.</p>
+      <p>One committed tutor delivers two one-hour sessions per lesson. Missed bookings and approved additional hours remain in the record.</p>
       <details><summary className="cursor-pointer font-semibold">View all {schedule.data.sessions.length} teaching bookings</summary>
         <ol className="mt-3 divide-y">{schedule.data.sessions.map(s=><li key={s.id} className="py-2">{s.sequence}. {sessionDate(s.startsAt,schedule.data!.allocation!.timezone)} · {s.lessonTitle} · {s.status}{s.teacherId!==schedule.data!.allocation!.teacherId?" · Covering tutor: "+s.tutorName:""}</li>)}</ol>
       </details>
