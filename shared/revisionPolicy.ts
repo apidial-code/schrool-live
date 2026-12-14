@@ -220,7 +220,18 @@ const readingDataDisplays = {
   reason: "Practise reading dot plots and explaining how unusual values affect the mean and median before returning to Lesson 13.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles, populationsAndSamples, readingDataDisplays] as const;
+const parallelLines = {
+  key: "year-8-parallel-lines-and-transversals",
+  coreCourseId: 4,
+  coreLessonId: 73,
+  coreTitle: "Year 8 Lesson 20 · Parallel Lines and Transversals",
+  courseId: 7,
+  lessonId: 144,
+  title: "Parallel Lines and Transversals",
+  reason: "Practise using angle facts and parallel markings before returning to Lesson 20.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles, populationsAndSamples, readingDataDisplays, parallelLines] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
@@ -230,6 +241,7 @@ export function revisionRecommendation(yearLevel: number, lessonNumber: number) 
   if (yearLevel === 8 && lessonNumber === 12) return populationsAndSamples;
   if (yearLevel === 8 && lessonNumber === 13) return readingDataDisplays;
   if (yearLevel === 8 && lessonNumber === 16) return circumference;
+  if (yearLevel === 8 && lessonNumber === 20) return parallelLines;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
   if (yearLevel === 9 && lessonNumber === 6) return measurement;
