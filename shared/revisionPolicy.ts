@@ -198,13 +198,25 @@ const rightTriangles = {
   reason: "Practise identifying right angles and hypotenuses before returning to Lesson 7.",
 } as const;
 
-export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles] as const;
+const populationsAndSamples = {
+  key: "year-8-populations-and-samples",
+  coreCourseId: 4,
+  coreLessonId: 65,
+  coreTitle: "Year 8 Lesson 12 · Census, Samples and Statistical Conclusions",
+  courseId: 7,
+  lessonId: 142,
+  title: "Populations and Samples",
+  reason: "Practise identifying populations, samples and sampling bias before returning to Lesson 12.",
+} as const;
+
+export const pilotRevisionRoutes = [bodmas, measurement, significantFigures, gradientIntercepts, quartilesBoxPlots, probabilityTrees, similarFigures, compositeVolumes, financialMaths, facesNets, algebraicFractions, coordinateMidpoint, powersOfTen, rightAngledTrig, circumference, unitPrices, distanceTimeGraphs, rightTriangles, populationsAndSamples] as const;
 
 export function revisionRecommendation(yearLevel: number, lessonNumber: number) {
   if (yearLevel === 7 && lessonNumber === 17) return bodmas;
   if (yearLevel === 8 && lessonNumber === 4) return unitPrices;
   if (yearLevel === 8 && lessonNumber === 6) return distanceTimeGraphs;
   if (yearLevel === 8 && lessonNumber === 7) return rightTriangles;
+  if (yearLevel === 8 && lessonNumber === 12) return populationsAndSamples;
   if (yearLevel === 8 && lessonNumber === 16) return circumference;
   if (yearLevel === 9 && lessonNumber === 3) return powersOfTen;
   if (yearLevel === 9 && lessonNumber === 5) return significantFigures;
