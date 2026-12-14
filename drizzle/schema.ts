@@ -262,6 +262,16 @@ export const fiveQuestionReviews = mysqlTable("five_question_reviews", {
   createdAt: timestamp("created_at").notNull().defaultNow(),
 }, t => [index("five_review_enrollment").on(t.enrollmentId,t.lessonId)]);
 
+export const fiveQuestionEarlyWork = mysqlTable("five_question_early_work", {
+  id: serial("id").primaryKey(),
+  enrollmentId: int("enrollment_id").notNull(),
+  lessonId: int("lesson_id").notNull(),
+  studentId: int("student_id").notNull(),
+  invitedBy: int("invited_by").notNull(),
+  historyJson: longtext("history_json").notNull(),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+}, t => [uniqueIndex("five_early_lesson").on(t.enrollmentId, t.lessonId)]);
+
 export const eliteScheduleLock = mysqlTable("elite_schedule_lock", {
   id: int("id").primaryKey(),
 });

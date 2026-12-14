@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { trpc } from "../lib/trpc";
-import { emptyWork, photoLimit, submittedWork, type QuestionWork } from "../../shared/fiveQuestions";
+import { completedQuestion, emptyWork, photoLimit, submittedWork, type QuestionWork } from "../../shared/fiveQuestions";
 
 const box="mt-5 space-y-3 rounded border p-5";
 const button="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50";
@@ -27,12 +27,52 @@ function WorkView({input,submissionId}:{input:Input;submissionId:number}) {
   const work=trpc.fiveQuestions.submission.useQuery({...input,submissionId},queryOptions);
   if(work.isLoading)return <p>Loading saved work…</p>;
   if(work.error)return <p role="alert">{work.error.message}</p>;
-  return <ol className="space-y-4">{work.data?.map((q,i)=><li className="rounded border p-3" key={i}>
+  return <QuestionList work={work.data ?? []}/>;
+}
+function QuestionList({work}:{work:QuestionWork[]}) {
+  return <ol className="space-y-4">{work.map((q,i)=><li className="rounded border p-3" key={i}>
     <h4 className="font-semibold">Question {i+1}</h4>
     {q.question&&<p className="whitespace-pre-wrap">{q.question}</p>}
     {q.answer&&<><h5 className="mt-2 font-semibold">Worked answer</h5><p className="whitespace-pre-wrap">{q.answer}</p></>}
     {q.photo&&<img className="mt-2 max-h-[900px] max-w-full object-contain" src={q.photo} alt={`Handwritten question ${i+1} and worked answer`}/>}
   </li>)}</ol>;
+}
+type EarlyState = NonNullable<ReturnType<typeof trpc.fiveQuestions.early.useQuery>["data"]>;
+function EarlyHistory({state, input, onSaved}:{
+  state: EarlyState; input?: Input; onSaved: () => void;
+}) {
+  return <>{state.history.map((entry,index)=><details className="rounded border p-3" key={entry.sentAt}>
+    <summary>Early work · {entry.work.length} questions</summary>
+    <QuestionList work={entry.work}/>
+    {entry.feedback?<p className="mt-3 whitespace-pre-wrap"><strong>Tutor feedback</strong><br/>{entry.feedback.text}</p>
+      : input&&state.canSendEarly&&<EarlyComment input={input} index={index} onSaved={onSaved}/>}
+  </details>)}</>;
+}
+function EarlyComment({input,index,onSaved}:{input:Input;index:number;onSaved:()=>void}) {
+  const [feedback,setFeedback]=useState("");
+  const comment=trpc.fiveQuestions.commentEarly.useMutation({onSuccess:onSaved,retry:false});
+  return <div className="mt-3 space-y-2">
+    <label className="block">Feedback for the student<textarea className="block w-full rounded border p-2" maxLength={3000}
+      value={feedback} onChange={event=>setFeedback(event.target.value)}/></label>
+    <button className={button} disabled={comment.isPending||feedback.trim().length<3}
+      onClick={()=>comment.mutate({...input,submissionIndex:index,feedback})}>Send early feedback</button>
+    {comment.error&&<p role="alert">{comment.error.message}</p>}
+  </div>;
+}
+function TutorEarlyWork({input}:{input:Input}) {
+  const early=trpc.fiveQuestions.early.useQuery(input,queryOptions);
+  const invite=trpc.fiveQuestions.inviteEarly.useMutation({onSuccess:()=>void early.refetch(),retry:false});
+  if(early.error)return <p role="alert">{early.error.message}</p>;
+  if(!early.data)return null;
+  return <section className={box}>
+    <h3 className="text-lg font-semibold">Optional early questions</h3>
+    {early.data.invited?<p>The student has been invited to share Questions 1–2 or 1–3 before Session 2.</p>
+      : <button className={button} disabled={!early.data.canInvite||invite.isPending}
+          onClick={()=>invite.mutate(input)}>Invite two or three early questions</button>}
+    {invite.error&&<p role="alert">{invite.error.message}</p>}
+    <EarlyHistory state={early.data} input={input} onSaved={()=>void early.refetch()}/>
+    <button className="underline" onClick={()=>early.refetch()}>Refresh early work</button>
+  </section>;
 }
 function Review({input,submissionId,onSaved}:{input:Input;submissionId:number;onSaved:()=>void}) {
   const ready=trpc.fiveQuestions.requirements.useQuery(input,queryOptions);
@@ -73,6 +113,10 @@ export function FiveQuestionHistory({input,review=false,onReviewed}:{input:Input
 }
 export function StudentFiveQuestions({input}:{input:Input}) {
   const draft=trpc.fiveQuestions.draft.useQuery(input,queryOptions);
+  const early=trpc.fiveQuestions.early.useQuery(input,queryOptions);
+  const sendEarly=trpc.fiveQuestions.sendEarly.useMutation({retry:false});
+  const earlyCount=early.data?.history.at(-1)?.work.length ?? 0;
+  const finalReady=early.isSuccess && (!early.data || early.data.finalOpen && early.data.exercisesPassed);
   const save=trpc.fiveQuestions.saveDraft.useMutation({retry:false}),submit=trpc.fiveQuestions.submit.useMutation({retry:false});
   const [work,setWork]=useState<QuestionWork[]>(emptyWork),[version,setVersion]=useState(0),[dirty,setDirty]=useState(false);
   const [confirmed,setConfirmed]=useState(false),[message,setMessage]=useState(""),[photoBusy,setPhotoBusy]=useState(false);
@@ -81,9 +125,23 @@ export function StudentFiveQuestions({input}:{input:Input}) {
   useEffect(()=>{if(!dirty)return;const warn=(e:BeforeUnloadEvent)=>{e.preventDefault();e.returnValue="";};window.addEventListener("beforeunload",warn);return()=>window.removeEventListener("beforeunload",warn);},[dirty]);
   function edit(index:number,changes:Partial<QuestionWork>){setWork(old=>old.map((q,i)=>i===index?{...q,...changes}:q));setDirty(true);setConfirmed(false);setMessage("");}
   const latest=draft.data?.latest,editable=!latest||latest.decision==="revise";
-  const busy=photoBusy||save.isPending||submit.isPending||draft.isFetching;
+  const busy=photoBusy||save.isPending||submit.isPending||sendEarly.isPending||draft.isFetching;
+  async function sendEarlyWork(count: 2|3) {
+    setMessage("");
+    try {
+      await sendEarly.mutateAsync({...input,count,version,confirmsOwnWork:true});
+      setConfirmed(false);
+      await early.refetch();
+      setMessage(count===3 && earlyCount===2 ? "Question 3 sent to your tutor." : "Early questions sent to your tutor.");
+    } catch (error) {setMessage(errorText(error));}
+  }
   return <section className={box}><h2 className="text-xl font-semibold">Your five questions and worked answers</h2>
     <p>Create five questions about this lesson and show how to solve each one. Type your work, add a clear photo for each question, or combine both. Each photo must include that question and its full working.</p>
+    {early.error&&<p role="alert">{early.error.message}</p>}
+    {early.data?.invited&&<div className="space-y-2">
+      <p>Your tutor invited you to send the first two or three questions before Session 2. You can use their feedback to improve your final submission.</p>
+      <EarlyHistory state={early.data} onSaved={()=>void early.refetch()}/>
+    </div>}
     {draft.isLoading?<p>Loading saved draft…</p>:draft.error?<p role="alert">{draft.error.message}</p>:<>
       {latest&&<p>{latest.decision==="approved"?"Your regular tutor has approved this lesson.":latest.decision==="revise"?"Your tutor has requested a revision. Edit the saved work below and submit a new version.":"Your work is awaiting tutor review. You can keep practising this lesson."}</p>}
       {editable&&<fieldset disabled={busy} className="space-y-4">
@@ -95,11 +153,18 @@ export function StudentFiveQuestions({input}:{input:Input}) {
         </div>)}
         <p>Photos are resized before saving. Check that every question and worked answer is readable. Drafts are saved when you press Save draft.</p>
         <button className={button} disabled={!dirty} onClick={async()=>{setMessage("");try{const result=await save.mutateAsync({...input,version,work});setVersion(result.version);setDirty(false);await draft.refetch();setMessage("Draft saved.");}catch(e){setMessage(errorText(e));}}}>Save draft</button>
-        <label className="block"><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> These are my five questions and worked answers, ready for my tutor to review.</label>
-        <button className={button} disabled={dirty||!version||!confirmed||!submittedWork.safeParse(work).success} onClick={async()=>{setMessage("");try{await submit.mutateAsync({...input,version,requestId,confirmsOwnWork:true});setConfirmed(false);setRequestId(crypto.randomUUID());await draft.refetch();setHistoryKey(k=>k+1);setMessage("Five-question submission saved. Your tutor can now review it.");}catch(e){setMessage(errorText(e));}}}>Submit five questions</button>
+        <label className="block"><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> The questions and worked answers I send are my own work.</label>
+        {early.data?.invited&&early.data.canSendEarly&&earlyCount<3&&<div className="flex flex-wrap gap-2">
+          {earlyCount===0&&<button className={button} disabled={dirty||!version||!confirmed||!work.slice(0,2).every(q=>completedQuestion.safeParse(q).success)}
+            onClick={()=>sendEarlyWork(2)}>Send Questions 1 and 2</button>}
+          <button className={button} disabled={dirty||!version||!confirmed||!(earlyCount===2?work.slice(2,3):work.slice(0,3)).every(q=>completedQuestion.safeParse(q).success)}
+            onClick={()=>sendEarlyWork(3)}>{earlyCount===2?"Send Question 3":"Send Questions 1 to 3"}</button>
+        </div>}
+        {early.data&&!finalReady&&<p>Final submission opens in Session 2 once all three exercise levels are passed.</p>}
+        <button className={button} disabled={!finalReady||dirty||!version||!confirmed||!submittedWork.safeParse(work).success} onClick={async()=>{setMessage("");try{await submit.mutateAsync({...input,version,requestId,confirmsOwnWork:true});setConfirmed(false);setRequestId(crypto.randomUUID());await draft.refetch();setHistoryKey(k=>k+1);setMessage("Five-question submission saved. Your tutor can now review it.");}catch(e){setMessage(errorText(e));}}}>Submit five questions</button>
         {dirty&&<p>Save your changes before submitting.</p>}
       </fieldset>}
-      <button disabled={busy} className="underline" onClick={()=>{setDirty(false);setConfirmed(false);void draft.refetch();setHistoryKey(k=>k+1);}}>{dirty?"Reload saved draft (discard unsaved changes)":"Refresh saved work and feedback"}</button>
+      <button disabled={busy} className="underline" onClick={()=>{setDirty(false);setConfirmed(false);void draft.refetch();void early.refetch();setHistoryKey(k=>k+1);}}>{dirty?"Reload saved draft (discard unsaved changes)":"Refresh saved work and feedback"}</button>
     </>}
     {photoBusy&&<p role="status">Preparing photo…</p>}{message&&<p role="status">{message}</p>}
     <FiveQuestionHistory key={historyKey} input={input}/>
@@ -112,6 +177,7 @@ export function FiveQuestionRecords({enrollmentId,review=false}:{enrollmentId:nu
   return <section className={box}><h2 className="text-xl font-semibold">Five-question work and tutor approval</h2>
     {course.isLoading?<p>Loading lessons…</p>:course.error?<p role="alert">{course.error.message}</p>:<>
       <label>Lesson<select className="ml-2 max-w-full rounded border p-2" value={lessonId??""} onChange={e=>setSelected(Number(e.target.value))}>{course.data?.map((l,i)=><option key={l.id} value={l.id}>{i+1}. {l.title} · {l.approved?"Approved":"Not yet approved"}</option>)}</select></label>
+      {lessonId&&review&&<TutorEarlyWork key={lessonId} input={{enrollmentId,lessonId}}/>}
       {lessonId&&<FiveQuestionHistory key={lessonId} input={{enrollmentId,lessonId}} review={review} onReviewed={()=>{void course.refetch();}}/>}
     </>}
   </section>;

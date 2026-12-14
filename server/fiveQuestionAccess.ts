@@ -21,11 +21,14 @@ export async function requireFiveLesson(db:any, row:any, lessonId:number) {
     throw new TRPCError({code:"FORBIDDEN",message:"Your regular tutor must approve the earlier lessons first."});
   return course[index];
 }
-export async function approvalRequirements(db:any,row:any,lessonId:number) {
+export async function hasFiveExercisePasses(db:any,row:any,lessonId:number) {
   const scores:{difficulty:string}[]=await db.selectDistinct({difficulty:lessonAttempts.difficulty}).from(lessonAttempts)
     .where(and(eq(lessonAttempts.enrollmentId,row.id),eq(lessonAttempts.studentId,row.studentId),eq(lessonAttempts.lessonId,lessonId),
       eq(lessonAttempts.status,"submitted"),gte(lessonAttempts.validScore,8)));
-  const exercises=["easy","medium","challenging"].every(d=>scores.some(s=>s.difficulty===d));
+  return ["easy","medium","challenging"].every(d=>scores.some(s=>s.difficulty===d));
+}
+export async function approvalRequirements(db:any,row:any,lessonId:number) {
+  const exercises = await hasFiveExercisePasses(db, row, lessonId);
   const sessions:{id:number;startsAt:Date;endsAt:Date}[]=await db.select({id:eliteTeachingSessions.id,startsAt:eliteTeachingSessions.startsAt,endsAt:eliteTeachingSessions.endsAt})
     .from(eliteTeachingSessions).where(and(eq(eliteTeachingSessions.enrollmentId,row.id),eq(eliteTeachingSessions.studentId,row.studentId),
       eq(eliteTeachingSessions.lessonId,lessonId),eq(eliteTeachingSessions.status,"delivered")));
