@@ -1,0 +1,489 @@
+{
+  "formatVersion": 1,
+  "courseTitle": "Math III Year 8 C Revision",
+  "title": "From Words to a Simple Equation",
+  "bunnyLibraryId": 360729,
+  "bunnyVideoId": "b1d7b1b6-bfe4-4662-81b3-bcaa3ddc7fc3",
+  "questions": [
+    {
+      "sourceId": "Y8C-WE-01",
+      "difficulty": "easy",
+      "orderIndex": 1,
+      "questionText": "A number increased by 9 is 23. Let x be the original number. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "x − 9 = 23",
+        "9x = 23",
+        "x + 23 = 9",
+        "x ÷ 9 = 23",
+        "x + 9 = 23"
+      ],
+      "solutionVideoId": "cf1e2046-7bfb-4396-98a8-2cd707b8ff2f",
+      "correctAnswer": "x + 9 = 23"
+    },
+    {
+      "sourceId": "Y8C-WE-02",
+      "difficulty": "easy",
+      "orderIndex": 2,
+      "questionText": "A number decreased by 6 is 17. Let x be the original number. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "x + 6 = 17",
+        "6 − x = 17",
+        "6x = 17",
+        "x + 17 = 6",
+        "x − 6 = 17"
+      ],
+      "solutionVideoId": "8e713cd3-dd76-48db-a2d0-e1f62e75876c",
+      "correctAnswer": "x − 6 = 17"
+    },
+    {
+      "sourceId": "Y8C-WE-03",
+      "difficulty": "easy",
+      "orderIndex": 3,
+      "questionText": "Five times a number is 45. Let x be the number. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "x + 5 = 45",
+        "x − 5 = 45",
+        "x ÷ 5 = 45",
+        "45x = 5",
+        "5x = 45"
+      ],
+      "solutionVideoId": "7eba1b0b-f7ab-4e54-95fd-e4c01d123495",
+      "correctAnswer": "5x = 45"
+    },
+    {
+      "sourceId": "Y8C-WE-04",
+      "difficulty": "easy",
+      "orderIndex": 4,
+      "questionText": "A number divided by 4 gives 9. Let x be the number. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "4x = 9",
+        "x + 4 = 9",
+        "4 ÷ x = 9",
+        "x ÷ 9 = 5",
+        "x ÷ 4 = 9"
+      ],
+      "solutionVideoId": "b0de8e02-5272-4d86-962b-8052d8087434",
+      "correctAnswer": "x ÷ 4 = 9"
+    },
+    {
+      "sourceId": "Y8C-WE-05",
+      "difficulty": "easy",
+      "orderIndex": 5,
+      "questionText": "Cleo has x stickers. She gets 7 more and now has 32. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "x − 7 = 32",
+        "7x = 32",
+        "x + 32 = 7",
+        "x ÷ 7 = 32",
+        "x + 7 = 32"
+      ],
+      "solutionVideoId": "f218afd4-d1d3-4a44-b569-2159d317a94e",
+      "correctAnswer": "x + 7 = 32"
+    },
+    {
+      "sourceId": "Y8C-WE-06",
+      "difficulty": "easy",
+      "orderIndex": 6,
+      "questionText": "Mia has x dollars. After spending 8 dollars she has 11 dollars left. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "x + 8 = 11",
+        "8 − x = 11",
+        "11x = 8",
+        "x ÷ 8 = 11",
+        "x − 8 = 11"
+      ],
+      "solutionVideoId": "1a7b2a5d-1afe-426d-928d-1d49b69ad204",
+      "correctAnswer": "x − 8 = 11"
+    },
+    {
+      "sourceId": "Y8C-WE-07",
+      "difficulty": "easy",
+      "orderIndex": 7,
+      "questionText": "Three equal bags hold 24 marbles altogether. Let x be the number of marbles in one bag. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "x + 3 = 24",
+        "x ÷ 3 = 24",
+        "24x = 3",
+        "3 − x = 24",
+        "3x = 24"
+      ],
+      "solutionVideoId": "38e89463-e12a-4689-8d37-64a72b815bf0",
+      "correctAnswer": "3x = 24"
+    },
+    {
+      "sourceId": "Y8C-WE-08",
+      "difficulty": "easy",
+      "orderIndex": 8,
+      "questionText": "A length of x metres is cut into 5 equal pieces. Each piece is 4 m long. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "5x = 4",
+        "x + 5 = 4",
+        "x − 5 = 4",
+        "x ÷ 4 = 6",
+        "x ÷ 5 = 4"
+      ],
+      "solutionVideoId": "d5049709-7a68-4c08-9219-a200b15d8593",
+      "correctAnswer": "x ÷ 5 = 4"
+    },
+    {
+      "sourceId": "Y8C-WE-09",
+      "difficulty": "easy",
+      "orderIndex": 9,
+      "questionText": "A number increased by 8 becomes 21. What was the starting number?",
+      "diagram": null,
+      "options": [
+        "8",
+        "12",
+        "21",
+        "29",
+        "13"
+      ],
+      "solutionVideoId": "c8814b77-552b-4409-b0d9-e9dda87708af",
+      "correctAnswer": "13"
+    },
+    {
+      "sourceId": "Y8C-WE-10",
+      "difficulty": "easy",
+      "orderIndex": 10,
+      "questionText": "Four equal boxes contain 36 pencils altogether. How many pencils are in each box?",
+      "diagram": null,
+      "options": [
+        "4",
+        "8",
+        "12",
+        "32",
+        "9"
+      ],
+      "solutionVideoId": "3f8fa196-459b-47c5-835c-d6fcbe1d4861",
+      "correctAnswer": "9"
+    },
+    {
+      "sourceId": "Y8C-WE-11",
+      "difficulty": "medium",
+      "orderIndex": 1,
+      "questionText": "A hire shop charges $5 once, plus the same amount per hour. Three hours cost $26. Let h be the hourly rate in dollars. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "3(h + 5) = 26",
+        "5h + 3 = 26",
+        "3h − 5 = 26",
+        "h + 5 = 26",
+        "3h + 5 = 26"
+      ],
+      "solutionVideoId": "2f20bc56-10c1-4f6e-9e1e-73538e13ea80",
+      "correctAnswer": "3h + 5 = 26"
+    },
+    {
+      "sourceId": "Y8C-WE-12",
+      "difficulty": "medium",
+      "orderIndex": 2,
+      "questionText": "Four identical notebooks and a $3 pen cost $27 in total. Let n be the price of one notebook in dollars. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "4(n + 3) = 27",
+        "3n + 4 = 27",
+        "4n − 3 = 27",
+        "n + 3 = 27",
+        "4n + 3 = 27"
+      ],
+      "solutionVideoId": "b7f3262a-8420-40ac-88de-89005cfcf756",
+      "correctAnswer": "4n + 3 = 27"
+    },
+    {
+      "sourceId": "Y8C-WE-13",
+      "difficulty": "medium",
+      "orderIndex": 3,
+      "questionText": "Max has twice as many shells as Ada. Together they have 36 shells. Let a be Ada’s number of shells. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "2a = 36",
+        "a + 2 = 36",
+        "2(a + 36) = 36",
+        "a + a = 36",
+        "a + 2a = 36"
+      ],
+      "solutionVideoId": "9c60ce4a-c696-43c3-9b8c-58db91614f9d",
+      "correctAnswer": "a + 2a = 36"
+    },
+    {
+      "sourceId": "Y8C-WE-14",
+      "difficulty": "medium",
+      "orderIndex": 4,
+      "questionText": "A club sells 6 identical caps and takes $4 off the whole order. The total paid is $44. Let c be the price of one cap before the discount. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "6(c − 4) = 44",
+        "6c + 4 = 44",
+        "4c − 6 = 44",
+        "c − 4 = 44",
+        "6c − 4 = 44"
+      ],
+      "solutionVideoId": "9c81d919-e3f5-4f97-9c4c-5933fdffa100",
+      "correctAnswer": "6c − 4 = 44"
+    },
+    {
+      "sourceId": "Y8C-WE-15",
+      "difficulty": "medium",
+      "orderIndex": 5,
+      "questionText": "Sam adds 5 beads to an unknown stash and shares all the beads equally into 3 bags. Each bag gets 8 beads. Let b be the original number. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "b + 5 ÷ 3 = 8",
+        "3(b + 5) = 8",
+        "(b − 5) ÷ 3 = 8",
+        "b ÷ 3 + 5 = 8",
+        "(b + 5) ÷ 3 = 8"
+      ],
+      "solutionVideoId": "acdd4d6f-724d-4e83-95b0-f6b58e5fdd07",
+      "correctAnswer": "(b + 5) ÷ 3 = 8"
+    },
+    {
+      "sourceId": "Y8C-WE-16",
+      "difficulty": "medium",
+      "orderIndex": 6,
+      "questionText": "A runner completes 3 equal laps and then runs 200 m extra. The total is 1,400 m. Which choice defines the unknown and writes the equation correctly?",
+      "diagram": null,
+      "options": [
+        "l = metres in a lap; 3(l + 200) = 1400",
+        "l = metres in all laps; 3l + 200 = 1400",
+        "l = metres in a lap; 3l − 200 = 1400",
+        "l = number of laps; 3l + 200 = 1400",
+        "l = metres in a lap; 3l + 200 = 1400"
+      ],
+      "solutionVideoId": "1ffc5d4c-ceae-4d48-a5e0-5b95313daefa",
+      "correctAnswer": "l = metres in a lap; 3l + 200 = 1400"
+    },
+    {
+      "sourceId": "Y8C-WE-17",
+      "difficulty": "medium",
+      "orderIndex": 7,
+      "questionText": "A rectangle is 3 cm longer than it is wide. Its length and width add to 19 cm. Let w be the width in centimetres. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "w + 3 = 19",
+        "2(w + 3) = 19",
+        "w + (w − 3) = 19",
+        "3w = 19",
+        "w + (w + 3) = 19"
+      ],
+      "solutionVideoId": "fc8480a0-ec9b-44ed-a3f1-b8e9745655b6",
+      "correctAnswer": "w + (w + 3) = 19"
+    },
+    {
+      "sourceId": "Y8C-WE-18",
+      "difficulty": "medium",
+      "orderIndex": 8,
+      "questionText": "A box and 5 identical items weigh 720 g altogether. The empty box weighs 120 g. Let m be the mass of one item in grams. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "5(m + 120) = 720",
+        "120m + 5 = 720",
+        "5m − 120 = 720",
+        "m + 120 = 720",
+        "5m + 120 = 720"
+      ],
+      "solutionVideoId": "4850dd9d-372b-4a4f-b839-43cb8b2118f1",
+      "correctAnswer": "5m + 120 = 720"
+    },
+    {
+      "sourceId": "Y8C-WE-19",
+      "difficulty": "medium",
+      "orderIndex": 9,
+      "questionText": "Two equal parcels and a 1 kg crate weigh 9 kg altogether. Let p be the mass of one parcel in kilograms. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "2(p + 1) = 9",
+        "2p − 1 = 9",
+        "p + 2 = 9",
+        "p ÷ 2 + 1 = 9",
+        "2p + 1 = 9"
+      ],
+      "solutionVideoId": "c9e0cf24-8981-4b47-886b-ea5ea55eb9e0",
+      "correctAnswer": "2p + 1 = 9"
+    },
+    {
+      "sourceId": "Y8C-WE-20",
+      "difficulty": "medium",
+      "orderIndex": 10,
+      "questionText": "A third of a number, plus 4, is 10. Let x be the original number. Which equation matches?",
+      "diagram": null,
+      "options": [
+        "(x + 4) ÷ 3 = 10",
+        "3x + 4 = 10",
+        "x ÷ 3 − 4 = 10",
+        "x ÷ 4 + 3 = 10",
+        "x ÷ 3 + 4 = 10"
+      ],
+      "solutionVideoId": "b824ab09-76b6-43ca-a39e-7e779f843a2d",
+      "correctAnswer": "x ÷ 3 + 4 = 10"
+    },
+    {
+      "sourceId": "Y8C-WE-21",
+      "difficulty": "challenging",
+      "orderIndex": 1,
+      "questionText": "Four tickets cost $32 in total, including one $4 booking fee. How much is one ticket before the fee?",
+      "diagram": null,
+      "options": [
+        "$4",
+        "$6",
+        "$8",
+        "$12",
+        "$7"
+      ],
+      "solutionVideoId": "93dd0b4b-0ea8-40bd-b162-fdcd961c79ca",
+      "correctAnswer": "$7"
+    },
+    {
+      "sourceId": "Y8C-WE-22",
+      "difficulty": "challenging",
+      "orderIndex": 2,
+      "questionText": "Three shirts have the same base price. Printing costs $2 on each shirt. One delivery fee is $5. The order costs $35. What is the base price of one shirt?",
+      "diagram": null,
+      "options": [
+        "$6",
+        "$9",
+        "$10",
+        "$11",
+        "$8"
+      ],
+      "solutionVideoId": "9eb803dd-e173-4ad1-b878-0cff6d4beb79",
+      "correctAnswer": "$8"
+    },
+    {
+      "sourceId": "Y8C-WE-23",
+      "difficulty": "challenging",
+      "orderIndex": 3,
+      "questionText": "Five identical jars and one 150 g carton weigh 0.9 kg. What is the mass of one jar in grams?",
+      "diagram": null,
+      "options": [
+        "30 g",
+        "120 g",
+        "180 g",
+        "750 g",
+        "150 g"
+      ],
+      "solutionVideoId": "39d2196c-19f0-40b3-bfda-23ccd71682e6",
+      "correctAnswer": "150 g"
+    },
+    {
+      "sourceId": "Y8C-WE-24",
+      "difficulty": "challenging",
+      "orderIndex": 4,
+      "questionText": "An artist pays a $6 setup fee once and $4 per print. The total is $34. How many prints were made?",
+      "diagram": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "10",
+        "7"
+      ],
+      "solutionVideoId": "ce011fc8-dd04-474c-a311-969316a9c9e5",
+      "correctAnswer": "7"
+    },
+    {
+      "sourceId": "Y8C-WE-25",
+      "difficulty": "challenging",
+      "orderIndex": 5,
+      "questionText": "A shuttle charges a $9 booking fee once and $5 per passenger. A group has a $38 budget. What is the greatest whole number of passengers it can book?",
+      "diagram": null,
+      "options": [
+        "4",
+        "6",
+        "7",
+        "8",
+        "5"
+      ],
+      "solutionVideoId": "1b432bfc-0d83-45c2-896d-d51c6dac4047",
+      "correctAnswer": "5"
+    },
+    {
+      "sourceId": "Y8C-WE-26",
+      "difficulty": "challenging",
+      "orderIndex": 6,
+      "questionText": "A grocer sells 4 identical bags. A single $3 discount applies to the whole order. The customer pays $21. What was the price per bag before the discount?",
+      "diagram": null,
+      "options": [
+        "$4",
+        "$4.50",
+        "$5.25",
+        "$9",
+        "$6"
+      ],
+      "solutionVideoId": "3a2f56c7-ca07-4331-b8ff-8074c14c31ed",
+      "correctAnswer": "$6"
+    },
+    {
+      "sourceId": "Y8C-WE-27",
+      "difficulty": "challenging",
+      "orderIndex": 7,
+      "questionText": "A venue charges $12 once for a booking plus $4 for each guest. The organiser pays $40. Which equation and check correctly model the number g of guests?",
+      "diagram": null,
+      "options": [
+        "4(g + 12) = 40; 4(−2 + 12) = 40",
+        "12g + 4 = 40; 12 × 3 + 4 = 40",
+        "4g − 12 = 40; 4 × 13 − 12 = 40",
+        "4g + 12 = 40; 4 × 8 + 12 = 40",
+        "4g + 12 = 40; 4 × 7 + 12 = 40"
+      ],
+      "solutionVideoId": "888fa893-51f8-4165-9075-8f2a9b89c351",
+      "correctAnswer": "4g + 12 = 40; 4 × 7 + 12 = 40"
+    },
+    {
+      "sourceId": "Y8C-WE-28",
+      "difficulty": "challenging",
+      "orderIndex": 8,
+      "questionText": "Six identical bottles and a jug contain 2 L of water altogether. The jug contains 500 mL. What is the volume of one bottle in millilitres?",
+      "diagram": null,
+      "options": [
+        "150 mL",
+        "200 mL",
+        "300 mL",
+        "1500 mL",
+        "250 mL"
+      ],
+      "solutionVideoId": "ac6483f2-94fe-491e-99d8-745dd96fbc1d",
+      "correctAnswer": "250 mL"
+    },
+    {
+      "sourceId": "Y8C-WE-29",
+      "difficulty": "challenging",
+      "orderIndex": 9,
+      "questionText": "A service charges a single $8 booking fee and $6 per delivery. A receipt shows exactly $39. Which conclusion fits?",
+      "diagram": null,
+      "options": [
+        "There were 4 deliveries.",
+        "There were 5 deliveries.",
+        "There were 6 deliveries.",
+        "There were exactly 31 deliveries.",
+        "There is no whole-number delivery count that gives exactly $39."
+      ],
+      "solutionVideoId": "135f59d8-d36b-4fb4-8e38-d08f827388ab",
+      "correctAnswer": "There is no whole-number delivery count that gives exactly $39."
+    },
+    {
+      "sourceId": "Y8C-WE-30",
+      "difficulty": "challenging",
+      "orderIndex": 10,
+      "questionText": "Four equal lengths are cut from a 3 m ribbon. A 20 cm piece is left over. What is the length of each cut piece in centimetres?",
+      "diagram": null,
+      "options": [
+        "65 cm",
+        "75 cm",
+        "80 cm",
+        "280 cm",
+        "70 cm"
+      ],
+      "solutionVideoId": "b36af127-85fb-46a8-992e-cec82bd0c8fd",
+      "correctAnswer": "70 cm"
+    }
+  ]
+}
