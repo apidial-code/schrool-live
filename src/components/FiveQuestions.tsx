@@ -86,6 +86,7 @@ export function StudentFiveQuestions({input}:{input:Input}) {
   useEffect(()=>{if(!dirty)return;const warn=(e:BeforeUnloadEvent)=>{e.preventDefault();e.returnValue="";};window.addEventListener("beforeunload",warn);return()=>window.removeEventListener("beforeunload",warn);},[dirty]);
   function edit(index:number,changes:Partial<QuestionWork>){setWork(old=>old.map((q,i)=>i===index?{...q,...changes}:q));setDirty(true);setConfirmed(false);setMessage("");}
   const latest=draft.data?.latest,editable=!latest||latest.decision==="revise";
+  const showSubmissionTools = finalReady || !!latest;
   const busy=photoBusy||save.isPending||submit.isPending||draft.isFetching;
   return <section className={box}><h2 className="text-xl font-semibold">{finalReady ? "Your five questions and worked answers" : "Five-question work"}</h2>
     {finalReady && <p>Create five questions about this lesson and show how to solve each one. Type your work, add a clear photo for each question, or combine both. Each photo must include that question and its full working.</p>}
@@ -106,10 +107,10 @@ export function StudentFiveQuestions({input}:{input:Input}) {
         {finalReady&&<button className={button} disabled={dirty||!version||!confirmed||!submittedWork.safeParse(work).success} onClick={async()=>{setMessage("");try{await submit.mutateAsync({...input,version,requestId,confirmsOwnWork:true});setConfirmed(false);setRequestId(crypto.randomUUID());await draft.refetch();setHistoryKey(k=>k+1);setMessage("Five-question submission saved. Your tutor can now review it.");}catch(e){setMessage(errorText(e));}}}>Submit five questions</button>}
         {dirty&&<p>Save your changes before submitting.</p>}
       </fieldset>}
-      <button disabled={busy} className="underline" onClick={()=>{setDirty(false);setConfirmed(false);void draft.refetch();void submissionWindow.refetch();setHistoryKey(k=>k+1);}}>{dirty?"Reload saved draft (discard unsaved changes)":"Refresh saved work and feedback"}</button>
+      {showSubmissionTools && <button disabled={busy} className="underline" onClick={()=>{setDirty(false);setConfirmed(false);void draft.refetch();void submissionWindow.refetch();setHistoryKey(k=>k+1);}}>{dirty?"Reload saved draft (discard unsaved changes)":"Refresh saved work and feedback"}</button>}
     </>}
     {photoBusy&&<p role="status">Preparing photo…</p>}{message&&<p role="status">{message}</p>}
-    <FiveQuestionHistory key={historyKey} input={input}/>
+    {showSubmissionTools && <FiveQuestionHistory key={historyKey} input={input}/>}
   </section>;
 }
 export function FiveQuestionRecords({enrollmentId,review=false}:{enrollmentId:number;review?:boolean}) {
