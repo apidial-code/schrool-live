@@ -1,3 +1,4 @@
+import { postEnrollmentReceipt } from "./finance/posting.js";
 import { accessPeriodOpen } from "../shared/courseAccessPeriod.js";
 import { createHash } from "node:crypto";
 import { eq } from "drizzle-orm";
@@ -168,6 +169,8 @@ export async function recordInitialTestPayment(sessionId: string) {
       status: "paid",
       paidAt,
     }).where(eq(enrollmentPayments.id, payment.id));
+
+    await postEnrollmentReceipt(tx, { enrollmentId, reference: intent.id, amountCents: payment.amountCents, paidAt });
 
     return {
       enrollmentId,

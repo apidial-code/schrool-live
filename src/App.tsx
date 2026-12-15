@@ -1,3 +1,4 @@
+import SuperAdminFinance from "./pages/SuperAdminFinance.tsx";
 import { ParentRevision, showRevisionPilot, StudentRevision, TutorRevision } from "./pages/BodmasRevision.tsx";
 import AdminEliteTutors from "./pages/AdminEliteTutors.tsx";
 import EliteFamilySchedule from "./pages/EliteFamilySchedule.tsx";
@@ -130,6 +131,7 @@ export default function App() {
 
       <Route path="/elite/schedule" component={EliteFamilySchedule} />
       <Route path="/teacher/elite"><DashboardGate role="teacher"><TutorDashboard /></DashboardGate></Route>
+      <Route path="/super-admin/finance"><DashboardGate role="super_admin"><SuperAdminFinance /></DashboardGate></Route>
       <Route path="/admin/tutors"><DashboardGate role="admin"><AdminEliteTutors /></DashboardGate></Route>
       <Route path="/teacher">
         <DashboardGate role="teacher">

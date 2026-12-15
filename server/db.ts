@@ -1,3 +1,4 @@
+import { financePostingEnabled } from "./finance/posting.js";
 import mysql from "mysql2/promise";
 import { drizzle } from "drizzle-orm/mysql2";
 import * as schema from "../drizzle/schema.js";
@@ -361,6 +362,11 @@ export async function getLessonsByCourseId(courseId: number) {
   const data = (global as any).mockData?.lessons || [];
   return data.filter((l: any) => l.courseId === courseId);
 }
+function canUseLoginRole(role: string) {
+  return ["student", "parent", "teacher", "consultant", "admin"].includes(role) ||
+    (role === "super_admin" && financePostingEnabled());
+}
+
 export async function saveLoginLink(data: {
   userId: number;
   tokenHash: string;
@@ -383,8 +389,7 @@ export async function saveLoginLink(data: {
 
     if (
       !user || user.accountStatus !== "active" || !user.email ||
-      !["student", "parent", "teacher", "consultant", "admin"]
-        .includes(user.role)
+      !canUseLoginRole(user.role)
     ) {
       return false;
     }
@@ -455,8 +460,7 @@ export async function consumeLoginLink(data: {
     if (
       link.expiresAt.getTime() <= now.getTime() ||
       !user || user.accountStatus !== "active" || !user.email ||
-      !["student", "parent", "teacher", "consultant", "admin"]
-        .includes(user.role)
+      !canUseLoginRole(user.role)
     ) {
       return undefined;
     }
@@ -517,8 +521,7 @@ export async function getLoginSessionUser(tokenHash: string) {
     !record || record.revokedAt ||
     record.expiresAt.getTime() <= Date.now() ||
     record.user.accountStatus !== "active" ||
-    !["student", "parent", "teacher", "consultant", "admin"]
-      .includes(record.user.role)
+    !canUseLoginRole(record.user.role)
   ) {
     return undefined;
   }
