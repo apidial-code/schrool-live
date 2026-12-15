@@ -1,3 +1,4 @@
+import { financeRouter } from "./finance.js";
 import { revisionRouter } from "./revision.js";
 import { eliteSchedulingRouter } from "./eliteScheduling.js";
 import { fiveQuestionsRouter } from "./fiveQuestions.js";
@@ -25,6 +26,7 @@ export const appRouter = router({
   parent: parentRouter,
   teacher: teacherRouter,
   admin: adminRouter,
+  finance: financeRouter,
   teacherOnboarding: teacherOnboardingRouter,
   lessons: lessonsRouter,
   eliteScheduling: eliteSchedulingRouter,

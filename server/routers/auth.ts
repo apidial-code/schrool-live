@@ -118,6 +118,7 @@ export const authRouter = router({
       teacher: "/teacher",
       consultant: "/enroll",
       admin: "/admin",
+      super_admin: "/super-admin/finance",
     };
 
     return {

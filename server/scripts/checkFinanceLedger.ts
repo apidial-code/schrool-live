@@ -84,3 +84,31 @@ assert.equal(rows.size, 2);
 await assert.rejects(captureTutorEarning(tx, { ...source, tutorId: 2 }), /different earnings evidence/);
 assert.equal(rows.size, 2);
 console.log("PASS: posting adapters ignore duplicate receipts and bookings, reject conflicting retries, and require staging opt-in.");
+
+const { financeReport } = await import("../finance/report.js");
+const gstCredit: JournalEntry = {
+  source: "expense:test-1", effectiveDate, evidence: "Test tax invoice",
+  lines: [
+    { account: "operating_expense", debitCents: 4000, creditCents: 0 },
+    { account: "gst_credits", debitCents: 400, creditCents: 0 },
+    { account: "supplier_payable", debitCents: 0, creditCents: 4400 },
+  ],
+};
+const uncoded = JSON.parse(rows.get("finance_journal:stripe-test-receipt:pi_test_duplicate")!.entryJson as string);
+assert.deepEqual(financeReport([receipt, gstCredit, gstCredit, uncoded], effectiveDate, effectiveDate).bas, {
+  gstSalesCents: "2000", gstPurchasesCents: "400", netGstCents: "1600", unclassifiedReceiptCount: 1,
+});
+assert.equal(financeReport([receipt, gstCredit], "2026-12-22", "2026-12-23").bas.netGstCents, "0");
+const { financeRouter } = await import("../routers/finance.js");
+const caller = (role: string, accountStatus = "active") => financeRouter.createCaller({
+  user: { id: 1, name: null, email: null, role, accountStatus },
+  req: {} as any,
+  res: { setHeader() {} } as any,
+  sessionTokenHash: null,
+});
+const period = { start: effectiveDate, end: effectiveDate };
+await assert.rejects(caller("admin").report(period), { code: "FORBIDDEN" });
+await assert.rejects(caller("super_admin", "pending").report(period), { code: "FORBIDDEN" });
+delete process.env.SCHROOL_STAGING_LEDGER;
+await assert.rejects(caller("super_admin").report(period), { code: "PRECONDITION_FAILED" });
+console.log("PASS: draft BAS GST period, duplicate exclusion, unclassified receipts and report access guards.");

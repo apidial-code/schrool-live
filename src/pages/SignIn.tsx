@@ -58,7 +58,7 @@ export default function SignIn() {
     try {
       const result = await verify.mutateAsync({ token });
             const allowed = [
-       "/student", "/parent", "/teacher", "/admin", "/enroll", "/",
+       "/student", "/parent", "/teacher", "/admin", "/super-admin/finance", "/enroll", "/",
       ];
 
       window.location.replace(
