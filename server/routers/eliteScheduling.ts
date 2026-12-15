@@ -1,3 +1,4 @@
+import { captureTutorEarning } from "../finance/posting.js";
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { requireFiveLesson } from "../fiveQuestionAccess.js";
 import { TRPCError } from "@trpc/server";
@@ -294,6 +295,15 @@ export const eliteSchedulingRouter=router({
           await audit(tx,row.id,ctx.user.id,"Cover assignment #"+cover.id+" delivered; report #"+Number(savedReport.insertId)+" and return note ready for the regular tutor. "+input.coverReturnNote+" No additional parent fee is created by covering a session.");
         }
         const replacementCases=await tx.select().from(eliteReplacements).where(eq(eliteReplacements.enrollmentId,session.enrollmentId));
+        if (session.status === "scheduled") {
+          const isReplacement = replacementCases.some((c: typeof eliteReplacements.$inferSelect) =>
+            c.replacementId === session.id && c.status === "approved");
+          await captureTutorEarning(tx, {
+            bookingId: session.id, tutorId: ctx.user.id, effectiveDate: sydneyDate(session.endsAt),
+            basis: cover ? "cover" : isReplacement ? "replacement" : "delivery",
+            evidence: `Teaching report #${Number(savedReport.insertId)}`,
+          });
+        }
         let deliveredId=session.id;
         const settled=new Set<number>();
         while(true) {
@@ -354,6 +364,10 @@ function replacementProcedures() {
         const [result]=await tx.insert(eliteReplacements).values({originalId:session.id,enrollmentId:session.enrollmentId,teacherId:ctx.user.id,
           reason:input.reason,note:input.note,waitingConfirmed:true,status:exceptional?"admin_review":"awaiting_plan"});
         await tx.update(eliteTeachingSessions).set({status:"missed"}).where(eq(eliteTeachingSessions.id,session.id));
+        await captureTutorEarning(tx, {
+          bookingId: session.id, tutorId: ctx.user.id, effectiveDate: sydneyDate(session.endsAt),
+          basis: "paid_absence", evidence: `Missed booking case #${Number(result.insertId)}`,
+        });
         await audit(tx,session.enrollmentId,ctx.user.id,"Missed booking #"+session.id+" recorded. Tutor confirms availability until scheduled end"+
           (input.parentAuthorisedEarlyDeparture?", or earlier departure expressly authorised by the parent":"")+". Reserved tutor hour remains payable. Reason: "+input.reason+". "+input.note+
           (exceptional?" Admin review required for exceptional internal reserve use.":" Replacement requires parent approval of AUD $80; fee is due after delivery."));

@@ -373,3 +373,18 @@ export const revisionAssignments = mysqlTable("revision_assignments", {
 }, table => ({
   enrollmentCoreLesson: uniqueIndex("revision_enrollment_core_lesson").on(table.enrollmentId, table.coreLessonId),
 }));
+
+export const financeJournal = mysqlTable("finance_journal", {
+  source: varchar("source", { length: 191 }).primaryKey(),
+  entryJson: longtext("entry_json").notNull(),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});
+
+export const tutorEarningSources = mysqlTable("tutor_earning_sources", {
+  bookingId: int("booking_id").primaryKey(),
+  tutorId: int("tutor_id").notNull(),
+  basis: varchar("basis", { length: 20 }).notNull(),
+  effectiveDate: varchar("effective_date", { length: 10 }).notNull(),
+  evidence: varchar("evidence", { length: 191 }).notNull(),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});

@@ -45,3 +45,42 @@ assert.equal(estimate.accountingProfitCents, -12000n);
 assert.equal(estimate.adjustedProfitCents, 8000n);
 assert.equal(estimate.estimatedCompanyTaxCents, 2000n);
 console.log("PASS: tax estimate uses configured rate and referenced adjustments, excluding GST and settlement.");
+
+const { financeStagingOrigin, postEnrollmentReceipt, captureTutorEarning } = await import("../finance/posting.js");
+const { getTableName } = await import("drizzle-orm");
+const rows = new Map<string, Record<string, unknown>>();
+function key(table: Parameters<typeof getTableName>[0], value: Record<string, unknown>) {
+  return getTableName(table) + ":" + String(value.source ?? value.bookingId);
+}
+let last = "";
+const tx = {
+  insert(table: Parameters<typeof getTableName>[0]) {
+    return { values(value: Record<string, unknown>) {
+      return { async onDuplicateKeyUpdate() {
+        last = key(table, value);
+        if (!rows.has(last)) rows.set(last, value);
+      } };
+    } };
+  },
+  select() {
+    return { from() { return { where() { return { async for() { return [rows.get(last)]; } }; } }; } };
+  },
+} as unknown as Parameters<typeof postEnrollmentReceipt>[0];
+
+const receiptSource = { enrollmentId: 30, reference: "pi_test_duplicate", amountCents: 12000, paidAt: new Date("2026-12-20T15:00:00Z") };
+process.env.APP_BASE_URL = financeStagingOrigin;
+delete process.env.SCHROOL_STAGING_LEDGER;
+await postEnrollmentReceipt(tx, receiptSource);
+assert.equal(rows.size, 0);
+process.env.SCHROOL_STAGING_LEDGER = "1";
+await postEnrollmentReceipt(tx, receiptSource);
+await postEnrollmentReceipt(tx, receiptSource);
+assert.equal(rows.size, 1);
+await assert.rejects(postEnrollmentReceipt(tx, { ...receiptSource, amountCents: 14000 }), /different details/);
+const source = { bookingId: 5, tutorId: 1, basis: "delivery" as const, effectiveDate, evidence: "Teaching report #1" };
+await captureTutorEarning(tx, source);
+await captureTutorEarning(tx, source);
+assert.equal(rows.size, 2);
+await assert.rejects(captureTutorEarning(tx, { ...source, tutorId: 2 }), /different earnings evidence/);
+assert.equal(rows.size, 2);
+console.log("PASS: posting adapters ignore duplicate receipts and bookings, reject conflicting retries, and require staging opt-in.");
