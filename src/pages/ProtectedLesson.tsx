@@ -240,7 +240,7 @@ function Exercises({ enrollmentId, lessonId, lessonTitle }: {
           </div>
           {!submitted && <div className="mt-5">
             <button className={button} disabled={busy || answered !== 10 || !!actionError}
-              onClick={() => act(async () => { const result = await submit.mutateAsync(attemptInput); setSolution(null); await remember(result); await summary.refetch(); })}>
+              onClick={() => act(async () => { const result = await submit.mutateAsync(attemptInput); setSolution(null); await remember(result); await Promise.all([summary.refetch(), utils.fiveQuestions.submissionWindow.invalidate(input)]); })}>
               Submit all 10 answers
             </button>
             <p className="mt-2 text-sm text-slate-600">{answered === 10 ? "All answers saved. Ready to submit." : `Answer the remaining ${10 - answered} questions before submitting.`}</p>

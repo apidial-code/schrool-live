@@ -1,5 +1,6 @@
+import { eliteCourseLevels, eliteCourseRules } from "../../shared/eliteCourseRules.js";
 import { TRPCError } from "@trpc/server";
-import { and, asc, desc, eq } from "drizzle-orm";
+import { and, asc, desc, eq, inArray } from "drizzle-orm";
 import { z } from "zod";
 import { router, protectedProcedure } from "../_core/trpc.js";
 import { getDb } from "../db.js";
@@ -7,7 +8,7 @@ import { getSignInOrigin } from "../_core/signInEmail.js";
 import { requireCourseAccess } from "../_core/courseAccess.js";
 import { accessPeriodOpen } from "../../shared/courseAccessPeriod.js";
 import { draftWork, submittedWork, emptyWork } from "../../shared/fiveQuestions.js";
-import { approvalRequirements, fiveCourse, requireFiveLesson } from "../fiveQuestionAccess.js";
+import { approvalRequirements, fiveCourse, hasFiveExercisePasses, requireFiveLesson } from "../fiveQuestionAccess.js";
 import { parentEnrollment } from "../parentRecords.js";
 import { enrollments, users, eliteAllocations, eliteTutors, eliteScheduleLock,
   fiveQuestionDrafts as drafts, fiveQuestionSubmissions as submissions, fiveQuestionReviews as reviews } from "../../drizzle/schema.js";
@@ -34,7 +35,7 @@ async function permission(db:any,user:any,enrollmentId:number,writing=false) {
   if(!["student","teacher","parent","admin"].includes(user.role))deny();
   const row=user.role==="parent"?await parentEnrollment(db,user.id,enrollmentId):
     (await db.select().from(enrollments).where(eq(enrollments.id,enrollmentId)).limit(1))[0];
-  if(!row || row.yearLevel!=="year5-6" || row.tier!=="elite" || !row.studentId || !row.courseId)deny();
+  if(!row || !eliteCourseRules(row.yearLevel) || row.tier!=="elite" || !row.studentId || !row.courseId)deny();
   if(user.role==="student") {
     if(row.studentId!==user.id)deny();
     await requireCourseAccess(user,enrollmentId);
@@ -86,6 +87,13 @@ export function validatePhoto(photo:string|null) {
   if(!found)throw new Error("Invalid photo dimensions.");
 }
 export const fiveQuestionsRouter=router({
+  submissionWindow: read.input(lessonInput).query(async ({ ctx, input }) => {
+    const db = await getDb(), row = await permission(db, ctx.user, input.enrollmentId);
+    if (row.yearLevel !== "year7") return null;
+    if (ctx.user.role !== "student") deny();
+    await requireFiveLesson(db, row, input.lessonId);
+    return { open: await hasFiveExercisePasses(db, row, input.lessonId) };
+  }),
   myStudents:read.query(async({ctx})=>{
     if(ctx.user.role!=="teacher")deny();
     const db=await getDb();
@@ -93,7 +101,7 @@ export const fiveQuestionsRouter=router({
     if(!tutor?.approved || !tutor.commitmentAt)return [];
     return db.select({enrollmentId:enrollments.id,studentName:enrollments.studentName}).from(eliteAllocations)
       .innerJoin(enrollments,eq(enrollments.id,eliteAllocations.enrollmentId))
-      .where(and(eq(eliteAllocations.teacherId,ctx.user.id),eq(enrollments.yearLevel,"year5-6"),eq(enrollments.tier,"elite"),eq(enrollments.status,"active")))
+      .where(and(eq(eliteAllocations.teacherId,ctx.user.id),inArray(enrollments.yearLevel, eliteCourseLevels),eq(enrollments.tier,"elite"),eq(enrollments.status,"active")))
       .orderBy(asc(enrollments.id));
   }),
   course:read.input(z.object({enrollmentId:id})).query(async({ctx,input})=>{
@@ -152,6 +160,10 @@ export const fiveQuestionsRouter=router({
       if(!draft || draft.version!==input.version)throw new TRPCError({code:"CONFLICT",message:"Save and reload the current draft before submitting."});
       if(!submittedWork.safeParse(JSON.parse(draft.workJson)).success)
         throw new TRPCError({code:"BAD_REQUEST",message:"Include all five questions and their worked answers, typed or in clear photos."});
+      if (row.yearLevel === "year7" && !(await hasFiveExercisePasses(tx, row, input.lessonId))) throw new TRPCError({
+        code: "PRECONDITION_FAILED",
+        message: "Submit all five questions once all three exercise levels are passed.",
+      });
       await tx.insert(submissions).values({enrollmentId:row.id,lessonId:input.lessonId,studentId:ctx.user.id,requestId:input.requestId,workJson:draft.workJson});
       // Retain the draft and its increasing version to prevent stale-tab overwrites.
       await tx.update(drafts).set({version:draft.version+1}).where(eq(drafts.id,draft.id));

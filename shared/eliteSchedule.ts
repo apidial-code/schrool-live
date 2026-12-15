@@ -39,11 +39,12 @@ export function wallTime(date: string, minute: number, timezone: string) {
   if(candidates.length !== 1) throw new Error("This time is missing or ambiguous because clocks change. Choose another time.");
   return candidates[0];
 }
-export function buildTeachingSchedule(weekStart: string, timezone: string, slots: WeeklySlot[], lessonIds: number[]) {
+export function buildTeachingSchedule(weekStart: string, timezone: string, slots: WeeklySlot[], lessonIds: number[], expectedLessons = 23) {
   if (!validDay(weekStart) || new Date(weekStart+"T00:00:00Z").getUTCDay() !== 1) throw new Error("Choose a Monday for the first teaching week.");
   if (slots.length !== 2 || slots[0].day === slots[1].day ||
       slots.some(s => !Number.isInteger(s.day) || s.day<0 || s.day>6 || !Number.isInteger(s.minute) || s.minute<0 || s.minute>1380 || s.minute%30 !== 0) ||
-      lessonIds.length !== 23 || new Set(lessonIds).size !== 23) throw new Error("Two different weekly days and 23 lessons are required.");
+      lessonIds.length !== expectedLessons || new Set(lessonIds).size !== expectedLessons)
+    throw new Error(`Two different weekly days and ${expectedLessons} lessons are required.`);
   const sorted = [...slots].sort((a,b)=>(a.day+6)%7-(b.day+6)%7);
   return lessonIds.flatMap((lessonId,week)=>sorted.map((slot,index)=>{
     const date=addDays(weekStart,week*7+(slot.day+6)%7);

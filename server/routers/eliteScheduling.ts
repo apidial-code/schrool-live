@@ -1,3 +1,5 @@
+import { requireMatchingEliteAgreement } from "../eliteCourseAgreement.js";
+import { eliteCourseRules } from "../../shared/eliteCourseRules.js";
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { requireFiveLesson } from "../fiveQuestionAccess.js";
 import { TRPCError } from "@trpc/server";
@@ -54,12 +56,13 @@ async function audit(tx:any,enrollmentId:number,authorId:number,content:string) 
 }
 async function activeEnrollment(tx:any,enrollmentId:number) {
   const [row]=await tx.select().from(enrollments).where(eq(enrollments.id,enrollmentId)).limit(1);
-  if(!row || row.yearLevel!=="year5-6" || row.tier!=="elite" || row.status!=="active" ||
+  const rules = row && eliteCourseRules(row.yearLevel);
+  if(!row || !rules || row.tier!=="elite" || row.status!=="active" ||
     row.paymentStatus!=="paid" || !row.courseId || !row.studentId || !row.acceptedAt || !row.activatedAt ||
     row.acceptedAt.getTime()>Date.now() || row.activatedAt.getTime()>Date.now() ||
     !accessPeriodOpen(row.tier,row.accessEndsAt,Date.now()))
     throw new TRPCError({code:"PRECONDITION_FAILED",message:"An active, paid Elite enrolment is required."});
-  return row;
+  return { ...row, rules };
 }
 async function invite(tx:any,input:z.infer<typeof familyInput>) {
   const [row]=await tx.select().from(eliteFamilyInvites).where(eq(eliteFamilyInvites.enrollmentId,input.enrollmentId)).limit(1);
@@ -68,11 +71,12 @@ async function invite(tx:any,input:z.infer<typeof familyInput>) {
   return {...await activeEnrollment(tx,input.enrollmentId), schedulingIssuedBy:row.issuedBy};
 }
 async function calendar(tx:any,row:any,input:z.infer<typeof bookingInput>) {
+  requireMatchingEliteAgreement(row.agreementSnapshot, row.rules.sessionCount);
   const course: {id:number;title:string|null}[]=await tx.select({id:lessons.id,title:lessons.title}).from(lessons)
     .where(eq(lessons.courseId,row.courseId)).orderBy(asc(lessons.orderIndex),asc(lessons.id));
   let schedule;
   try { schedule=buildTeachingSchedule(input.weekStart,input.timezone,input.slots,
-    course.filter(l=>l.title?.trim().toLowerCase()!=="access verification").map(l=>l.id)); }
+    course.filter(l=>l.title?.trim().toLowerCase()!=="access verification").map(l=>l.id), row.rules.lessonCount); }
   catch(error) { throw new TRPCError({code:"BAD_REQUEST",message:error instanceof Error?error.message:"Invalid schedule."}); }
   if(schedule[0].startsAt.getTime()<=Date.now() || Date.parse(input.weekStart+"T00:00:00Z")>Date.now()+183*86400000)
     throw new TRPCError({code:"BAD_REQUEST",message:"Choose a future first teaching week starting within six months."});
@@ -180,7 +184,7 @@ export const eliteSchedulingRouter=router({
   familyDetails:publicProcedure.input(familyInput).mutation(async({ctx,input})=>{
     origin(ctx);ctx.res.setHeader("Cache-Control","no-store");const db=await getDb();const row=await invite(db,input);
     const snapshot=enrollmentSnapshotSchema.parse(JSON.parse(row.agreementSnapshot));
-    return {studentName:row.studentName,preferences:snapshot.zoomPreferences,...await scheduleView(db,row.id)};
+    return {studentName:row.studentName,rules:row.rules,preferences:snapshot.zoomPreferences,...await scheduleView(db,row.id)};
   }),
   checkTimes:publicProcedure.input(bookingInput).mutation(async({ctx,input})=>{
     origin(ctx);ctx.res.setHeader("Cache-Control","no-store");const db=await getDb();const row=await invite(db,input);
@@ -209,7 +213,7 @@ export const eliteSchedulingRouter=router({
         // author and explicitly identify the parent's confirmation.
         await audit(tx,row.id,row.schedulingIssuedBy,
           "Family schedule confirmed by "+input.parentName+". Automatically allocated tutor ID "+tutor.teacherId+
-          ". 46 one-hour sessions; two weekly across 23 teaching weeks. Time zone: "+input.timezone+". Two internal reserve sessions are excluded.");
+          `. ${sessions.length} one-hour sessions; two weekly across ${row.rules.lessonCount} teaching weeks. Time zone: ${input.timezone}. Two internal reserve sessions are excluded.`);
         return {booked:true};
       });
     }),
@@ -262,7 +266,7 @@ export const eliteSchedulingRouter=router({
           if(retryCover && retryCover.returnNote!==input.coverReturnNote)throw new TRPCError({code:"CONFLICT",message:"This report reference has already been used with another return note."});
           return {saved:true};
         }
-        if(session.status==="scheduled" && row.yearLevel==="year5-6")await requireFiveLesson(tx,row,session.lessonId);
+        if(session.status==="scheduled" && eliteCourseRules(row.yearLevel))await requireFiveLesson(tx,row,session.lessonId);
         const cover=await currentCover(tx,session.id);
         if(cover) {
           if(cover.coverTeacherId!==ctx.user.id || !cover.acknowledgedAt || !input.coverReturnNote)

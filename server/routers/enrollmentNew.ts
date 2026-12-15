@@ -730,7 +730,9 @@ export const enrollmentNewRouter = router({
           input.tier === "elite" ? input.preferences : null,
         zoomScheduleConfirmed: false,
         parentAccepted: false,
-        terms: getEnrollmentTerms(input.tier, "tutoringWeeks" in quote ? quote.tutoringWeeks : undefined),
+        terms: "tutoringWeeks" in quote
+          ? getEnrollmentTerms(input.tier, quote.tutoringWeeks, quote.includedResourcesWeeks)
+          : getEnrollmentTerms(input.tier),
       };
 
             const db = await getDb();

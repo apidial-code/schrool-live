@@ -33,7 +33,7 @@ function FamilyTeachingSchedule() {
         <p>Tutor: {details.data.allocation.tutorName}. All times use {details.data.allocation.timezone}.</p>
         <ol className="divide-y">{details.data.sessions.map(s=><li className="py-2" key={s.id}>{s.sequence}. {sessionDate(s.startsAt,details.data!.allocation!.timezone)} · {s.lessonTitle} · {s.status}{s.teacherId!==details.data!.allocation!.teacherId?" · Covering tutor: "+s.tutorName:""}</li>)}</ol>
       </section>:<>
-        <p>Choose two different days each week. One tutor must be available for both times across all 23 teaching weeks. Times are reserved only when you confirm the complete 46-session schedule.</p>
+        <p>Choose two different days each week. One tutor must be available for both times across all {details.data.rules.lessonCount} teaching weeks. Times are reserved only when you confirm the complete {details.data.rules.sessionCount}-session schedule.</p>
         <label className="block">Monday of the first teaching week<input type="date" className="ml-3 rounded border p-2" value={weekStart} onChange={e=>setWeekStart(e.target.value)}/></label>
         <label className="block">Your time zone<input className="ml-3 rounded border p-2" value={timezone} onChange={e=>setTimezone(e.target.value)}/></label>
         {[[day1,setDay1,time1,setTime1],[day2,setDay2,time2,setTime2]].map(([day,setDay,time,setTime],i)=><div key={i} className="flex flex-wrap gap-3">
@@ -43,7 +43,7 @@ function FamilyTeachingSchedule() {
         <button disabled={check.isPending || !weekStart} onClick={preview} className="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50">Check both times for the full course</button>
         {checked===fingerprint && check.data && <p role="status">{check.data.available?"A tutor can cover both times. Review all dates below before confirming.":"No tutor can cover both times for the full course. Try different days or times, or contact Schrool."}</p>}
         {allowed && <section className="space-y-3 rounded border p-5">
-          <details><summary>Review all 46 dates in {timezone}</summary><ol>{check.data!.sessions.map(s=><li key={s.sequence}>{s.sequence}. {sessionDate(s.startsAt,timezone)}</li>)}</ol></details>
+          <details><summary>Review all {check.data!.sessions.length} dates in {timezone}</summary><ol>{check.data!.sessions.map(s=><li key={s.sequence}>{s.sequence}. {sessionDate(s.startsAt,timezone)}</li>)}</ol></details>
           <label className="block">Parent or guardian name<input className="ml-3 rounded border p-2" value={parentName} onChange={e=>setParentName(e.target.value)}/></label>
           <label className="block"><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> I confirm these two weekly times and the full teaching schedule.</label>
           <button disabled={book.isPending || !confirmed || parentName.trim().length<2} onClick={reserve} className="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50">Confirm my teaching schedule</button>

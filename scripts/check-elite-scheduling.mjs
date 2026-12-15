@@ -33,3 +33,10 @@ assert.equal(overlaps(sessions[0],{startsAt:new Date(+sessions[0].startsAt+18000
 assert.equal(reportReady(sessions[0].startsAt,sessions[0].endsAt,+sessions[0].endsAt-1),false);
 assert.equal(reportReady(sessions[0].startsAt,sessions[0].endsAt,+sessions[0].endsAt),true);
 console.log("46-session sequencing, time zones, daylight-saving boundaries, availability, overlap and report timing checks passed.");
+
+const year7Lessons = Array.from({length: 28}, (_, i) => i + 1);
+const year7Schedule = buildTeachingSchedule("2026-09-28", "Australia/Sydney", slots, year7Lessons, 28);
+assert.equal(year7Schedule.length, 56);
+assert.deepEqual(year7Schedule.map(s => s.lessonId), year7Lessons.flatMap(id => [id, id]));
+assert.throws(() => buildTeachingSchedule("2026-09-28", "Australia/Sydney", slots, year7Lessons.slice(1), 28));
+console.log("Year 7 schedules two one-hour sessions per lesson for 28 lessons.");

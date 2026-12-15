@@ -1,3 +1,4 @@
+import { eliteSessionsPerLesson } from "../shared/eliteCourseRules.js";
 import { TRPCError } from "@trpc/server";
 import { and, asc, eq, gte, inArray, lte } from "drizzle-orm";
 import { lessons, lessonAttempts, fiveQuestionReviews, fiveQuestionSubmissions, eliteTeachingSessions, eliteSessionReports, eliteSessionCovers } from "../drizzle/schema.js";
@@ -20,17 +21,20 @@ export async function requireFiveLesson(db:any, row:any, lessonId:number) {
     throw new TRPCError({code:"FORBIDDEN",message:"Your regular tutor must approve the earlier lessons first."});
   return course[index];
 }
-export async function approvalRequirements(db:any,row:any,lessonId:number) {
+export async function hasFiveExercisePasses(db:any,row:any,lessonId:number) {
   const scores:{difficulty:string}[]=await db.selectDistinct({difficulty:lessonAttempts.difficulty}).from(lessonAttempts)
     .where(and(eq(lessonAttempts.enrollmentId,row.id),eq(lessonAttempts.studentId,row.studentId),eq(lessonAttempts.lessonId,lessonId),
       eq(lessonAttempts.status,"submitted"),gte(lessonAttempts.validScore,8)));
-  const exercises=["easy","medium","challenging"].every(d=>scores.some(s=>s.difficulty===d));
+  return ["easy","medium","challenging"].every(d=>scores.some(s=>s.difficulty===d));
+}
+export async function approvalRequirements(db:any,row:any,lessonId:number) {
+  const exercises = await hasFiveExercisePasses(db, row, lessonId);
   const sessions:{id:number;startsAt:Date;endsAt:Date}[]=await db.select({id:eliteTeachingSessions.id,startsAt:eliteTeachingSessions.startsAt,endsAt:eliteTeachingSessions.endsAt})
     .from(eliteTeachingSessions).where(and(eq(eliteTeachingSessions.enrollmentId,row.id),eq(eliteTeachingSessions.studentId,row.studentId),
       eq(eliteTeachingSessions.lessonId,lessonId),eq(eliteTeachingSessions.status,"delivered")));
   const reports:{sessionId:number}[]=sessions.length?await db.selectDistinct({sessionId:eliteSessionReports.sessionId})
     .from(eliteSessionReports).where(inArray(eliteSessionReports.sessionId,sessions.map(s=>s.id))):[];
-  const teaching=sessions.filter(s=>+s.endsAt<=Date.now()&&+s.endsAt-+s.startsAt===3600000&&reports.some(r=>r.sessionId===s.id)).length>=2;
+  const teaching=sessions.filter(s=>+s.endsAt<=Date.now()&&+s.endsAt-+s.startsAt===3600000&&reports.some(r=>r.sessionId===s.id)).length >= eliteSessionsPerLesson;
   const covers:{status:string}[]=await db.select({status:eliteSessionCovers.status}).from(eliteSessionCovers)
     .innerJoin(eliteTeachingSessions,eq(eliteTeachingSessions.id,eliteSessionCovers.sessionId))
     .where(and(eq(eliteSessionCovers.enrollmentId,row.id),eq(eliteTeachingSessions.lessonId,lessonId),lte(eliteTeachingSessions.endsAt,new Date())));

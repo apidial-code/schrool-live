@@ -1,3 +1,4 @@
+import { eliteCourseRules } from "../shared/eliteCourseRules.js";
 // Server-only catalogue. Never import this module into src/ or shared/.
 // Elite quotes must be returned only by an authorised enrolment endpoint.
 export type EnrollmentTier = "standard" | "elite";
@@ -82,11 +83,11 @@ export function getYear56Quote(tier: EnrollmentTier, option: PaymentOption) {
     tier,
     paymentOption: option,
     currency: "AUD" as const,
-    lessonCount: 23,
+    lessonCount: eliteCourseRules("year5-6")!.lessonCount,
     accessMonthsFromEnrolment: tier === "standard" ? 12 : null,
     sessionsPerLesson: tier === "elite" ? 2 : 0,
     weeklySessions: tier === "elite" ? 2 : 0,
-    includedZoomSessions: tier === "elite" ? 46 : 0,
+    includedZoomSessions: tier === "elite" ? eliteCourseRules("year5-6")!.sessionCount : 0,
     studentCreatedQuestionsPerLesson: tier === "elite" ? 5 : 0,
     requiresTutorApproval: tier === "elite",
     phoneSupport: tier === "standard"
@@ -100,8 +101,9 @@ export function getYear56Quote(tier: EnrollmentTier, option: PaymentOption) {
 export function getSecondaryCourseQuote(courseKey: SecondaryCourseKey, tier: EnrollmentTier, option: PaymentOption) {
   const course = secondaryCourses[courseKey];
   const elite = tier === "elite";
+  const delivery = eliteCourseRules(courseKey);
   return {
-    catalogVersion: "Y7-Y9-2026-11-30-v1",
+    catalogVersion: courseKey === "year7" && elite ? "Y7-elite-56-sessions-v1" : "Y7-Y9-2026-11-30-v1",
     courseKey,
     courseName: course.name,
     tier,
@@ -109,9 +111,9 @@ export function getSecondaryCourseQuote(courseKey: SecondaryCourseKey, tier: Enr
     currency: "AUD" as const,
     lessonCount: course.lessonCount,
     accessMonthsFromEnrolment: elite ? null : 12,
-    tutoringWeeks: elite ? course.tutoringWeeks : 0,
+    tutoringWeeks: elite ? (delivery?.lessonCount ?? course.tutoringWeeks) : 0,
     weeklySessions: elite ? 2 : 0,
-    includedZoomSessions: elite ? course.tutoringWeeks * 2 : 0,
+    includedZoomSessions: elite ? (delivery?.sessionCount ?? course.tutoringWeeks * 2) : 0,
     phoneSupport: !elite ? { months: 3, minutesPerWeek: 30, unusedMinutesAccumulate: false } : null,
     extraSessionPolicy: getExtraSessionPolicy(tier),
     includedResourcesWeeks: elite ? course.tutoringWeeks + 1 : 0,
