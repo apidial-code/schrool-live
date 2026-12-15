@@ -7,10 +7,9 @@ export const questionWork = z.object({
   photo: z.string().max(photoLimit).nullable(),
 }).strict();
 export const draftWork = z.array(questionWork).length(5);
-export const completedQuestion = questionWork.refine(row =>
-  row.photo !== null || row.question.length >= 3 && row.answer.length >= 3,
-  "Include the question and its worked answer, typed or in a clear photo.");
-export const submittedWork = z.array(completedQuestion).length(5);
+export const submittedWork = draftWork.refine(rows => rows.every(row =>
+  row.photo !== null || row.question.length >= 3 && row.answer.length >= 3),
+  "Include each question and its worked answer, typed or in a clear photo.");
 export type QuestionWork = z.infer<typeof questionWork>;
 export function emptyWork(): QuestionWork[] {
   return Array.from({ length: 5 }, () => ({ question: "", answer: "", photo: null }));

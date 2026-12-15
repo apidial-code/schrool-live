@@ -7,12 +7,12 @@ import { getDb } from "../db.js";
 import { getSignInOrigin } from "../_core/signInEmail.js";
 import { requireCourseAccess } from "../_core/courseAccess.js";
 import { accessPeriodOpen } from "../../shared/courseAccessPeriod.js";
-import { completedQuestion, draftWork, submittedWork, emptyWork } from "../../shared/fiveQuestions.js";
+import { draftWork, submittedWork, emptyWork } from "../../shared/fiveQuestions.js";
 import { approvalRequirements, fiveCourse, hasFiveExercisePasses, requireFiveLesson } from "../fiveQuestionAccess.js";
-import { earlyHistory, earlyRecord, fiveQuestionWindows } from "../fiveQuestionEarly.js";
+import { sessionTwoHasStarted } from "../fiveQuestionTiming.js";
 import { parentEnrollment } from "../parentRecords.js";
 import { enrollments, users, eliteAllocations, eliteTutors, eliteScheduleLock,
-  fiveQuestionEarlyWork as earlyWork, fiveQuestionDrafts as drafts, fiveQuestionSubmissions as submissions, fiveQuestionReviews as reviews } from "../../drizzle/schema.js";
+  fiveQuestionDrafts as drafts, fiveQuestionSubmissions as submissions, fiveQuestionReviews as reviews } from "../../drizzle/schema.js";
 
 const id=z.number().int().positive().safe();
 const lessonInput=z.object({enrollmentId:id,lessonId:id}).strict();
@@ -88,99 +88,13 @@ export function validatePhoto(photo:string|null) {
   if(!found)throw new Error("Invalid photo dimensions.");
 }
 export const fiveQuestionsRouter=router({
-  early: read.input(lessonInput).query(async ({ ctx, input }) => {
+  submissionWindow: read.input(lessonInput).query(async ({ ctx, input }) => {
     const db = await getDb(), row = await permission(db, ctx.user, input.enrollmentId);
-    if (row.yearLevel !== "year7" || !["student", "teacher"].includes(ctx.user.role)) return null;
-    await requireFiveLesson(db, row, input.lessonId);
-    const invitation = await earlyRecord(db, row, input.lessonId);
-    const windows = await fiveQuestionWindows(db, row, input.lessonId);
-    return {
-      ...windows,
-      invited: !!invitation,
-      history: invitation ? earlyHistory.parse(JSON.parse(invitation.historyJson)) : [],
-      exercisesPassed: ctx.user.role === "student" && windows.finalOpen
-        ? await hasFiveExercisePasses(db, row, input.lessonId) : false,
-    };
-  }),
-  inviteEarly: change.input(lessonInput).mutation(async ({ ctx, input }) => {
-    if (ctx.user.role !== "teacher") deny();
-    const db = await getDb();
-    return db.transaction(async (tx: any) => {
-      await lock(tx, input.enrollmentId);
-      const row = await permission(tx, ctx.user, input.enrollmentId, true);
-      if (row.yearLevel !== "year7") deny();
-      await requireFiveLesson(tx, row, input.lessonId);
-      if (await earlyRecord(tx, row, input.lessonId)) return { saved: true };
-      if (!(await fiveQuestionWindows(tx, row, input.lessonId)).canInvite)
-        throw new TRPCError({ code: "PRECONDITION_FAILED", message: "Invite the student during Session 1 or before Session 2 starts." });
-      await tx.insert(earlyWork).values({
-        enrollmentId: row.id, lessonId: input.lessonId, studentId: row.studentId,
-        invitedBy: ctx.user.id, historyJson: "[]",
-      });
-      return { saved: true };
-    });
-  }),
-  sendEarly: change.input(lessonInput.extend({
-    version: z.number().int().positive(), count: z.union([z.literal(2), z.literal(3)]),
-    confirmsOwnWork: z.literal(true),
-  })).mutation(async ({ ctx, input }) => {
+    if (row.yearLevel !== "year7") return null;
     if (ctx.user.role !== "student") deny();
-    const db = await getDb();
-    return db.transaction(async (tx: any) => {
-      await lock(tx, input.enrollmentId);
-      const row = await permission(tx, ctx.user, input.enrollmentId, true);
-      if (row.yearLevel !== "year7") deny();
-      await requireFiveLesson(tx, row, input.lessonId);
-      const invitation = await earlyRecord(tx, row, input.lessonId);
-      if (!invitation) throw new TRPCError({ code: "PRECONDITION_FAILED", message: "Wait for your tutor to invite early work." });
-      const history = earlyHistory.parse(JSON.parse(invitation.historyJson));
-      const [draft] = await tx.select().from(drafts).where(and(eq(drafts.enrollmentId, row.id),
-        eq(drafts.lessonId, input.lessonId), eq(drafts.studentId, row.studentId)));
-      if (!draft || draft.version !== input.version)
-        throw new TRPCError({ code: "CONFLICT", message: "Save and reload the current draft before sending early work." });
-      const previous = history.at(-1);
-      const draftRows = draftWork.parse(JSON.parse(draft.workJson));
-      // Keep the first two questions as reviewed when adding Question 3.
-      // The student can refine them in the final five-question submission.
-      const work = input.count === 3 && previous?.work.length === 2
-        ? [...previous.work, draftRows[2]]
-        : draftRows.slice(0, input.count);
-      if (previous?.work.length === input.count && JSON.stringify(previous.work) === JSON.stringify(work))
-        return { saved: true };
-      if (!(await fiveQuestionWindows(tx, row, input.lessonId)).canSendEarly)
-        throw new TRPCError({ code: "PRECONDITION_FAILED", message: "Send early work after Session 1 is recorded and before Session 2 starts." });
-      if ((previous && previous.work.length >= input.count) || !work.every(q => completedQuestion.safeParse(q).success))
-        throw new TRPCError({ code: "BAD_REQUEST", message: "Include the questions and worked answers. After sending two, you can send Question 3." });
-      history.push({ work, sentAt: new Date().toISOString() });
-      await tx.update(earlyWork).set({ historyJson: JSON.stringify(history) }).where(eq(earlyWork.id, invitation.id));
-      return { saved: true };
-    });
-  }),
-  commentEarly: change.input(lessonInput.extend({
-    submissionIndex: z.number().int().min(0).max(1), feedback: z.string().trim().min(3).max(3000),
-  })).mutation(async ({ ctx, input }) => {
-    if (ctx.user.role !== "teacher") deny();
-    const db = await getDb();
-    return db.transaction(async (tx: any) => {
-      await lock(tx, input.enrollmentId);
-      const row = await permission(tx, ctx.user, input.enrollmentId, true);
-      if (row.yearLevel !== "year7") deny();
-      await requireFiveLesson(tx, row, input.lessonId);
-      const invitation = await earlyRecord(tx, row, input.lessonId);
-      if (!invitation) deny();
-      const history = earlyHistory.parse(JSON.parse(invitation.historyJson));
-      const submission = history[input.submissionIndex];
-      if (!submission) deny();
-      if (submission.feedback?.authorId === ctx.user.id && submission.feedback.text === input.feedback)
-        return { saved: true };
-      if (submission.feedback)
-        throw new TRPCError({ code: "CONFLICT", message: "This comment has already been recorded." });
-      if (!(await fiveQuestionWindows(tx, row, input.lessonId)).canSendEarly)
-        throw new TRPCError({ code: "PRECONDITION_FAILED", message: "Early feedback closes when Session 2 begins." });
-      submission.feedback = { authorId: ctx.user.id, text: input.feedback, sentAt: new Date().toISOString() };
-      await tx.update(earlyWork).set({ historyJson: JSON.stringify(history) }).where(eq(earlyWork.id, invitation.id));
-      return { saved: true };
-    });
+    await requireFiveLesson(db, row, input.lessonId);
+    return { open: await sessionTwoHasStarted(db, row, input.lessonId) &&
+      await hasFiveExercisePasses(db, row, input.lessonId) };
   }),
   myStudents:read.query(async({ctx})=>{
     if(ctx.user.role!=="teacher")deny();
@@ -249,7 +163,7 @@ export const fiveQuestionsRouter=router({
       if(!submittedWork.safeParse(JSON.parse(draft.workJson)).success)
         throw new TRPCError({code:"BAD_REQUEST",message:"Include all five questions and their worked answers, typed or in clear photos."});
       if (row.yearLevel === "year7" && (
-        !(await fiveQuestionWindows(tx, row, input.lessonId)).finalOpen ||
+        !await sessionTwoHasStarted(tx, row, input.lessonId) ||
         !(await hasFiveExercisePasses(tx, row, input.lessonId))
       )) throw new TRPCError({
         code: "PRECONDITION_FAILED",
