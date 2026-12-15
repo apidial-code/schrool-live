@@ -90,7 +90,7 @@ export function StudentFiveQuestions({input}:{input:Input}) {
   const busy=photoBusy||save.isPending||submit.isPending||draft.isFetching;
   return <section className={box}><h2 className="text-xl font-semibold">{finalReady ? "Your five questions and worked answers" : "Five-question work"}</h2>
     {finalReady && <p>Create five questions about this lesson and show how to solve each one. Type your work, add a clear photo for each question, or combine both. Each photo must include that question and its full working.</p>}
-    {submissionWindow.data&&!finalReady&&!latest&&<p>The five questions are due in Session 2 after you pass Easy, Medium and Challenging.</p>}
+    {submissionWindow.data&&!latest&&<p>{finalReady ? "Your five questions and worked answers are due in Session 2." : "Pass Easy, Medium and Challenging to open the form. Your five questions and worked answers are due in Session 2."}</p>}
     {submissionWindow.error&&<p role="alert">{submissionWindow.error.message}</p>}
     {draft.isLoading?<p>Loading saved draft…</p>:draft.error?<p role="alert">{draft.error.message}</p>:<>
       {latest&&<p>{latest.decision==="approved"?"Your regular tutor has approved this lesson.":latest.decision==="revise"?"Your tutor has requested a revision. Edit the saved work below and submit a new version.":"Your work is awaiting tutor review. You can keep practising this lesson."}</p>}

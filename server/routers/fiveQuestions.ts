@@ -9,7 +9,6 @@ import { requireCourseAccess } from "../_core/courseAccess.js";
 import { accessPeriodOpen } from "../../shared/courseAccessPeriod.js";
 import { draftWork, submittedWork, emptyWork } from "../../shared/fiveQuestions.js";
 import { approvalRequirements, fiveCourse, hasFiveExercisePasses, requireFiveLesson } from "../fiveQuestionAccess.js";
-import { sessionTwoHasStarted } from "../fiveQuestionTiming.js";
 import { parentEnrollment } from "../parentRecords.js";
 import { enrollments, users, eliteAllocations, eliteTutors, eliteScheduleLock,
   fiveQuestionDrafts as drafts, fiveQuestionSubmissions as submissions, fiveQuestionReviews as reviews } from "../../drizzle/schema.js";
@@ -93,8 +92,7 @@ export const fiveQuestionsRouter=router({
     if (row.yearLevel !== "year7") return null;
     if (ctx.user.role !== "student") deny();
     await requireFiveLesson(db, row, input.lessonId);
-    return { open: await sessionTwoHasStarted(db, row, input.lessonId) &&
-      await hasFiveExercisePasses(db, row, input.lessonId) };
+    return { open: await hasFiveExercisePasses(db, row, input.lessonId) };
   }),
   myStudents:read.query(async({ctx})=>{
     if(ctx.user.role!=="teacher")deny();
@@ -162,12 +160,9 @@ export const fiveQuestionsRouter=router({
       if(!draft || draft.version!==input.version)throw new TRPCError({code:"CONFLICT",message:"Save and reload the current draft before submitting."});
       if(!submittedWork.safeParse(JSON.parse(draft.workJson)).success)
         throw new TRPCError({code:"BAD_REQUEST",message:"Include all five questions and their worked answers, typed or in clear photos."});
-      if (row.yearLevel === "year7" && (
-        !await sessionTwoHasStarted(tx, row, input.lessonId) ||
-        !(await hasFiveExercisePasses(tx, row, input.lessonId))
-      )) throw new TRPCError({
+      if (row.yearLevel === "year7" && !(await hasFiveExercisePasses(tx, row, input.lessonId))) throw new TRPCError({
         code: "PRECONDITION_FAILED",
-        message: "Submit all five questions from the start of Session 2 once all three exercise levels are passed.",
+        message: "Submit all five questions once all three exercise levels are passed.",
       });
       await tx.insert(submissions).values({enrollmentId:row.id,lessonId:input.lessonId,studentId:ctx.user.id,requestId:input.requestId,workJson:draft.workJson});
       // Retain the draft and its increasing version to prevent stale-tab overwrites.
