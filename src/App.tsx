@@ -15,6 +15,7 @@ import ParentDashboard from "./pages/ParentHome.tsx";
 import AdminDashboard from "./pages/AdminDashboard.tsx";
 import SignIn from "./pages/SignIn.tsx";
 import ProtectedLesson from "./pages/ProtectedLesson.tsx";
+import { Button } from "./components/ui/button";
 function Notice({ title, children }: {
   title: string;
   children: React.ReactNode;
@@ -150,6 +151,9 @@ export default function App() {
       <Route path="/">
         <Notice title="SCHROOL Platform">
           <p>Staging environment for enrolment and account testing.</p>
+          <Button asChild size="lg" className="my-4 bg-[#1560B0] text-white hover:bg-[#104c8e]">
+            <a href="https://test.schrool.net/schrool-fresher/">Start Free Diagnostic</a>
+          </Button>
           <p><a href="/login">Sign in</a></p>
           <p><a href="/student">Student dashboard</a></p>
         </Notice>
