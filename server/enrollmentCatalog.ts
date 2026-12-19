@@ -14,8 +14,8 @@ export interface PaymentPart {
 
 const secondaryCourses = {
   year7: { name: "Math II Year 7", lessonCount: 28, standardPriceCents: 89700, elitePriceCents: 648700, tutoringWeeks: 32 },
-  year8: { name: "Math III Year 8", lessonCount: null, standardPriceCents: 94700, elitePriceCents: 688700, tutoringWeeks: 39 },
-  year9: { name: "Math IV Year 9", lessonCount: null, standardPriceCents: 99700, elitePriceCents: 698700, tutoringWeeks: 42 },
+  year8: { name: "Math III Year 8", lessonCount: 32, standardPriceCents: 94700, elitePriceCents: 688700, tutoringWeeks: 39 },
+  year9: { name: "Math IV Year 9", lessonCount: 39, standardPriceCents: 99700, elitePriceCents: 698700, tutoringWeeks: 42 },
 } as const;
 
 export type SecondaryCourseKey = keyof typeof secondaryCourses;

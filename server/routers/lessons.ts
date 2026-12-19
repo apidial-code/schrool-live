@@ -88,8 +88,8 @@ const foundationLength = 7;
 async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
   studentId: number, access: Awaited<ReturnType<typeof requireCourseAccess>>) {
   const isYear56 = access.yearLevel === "year5-6";
-  const isSecondaryStandard = (access.yearLevel === "year7" || access.yearLevel === "year8") &&
-    access.tier === "standard";
+  const isSecondaryStandard = access.tier === "standard" &&
+    (access.yearLevel === "year7" || access.yearLevel === "year8" || access.yearLevel === "year9");
   const standard = (isYear56 && access.tier === "standard") || isSecondaryStandard;
   const tutorGuided = !!eliteCourseRules(access.yearLevel) && access.tier === "elite";
   const rows: CourseLesson[] = await db.select({
