@@ -30,10 +30,10 @@ function FamilyRecord({enrollmentId}:{enrollmentId:number}) {
   return <><section className={box}><h2 className="text-xl font-semibold">{r.studentName} · Enrolment #{r.id}</h2>
     <p>{r.yearLevel} · {r.tier} · Status: {r.status} · Payment: {r.paymentStatus}</p>
     <p>Access activated: {date(r.activatedAt)}</p><p>Access ends: {r.tier==="elite" && r.status==="active" && !r.accessEndsAt?"On confirmed course completion":date(r.accessEndsAt)}</p>
-    <h3 className="font-semibold">Learning progress</h3><p>{progress.filter(l=>l.completed).length} of {progress.length} lessons passed at all three difficulties.</p>
+    <h3 className="font-semibold">Learning progress</h3><p>{progress.filter(l=>l.completed).length} of {progress.length} lessons with practice completed.</p>
     <p>Best valid scores exclude questions whose worked solutions were opened before submission.</p>
     {r.tier==="elite" && <p>Exercise progress is separate from tutor approval, teaching hours and five-question requirements.</p>}
-    <div className="overflow-x-auto"><table className="w-full text-left"><thead><tr><th>Lesson</th>{courseLevels.map(l=><th key={l} className="capitalize">{l}</th>)}</tr></thead><tbody>{progress.map(l=><tr key={l.id} className="border-t"><th className="p-2 font-normal">{l.title}{l.completed?" · Passed":""}</th>{courseLevels.map(level=><td className="p-2" key={level}>{l.levels[level].bestScore===null?"No submitted score":`${l.levels[level].bestScore}/10`}<br/>{l.levels[level].attempts} submitted{l.levels[level].active?" · Attempt saved":""}</td>)}</tr>)}</tbody></table></div>
+    <div className="overflow-x-auto"><table className="w-full text-left"><thead><tr><th>Lesson</th>{courseLevels.map(l=><th key={l} className="capitalize">{l}</th>)}</tr></thead><tbody>{progress.map(l=><tr key={l.id} className="border-t"><th className="p-2 font-normal">{l.title}{l.completed?" · Complete":""}</th>{l.guidedConstruction ? <td colSpan={3} className="p-2">Guided construction practice</td> : courseLevels.map(level=><td className="p-2" key={level}>{l.levels[level].bestScore===null?"No submitted score":`${l.levels[level].bestScore}/10`}<br/>{l.levels[level].attempts} submitted{l.levels[level].active?" · Attempt saved":""}</td>)}</tr>)}</tbody></table></div>
   </section>{r.tier==="elite" && <><FamilySchedule enrollmentId={enrollmentId}/><FamilyReports enrollmentId={enrollmentId}/>{eliteCourseRules(r.yearLevel)&&<FiveQuestionRecords enrollmentId={enrollmentId}/>}</>}</>;
 }
 function FamilySchedule({enrollmentId}:{enrollmentId:number}) {
@@ -47,6 +47,7 @@ function FamilyReports({enrollmentId}:{enrollmentId:number}) {
   const [page,setPage]=useState(0);const result=trpc.parent.reports.useQuery({enrollmentId,page},{retry:false,staleTime:0,gcTime:0});
   return <section className={box}><h2 className="text-xl font-semibold">Tutor session reports</h2>
     {result.isFetching?<p>Loading reports…</p>:result.error?<p role="alert">Reports unavailable.</p>:<>{!result.data?.rows.length && <p>No tutor reports recorded.</p>}{result.data?.rows.map((r:any)=><details key={r.id} className="rounded border p-3"><summary>Session {r.sequence} · {r.author??"Tutor"} · {date(r.createdAt)} · Report #{r.id}{r.revisionOf?` · Correction of report #${r.revisionOf}`:""}</summary>
+      {r.constructionVerified && <p>Independent construction verified.</p>}
       {[["1. Lesson taught and starting understanding",r.lessonUnderstanding],["2. Next session's aim",r.nextObjectives],["3. Progress and difficulties",r.progressDifficulties],["4. Work before the next session",r.assignedWork],["5. Tutor's comments",r.tutorComments]].map(([label,value])=><div key={label}><h3 className="mt-3 font-semibold">{label}</h3><p className="whitespace-pre-wrap">{value}</p></div>)}</details>)}</>}
     <nav className="flex gap-4"><button disabled={!page || result.isFetching} onClick={()=>setPage(page-1)}>Previous</button><span>Page {page+1}</span><button disabled={!result.data?.hasMore || result.isFetching} onClick={()=>setPage(page+1)}>Next</button></nav>
   </section>;

@@ -86,13 +86,20 @@ export function validatePhoto(photo:string|null) {
   }
   if(!found)throw new Error("Invalid photo dimensions.");
 }
+async function requireQuestionLesson(db: any, row: any, lessonId: number) {
+  const lesson = await requireFiveLesson(db, row, lessonId);
+  if (lesson.guidedConstruction) {
+    throw new TRPCError({ code: "PRECONDITION_FAILED", message: "This lesson is completed through guided construction practice." });
+  }
+}
+
 export const fiveQuestionsRouter=router({
   submissionWindow: read.input(lessonInput).query(async ({ ctx, input }) => {
     const db = await getDb(), row = await permission(db, ctx.user, input.enrollmentId);
     if (row.yearLevel !== "year7") return null;
     if (ctx.user.role !== "student") deny();
-    await requireFiveLesson(db, row, input.lessonId);
-    return { open: await hasFiveExercisePasses(db, row, input.lessonId) };
+    const lesson = await requireFiveLesson(db, row, input.lessonId);
+    return { open: !lesson.guidedConstruction && await hasFiveExercisePasses(db, row, input.lessonId) };
   }),
   myStudents:read.query(async({ctx})=>{
     if(ctx.user.role!=="teacher")deny();
@@ -106,12 +113,12 @@ export const fiveQuestionsRouter=router({
   }),
   course:read.input(z.object({enrollmentId:id})).query(async({ctx,input})=>{
     const db=await getDb(),row=await permission(db,ctx.user,input.enrollmentId);
-    const {course,approved}=await fiveCourse(db,row.id,row.courseId,row.studentId);
+    const {course,approved}=await fiveCourse(db,row);
     return course.map(l=>({...l,approved:approved.has(l.id)}));
   }),
   history:read.input(lessonInput.extend({page:z.number().int().min(0).max(1000).default(0)})).query(async({ctx,input})=>{
     const db=await getDb(),row=await permission(db,ctx.user,input.enrollmentId);
-    const {course}=await fiveCourse(db,row.id,row.courseId,row.studentId);if(!course.some(l=>l.id===input.lessonId))deny();
+    const {course}=await fiveCourse(db,row);if(!course.some(l=>l.id===input.lessonId))deny();
     const rows=await db.select({id:submissions.id,createdAt:submissions.createdAt,decision:reviews.decision,feedback:reviews.feedback,
       reviewedAt:reviews.createdAt,author:users.name}).from(submissions)
       .leftJoin(reviews,eq(reviews.submissionId,submissions.id)).leftJoin(users,eq(users.id,reviews.authorId))
@@ -128,7 +135,7 @@ export const fiveQuestionsRouter=router({
   draft:read.input(lessonInput).query(async({ctx,input})=>{
     if(ctx.user.role!=="student")deny();
     const db=await getDb(),row=await permission(db,ctx.user,input.enrollmentId);
-    await requireFiveLesson(db,row,input.lessonId);
+    await requireQuestionLesson(db,row,input.lessonId);
     const [draft]=await db.select().from(drafts).where(and(eq(drafts.enrollmentId,input.enrollmentId),eq(drafts.lessonId,input.lessonId)));
     if(draft && draft.studentId!==row.studentId)deny();
     return {version:draft?.version??0,work:draft?draftWork.parse(JSON.parse(draft.workJson)):emptyWork(),latest:await latest(db,input,row.studentId)};
@@ -138,7 +145,7 @@ export const fiveQuestionsRouter=router({
     try{input.work.forEach(q=>validatePhoto(q.photo));}catch(e){throw new TRPCError({code:"BAD_REQUEST",message:(e as Error).message});}
     const db=await getDb();return db.transaction(async(tx:any)=>{
       await lock(tx,input.enrollmentId);const row=await permission(tx,ctx.user,input.enrollmentId,true);
-      await requireFiveLesson(tx,row,input.lessonId);editable(await latest(tx,input,row.studentId));
+      await requireQuestionLesson(tx,row,input.lessonId);editable(await latest(tx,input,row.studentId));
       const [draft]=await tx.select().from(drafts).where(and(eq(drafts.enrollmentId,input.enrollmentId),eq(drafts.lessonId,input.lessonId)));
       if(draft && draft.studentId!==row.studentId)deny();
       if((draft?.version??0)!==input.version)throw new TRPCError({code:"CONFLICT",message:"This draft changed in another tab. Reload the saved draft before editing."});
@@ -152,7 +159,7 @@ export const fiveQuestionsRouter=router({
     if(ctx.user.role!=="student")deny();
     const db=await getDb();return db.transaction(async(tx:any)=>{
       await lock(tx,input.enrollmentId);const row=await permission(tx,ctx.user,input.enrollmentId,true);
-      await requireFiveLesson(tx,row,input.lessonId);
+      await requireQuestionLesson(tx,row,input.lessonId);
       const [retry]=await tx.select().from(submissions).where(eq(submissions.requestId,input.requestId));
       if(retry){if(retry.studentId!==ctx.user.id || retry.enrollmentId!==row.id || retry.lessonId!==input.lessonId)deny();return {id:retry.id};}
       editable(await latest(tx,input,row.studentId));
@@ -178,7 +185,7 @@ export const fiveQuestionsRouter=router({
     .mutation(async({ctx,input})=>{
       if(ctx.user.role!=="teacher")deny();const db=await getDb();return db.transaction(async(tx:any)=>{
         await lock(tx,input.enrollmentId);const row=await permission(tx,ctx.user,input.enrollmentId,true);
-        await requireFiveLesson(tx,row,input.lessonId);
+        await requireQuestionLesson(tx,row,input.lessonId);
         const current=await latest(tx,input,row.studentId);if(!current || current.id!==input.submissionId)throw new TRPCError({code:"CONFLICT",message:"Review the latest submission."});
         if(current.decision){
           if(current.decision===input.decision && current.feedback===input.feedback)return {saved:true};

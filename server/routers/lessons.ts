@@ -1,4 +1,4 @@
-import { eliteCourseRules } from "../../shared/eliteCourseRules.js";
+import { eliteCourseRules, isGuidedConstruction } from "../../shared/eliteCourseRules.js";
 import { accessPeriodOpen } from "../../shared/courseAccessPeriod.js";
 import { fiveCourse, requireFiveLesson } from "../fiveQuestionAccess.js";
 import { lessonScores } from "../../shared/courseProgress.js";
@@ -107,15 +107,18 @@ async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
       inArray(lessonAttempts.lessonId, course.map(lesson => lesson.id)),
     )) : [];
   let previousLessonsComplete = true;
-  const approved = tutorGuided ? (await fiveCourse(db,access.enrollmentId,access.courseId,studentId)).approved : new Set<number>();
+  const approved = tutorGuided ? (await fiveCourse(db, {
+    id: access.enrollmentId, courseId: access.courseId, studentId, yearLevel: access.yearLevel,
+  })).approved : new Set<number>();
   let previousApproved = true;
   return course.map((lesson, index) => {
-    const completed = difficulty.options.every(level => passed.some(attempt =>
-      attempt.lessonId === lesson.id && attempt.difficulty === level));
+    const guidedConstruction = isGuidedConstruction(access.yearLevel, lesson);
+    const completed = guidedConstruction ? approved.has(lesson.id) : difficulty.options.every(level =>
+      passed.some(attempt => attempt.lessonId === lesson.id && attempt.difficulty === level));
     const unlocked = tutorGuided ? previousApproved : !standard || isSecondaryStandard || previousLessonsComplete;
     previousApproved &&= approved.has(lesson.id);
     if (index < foundationLength) previousLessonsComplete &&= completed;
-    return { ...lesson, completed, unlocked, standard, tutorGuided, tutorApproved:approved.has(lesson.id) };
+    return { ...lesson, completed, unlocked, standard, tutorGuided, guidedConstruction, tutorApproved: approved.has(lesson.id) };
   });
 }
 
@@ -132,7 +135,7 @@ const lessonProcedure = courseProcedure.input(lessonInput).use(async ({ ctx, inp
   if (!current.unlocked) {
     throw new TRPCError({ code: "FORBIDDEN", message: "Complete the earlier lessons to unlock this lesson." });
   }
-  const guidedPractice = lesson.orderIndex === 21 && lesson.title === "Construction in Geometry";
+  const guidedPractice = current.guidedConstruction;
   return next({ ctx: { ...ctx, lesson, current, guidedPractice, following: course[index + 1] } });
 });
 const lessonMutation = lessonProcedure.use(({ ctx, next }) => {
@@ -228,7 +231,11 @@ export const lessonsRouter = router({
     if (!libraryId || tasks.length !== 30) unavailable("Construction practice is unavailable.");
     return {
       ...ctx.lesson,
-      navigationNextLesson,
+      navigationNextLesson: ctx.current.tutorGuided && ctx.current.completed && ctx.following?.unlocked
+        ? { id: ctx.following.id, title: ctx.following.title }
+        : navigationNextLesson,
+      guidedConstructionComplete: ctx.current.completed,
+      tutorGuided: ctx.current.tutorGuided,
       practice: tasks.map(({ solutionVideoId, ...task }) => ({
         ...task,
         solutionUrl: `https://iframe.mediadelivery.net/embed/${libraryId}/${guid.parse(solutionVideoId)}?autoplay=false&muted=false&preload=false&responsive=true`,

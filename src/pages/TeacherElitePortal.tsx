@@ -57,7 +57,7 @@ export default function TeacherElitePortal() {
 
   </main>;
 }
-type Session={id:number;enrollmentId:number;sequence:number;studentName:string|null;lessonTitle:string|null;startsAt:Date|string;endsAt:Date|string;status:string;teacherId:number;regularTeacherId:number|null};
+type Session={id:number;enrollmentId:number;sequence:number;studentName:string|null;lessonTitle:string|null;startsAt:Date|string;endsAt:Date|string;status:string;teacherId:number;regularTeacherId:number|null;guidedConstruction:boolean};
 function SessionReport({session,onSaved}:{session:Session;onSaved:()=>void}) {
   const cover=trpc.eliteScheduling.coverDetails.useQuery({sessionId:session.id},{retry:false,staleTime:0});
   const isCover=session.teacherId!==session.regularTeacherId;
@@ -67,9 +67,10 @@ function SessionReport({session,onSaved}:{session:Session;onSaved:()=>void}) {
   const latest=history.data?.find(r=>r.sessionId===session.id);
   const empty={lessonUnderstanding:"",nextObjectives:"",progressDifficulties:"",assignedWork:"",tutorComments:""};
   const [fields,setFields]=useState(empty),[delivered,setDelivered]=useState(false),[message,setMessage]=useState("");
+  const [constructionVerified, setConstructionVerified] = useState(false);
   const [requestId,setRequestId]=useState(()=>crypto.randomUUID());
   const submit=trpc.eliteScheduling.submitReport.useMutation({retry:false});
-  useEffect(()=>{setFields(latest?Object.fromEntries(reportLabels.map(([key])=>[key,latest[key]])) as typeof empty:empty);setDelivered(false);setRequestId(crypto.randomUUID());},[latest?.id]);
+  useEffect(()=>{setFields(latest?Object.fromEntries(reportLabels.map(([key])=>[key,latest[key]])) as typeof empty:empty);setDelivered(false);setConstructionVerified(latest?.constructionVerified ?? false);setRequestId(crypto.randomUUID());},[latest?.id]);
   const ended=new Date(session.endsAt).getTime()<=Date.now();
   return <section className="rounded border p-5 space-y-3">
     <h2 className="text-xl font-semibold">{session.studentName} · Session {session.sequence} · {session.lessonTitle}</h2>
@@ -81,8 +82,14 @@ function SessionReport({session,onSaved}:{session:Session;onSaved:()=>void}) {
     <fieldset disabled={submit.isPending || !ended || !["scheduled","delivered"].includes(session.status) || history.isLoading || !!history.error || cover.isLoading || !!cover.error || isCover && !cover.data?.reviewCurrent} className="space-y-3">
       {reportLabels.map(([key,label])=><label key={key} className="block">{label}<textarea maxLength={2000} className="mt-1 block w-full rounded border p-3" rows={3} value={fields[key]} onChange={e=>{setFields({...fields,[key]:e.target.value});setRequestId(crypto.randomUUID());}}/></label>)}
       {isCover && <label className="block">Return note for the regular tutor: where teaching finished and what to continue next<textarea maxLength={2000} className="mt-1 block w-full rounded border p-3" rows={3} value={returnNote} onChange={e=>{setReturnNote(e.target.value);setRequestId(crypto.randomUUID());}}/></label>}
+      {session.guidedConstruction && <label className="block">
+        <input type="checkbox" checked={constructionVerified} onChange={e => {
+          setConstructionVerified(e.target.checked);
+          setRequestId(crypto.randomUUID());
+        }} /> I verified that the student completed the 30 guided activities and correctly performed a fresh construction independently.
+      </label>}
       <label className="block"><input type="checkbox" checked={delivered} onChange={e=>setDelivered(e.target.checked)}/> I delivered this teaching session and confirm this report accurately records it.</label>
-      <button disabled={!delivered || Object.values(fields).some(v=>v.trim().length<10) || isCover && returnNote.trim().length<10} className="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50" onClick={async()=>{setMessage("");try{await submit.mutateAsync({...fields,sessionId:session.id,requestId,revisionOf:latest?.id,confirmsDelivered:true,coverReturnNote:isCover?returnNote:undefined});setMessage("Session report saved.");await history.refetch();onSaved();}catch(e){setMessage(e instanceof Error?e.message:"Unable to save.");}}}>{latest?"Save report correction":"Submit session report"}</button>
+      <button disabled={!delivered || Object.values(fields).some(v=>v.trim().length<10) || isCover && returnNote.trim().length<10} className="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50" onClick={async()=>{setMessage("");try{await submit.mutateAsync({...fields,sessionId:session.id,requestId,revisionOf:latest?.id,confirmsDelivered:true,coverReturnNote:isCover?returnNote:undefined,constructionVerified:session.guidedConstruction?constructionVerified:undefined});setMessage("Session report saved.");await history.refetch();onSaved();}catch(e){setMessage(e instanceof Error?e.message:"Unable to save.");}}}>{latest?"Save report correction":"Submit session report"}</button>
     </fieldset>
     {message && <p role="status">{message}</p>}
     <EliteReports enrollmentId={session.enrollmentId} sessionId={session.id}/>

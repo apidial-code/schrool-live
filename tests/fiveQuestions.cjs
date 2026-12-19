@@ -8,7 +8,7 @@ const {lessonsRouter}=await import('./.five-test/server/routers/lessons.mjs');
 const {submittedWork,emptyWork}=await import('./.five-test/shared/fiveQuestions.mjs');
 let queue=[],reads=[],writes=[];
 function select(fields){const entry={fields};reads.push(entry);const result=queue.shift();assert.notEqual(result,undefined,'Unqueued select');const q={from(t){entry.table=getTableName(t);return q},innerJoin(t,on){(entry.joins??=[]).push(on);return q},leftJoin(t,on){(entry.joins??=[]).push(on);return q},where(v){entry.where=v;return q},limit(){return q},orderBy(){return q},offset(){return q},groupBy(){return q},for(){return q},then(a,b){return Promise.resolve(result).then(a,b)}};return q;}
-const db={select,selectDistinct:select,transaction:async fn=>fn(db),insert(t){return{values(v){writes.push({table:getTableName(t),v});return Promise.resolve();}}},update(t){return{set(v){return{where(w){writes.push({table:getTableName(t),v,w});return Promise.resolve();}}}}}};global.fiveDb=db;
+const db={select,selectDistinct:select,transaction:async fn=>fn(db),insert(t){return{values(v){writes.push({table:getTableName(t),v});return Promise.resolve([{ insertId: 123 }]);}}},update(t){return{set(v){return{where(w){writes.push({table:getTableName(t),v,w});return Promise.resolve();}}}}}};global.fiveDb=db;
 const ctx=(role='student',id=20,status='active',origin='https://staging.example')=>({user:{id,role,accountStatus:status},req:{headers:{origin}},res:{setHeader(){}}});
 const student=r.createCaller(ctx()),teacher=r.createCaller(ctx('teacher',12)),parent=r.createCaller(ctx('parent',30)),admin=r.createCaller(ctx('admin',1));
 const row={id:30,studentId:20,courseId:2,yearLevel:'year5-6',tier:'elite',status:'active',paymentStatus:'paid',acceptedAt:new Date(1),activatedAt:new Date(1),accessEndsAt:null};
@@ -79,6 +79,93 @@ assert.deepEqual(await student.submit({...send,requestId}),{id:3});
 assert.equal(writes.at(-2).table,'five_question_submissions');
 assert.equal(JSON.parse(writes.at(-2).v.workJson).length,5);
 assert.equal(queue.length,0);
+// Year 7 Lesson 21 uses the tutor's session reports instead of scored and five-question records.
+const year7Course = Array.from({ length: 28 }, (_, i) => ({
+  id: i + 1,
+  orderIndex: i + 1,
+  title: i === 20 ? "Construction in Geometry" : "Lesson " + (i + 1),
+}));
+const constructionInput = { enrollmentId: 30, lessonId: 21 };
+const approvalRows = year7Course.filter(lesson => lesson.id !== 21).map(lesson => ({
+  lessonId: lesson.id, decision: "approved",
+}));
+const allTeaching = year7Course.flatMap(lesson => [0, 1].map(offset => ({
+  id: lesson.id * 2 + offset, lessonId: lesson.id, status: "delivered",
+  startsAt: new Date(1 + (lesson.id * 2 + offset) * 3600000),
+  endsAt: new Date(1 + (lesson.id * 2 + offset + 1) * 3600000),
+})));
+const constructionSessions = allTeaching.filter(session => session.lessonId === 21);
+const constructionReports = constructionSessions.map((session, index) => ({
+  sessionId: session.id, constructionVerified: index === 1,
+}));
+const evidence = [constructionSessions, constructionReports, []];
+
+queue = [[year7], [year7], year7Course, approvalRows, ...evidence];
+assert.deepEqual(await student.submissionWindow(constructionInput), { open: false });
+queue = [[{ id: 1 }], [year7], [year7], [year7], year7Course, approvalRows, ...evidence];
+await assert.rejects(student.submit({ ...constructionInput, version: 1, requestId, confirmsOwnWork: true }),
+  /completed through guided construction practice/);
+
+for (const [label, teachingEvidence, unlocked] of [
+  ["one report", [constructionSessions, constructionReports.slice(1), []], false],
+  ["practice not verified", [constructionSessions, constructionReports.map(report => ({ ...report, constructionVerified: false })), []], false],
+  ["latest report retracts verification", [constructionSessions, [{ ...constructionReports[1], constructionVerified: false }, ...constructionReports], []], false],
+  ["cover return outstanding", [constructionSessions, constructionReports, [{ status: "delivered" }]], false],
+  ["practice verified and both reports saved", evidence, true],
+]) {
+  queue = [[year7], year7Course, [], year7Course, approvalRows, ...teachingEvidence, []];
+  const listed = await lessonsRouter.createCaller(ctx()).list({ enrollmentId: 30 });
+  assert(listed[20].guidedConstruction, label);
+  assert.equal(listed[20].completed, unlocked, label);
+  assert.equal(listed[21].unlocked, unlocked, label);
+  assert.equal(queue.length, 0, label);
+}
+
+const guidedLesson = fs.readFileSync('server/y7-lesson-21.json', 'utf8');
+const guidedPackage = JSON.parse(guidedLesson);
+queue = [[year7], [{ ...year7Course[20], bunnyLibraryId: guidedPackage.bunnyLibraryId }],
+  year7Course, [], year7Course, approvalRows, ...evidence, guidedPackage.questions];
+const practice = await lessonsRouter.createCaller(ctx()).getById(constructionInput);
+assert.equal(practice.practice.length, 30);
+assert.equal(practice.guidedConstructionComplete, true);
+assert.equal(practice.navigationNextLesson.id, 22);
+
+const reportSession = {
+  ...constructionSessions[1], enrollmentId: year7.id, teacherId: 12, sequence: 42,
+};
+const reportFields = {
+  confirmsDelivered: true, sessionId: reportSession.id, requestId,
+  lessonUnderstanding: 'Practised all thirty guided activities.',
+  nextObjectives: 'Continue to the next core lesson.',
+  progressDifficulties: 'Demonstrated a fresh construction without help.',
+  assignedWork: 'No additional construction work required.',
+  tutorComments: 'The independent construction was correct.',
+};
+const tutorReports = eliteSchedulingRouter.createCaller(ctx('teacher', 12));
+queue = [[{ id: 1 }], [reportSession], [year7], [], [], [], [year7Course[20]], []];
+assert.deepEqual(await tutorReports.submitReport({ ...reportFields, constructionVerified: true }), { saved: true });
+assert.equal(writes.findLast(write => write.table === 'elite_session_reports').v.constructionVerified, true);
+const savedReport = { ...reportFields, id: 123, authorId: 12, revisionOf: null, constructionVerified: true };
+queue = [[{ id: 1 }], [reportSession], [year7], [savedReport], []];
+assert.deepEqual(await tutorReports.submitReport({ ...reportFields, constructionVerified: true }), { saved: true });
+queue = [[{ id: 1 }], [reportSession], [year7], [savedReport]];
+await assert.rejects(tutorReports.submitReport({ ...reportFields, constructionVerified: false }), /reference has already been used/);
+queue = [[{ id: 1 }], [{ ...reportSession, lessonId: 20 }], [year7], [], [], [], [year7Course[19]]];
+await assert.rejects(tutorReports.submitReport({ ...reportFields, constructionVerified: true }), /available for Year 7 Lesson 21/);
+
+const complete = { enrollmentId: 30, action: 'complete', teachingConfirmed: true, tutorApprovalConfirmed: true,
+  questionsConfirmed: true, evidence: 'Verified tutor reports and all required learning work.' };
+const administrator = eliteLifecycleRouter.createCaller(ctx('admin', 1));
+const completedRow = { ...year7, agreementSnapshot: JSON.stringify({ quote: { includedZoomSessions: 56 } }) };
+const scoredPasses = approvalRows.flatMap(approval => scores.map(score => ({ ...score, lessonId: approval.lessonId })));
+queue = [[{ id: 1 }], [completedRow], year7Course, approvalRows, constructionSessions, constructionReports.slice(0, 1), []];
+await assert.rejects(administrator.update(complete), /verified independent construction/);
+queue = [[{ id: 1 }], [completedRow], year7Course, approvalRows, ...evidence, scoredPasses,
+  allTeaching, allTeaching.map(session => ({ sessionId: session.id })), [], []];
+assert.deepEqual(await administrator.update(complete), { status: "completed" });
+assert.equal(queue.length, 0);
+console.log('PASS: guided construction videos, five-question exemption, report corrections, cover handover, Lesson 22 unlock and full Year 7 completion.');
+
 console.log('PASS: Year 7 exercise-pass gates for the form and submission.');
 console.log('PASS: typed/photo schemas; invalid media; active roles and origin; ownership and family scoping; regular-tutor-only reviews; ordered access; draft conflicts; immutable submissions and retries; revision workflow; exercise/teaching/cover approval checks; private history projections; bounded scoped photo reads; Standard and Elite lesson progression.');
 })().catch(e=>{console.error(e);process.exit(1)});

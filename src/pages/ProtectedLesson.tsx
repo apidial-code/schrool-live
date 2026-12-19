@@ -371,7 +371,12 @@ function LessonPage({ enrollmentId, lessonId }: { enrollmentId: number; lessonId
               : <p className="mt-4">Video unavailable for this lesson.</p>}
             <div id="lesson-exercises" tabIndex={-1}>
               {lesson.data.practice
-                ? <GuidedPractice tasks={lesson.data.practice} />
+                ? <>
+                  <GuidedPractice tasks={lesson.data.practice} />
+                  {lesson.data.tutorGuided && <p className="mt-4">{lesson.data.guidedConstructionComplete
+                    ? "Your guided construction practice is complete."
+                    : "Your tutor will verify your practice with a fresh construction and record both teaching sessions."}</p>}
+                </>
                 : <Exercises key={`${enrollmentId}:${lessonId}`} enrollmentId={enrollmentId} lessonId={lessonId} lessonTitle={lessonTitle} />}
             </div>
           </> : <p>Lesson unavailable.</p>}

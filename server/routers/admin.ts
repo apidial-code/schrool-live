@@ -1,3 +1,5 @@
+import { isGuidedConstruction } from "../../shared/eliteCourseRules.js";
+import { guidedConstructionComplete } from "../fiveQuestionAccess.js";
 import { familyLinksRouter } from "./familyLinks.js";
 import { eliteLifecycleRouter } from "./eliteLifecycle.js";
 import { studentSupportRouter } from "./studentSupport.js";
@@ -80,7 +82,8 @@ export const adminRouter = router({
       if (!record) throw new TRPCError({ code: "NOT_FOUND", message: "Student file not found." });
       let snapshot: z.infer<typeof enrollmentSnapshotSchema> | null = null;
       try { snapshot = enrollmentSnapshotSchema.parse(JSON.parse(record.agreementSnapshot || "")); } catch { /* Legacy file: show recorded fields only. */ }
-      const course: { id: number; title: string | null }[] = record.courseId ? await ctx.db.select({ id: lessons.id, title: lessons.title })
+      const course: { id: number; title: string | null; orderIndex: number }[] = record.courseId
+        ? await ctx.db.select({ id: lessons.id, title: lessons.title, orderIndex: lessons.orderIndex })
         .from(lessons).where(eq(lessons.courseId, record.courseId)).orderBy(asc(lessons.orderIndex), asc(lessons.id)) : [];
       const visible = course.filter(l => record.yearLevel !== "year5-6" || l.title?.trim().toLowerCase() !== "access verification");
       const scores: { lessonId: number; difficulty: string; best: number | null; submitted: number; active: number; lastActivity: Date | null }[] = record.studentId && visible.length ? await ctx.db.select({
@@ -92,10 +95,16 @@ export const adminRouter = router({
       }).from(lessonAttempts).where(and(eq(lessonAttempts.studentId, record.studentId),
         eq(lessonAttempts.enrollmentId, record.id), inArray(lessonAttempts.lessonId, visible.map(l => l.id))))
         .groupBy(lessonAttempts.lessonId, lessonAttempts.difficulty) : [];
-      const progress = visible.map(l => {
-        const levels = lessonScores(scores.filter(s => s.lessonId === l.id));
-        return { ...l, levels, completed: courseLevels.every(level => (levels[level].bestScore ?? -1) >= 8) };
-      });
+      const progress = await Promise.all(visible.map(async lesson => {
+        const levels = lessonScores(scores.filter(score => score.lessonId === lesson.id));
+        const guidedConstruction = isGuidedConstruction(record.yearLevel, lesson);
+        const completed = guidedConstruction
+          ? record.tier === "elite" && !!record.studentId && !!record.courseId && await guidedConstructionComplete(ctx.db, {
+            id: record.id, yearLevel: record.yearLevel, studentId: record.studentId, courseId: record.courseId,
+          }, lesson.id)
+          : courseLevels.every(level => (levels[level].bestScore ?? -1) >= 8);
+        return { ...lesson, levels, completed, guidedConstruction };
+      }));
       const payments = await ctx.db.select({ id: enrollmentPayments.id, amountCents: enrollmentPayments.amountCents,
         currency: enrollmentPayments.currency, status: enrollmentPayments.status, livemode: enrollmentPayments.livemode,
         paidAt: enrollmentPayments.paidAt, createdAt: enrollmentPayments.createdAt,
