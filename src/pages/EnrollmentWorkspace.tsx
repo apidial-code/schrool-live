@@ -390,7 +390,7 @@ function EnrolmentForm() {
               <li>{q!.lessonCount != null && <>{q!.lessonCount} curriculum lessons. </>}<strong>{q!.includedZoomSessions} included Zoom sessions</strong>.</li>
               <li>Normally {q!.weeklySessions} sessions per week over {"tutoringWeeks" in q! ? q!.tutoringWeeks : q!.lessonCount} purchased tutoring weeks.</li>
               {"includedResourcesWeeks" in q! && <li>{q!.includedResourcesWeeks} weeks of included resources access.</li>}
-              <li>Five student-created questions with worked answers per lesson, guided and approved by the tutor.</li>
+              <li>Five student-created questions with worked answers per scored lesson, guided and approved by the tutor.</li>
             </ul><p className="mt-4 text-sm leading-relaxed"><strong>Additional sessions: </strong>{q!.extraSessionPolicy} The extra-session fee must be confirmed before the parent agrees.</p></>}
           </div>}
         </section>

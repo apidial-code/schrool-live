@@ -15,6 +15,7 @@ export function EliteReports({enrollmentId,sessionId}:{enrollmentId:number;sessi
   return <section className="mt-4 space-y-3"><h3 className="text-lg font-semibold">Tutor session reports</h3>
     {reports.isLoading?<p>Loading reports…</p>:reports.error?<p role="alert">Unable to load reports.</p>:!reports.data?.length?<p>No reports submitted yet.</p>:reports.data.map(r=><details key={r.id} className="rounded border p-3">
       <summary>Session {r.sequence} · {r.author} · {sessionDate(r.createdAt)}{r.revisionOf? " · Correction of report #"+r.revisionOf:""} · Report #{r.id}</summary>
+      {r.constructionVerified && <p className="mt-3">Independent construction verified.</p>}
       {reportLabels.map(([key,label])=><div key={key} className="mt-3"><h4 className="font-semibold">{label}</h4><p className="whitespace-pre-wrap">{r[key]}</p></div>)}
     </details>)}
   </section>;

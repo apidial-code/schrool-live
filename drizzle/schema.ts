@@ -313,6 +313,7 @@ export const eliteSessionReports = mysqlTable("elite_session_reports", {
   progressDifficulties: text("progress_difficulties").notNull(),
   assignedWork: text("assigned_work").notNull(),
   tutorComments: text("tutor_comments").notNull(),
+  constructionVerified: boolean("construction_verified"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
 }, t => [index("elite_session_report_history").on(t.sessionId,t.id)]);
 

@@ -45,18 +45,23 @@ export const eliteLifecycleRouter = router({
         (row.accessEndsAt?.toISOString() ?? "none") + ". Accepted agreement retained unchanged.";
       const now = new Date();
       if (input.action === "complete") {
-        const { course, approved } = await fiveCourse(tx, row.id, row.courseId, row.studentId);
+        const { course, approved } = await fiveCourse(tx, row);
         if (course.length !== rules.lessonCount)
           throw new TRPCError({ code: "PRECONDITION_FAILED", message: `The ${rules.lessonCount}-lesson course must be available before completion can be recorded.` });
-        if(!course.every(l=>approved.has(l.id)))
-          throw new TRPCError({code:"PRECONDITION_FAILED",message:`The regular tutor must approve the recorded five-question work for all ${rules.lessonCount} lessons.`});
+        const construction = course.find(lesson => lesson.guidedConstruction);
+        if (construction && !approved.has(construction.id)) {
+          throw new TRPCError({ code: "PRECONDITION_FAILED", message: "Construction in Geometry requires a verified independent construction and both teaching reports." });
+        }
+        const scoredLessons = course.filter(lesson => !lesson.guidedConstruction);
+        if (!scoredLessons.every(lesson => approved.has(lesson.id)))
+          throw new TRPCError({code:"PRECONDITION_FAILED",message:`The regular tutor must approve the recorded five-question work for each lesson that requires it.`});
         const scores: { lessonId: number; difficulty: string }[] = await tx.selectDistinct({ lessonId: lessonAttempts.lessonId, difficulty: lessonAttempts.difficulty })
           .from(lessonAttempts).where(and(eq(lessonAttempts.enrollmentId,row.id),
             eq(lessonAttempts.studentId,row.studentId), eq(lessonAttempts.status,"submitted"),
-            gte(lessonAttempts.validScore,8), inArray(lessonAttempts.lessonId,course.map(l => l.id))));
-        if (!course.every(l => ["easy","medium","challenging"].every(level =>
+            gte(lessonAttempts.validScore,8), inArray(lessonAttempts.lessonId,scoredLessons.map(l => l.id))));
+        if (!scoredLessons.every(l => ["easy","medium","challenging"].every(level =>
           scores.some(s => s.lessonId === l.id && s.difficulty === level))))
-          throw new TRPCError({ code: "PRECONDITION_FAILED", message: `All ${rules.lessonCount} lessons must have valid passes at all three difficulties.` });
+          throw new TRPCError({ code: "PRECONDITION_FAILED", message: `Each scored lesson must have valid passes at all three difficulties.` });
         const teaching: typeof eliteTeachingSessions.$inferSelect[] = await tx.select()
           .from(eliteTeachingSessions).where(and(eq(eliteTeachingSessions.enrollmentId,row.id),
             eq(eliteTeachingSessions.studentId,row.studentId)));
@@ -68,7 +73,7 @@ export const eliteLifecycleRouter = router({
         const covers=await tx.select().from(eliteSessionCovers).where(eq(eliteSessionCovers.enrollmentId,row.id));
         if(covers.some((c:any)=>!["cancelled","returned"].includes(c.status)))
           throw new TRPCError({code:"PRECONDITION_FAILED",message:"The regular tutor must review all exceptional covering reports and return notes before course completion."});
-        content = "Elite course completion confirmed by Admin. Teaching requirements, tutor approval and five student-created questions per lesson confirmed. Evidence: " +
+        content = "Elite course completion confirmed by Admin. Teaching requirements, tutor approval and required lesson work confirmed. Evidence: " +
           input.evidence + ". Learning access closed. Optional internal discussions do not reopen learning access.";
       }
       await tx.insert(studentFileEntries).values({ enrollmentId: row.id, authorId: ctx.user.id,

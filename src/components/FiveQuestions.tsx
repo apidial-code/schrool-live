@@ -117,10 +117,12 @@ export function FiveQuestionRecords({enrollmentId,review=false}:{enrollmentId:nu
   const course=trpc.fiveQuestions.course.useQuery({enrollmentId},queryOptions);
   const [selected,setSelected]=useState(0);
   const lessonId=selected||course.data?.[0]?.id;
+  const lesson = course.data?.find(item => item.id === lessonId);
   return <section className={box}><h2 className="text-xl font-semibold">Five-question work and tutor approval</h2>
     {course.isLoading?<p>Loading lessons…</p>:course.error?<p role="alert">{course.error.message}</p>:<>
-      <label>Lesson<select className="ml-2 max-w-full rounded border p-2" value={lessonId??""} onChange={e=>setSelected(Number(e.target.value))}>{course.data?.map((l,i)=><option key={l.id} value={l.id}>{i+1}. {l.title} · {l.approved?"Approved":"Not yet approved"}</option>)}</select></label>
-      {lessonId&&<FiveQuestionHistory key={lessonId} input={{enrollmentId,lessonId}} review={review} onReviewed={()=>{void course.refetch();}}/>}
+      <label>Lesson<select className="ml-2 max-w-full rounded border p-2" value={lessonId??""} onChange={e=>setSelected(Number(e.target.value))}>{course.data?.map((l,i)=><option key={l.id} value={l.id}>{i+1}. {l.title} · {l.guidedConstruction ? (l.approved ? "Guided practice complete" : "Guided practice pending") : (l.approved ? "Approved" : "Not yet approved")}</option>)}</select></label>
+      {lesson?.guidedConstruction ? <p>Lesson 21 uses 30 guided construction activities. Completion is recorded in the teaching reports.</p>
+        : lessonId && <FiveQuestionHistory key={lessonId} input={{enrollmentId,lessonId}} review={review} onReviewed={()=>{void course.refetch();}}/>}
     </>}
   </section>;
 }

@@ -1,5 +1,5 @@
 import { requireMatchingEliteAgreement } from "../eliteCourseAgreement.js";
-import { eliteCourseRules } from "../../shared/eliteCourseRules.js";
+import { eliteCourseRules, isGuidedConstruction } from "../../shared/eliteCourseRules.js";
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { requireFiveLesson } from "../fiveQuestionAccess.js";
 import { TRPCError } from "@trpc/server";
@@ -226,13 +226,19 @@ export const eliteSchedulingRouter=router({
   }),
   mySessions:teacher.input(z.object({page:z.number().int().min(0).max(10000)})).query(async({ctx,input})=>{
     const db=await getDb();
-    const rows=await db.select({id:eliteTeachingSessions.id,enrollmentId:eliteTeachingSessions.enrollmentId,sequence:eliteTeachingSessions.sequence,
-      studentName:enrollments.studentName,lessonTitle:lessons.title,startsAt:eliteTeachingSessions.startsAt,
+    const rows: {
+      id: number; enrollmentId: number; sequence: number; studentName: string | null;
+      yearLevel: string; lessonTitle: string | null; lessonOrder: number | null;
+      startsAt: Date; endsAt: Date; status: string; regularTeacherId: number; teacherId: number;
+    }[] = await db.select({id:eliteTeachingSessions.id,enrollmentId:eliteTeachingSessions.enrollmentId,sequence:eliteTeachingSessions.sequence,
+      studentName:enrollments.studentName,yearLevel:enrollments.yearLevel,lessonTitle:lessons.title,lessonOrder:lessons.orderIndex,startsAt:eliteTeachingSessions.startsAt,
       endsAt:eliteTeachingSessions.endsAt,status:eliteTeachingSessions.status,regularTeacherId:eliteAllocations.teacherId,teacherId:eliteTeachingSessions.teacherId}).from(eliteTeachingSessions)
       .innerJoin(enrollments,eq(enrollments.id,eliteTeachingSessions.enrollmentId))
       .innerJoin(lessons,eq(lessons.id,eliteTeachingSessions.lessonId)).innerJoin(eliteAllocations,eq(eliteAllocations.enrollmentId,eliteTeachingSessions.enrollmentId)).where(eq(eliteTeachingSessions.teacherId,ctx.user.id))
       .orderBy(asc(eliteTeachingSessions.startsAt),asc(eliteTeachingSessions.id)).limit(101).offset(input.page*100);
-    return {rows:rows.slice(0,100),hasMore:rows.length>100};
+    return { rows: rows.slice(0, 100).map(({ yearLevel, lessonOrder, ...session }) => ({
+      ...session, guidedConstruction: isGuidedConstruction(yearLevel, { orderIndex: lessonOrder, title: session.lessonTitle }),
+    })), hasMore: rows.length > 100 };
   }),
   reports:read.input(z.object({enrollmentId:id,sessionId:id.optional()}).strict()).query(async({ctx,input})=>{
     const db=await getDb();
@@ -244,7 +250,7 @@ export const eliteSchedulingRouter=router({
     if(session.enrollmentId!==input.enrollmentId)throw new TRPCError({code:"FORBIDDEN"});
     return teachingReports(db,input.enrollmentId,session);
   }),
-  submitReport:teacher.input(reportFields.extend({sessionId:id,requestId:z.string().uuid(),revisionOf:id.optional(),confirmsDelivered:z.literal(true),coverReturnNote:text.optional()}))
+  submitReport:teacher.input(reportFields.extend({sessionId:id,requestId:z.string().uuid(),revisionOf:id.optional(),confirmsDelivered:z.literal(true),coverReturnNote:text.optional(),constructionVerified:z.boolean().optional()}))
     .mutation(async({ctx,input})=>{
       origin(ctx);const db=await getDb();
       return db.transaction(async(tx:any)=>{
@@ -260,7 +266,9 @@ export const eliteSchedulingRouter=router({
         const [retry]=await tx.select().from(eliteSessionReports).where(eq(eliteSessionReports.requestId,input.requestId)).limit(1);
         if(retry) {
           if(retry.sessionId!==session.id || retry.authorId!==ctx.user.id ||
-            retry.revisionOf!==(input.revisionOf??null) || Object.entries(fields).some(([key,value])=>retry[key]!==value))
+            retry.revisionOf!==(input.revisionOf??null) ||
+            (input.constructionVerified !== undefined && retry.constructionVerified !== input.constructionVerified) ||
+            Object.entries(fields).some(([key,value])=>retry[key]!==value))
             throw new TRPCError({code:"CONFLICT",message:"This report reference has already been used."});
           const retryCover=await currentCover(tx,session.id);
           if(retryCover && retryCover.returnNote!==input.coverReturnNote)throw new TRPCError({code:"CONFLICT",message:"This report reference has already been used with another return note."});
@@ -291,7 +299,21 @@ export const eliteSchedulingRouter=router({
           .orderBy(desc(eliteSessionReports.id)).limit(1);
         if((latest?.id??undefined)!==input.revisionOf || latest && latest.authorId!==ctx.user.id)
           throw new TRPCError({code:"CONFLICT",message:"Load the latest report before adding a correction."});
-        const [savedReport]=await tx.insert(eliteSessionReports).values({...fields,sessionId:session.id,authorId:ctx.user.id,requestId:input.requestId,revisionOf:input.revisionOf??null});
+        if (input.constructionVerified !== undefined) {
+          const [lesson] = await tx.select({ orderIndex: lessons.orderIndex, title: lessons.title })
+            .from(lessons).where(and(eq(lessons.id, session.lessonId), eq(lessons.courseId, row.courseId))).limit(1);
+          if (!lesson || !isGuidedConstruction(row.yearLevel, lesson)) {
+            throw new TRPCError({ code: "BAD_REQUEST", message: "Construction verification is available for Year 7 Lesson 21." });
+          }
+        }
+        if (row.status === "completed" && latest?.constructionVerified && input.constructionVerified === false) {
+          throw new TRPCError({ code: "CONFLICT", message: "Ask Admin to review the completed course before withdrawing construction verification." });
+        }
+        const [savedReport]=await tx.insert(eliteSessionReports).values({
+          ...fields, sessionId: session.id, authorId: ctx.user.id, requestId: input.requestId,
+          revisionOf: input.revisionOf ?? null,
+          constructionVerified: input.constructionVerified ?? latest?.constructionVerified ?? null,
+        });
         await tx.update(eliteTeachingSessions).set({status:"delivered"}).where(eq(eliteTeachingSessions.id,session.id));
         if(cover) {
           await tx.update(eliteSessionCovers).set({status:"delivered",returnNote:input.coverReturnNote,returnedAt:null,returnedReportId:null}).where(eq(eliteSessionCovers.id,cover.id));
@@ -451,12 +473,12 @@ async function assignedCoverSession(db:any,sessionId:number,teacherId:number) {
     throw new TRPCError({code:"FORBIDDEN",message:"This covering assignment is unavailable."});
   return session;
 }
-type TeachingReport=Pick<typeof eliteSessionReports.$inferSelect,"id"|"sessionId"|"createdAt"|"revisionOf"|"lessonUnderstanding"|"nextObjectives"|"progressDifficulties"|"assignedWork"|"tutorComments"> & {sequence:number;author:string|null};
+type TeachingReport=Pick<typeof eliteSessionReports.$inferSelect,"id"|"sessionId"|"createdAt"|"revisionOf"|"lessonUnderstanding"|"nextObjectives"|"progressDifficulties"|"assignedWork"|"tutorComments"|"constructionVerified"> & {sequence:number;author:string|null};
 async function teachingReports(db:any,enrollmentId:number,cutoff?:{id:number;startsAt:Date},priorOnly=false):Promise<TeachingReport[]> {
   const selection={id:eliteSessionReports.id,sessionId:eliteSessionReports.sessionId,sequence:eliteTeachingSessions.sequence,
     author:users.name,createdAt:eliteSessionReports.createdAt,revisionOf:eliteSessionReports.revisionOf,
     lessonUnderstanding:eliteSessionReports.lessonUnderstanding,nextObjectives:eliteSessionReports.nextObjectives,
-    progressDifficulties:eliteSessionReports.progressDifficulties,assignedWork:eliteSessionReports.assignedWork,tutorComments:eliteSessionReports.tutorComments};
+    progressDifficulties:eliteSessionReports.progressDifficulties,assignedWork:eliteSessionReports.assignedWork,tutorComments:eliteSessionReports.tutorComments,constructionVerified:eliteSessionReports.constructionVerified};
   if(cutoff && !priorOnly) {
     // Own corrections must not push an older handover report out of the review window.
     const earlier=await teachingReports(db,enrollmentId,cutoff,true);
@@ -465,10 +487,7 @@ async function teachingReports(db:any,enrollmentId:number,cutoff?:{id:number;sta
       .orderBy(desc(eliteSessionReports.id)).limit(200);
     return [...earlier,...own].sort((a,b)=>b.id-a.id);
   }
-  return db.select({id:eliteSessionReports.id,sessionId:eliteSessionReports.sessionId,sequence:eliteTeachingSessions.sequence,
-    author:users.name,createdAt:eliteSessionReports.createdAt,revisionOf:eliteSessionReports.revisionOf,
-    lessonUnderstanding:eliteSessionReports.lessonUnderstanding,nextObjectives:eliteSessionReports.nextObjectives,
-    progressDifficulties:eliteSessionReports.progressDifficulties,assignedWork:eliteSessionReports.assignedWork,tutorComments:eliteSessionReports.tutorComments})
+  return db.select(selection)
     .from(eliteSessionReports).innerJoin(eliteTeachingSessions,eq(eliteTeachingSessions.id,eliteSessionReports.sessionId))
     .innerJoin(users,eq(users.id,eliteSessionReports.authorId)).where(and(eq(eliteTeachingSessions.enrollmentId,enrollmentId),
       cutoff?lt(eliteTeachingSessions.startsAt,cutoff.startsAt):undefined))

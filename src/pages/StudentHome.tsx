@@ -133,12 +133,12 @@ function CourseLessons({ enrollmentId }: { enrollmentId: number }) {
               <h3 className="text-xl font-semibold">{overview.courseComplete ? (lessons.data[0]?.tutorGuided ? "Exercises completed" : "Course complete") : "Your course progress"}</h3>
               <p className="mt-2">{overview.completed} of {overview.total} lessons completed · {overview.percentage}%</p>
               <progress className="mt-3 h-4 w-full accent-[#1560B0]" max={overview.total} value={overview.completed} aria-label="Lessons completed" />
-              <p className="mt-3 text-sm">A lesson is complete when Easy, Medium and Challenging each have a best valid score of at least 8/10.</p>
-              {overview.courseComplete ? <p className="mt-3 font-semibold text-green-800">Well done! You have passed all three difficulties in every lesson. {lessons.data[0]?.tutorGuided ? "Your tutor must confirm the remaining Elite course requirements. Learning access ends on confirmed course completion." : "You can revisit lessons while your course access remains active."}</p>
+              <p className="mt-3 text-sm">Scored lessons need a best valid score of at least 8/10 at each difficulty.</p>
+              {overview.courseComplete ? <p className="mt-3 font-semibold text-green-800">Well done! You have completed the course exercises. {lessons.data[0]?.tutorGuided ? "Your tutor must confirm the remaining Elite course requirements. Learning access ends on confirmed course completion." : "You can revisit lessons while your course access remains active."}</p>
                 : overview.nextLesson && !overview.nextLesson.tutorGuided ? <a className="mt-4 inline-block rounded-lg bg-[#1560B0] px-5 py-3 font-semibold text-white" href={lessonUrl(overview.nextLesson.id)}>
                   Continue learning: {overview.nextLesson.title || "Next lesson"}
                 </a> : null}
-              {lessons.data[0]?.tutorGuided && <p className="mt-3">These totals show exercise progress. Your tutor guides lesson progression and confirms your Elite course requirements.</p>}
+              {lessons.data[0]?.tutorGuided && <p className="mt-3">These totals show progress in scored exercises and guided practice. Your tutor guides your Elite lesson progression.</p>}
             </section>
             <p className="mb-3 text-sm text-slate-600">Scores below are your best valid scores from submitted attempts. Opening a worked solution before submission excludes that question from the valid score.</p>
             <ul className="space-y-2">
@@ -158,9 +158,13 @@ function CourseLessons({ enrollmentId }: { enrollmentId: number }) {
                     <span>{index + 1}. {lesson.title || "Untitled lesson"} · Locked</span>
                   )}
                   {lesson.completed ? <span className="ml-2 text-sm font-semibold text-green-800">Complete</span>
-                    : lesson.unlocked && <span className="ml-2 text-sm text-slate-600">{courseLevels.some(level => lesson.levelScores[level].active || lesson.levelScores[level].attempts > 0) ? "In progress" : "Not started"}</span>}
-                  {lesson.tutorGuided&&<p className="mt-2 text-sm">{lesson.tutorApproved?"Tutor approved":"Tutor approval pending. Five-question work and both teaching hours are required before progressing."}</p>}
-                  <dl className="mt-3 grid gap-3 sm:grid-cols-3">
+                    : lesson.unlocked && !lesson.guidedConstruction && <span className="ml-2 text-sm text-slate-600">{courseLevels.some(level => lesson.levelScores[level].active || lesson.levelScores[level].attempts > 0) ? "In progress" : "Not started"}</span>}
+                  {lesson.guidedConstruction
+                    ? <p className="mt-2 text-sm">{lesson.tutorGuided && !lesson.completed
+                      ? "Guided construction practice. Your tutor verifies the work and records both teaching sessions."
+                      : "Guided construction practice"}</p>
+                    : lesson.tutorGuided && <p className="mt-2 text-sm">{lesson.tutorApproved ? "Tutor approved" : "Tutor approval pending. Five-question work and both teaching hours are required before progressing."}</p>}
+                  {!lesson.guidedConstruction && <dl className="mt-3 grid gap-3 sm:grid-cols-3">
                     {courseLevels.map(level => {
                       const score = lesson.levelScores[level];
                       return <div key={level} className="rounded border border-slate-200 bg-slate-50 p-3">
@@ -169,7 +173,7 @@ function CourseLessons({ enrollmentId }: { enrollmentId: number }) {
                         <dd className="mt-1 text-sm text-slate-600">{score.attempts} submitted {score.attempts === 1 ? "attempt" : "attempts"}{score.active ? " · Attempt saved" : ""}</dd>
                       </div>;
                     })}
-                  </dl>
+                  </dl>}
                 </li>
               ))}
             </ul>

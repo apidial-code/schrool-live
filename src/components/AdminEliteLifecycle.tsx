@@ -33,10 +33,10 @@ export default function AdminEliteLifecycle({ enrollmentId, status, rules, hasEx
         <button disabled={update.isPending} onClick={() => save(false)} className="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50">Apply completion-based access</button></div>}
       <details><summary className="cursor-pointer font-semibold">Record verified course completion</summary>
         <div className="mt-3 space-y-3">
-          <p>This closes learning access immediately. All {rules.lessonCount} lessons must also have valid passes at all three difficulties.</p>
+          <p>This closes learning access immediately. Scored lessons require valid passes at all three difficulties. Check the tutor’s verification for guided construction practice where it applies.</p>
           <label className="block"><input type="checkbox" checked={teaching} onChange={e => setTeaching(e.target.checked)} /> I have verified completion of the teaching requirements from the session records.</label>
           <label className="block"><input type="checkbox" checked={approval} onChange={e => setApproval(e.target.checked)} /> I have verified the tutor's final approval.</label>
-          <label className="block"><input type="checkbox" checked={questions} onChange={e => setQuestions(e.target.checked)} /> I have verified five student-created questions with worked answers for each lesson.</label>
+          <label className="block"><input type="checkbox" checked={questions} onChange={e => setQuestions(e.target.checked)} /> I have verified the required five questions and worked answers for each scored lesson.</label>
           <label className="block">Tutor approval and session record references<textarea className="mt-1 block w-full rounded border p-3" value={evidence} maxLength={3000} onChange={e => setEvidence(e.target.value)} /></label>
           <button disabled={update.isPending || !teaching || !approval || !questions || evidence.trim().length < 30} onClick={() => save(true)} className="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50">Confirm completion and close learning access</button>
         </div>
