@@ -33,7 +33,7 @@ const button = "rounded bg-blue-800 px-4 py-2 font-semibold text-white disabled:
 const input = "mt-1 w-full rounded border border-slate-500 p-2";
 
 export function CareersApplication({ role }: { role: Role }) {
-  const apply = trpc.recruitment.apply.useMutation();
+  const apply = trpc.recruitment.submitApplication.useMutation();
   const [id, setId] = useState("");
   const details = roles[role];
   function submit(event: FormEvent<HTMLFormElement>) {
