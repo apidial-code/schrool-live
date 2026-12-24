@@ -32,7 +32,7 @@ const admin = adminProcedure.use(async ({ ctx, next }) => {
 });
 
 export const recruitmentRouter = router({
-  apply: publicProcedure.input(z.object({
+  submitApplication: publicProcedure.input(z.object({
     id: z.string().uuid(),
     role: roles,
     name: z.string().trim().min(1).max(120),
