@@ -1,3 +1,4 @@
+import { RecruitmentInbox } from "../pages/Recruitment";
 import { useState } from "react";
 import { useAuth } from "@/_core/hooks/useAuth";
 import { 
@@ -40,6 +41,7 @@ type Section =
   | "enrollments"
   | "audit"
   | "email-automation"
+  | "recruitment"
   | "settings";
 
 export default function AdminDashboard() {
@@ -71,6 +73,7 @@ export default function AdminDashboard() {
     { id: "users", label: "User Management", icon: Users },
     { id: "dashboard-access", label: "Dashboard Access", icon: Eye },
     { id: "teacher-certification", label: "Teacher Certification", icon: Award },
+    { id: "recruitment", label: "Recruitment Inbox", icon: FileText },
     { id: "messaging", label: "Messaging Center", icon: MessageSquare },
     { id: "payments", label: "Teacher Payments", icon: DollarSign },
     { id: "analytics", label: "System Analytics", icon: BarChart3 },
@@ -154,6 +157,7 @@ export default function AdminDashboard() {
 
         {/* Content Area */}
         <main className="flex-1 p-6 overflow-y-auto">
+          {activeSection === "recruitment" && <RecruitmentInbox />}
           {activeSection === "overview" && <AdminOverview />}
           {activeSection === "users" && <AdminUserManagement />}
           {activeSection === "dashboard-access" && (
