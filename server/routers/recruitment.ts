@@ -4,7 +4,7 @@ import { int, mysqlTable, text, timestamp, varchar } from "drizzle-orm/mysql-cor
 import { z } from "zod";
 import { getDb } from "../db.js";
 import { adminProcedure, publicProcedure, router } from "../_core/trpc.js";
-import { sendRecruitmentReply } from "../_core/signInEmail.js";
+import { sendRecruitmentReply } from "../recruitmentEmail.js";
 
 const roles = z.enum(["consultant", "tutor"]);
 const statuses = z.enum(["new", "in_review", "sending", "replied", "closed"]);
