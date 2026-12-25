@@ -1,3 +1,4 @@
+import { CareersApplication } from "./pages/Recruitment";
 import { ParentRevision, showRevisionPilot, StudentRevision, TutorRevision } from "./pages/BodmasRevision.tsx";
 import AdminEliteTutors from "./pages/AdminEliteTutors.tsx";
 import EliteFamilySchedule from "./pages/EliteFamilySchedule.tsx";
@@ -93,6 +94,8 @@ export default function App() {
   return (
     <Switch>
       <Route path="/login" component={SignIn} />
+      <Route path="/careers/consultant"><CareersApplication key="consultant" role="consultant" /></Route>
+      <Route path="/careers/tutor"><CareersApplication key="tutor" role="tutor" /></Route>
 
       <Route path="/enroll" component={EnrollmentWorkspace} />
       <Route path="/enroll/elite" component={EnrollmentWorkspace} />
