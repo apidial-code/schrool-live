@@ -33,11 +33,12 @@ function FamilyRecord({enrollmentId}:{enrollmentId:number}) {
     <p>Best valid scores exclude questions whose worked solutions were opened before submission.</p>
     {r.tier==="elite" && <p>Exercise progress is separate from tutor approval, teaching hours and five-question requirements.</p>}
     <div className="overflow-x-auto"><table className="w-full text-left"><thead><tr><th>Lesson</th>{courseLevels.map(l=><th key={l} className="capitalize">{l}</th>)}</tr></thead><tbody>{progress.map(l=><tr key={l.id} className="border-t"><th className="p-2 font-normal">{l.title}{l.completed?" · Passed":""}</th>{courseLevels.map(level=><td className="p-2" key={level}>{l.levels[level].bestScore===null?"No submitted score":`${l.levels[level].bestScore}/10`}<br/>{l.levels[level].attempts} submitted{l.levels[level].active?" · Attempt saved":""}</td>)}</tr>)}</tbody></table></div>
-  </section>{r.tier==="elite" && <><FamilySchedule enrollmentId={enrollmentId}/><FamilyReports enrollmentId={enrollmentId}/>{r.yearLevel==="year5-6"&&<FiveQuestionRecords enrollmentId={enrollmentId}/>}</>}</>;
+  </section>{r.tier==="elite" && <><FamilySchedule enrollmentId={enrollmentId} year7={r.yearLevel==="year7"}/><FamilyReports enrollmentId={enrollmentId}/>{r.yearLevel==="year5-6"&&<FiveQuestionRecords enrollmentId={enrollmentId}/>}</>}</>;
 }
-function FamilySchedule({enrollmentId}:{enrollmentId:number}) {
+function FamilySchedule({enrollmentId,year7}:{enrollmentId:number;year7:boolean}) {
   const result=trpc.parent.schedule.useQuery({enrollmentId},{retry:false,staleTime:0,gcTime:0});const d=result.data;
   return <section className={box}><h2 className="text-xl font-semibold">Elite teaching schedule</h2>
+    {year7 && <p>56 teaching hours over 28 weeks.</p>}
     {result.isLoading?<p>Loading schedule…</p>:result.error?<p role="alert">Schedule unavailable.</p>:d && <><p>Regular tutor: {d.tutor??"Not allocated"} · Time zone: {d.timezone}</p>
       {!d.sessions.length?<p>No teaching sessions allocated yet.</p>:<details><summary>View all {d.sessions.length} teaching bookings</summary><ol className="list-decimal pl-6">{d.sessions.map((s:any)=><li key={s.id} className="border-t py-2">Session {s.sequence} · {date(s.startsAt,d.timezone)} · {s.lessonTitle} · {s.status}{s.tutor && ` · Tutor: ${s.tutor}`}</li>)}</ol></details>}</>}
   </section>;
