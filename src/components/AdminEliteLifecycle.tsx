@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { trpc } from "../lib/trpc";
 
-export default function AdminEliteLifecycle({ enrollmentId, status, hasExpiry, onSaved }:
-  { enrollmentId: number; status: string; hasExpiry: boolean; onSaved: () => void }) {
+export default function AdminEliteLifecycle({ enrollmentId, year7, status, hasExpiry, onSaved }:
+  { enrollmentId: number; year7?: boolean; status: string; hasExpiry: boolean; onSaved: () => void }) {
   const [teaching, setTeaching] = useState(false);
   const [approval, setApproval] = useState(false);
   const [questions, setQuestions] = useState(false);
@@ -24,7 +24,7 @@ export default function AdminEliteLifecycle({ enrollmentId, status, hasExpiry, o
   }
   return <section className="rounded-xl border border-blue-100 bg-white p-5 space-y-3">
     <h3 className="text-xl font-semibold">Elite teaching and completion</h3>
-    <p>Package: 46 one-hour teaching sessions, normally two weekly across 23 teaching weeks. Course completion requires tutor approval and the Elite learning requirements.</p>
+    <p>Package: {year7 ? 56 : 46} one-hour teaching sessions, normally two weekly across {year7 ? 28 : 23} teaching weeks. Course completion requires tutor approval and the Elite learning requirements.</p>
     <p>Internal only: two reserve sessions are excluded from the teaching package. They may support an optional parent–tutor–consultant discussion or an Admin-approved exceptional cancellation involving bereavement, an accident or hospitalisation. Pay the participating tutor. There is no further pursuit if the parent declines or wants time to think.</p>
     <p>Ordinary student sickness, school commitments and family obligations require paid replacements. The internal reserve is not a general catch-up entitlement.</p>
     <p className="text-sm">Tutor allocation and session accounting will be connected separately. The confirmations below require reviewed records; exercise scores alone do not establish completion.</p>
@@ -33,7 +33,7 @@ export default function AdminEliteLifecycle({ enrollmentId, status, hasExpiry, o
         <button disabled={update.isPending} onClick={() => save(false)} className="rounded bg-[#1560B0] px-4 py-3 text-white disabled:opacity-50">Apply completion-based access</button></div>}
       <details><summary className="cursor-pointer font-semibold">Record verified course completion</summary>
         <div className="mt-3 space-y-3">
-          <p>This closes learning access immediately. All 23 lessons must also have valid passes at all three difficulties.</p>
+          <p>This closes learning access immediately. All {year7 ? 28 : 23} lessons must also have valid passes at all three difficulties.</p>
           <label className="block"><input type="checkbox" checked={teaching} onChange={e => setTeaching(e.target.checked)} /> I have verified completion of the teaching requirements from the session records.</label>
           <label className="block"><input type="checkbox" checked={approval} onChange={e => setApproval(e.target.checked)} /> I have verified the tutor's final approval.</label>
           <label className="block"><input type="checkbox" checked={questions} onChange={e => setQuestions(e.target.checked)} /> I have verified five student-created questions with worked answers for each lesson.</label>
