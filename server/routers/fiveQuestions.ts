@@ -91,7 +91,7 @@ export const fiveQuestionsRouter=router({
     const db=await getDb();
     const [tutor]=await db.select().from(eliteTutors).where(eq(eliteTutors.teacherId,ctx.user.id));
     if(!tutor?.approved || !tutor.commitmentAt)return [];
-    return db.select({enrollmentId:enrollments.id,studentName:enrollments.studentName}).from(eliteAllocations)
+    return db.select({enrollmentId:enrollments.id,studentName:enrollments.studentName,yearLevel:enrollments.yearLevel}).from(eliteAllocations)
       .innerJoin(enrollments,eq(enrollments.id,eliteAllocations.enrollmentId))
       .where(and(eq(eliteAllocations.teacherId,ctx.user.id),inArray(enrollments.yearLevel,["year5-6","year7"]),eq(enrollments.tier,"elite"),eq(enrollments.status,"active")))
       .orderBy(asc(enrollments.id));
