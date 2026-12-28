@@ -84,9 +84,9 @@ export default function StudentHome() {
                   </p>
                   <p>Enrolment status: {item.status}</p>
                   <p>Payment status: {item.paymentStatus}</p>
-                  {item.tier === "elite" && <p className="mt-2 text-sm text-slate-600">46 one-hour teaching sessions, normally two each week across 23 teaching weeks. Learning access ends when course completion is confirmed.</p>}
+                  {item.tier === "elite" && <p className="mt-2 text-sm text-slate-600">{item.yearLevel === "year7" ? 56 : 46} one-hour teaching sessions, normally two each week across {item.yearLevel === "year7" ? 28 : 23} teaching weeks. Learning access ends when course completion is confirmed.</p>}
                   {item.accessEndsAt && <p className="mt-2 text-sm text-slate-600">Access ends {new Date(item.accessEndsAt).toLocaleDateString("en-AU", { timeZone: "Australia/Sydney" })}</p>}
-                  {item.tier === "elite" && <EliteScheduleView enrollmentId={item.id} />}
+                  {item.tier === "elite" && <EliteScheduleView enrollmentId={item.id} year7={item.yearLevel === "year7"} />}
                   {item.status === "completed" ? <p className="mt-3 font-semibold">Your course is completed. Learning access is closed.</p> : <CourseLessons enrollmentId={item.id} />}
                 </li>
               ))}
