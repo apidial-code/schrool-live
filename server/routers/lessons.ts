@@ -84,20 +84,24 @@ const courseProcedure = protectedProcedure.input(courseInput).use(async ({ ctx, 
 type CourseLesson = Pick<typeof lessons.$inferSelect, "id" | "title" | "orderIndex">;
 const foundationLength = 7;
 
+function requiresTutorApproval(access: { yearLevel: string; tier: string }) {
+  return access.tier === "elite" && (access.yearLevel === "year5-6" || access.yearLevel === "year7");
+}
+
 async function courseProgress(db: Awaited<ReturnType<typeof getDb>>,
   studentId: number, access: Awaited<ReturnType<typeof requireCourseAccess>>) {
   const isYear56 = access.yearLevel === "year5-6";
   const isSecondaryStandard = (access.yearLevel === "year7" || access.yearLevel === "year8") &&
     access.tier === "standard";
   const standard = (isYear56 && access.tier === "standard") || isSecondaryStandard;
-  const tutorGuided = isYear56 && access.tier === "elite";
+  const tutorGuided = requiresTutorApproval(access);
   const rows: CourseLesson[] = await db.select({
     id: lessons.id, title: lessons.title, orderIndex: lessons.orderIndex,
   }).from(lessons).where(eq(lessons.courseId, access.courseId))
     .orderBy(asc(lessons.orderIndex), asc(lessons.id));
-  const course = rows.filter(lesson => !isYear56 ||
+  const course = rows.filter(lesson => !(isYear56 || tutorGuided) ||
     lesson.title?.trim().toLowerCase() !== "access verification");
-  const passed: { lessonId: number; difficulty: string }[] = (isYear56 || isSecondaryStandard) && course.length
+  const passed: { lessonId: number; difficulty: string }[] = (isYear56 || isSecondaryStandard || tutorGuided) && course.length
     ? await db.selectDistinct({
       lessonId: lessonAttempts.lessonId, difficulty: lessonAttempts.difficulty,
     }).from(lessonAttempts).where(and(
@@ -259,7 +263,7 @@ export const lessonsRouter = router({
     if (ctx.guidedPractice) unavailable("This lesson uses guided practice.");
     return ctx.db.transaction(async (tx: any) => {
       const accessRow=await lockAccess(tx, ctx.user.id, input.enrollmentId, ctx.access.courseId);
-      if(ctx.access.yearLevel==="year5-6" && ctx.access.tier==="elite")await requireFiveLesson(tx,accessRow,input.lessonId);
+      if (requiresTutorApproval(accessRow)) await requireFiveLesson(tx,accessRow,input.lessonId);
       const levels = await progress(tx, ctx.user.id, input.enrollmentId, input.lessonId);
       if (!levels[input.difficulty].unlocked) throw new TRPCError({ code: "FORBIDDEN", message: "Pass the previous difficulty with 8/10 first." });
       const activeKey = `${ctx.user.id}:${input.enrollmentId}:${input.lessonId}:${input.difficulty}`;
@@ -298,7 +302,7 @@ export const lessonsRouter = router({
     optionIndex: z.number().int().min(0).max(9) })).mutation(async ({ ctx, input }) => {
     return ctx.db.transaction(async (tx: any) => {
       const accessRow=await lockAccess(tx, ctx.user.id, input.enrollmentId, ctx.access.courseId);
-      if(ctx.access.yearLevel==="year5-6" && ctx.access.tier==="elite")await requireFiveLesson(tx,accessRow,input.lessonId);
+      if (requiresTutorApproval(accessRow)) await requireFiveLesson(tx,accessRow,input.lessonId);
       const row = await findAttempt(tx, ctx.user.id, input);
       if (row.status !== "in_progress") throw new TRPCError({ code: "CONFLICT", message: "This attempt has already been submitted." });
       const data = readAttempt(row), q = data.questions.find(q => q.sourceId === input.sourceId);
@@ -312,7 +316,7 @@ export const lessonsRouter = router({
   viewSolution: lessonMutation.input(attemptInput.extend({ sourceId: z.string().min(1).max(40) }))
     .mutation(async ({ ctx, input }) => ctx.db.transaction(async (tx: any) => {
       const accessRow=await lockAccess(tx, ctx.user.id, input.enrollmentId, ctx.access.courseId);
-      if(ctx.access.yearLevel==="year5-6" && ctx.access.tier==="elite")await requireFiveLesson(tx,accessRow,input.lessonId);
+      if (requiresTutorApproval(accessRow)) await requireFiveLesson(tx,accessRow,input.lessonId);
       const row = await findAttempt(tx, ctx.user.id, input), data = readAttempt(row);
       const q = data.questions.find(q => q.sourceId === input.sourceId);
       if (!q || !q.solutionVideoId || !q.bunnyLibraryId) unavailable("Solution video is not available yet.");
@@ -328,7 +332,7 @@ export const lessonsRouter = router({
   submitAttempt: lessonMutation.input(attemptInput).mutation(async ({ ctx, input }) => {
     return ctx.db.transaction(async (tx: any) => {
       const accessRow=await lockAccess(tx, ctx.user.id, input.enrollmentId, ctx.access.courseId);
-      if(ctx.access.yearLevel==="year5-6" && ctx.access.tier==="elite")await requireFiveLesson(tx,accessRow,input.lessonId);
+      if (requiresTutorApproval(accessRow)) await requireFiveLesson(tx,accessRow,input.lessonId);
       const row = await findAttempt(tx, ctx.user.id, input);
       if (row.status === "submitted") return publicAttempt(row);
       if (row.status !== "in_progress") unavailable();
