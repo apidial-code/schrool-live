@@ -123,6 +123,7 @@ export function TutorFiveQuestions() {
     <p>The regular tutor reviews and approves lesson progression. Covering tutors record their teaching report and return handover separately.</p>
     {students.isLoading?<p>Loading allocated students…</p>:students.error?<p role="alert">{students.error.message}</p>:!students.data?.length?<p>No active students allocated.</p>:<>
       <label>Student<select className="ml-2 max-w-full rounded border p-2" value={enrollmentId??""} onChange={e=>setSelected(Number(e.target.value))}>{students.data.map(s=><option key={s.enrollmentId} value={s.enrollmentId}>{s.studentName} · Enrolment #{s.enrollmentId}</option>)}</select></label>
+      {students.data.find(student=>student.enrollmentId===enrollmentId)?.yearLevel==="year7"&&<p>56 teaching hours over 28 weeks.</p>}
       {enrollmentId&&<FiveQuestionRecords key={enrollmentId} enrollmentId={enrollmentId} review/>}
     </>}
   </section>;
